@@ -1,11 +1,11 @@
-"""Write the 2026-12-24 re-check of the listed disagreements into the audit files (data/domains/<slug>/reasoning/contradiction_audit.json).
+"""Write the 2026-12-24 re-check of the listed disagreements to data/domains/<slug>/reasoning/contradiction_recheck.json.
 
   .venv/bin/python tools/launch/apply_recheck.py --from DIR            # check only: every pair judged, every quote found word for word
   .venv/bin/python tools/launch/apply_recheck.py --from DIR --write    # the same checks, then write
 
 The verdicts were read by Claude (AI) in a build session from passages code pulled out of the papers (tools/launch/passages.py).
-This code decides nothing: it refuses a missing pair, an unknown verdict, or a quote that is not in the paper's text, and keeps
-each verdict it replaces under "previous". A pair that fails stops being listed and counted; its page stays with a dated status.
+This code decides nothing: it refuses a missing pair, an unknown verdict, or a quote that is not in the paper's text. The audit
+file is append-only and is not touched; the site lays the re-check over it (contradiction_audit.layer_recheck). A pair that fails stops being listed and counted; its page stays with a dated status.
 Which text each side was checked against is worked out here from what was downloaded, never taken from the reader.
 """
 from __future__ import annotations
@@ -55,33 +55,31 @@ def problems(pairs: list[dict], got: dict[str, dict]) -> list[str]:
     return out
 
 
-def apply(pairs: list[dict], got: dict[str, dict], opp) -> dict[str, dict]:
-    """{library: audit file with the re-check written in}."""
-    files: dict[str, dict] = {}
+def apply(pairs: list[dict], got: dict[str, dict], opp) -> dict[str, list[dict]]:
+    """{library: the re-check records}, one per pair, keyed like the audit entry each belongs to."""
+    out: dict[str, list[dict]] = {}
     for p in pairs:
         r, o = got[p["slug"]], opp(p)
-        audit = files.setdefault(p["lib"], CA.load_audit(p["lib"]))
         ids = (o["a_paper_id"], o["b_paper_id"], o["a_text"], o["b_text"])
         key = lambda v: (CA._full_key if v.get("full_text") else CA._key)(v["a_paper_id"], v["b_paper_id"],  # noqa: E731
                                                                           v.get("a_text_starts", ""), v.get("b_text_starts", ""))
-        hit = [v for v in audit["verdicts"] if v["verdict"] == "genuine" and key(v) in (CA._full_key(*ids), CA._key(*ids))]
+        hit = [v for v in CA.load_audit(p["lib"])["verdicts"]
+               if v["verdict"] == "genuine" and key(v) in (CA._full_key(*ids), CA._key(*ids))]
         if len(hit) != 1:
             raise SystemExit(f"{p['slug']}: {len(hit)} audit records match")
         v = hit[0]
         against = AGAINST[sum(s["full_text"] for s in p["sides"])]
-        v["checked_against"], v["rechecked"] = against, DATE
-        flip = v["a_paper_id"] != o["a_paper_id"]
-        qa, qb = (r["quote_b"], r["quote_a"]) if flip else (r["quote_a"], r["quote_b"])
-        v["quotes"] = {"a": qa, "b": qb}
-        if r.get("why_they_may_differ"):
-            v["why_they_may_differ"] = r["why_they_may_differ"]
+        qa, qb = (r["quote_a"], r["quote_b"]) if v["a_paper_id"] == o["a_paper_id"] else (r["quote_b"], r["quote_a"])
+        rec = {k: v[k] for k in ("a_paper_id", "b_paper_id", "a_text_starts", "b_text_starts", "full_text") if k in v}
+        rec.update(verdict="genuine" if r["verdict"] == "keep" else "artifact", reason=r["reason"], checked_against=against,
+                   rechecked=DATE, quotes={"a": qa, "b": qb})
         if r["verdict"] != "keep":
-            v["previous"] = {k: v.get(k) for k in ("verdict", "reason", "date", "basis")}
-            v.update(verdict="artifact", second_read=r["verdict"], reason=r["reason"], date=DATE,
-                     basis=f"second check by Claude (AI) against the {against if against != 'abstracts' else 'source abstracts'}")
-        else:
-            v["recheck_reason"] = r["reason"]
-    return files
+            rec.update(second_read=r["verdict"], date=DATE,
+                       basis=f"second check by Claude (AI) against the {against if against != 'abstracts' else 'source abstracts'}")
+        if r.get("why_they_may_differ"):
+            rec["why_they_may_differ"] = r["why_they_may_differ"]
+        out.setdefault(p["lib"], []).append(rec)
+    return out
 
 
 def main() -> int:
@@ -101,8 +99,12 @@ def main() -> int:
     files = apply(pairs, got, lambda p: json.loads(
         (REPO / "frontend/public/data/library" / p["lib"] / "opportunity" / f"{p['slug']}.json").read_text()))
     if a.write:
-        for slug, d in files.items():
-            CA._audit_path(slug).write_text(json.dumps(d, indent=1, ensure_ascii=False) + "\n")
+        for slug, items in files.items():
+            CA._audit_path(slug).with_name(CA.RECHECK).write_text(json.dumps({
+                "domain": slug, "date": DATE, "not_expert_review": True,
+                "note": "Read by Claude (AI, in a build session) from passages code pulled out of the papers; not a person's and not an "
+                        "expert's review. Laid over contradiction_audit.json, which is never rewritten. Quotes were found word for word by code.",
+                "items": items}, indent=1, ensure_ascii=False) + "\n")
         print("written:", ", ".join(files))
     return 0
 

@@ -187,8 +187,10 @@ def find_candidates(slug: str, oa, *, ref: dt.date, lookback: int = LOOKBACK_DAY
                 found.append({"wid": wid, "reason": reason, "detail": detail,
                               "cited_by_count": w.get("cited_by_count") or 0})
 
+    from backend.app.api.contradiction_audit import RECHECK, layer_recheck
     audit = domains_dir() / slug / "reasoning" / "contradiction_audit.json"
-    for v in (_read(audit).get("verdicts", []) if audit.exists() else []):
+    later = audit.with_name(RECHECK)
+    for v in (layer_recheck(_read(audit), _read(later) if later.exists() else None).get("verdicts", []) if audit.exists() else []):
         if v.get("verdict") != "genuine":
             continue
         a, b = _wid(v["a_paper_id"]), _wid(v["b_paper_id"])

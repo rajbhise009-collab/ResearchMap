@@ -1,0 +1,448 @@
+{
+ "domain": "social-media-teen-mental-health",
+ "date": "2026-12-24",
+ "not_expert_review": true,
+ "note": "Read by Claude (AI, in a build session) from passages code pulled out of the papers; not a person's and not an expert's review. Laid over contradiction_audit.json, which is never rewritten. Quotes were found word for word by code.",
+ "items": [
+  {
+   "a_paper_id": "openalex:W2788235370",
+   "b_paper_id": "openalex:W2998834126",
+   "a_text_starts": "The decrease in adolescent psychological well-being may be a",
+   "b_text_starts": "The estimated associations between daily digital technology",
+   "verdict": "artifact",
+   "reason": "The 2018 study says falling well-being among US teenagers may be partly due to smartphones; the 2020 review says such links are too small to matter. The first is a cautious suggestion, so they differ on meaning.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "the Great Recession was not the cause of the decrease in psychological well-being, which may instead be at least partially due to the rapid adoption of smartphones",
+    "b": "small associations between the amount of daily digital technology usage and adolescents' well-being that do not offer a way of distinguishing cause from effect and, as estimated, are unlikely to be of clinical or practical significance"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Trends across years in one US survey versus links between individuals in several large studies."
+  },
+  {
+   "a_paper_id": "openalex:W1965892473",
+   "b_paper_id": "openalex:W2153813098",
+   "a_text_starts": "Cohort changes in depression rates cannot be fully attribute",
+   "b_text_starts": "There is no evidence for an increased prevalence of child or",
+   "verdict": "artifact",
+   "reason": "The 1989 review argues that rising depression is not just an artifact of recall; the 2006 meta-analysis finds no rise in children when they are assessed at the time. They cover different ages and birth years.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "These cohort changes cannot be fully attributed to artifacts of reporting, recall, mortality, or labeling",
+    "b": "there is no evidence for an increased prevalence of child or adolescent depression over the past 30 years"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "People of all ages, often asked to look back, versus children born 1965 to 1996 interviewed at the time."
+  },
+  {
+   "a_paper_id": "openalex:W1994045792",
+   "b_paper_id": "openalex:W2028677680",
+   "a_text_starts": "Facebook use over a two-week period predicts declines in ove",
+   "b_text_starts": "Intensity of Facebook use is positively related to college s",
+   "verdict": "artifact",
+   "reason": "Following young adults for two weeks, more Facebook use predicted falling life satisfaction; in a one-time survey of Texas students, heavier users were slightly more satisfied. Both patterns can hold.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "the more they used Facebook over two-weeks, the more their life satisfaction levels declined over time",
+    "b": "we find positive relationships between intensity of Facebook use and students' life satisfaction, social trust, civic engagement, and political participation"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Change over time in the same people versus differences between people at one time."
+  },
+  {
+   "a_paper_id": "openalex:W3085536313",
+   "b_paper_id": "openalex:W7220393051",
+   "a_text_starts": "On a within-person level, no cross-lagged association was fo",
+   "b_text_starts": "Cohort studies using within-person analytic techniques found",
+   "verdict": "artifact",
+   "reason": "The Swedish cohort finds no link from changes in social media use to later symptoms; the review reports cohort studies that do, but also one that does not. The review's evidence is mixed.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "no cross-lagged associations were found between changes in social media use and subsequent changes in symptoms of mental ill-health after 1 year",
+    "b": "within-person increases in social media use were predictors for subsequent increases in depressive symptoms after accounting for baseline levels"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "General mental ill-health in one Swedish cohort versus depressive symptoms in several other cohorts."
+  },
+  {
+   "a_paper_id": "openalex:W2896921383",
+   "b_paper_id": "openalex:W2934563845",
+   "a_text_starts": "After 1 hour per day of screen use, higher daily screen time",
+   "b_text_starts": "There is little clear-cut evidence that screen time decrease",
+   "verdict": "genuine",
+   "reason": "A large US study finds steadily lower well-being beyond one hour of screens a day and backs time limits; a study of three national samples finds little evidence of any substantial link in adolescents.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "After 1 h/day of use, more hours of daily screen time were associated with lower psychological well-being",
+    "b": "We found little evidence for substantial negative associations between digital-screen engagement—measured throughout the day or particularly before bedtime—and adolescent well-being."
+   },
+   "why_they_may_differ": "Hours estimated by people versus time diaries: the second study saw a clear link (-0.15) for self-rated use in Ireland only."
+  },
+  {
+   "a_paper_id": "openalex:W2415849311",
+   "b_paper_id": "openalex:W7124160785",
+   "a_text_starts": "Greater overall social media use in adolescents is associate",
+   "b_text_starts": "Social media use duration neither moderates nor directly pre",
+   "verdict": "artifact",
+   "reason": "Scottish adolescents who said they used social media more slept worse; tracked time on social media did not predict sleep in 85 US adolescents. One relies on self-ratings, the other on devices.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Adolescents who used social media more - both overall and at night - and those who were more emotionally invested in social media experienced poorer sleep quality",
+    "b": "SMU duration neither moderated nor directly predicted psychopathology or sleep."
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Sleep quality and use rated by the teenagers versus sleep and use recorded by devices in a small sample."
+  },
+  {
+   "a_paper_id": "openalex:W2969848594",
+   "b_paper_id": "openalex:W4403162922",
+   "a_text_starts": "Findings do not support the narrative that young adolescents",
+   "b_text_starts": "Higher total screen time was associated with all mental heal",
+   "verdict": "artifact",
+   "reason": "In a US study of 388 teenagers technology use did not predict later symptoms; in a US cohort of 9,538 more screen time went with slightly more of every type. The first may be too small to see such small links.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "technology use did not predict later mental health symptoms, and only 3 of the 144 potential daily associations tested were significant",
+    "b": "higher total screen time was prospectively associated with higher scores on all DSM-oriented scales of the CBCL at both one- and two-year follow-up"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "388 versus 9,538 participants, and the second paper calls its own effects small."
+  },
+  {
+   "a_paper_id": "openalex:W2895006745",
+   "b_paper_id": "openalex:W2981075629",
+   "a_text_starts": "Heavy use of social media predicts a decrease in school perf",
+   "b_text_starts": "Social media use and school grades are unrelated for adolesc",
+   "verdict": "artifact",
+   "reason": "One Dutch study finds that heavy social media use predicts slightly lower grades; the review of meta-analyses finds use and grades unrelated in adolescents. One small effect can sit within that average.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "the heavy use of social media also predicted a decrease in school performances",
+    "b": "social media use and school grades are unrelated for adolescents"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Heavy use followed over time in one sample versus an average over many studies of use in general."
+  },
+  {
+   "a_paper_id": "openalex:W2611804237",
+   "b_paper_id": "openalex:W2969848594",
+   "a_text_starts": "Daily reports of time spent using digital technologies were",
+   "b_text_starts": "Findings do not support the narrative that young adolescents",
+   "verdict": "genuine",
+   "reason": "In 151 adolescents at risk, days with more technology use had more attention and conduct symptoms; a later 14-day diary study found no such link, even in those at higher risk.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "daily reports of both time spent using digital technologies and the number of text messages sent were associated with increased same-day attention deficit hyperactivity disorder (ADHD) and conduct disorder (CD) symptoms",
+    "b": "Adolescents at higher risk for mental health problems also exhibited no signs of increased risk for mental health problems on higher technology use days."
+   },
+   "why_they_may_differ": "The first sample was chosen for high risk in poor neighborhoods; the second was broader and used stricter statistical limits."
+  },
+  {
+   "a_paper_id": "openalex:W3085536313",
+   "b_paper_id": "openalex:W4410551898",
+   "a_text_starts": "On a within-person level, no cross-lagged association was found between changes in social media use and subsequent changes in mental ill-health symptoms after 1 year (B = .02, 95% CI -.12 to .16).",
+   "b_text_starts": "Within-person increases in social media use above the person-level mean were associated with elevated depressive symptoms from year 1 to year 2 (β = 0.07; 95% CI, 0.01-0.12; P = .01).",
+   "full_text": true,
+   "verdict": "artifact",
+   "reason": "In Sweden changes in social media use did not come before changes in general mental ill-health; in a US cohort of 9 to 12 year olds they came before more depressive symptoms. Ages and outcomes differ.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "no cross-lagged associations were found between changes in social media use and subsequent changes in symptoms of mental ill-health after 1 year",
+    "b": "social media use higher than the person-level mean in year 1 was associated with greater depressive symptoms in year 2"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Overall difficulties in older Swedish pupils versus depressive symptoms in younger US children."
+  },
+  {
+   "a_paper_id": "openalex:W4403162922",
+   "b_paper_id": "openalex:W4411413687",
+   "a_text_starts": "Higher total screen time was associated with all mental heal",
+   "b_text_starts": "Total screen time at baseline was not associated with outcom",
+   "verdict": "artifact",
+   "reason": "In the same US cohort, one paper links total screen time to all symptom types after one and two years; the other finds no link from total screen time at the start. The second is a side result.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "higher total screen time was prospectively associated with higher scores on all DSM-oriented scales of the CBCL at both one- and two-year follow-up",
+    "b": "Total screen time at baseline was not associated with outcomes."
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "The second paper mainly studies addictive use over time and also looks at suicidal behavior."
+  },
+  {
+   "a_paper_id": "openalex:W4403099543",
+   "b_paper_id": "openalex:W7225428345",
+   "a_text_starts": "Social media use does not predict mental health problems in",
+   "b_text_starts": "Social media use is significantly associated with worse ment",
+   "verdict": "genuine",
+   "reason": "One meta-analysis concludes that social media use does not predict mental health problems in youth; another, of twelve studies, finds a clear link with worse mental health (r = 0.308).",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "The present study finds that the evidence for such beliefs is lacking, and social media use does not predict mental health problems in youth.",
+    "b": "Social media use was significantly associated with worse mental health (r = 0.308, 95%CI: 0.239–0.374, p < 0.001) with high heterogeneity"
+   },
+   "why_they_may_differ": "Different sets of studies: the second pools only twelve, and their results vary a great deal."
+  },
+  {
+   "a_paper_id": "openalex:W2105323129",
+   "b_paper_id": "openalex:W2788235370",
+   "a_text_starts": "Online communication has a positive effect on adolescents' w",
+   "b_text_starts": "Adolescents who spent more time on electronic communication",
+   "verdict": "artifact",
+   "reason": "In a Dutch survey, instant messaging went with higher well-being through time with friends; in US surveys, more time on electronic communication and screens went with lower well-being. The media and years differ.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Instant messaging, which was mostly used to communicate with existing friends, positively predicted well-being",
+    "b": "Adolescents who spent more time on electronic communication and screens (e.g., social media, the Internet, texting, gaming) and less time on nonscreen activities (e.g., in-person social interaction, sports/exercise, homework, attending religious services) had lower psychological well-being."
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "Messaging with friends before smartphones versus all screen activities up to 2016."
+  },
+  {
+   "a_paper_id": "openalex:W2415849311",
+   "b_paper_id": "openalex:W4293506698",
+   "a_text_starts": "Greater overall social media use in adolescents is associate",
+   "b_text_starts": "General social media usage was not associated with poorer sl",
+   "verdict": "artifact",
+   "reason": "In 467 Scottish adolescents more social media use went with poorer sleep; a study of 41 girls found no link with general use. The second calls its results preliminary and is too small to rule a link out.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Adolescents who used social media more - both overall and at night - and those who were more emotionally invested in social media experienced poorer sleep quality",
+    "b": "Only frequency of posting on Facebook, but not general usage, was associated with poorer sleep quality."
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "The second sample is only 41 girls aged 16 to 19."
+  },
+  {
+   "a_paper_id": "openalex:W3137336828",
+   "b_paper_id": "openalex:W4293506698",
+   "a_text_starts": "Poor sleep quality had a statistically significant relations",
+   "b_text_starts": "General social media usage was not associated with poorer sl",
+   "verdict": "artifact",
+   "reason": "An Iranian survey links more social media use to poor sleep; a study of 41 British girls found no link with general use. The second calls its results preliminary and is too small to rule a link out.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Poor sleep quality had a statistically significant relationship with a high amount of social media use (P-Value = 0.02)",
+    "b": "Only frequency of posting on Facebook, but not general usage, was associated with poorer sleep quality."
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "The second sample is only 41 girls aged 16 to 19."
+  },
+  {
+   "a_paper_id": "openalex:W4367180642",
+   "b_paper_id": "openalex:W4409709971",
+   "a_text_starts": "Higher screen time was longitudinally associated with higher",
+   "b_text_starts": "Longitudinally, screen time showed no association with anxie",
+   "verdict": "genuine",
+   "reason": "In Canada more screen time went with more anxiety and depression a year later; in 4058 Australian adolescents it showed no link with anxiety after 12 months and only a weak one with depression.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Higher screen time was longitudinally associated with higher anxiety and depression symptoms at one-year follow-up in adolescents.",
+    "b": "Each additional hour of screen time corresponded with only a .15 increase in depression at 12 months and showed no association with anxiety at 12 months."
+   },
+   "why_they_may_differ": "Canada looked at each type of screen use and at high symptom levels, Australia at total hours and symptom scores."
+  },
+  {
+   "a_paper_id": "openalex:W2553776800",
+   "b_paper_id": "openalex:W4406678454",
+   "a_text_starts": "Positive interactions, social support, and social connectedn",
+   "b_text_starts": "Online social support was not associated with depression.",
+   "verdict": "artifact",
+   "reason": "The review finds that support on social networking sites consistently goes with less depression and anxiety; one survey of rural and urban youth finds no link. One study does not overturn the pattern.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Positive interactions, social support, and social connectedness on SNSs were consistently related to lower levels of depression and anxiety",
+    "b": "Online social support was not associated with depression or anxiety"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Many studies of all ages versus one paper survey of US high school students."
+  },
+  {
+   "a_paper_id": "openalex:W3137336828",
+   "b_paper_id": "openalex:W7124160785",
+   "a_text_starts": "Poor sleep quality had a statistically significant relations",
+   "b_text_starts": "Social media use duration neither moderates nor directly pre",
+   "verdict": "artifact",
+   "reason": "An Iranian survey links more social media use to poor sleep; tracked time on social media did not predict sleep in 85 US adolescents. One relies on self-ratings, the other on devices.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Poor sleep quality had a statistically significant relationship with a high amount of social media use (P-Value = 0.02)",
+    "b": "SMU duration neither moderated nor directly predicted psychopathology or sleep."
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Use and sleep reported by pupils in one survey versus recorded by devices over 14 days."
+  },
+  {
+   "a_paper_id": "openalex:W2952745509",
+   "b_paper_id": "openalex:W2976836242",
+   "a_text_starts": "Baseline problematic social media use did not predict change",
+   "b_text_starts": "Initial level of problematic social media use significantly",
+   "verdict": "artifact",
+   "reason": "In 397 girls, problematic use at the start did not predict later change in depressive symptoms; in 249 Estonian boys and girls it did. Both agree that the two rise together.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "baseline PSMU did not predict changes in depressive symptoms",
+    "b": "initial level in both problematic social media use and sleep disturbances both significantly predicted change in depressive symptoms"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Girls only versus both sexes; the second study also counts sleep problems."
+  },
+  {
+   "a_paper_id": "openalex:W2964434626",
+   "b_paper_id": "openalex:W4380680675",
+   "a_text_starts": "Time spent on social media had a stronger relationship with",
+   "b_text_starts": "The association of social media use with psychological distr",
+   "verdict": "artifact",
+   "reason": "In Iceland time on social media was more closely tied to distress among girls; in Ontario the link did not differ by sex. One uses time on a scale, the other a cut at three hours a day.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "time spent on social media had a stronger relationship with emotional distress among girls",
+    "b": "The association of social media use with psychological distress was modified by age (p < 0.05) but not sex or parental support."
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Different measures of use and distress, and different ways of testing for a difference by sex."
+  },
+  {
+   "a_paper_id": "openalex:W4319461687",
+   "b_paper_id": "openalex:W4406678454",
+   "a_text_starts": "Online social support was negatively associated with depress",
+   "b_text_starts": "Online social support was not associated with depression.",
+   "verdict": "artifact",
+   "reason": "Online support went with fewer depressive symptoms in participants under 17; a survey of rural and urban US youth found no link. The first result is from one age group in a sample of 254.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "online social support was negatively associated with depressive symptoms for adolescents (age < 16.98)",
+    "b": "Online social support was not associated with depression or anxiety"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "The link seems to depend on age, reversing in young adults in the first study."
+  },
+  {
+   "a_paper_id": "openalex:W2788235370",
+   "b_paper_id": "openalex:W2934563845",
+   "a_text_starts": "The decrease in adolescent psychological well-being may be a",
+   "b_text_starts": "Digital-screen engagement measured throughout the day shows",
+   "verdict": "artifact",
+   "reason": "One paper says falling well-being among US teenagers may be partly due to smartphones; the other finds little evidence of a substantial link and reads the first authors' results as equally small.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "the Great Recession was not the cause of the decrease in psychological well-being, which may instead be at least partially due to the rapid adoption of smartphones",
+    "b": "We found little evidence for substantial negative associations between digital-screen engagement—measured throughout the day or particularly before bedtime—and adolescent well-being."
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "They differ mostly on whether small links matter, and the first claim is only a cautious suggestion."
+  },
+  {
+   "a_paper_id": "openalex:W4200202568",
+   "b_paper_id": "openalex:W4210645638",
+   "a_text_starts": "Social media use decreased during the pandemic.",
+   "b_text_starts": "Gaming and social media use among adolescents increased duri",
+   "verdict": "artifact",
+   "reason": "Israeli children and adolescents used less social media after an eight-week lockdown; Swedish adolescents reported using it more. Countries, ages and restrictions differ, so both may be right.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "decreases in positive emotions, life satisfaction, social media use, and peer support during the pandemic",
+    "b": "The restrictions from the COVID-19 pandemic have resulted in an increase in the amount of time adolescents spend gaming and on social media"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Measured before and after a strict lockdown versus remembered change under mild Swedish rules."
+  },
+  {
+   "a_paper_id": "openalex:W3049599056",
+   "b_paper_id": "openalex:W4410551898",
+   "a_text_starts": "Depressive symptoms predicted small increases in active social media use during early adolescence.",
+   "b_text_starts": "Depressive symptoms were not associated with subsequent social media use at any interval.",
+   "full_text": true,
+   "verdict": "artifact",
+   "reason": "In Finland depressive symptoms came before very small, inconsistent increases in active use; in younger US children they did not come before more use. Both see at most a tiny effect.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Yet, the associations were very small, statistically weak, and somewhat inconsistent over time.",
+    "b": "depressive symptoms were not associated with subsequent social media use at any interval"
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Ages 13 to 19 and active use only in Finland versus ages 9 to 12 and all use in the US."
+  },
+  {
+   "a_paper_id": "openalex:W3112315968",
+   "b_paper_id": "openalex:W4200202568",
+   "a_text_starts": "Adolescents generally increased their use of social media si",
+   "b_text_starts": "Social media use decreased during the pandemic.",
+   "verdict": "artifact",
+   "reason": "Adolescents in several countries said they used social media more in lockdown; Israeli children and adolescents, asked before and after, used it less. Countries, ages and methods differ.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "adolescents generally have increased their use of social media sites and streaming services",
+    "b": "decreases in positive emotions, life satisfaction, social media use, and peer support during the pandemic"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Remembered change in volunteers recruited online versus answers given before and after lockdown."
+  }
+ ]
+}

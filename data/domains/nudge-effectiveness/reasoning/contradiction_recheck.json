@@ -1,0 +1,116 @@
+{
+ "domain": "nudge-effectiveness",
+ "date": "2026-12-24",
+ "not_expert_review": true,
+ "note": "Read by Claude (AI, in a build session) from passages code pulled out of the papers; not a person's and not an expert's review. Laid over contradiction_audit.json, which is never rewritten. Quotes were found word for word by code.",
+ "items": [
+  {
+   "a_paper_id": "openalex:W3184780484",
+   "b_paper_id": "openalex:W4414082831",
+   "a_text_starts": "Nudges varying in content, design, messenger, and mode did n",
+   "b_text_starts": "Light-touch outreach increased take-up of tax-based benefits",
+   "verdict": "artifact",
+   "reason": "Six trials find messages did not raise claims of one US tax credit; four later trials find small gains for pandemic payments and the child credit. The later authors say theirs may not carry over to the first credit.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "we find no evidence that they affected households’ likelihood of filing a tax return or claiming the credit",
+    "b": "light-touch interventions consistently and significantly influence behavior, regardless of sample, modality, and timing, with effect sizes that range from 0.14 percentage points (pp) to 2 pp"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "The later payments were larger, new and claimed through a simple online tool."
+  },
+  {
+   "a_paper_id": "openalex:W4205150074",
+   "b_paper_id": "openalex:W4386254489",
+   "a_text_starts": "No overall significant effects of nudging on healthy purchas",
+   "b_text_starts": "Implementing the digital salience nudge in an online superma",
+   "verdict": "artifact",
+   "reason": "A real online supermarket trial found no overall effect of its nudges; an online experiment found 30% more healthy choices with a different nudge. The nudges and the setting differ.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "No overall statistically significant intervention effects were observed for arm 2 (mean difference 0.4%; 95%CI − 0.7, 1.6)",
+    "b": "implementing the digital salience nudge in an online supermarket decreased the proportion of unhealthy food products chosen by 63% and increased the proportion of healthy alternatives by 30%"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Real grocery orders by real customers versus choices made in an online experiment."
+  },
+  {
+   "a_paper_id": "openalex:W3213244876",
+   "b_paper_id": "openalex:W4404905210",
+   "a_text_starts": "Persuasive behavioral nudges driven by artificial intelligen",
+   "b_text_starts": "At 12 months, the mean proportion of days covered was 62.0%",
+   "verdict": "artifact",
+   "reason": "A trial of 182 patients found personalised nudges raised the share of days with medicine by 10 points; a trial of 9501 found about 2 points, not significant. The nudges and patients differ.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "The statin PDC was greater at 12 months in the nudge group (PDC: 0.742±0.318) compared to controls (PDC: 0.639±0.358, P = 0.042).",
+    "b": "Text message reminders targeting patients who delay refilling their cardiovascular medications did not improve medication adherence"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "Machine-tailored nudges for clinic patients versus texts to people already late with refills."
+  },
+  {
+   "a_paper_id": "openalex:W4386254489",
+   "b_paper_id": "openalex:W4411653831",
+   "a_text_starts": "Disclosing transparent information about the nudge did not i",
+   "b_text_starts": "The nudge fails in a transparent context",
+   "verdict": "artifact",
+   "reason": "One experiment finds that telling people about a food nudge does not weaken it; the other finds the nudge fails once its purpose is known. The two nudges work in different ways.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "disclosing transparent information about the nudge did not impact its effectiveness",
+    "b": "participants learn the purpose of the nudge and show signs of classical reactance"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "A label in an online shop experiment versus a laboratory nudge to eat fewer snacks."
+  },
+  {
+   "a_paper_id": "openalex:W2964109309",
+   "b_paper_id": "openalex:W4205150074",
+   "a_text_starts": "Nudging is an effective strategy for healthy food promotion.",
+   "b_text_starts": "No overall significant effects of nudging on healthy purchas",
+   "verdict": "artifact",
+   "reason": "One take-away shop sold more fruit after moving it to the front, though its other two nudges showed no clear effect; a randomized online supermarket trial found no overall effect. Nudges and settings differ.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "The accessibility nudge significantly increased the sales of the fresh fruits. The impact of the salience nudge was limited",
+    "b": "No overall statistically significant intervention effects were observed for arm 2 (mean difference 0.4%; 95%CI − 0.7, 1.6)"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Moving food within reach in one shop, without random assignment, versus labels and product placement in an online shop."
+  },
+  {
+   "a_paper_id": "openalex:W4403319958",
+   "b_paper_id": "openalex:W4413844209",
+   "a_text_starts": "A letter emphasizing potential cardiovascular benefits of va",
+   "b_text_starts": "Cardiovascular-focused messaging did not increase influenza",
+   "verdict": "artifact",
+   "reason": "The Danish trial compared a letter with no letter; the US trial compared a heart-focused message with an ordinary reminder. A letter can help while its heart theme adds nothing.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Compared with usual care, influenza vaccination rates were higher among those receiving any intervention letter",
+    "b": "Compared with participants who received two rounds of usual care communication, those receiving cardiovascular-focused messaging at any time point had similar vaccination rates"
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "No letter as the comparison in Denmark; another vaccination message as the comparison in the US."
+  }
+ ]
+}

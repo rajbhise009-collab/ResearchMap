@@ -11,6 +11,7 @@ from backend.app.api.contradiction_audit import (
     attach_verdicts,
     audit_summary,
     load_audit,
+    load_current,
     verdict_lookup,
 )
 
@@ -35,7 +36,10 @@ def test_verdict_lookup_maps_by_content_not_index():
         "Consumption of 100 g/day of unprocessed red meat is associated with an 11% increased risk",
     )
     assert k in table
-    assert table[k]["verdict"] == "genuine"
+    # judged genuine in the first audit; the dated re-check of 2026-12-24 (its own file) set it aside, with its reason
+    assert table[k]["verdict"] == "artifact" and table[k]["date"] == table[k]["rechecked"] == "2026-12-24"
+    assert load_audit("diet-and-mortality")["verdicts"][0]["verdict"] == "genuine"
+    assert load_current("diet-and-mortality")["verdicts"][0]["previous"]["verdict"] == "genuine"
     k_swapped = _key(
         "openalex:W2513212958", "openalex:W2109401990",
         "Consumption of 100 g/day of unprocessed red meat is associated with an 11% increased risk",
@@ -60,7 +64,7 @@ def test_attach_verdicts_for_the_diet_seven():
          "b_text": "After adjusting for abstainer biases and study quality characteristics, low-volume alcohol"},
     ]
     attached = attach_verdicts("diet-and-mortality", raw)
-    assert attached[0]["audit"]["verdict"] == "genuine"
+    assert attached[0]["audit"]["verdict"] == "artifact" and attached[0]["audit"]["rechecked"] == "2026-12-24"
     assert attached[1]["audit"]["verdict"] == "artifact"
     assert attached[2]["audit"]["verdict"] == "duplicate"
 
@@ -80,7 +84,7 @@ def test_audit_summary_for_diet_matches_hand_count():
     p = Path("data/domains/diet-and-mortality/reasoning/contradictions.json")
     items = json.loads(p.read_text()).get("items", [])
     s = audit_summary("diet-and-mortality", items)
-    assert s["genuine"] >= 5 and s["artifact"] >= 2 and s["duplicate"] >= 3, s
+    assert s["genuine"] == sum(v["verdict"] == "genuine" for v in load_current("diet-and-mortality")["verdicts"]) >= 5 and s["artifact"] >= 2 and s["duplicate"] >= 3, s
     assert s["raw_flagged"] == s["genuine"] + s["artifact"] + s["duplicate"] + s["unaudited"], s
     assert s["raw_flagged"] - s["unaudited"] == len(audit["verdicts"]), s   # every verdict maps to a pair
     assert s["confirmed"] == s["genuine"], s

@@ -1,0 +1,782 @@
+{
+ "domain": "remote-work-productivity",
+ "date": "2026-12-24",
+ "not_expert_review": true,
+ "note": "Read by Claude (AI, in a build session) from passages code pulled out of the papers; not a person's and not an expert's review. Laid over contradiction_audit.json, which is never rewritten. Quotes were found word for word by code.",
+ "items": [
+  {
+   "a_paper_id": "openalex:W3201220071",
+   "b_paper_id": "openalex:W4200505184",
+   "a_text_starts": "Work-life balance (WLB) declined during work from home (WFH)",
+   "b_text_starts": "Perceived work-life balance improved during the pandemic com",
+   "verdict": "artifact",
+   "reason": "A survey of 318 employees finds work-life balance fell when working from home in the pandemic; a US survey of 648 workers finds it rose. Different workers and measures could explain both.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Psychological detachment (PD), sleep, stress, social support (SS), WLB, and productivity declined during WFH.",
+    "b": "The perceived work-life balance improved during the pandemic compared to before"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "Employees of 46 institutions versus online panel workers in the US, each asked to look back."
+  },
+  {
+   "a_paper_id": "openalex:W4226061106",
+   "b_paper_id": "openalex:W4408827572",
+   "a_text_starts": "Work from home has a positive and significant effect on empl",
+   "b_text_starts": "Telework does not have a significant positive effect on job",
+   "verdict": "artifact",
+   "reason": "One survey finds that working from home lifts performance; a survey of 277 Nigerian university staff finds no significant gain from telework. They are single surveys of different workers.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "work from home has a positive and significant effect on work-life balance, job satisfaction and employee performance",
+    "b": "only flexible work has a significant positive effect on job performance"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Different jobs and countries, and the second study looks at telework and flexible hours side by side."
+  },
+  {
+   "a_paper_id": "openalex:W4226061106",
+   "b_paper_id": "openalex:W4285406601",
+   "a_text_starts": "Work from home has a positive and significant effect on work",
+   "b_text_starts": "Remote working has no significant impact on employees' work-",
+   "verdict": "artifact",
+   "reason": "One survey finds a positive effect on work-life balance; a survey of 96 consultancy staff in Dubai finds none. Both are single samples of different workers.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "work from home has a positive and significant effect on work-life balance, job satisfaction and employee performance",
+    "b": "remote working has no significant impact on the employees' work-life balance"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Small samples in different countries and industries, each with its own questionnaire."
+  },
+  {
+   "a_paper_id": "openalex:W3176976445",
+   "b_paper_id": "openalex:W4379618254",
+   "a_text_starts": "Remote work in pandemic times increased productivity (β = 0.",
+   "b_text_starts": "Remote work share is not associated with more productivity.",
+   "verdict": "artifact",
+   "reason": "The Latin American survey links remote work demands to higher productivity; the UK study follows the same people and sees no gain in months with more remote work. They compare different things.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "remote work demands increased perceived stress, reduced work–life balance and work satisfaction, and increased productivity and engagement",
+    "b": "they experienced lower turnover intentions (but not less burnout or more work engagement, productivity, and satisfaction)"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Differences between people at one time versus changes within the same person over four months."
+  },
+  {
+   "a_paper_id": "openalex:W4392363815",
+   "b_paper_id": "openalex:W4405584860",
+   "a_text_starts": "Remote work intensity had overall small but beneficial effec",
+   "b_text_starts": "The intensity of remote work has a nonsignificant impact on",
+   "verdict": "artifact",
+   "reason": "The meta-analysis finds only a small average gain in performance rated by supervisors; one survey of 403 bank staff finding no significant effect fits within that.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "RWI had overall small but beneficial effects on multiple consequential employee outcomes",
+    "b": "the intensity of remote work has a positive impact on job satisfaction, a negative impact on engagement and a nonsignificant impact on individual performance"
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "An average over 108 studies with supervisor ratings versus one bank survey of the staff themselves."
+  },
+  {
+   "a_paper_id": "openalex:W4307195080",
+   "b_paper_id": "openalex:W4379618254",
+   "a_text_starts": "Remote work is positively related to work engagement.",
+   "b_text_starts": "Remote work share is not associated with more work engagemen",
+   "verdict": "artifact",
+   "reason": "A Norwegian survey links remote work to more engagement when people are compared with each other; the UK study sees no change in the same person as remote hours change.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "remote work was positively related to loneliness and work engagement but negatively related to bullying",
+    "b": "they experienced lower turnover intentions (but not less burnout or more work engagement, productivity, and satisfaction)"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Remote and office workers compared at one time versus the same workers followed over four months."
+  },
+  {
+   "a_paper_id": "openalex:W4290851709",
+   "b_paper_id": "openalex:W7252107428",
+   "a_text_starts": "Transformational Leadership has no significant impact on Emp",
+   "b_text_starts": "Transformational leadership significantly and positively inf",
+   "verdict": "artifact",
+   "reason": "One pandemic survey finds that inspiring leadership has no significant effect on performance; a survey in Malaysian technology work finds a clear positive one. Country, sector and time differ.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "The results showed that transformational leadership had no significant effect on employee performance.",
+    "b": "Leadership positively affects Employee Performance and was also supported ( β = 0.373, t = 6.086, p = 0.000)"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Different countries and periods: early pandemic versus settled hybrid work."
+  },
+  {
+   "a_paper_id": "openalex:W3176976445",
+   "b_paper_id": "openalex:W4405584860",
+   "a_text_starts": "Remote work in pandemic times increased engagement (β = 0.12",
+   "b_text_starts": "The intensity of remote work has a negative impact on engage",
+   "verdict": "artifact",
+   "reason": "In Latin America higher remote work demands went with more engagement; among bank staff in the Nordic and Baltic countries more remote work went with less. They measure remote work differently.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "remote work demands increased perceived stress, reduced work–life balance and work satisfaction, and increased productivity and engagement",
+    "b": "the intensity of remote work has a positive impact on job satisfaction, a negative impact on engagement"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Demands felt when working remotely versus how much of the time is spent remote; first months of the pandemic versus later."
+  },
+  {
+   "a_paper_id": "openalex:W3091954961",
+   "b_paper_id": "openalex:W4283761292",
+   "a_text_starts": "Direct motivation of state civil apparatus does not affect t",
+   "b_text_starts": "Work motivation positively affected employees' job performan",
+   "verdict": "artifact",
+   "reason": "The first study finds no direct effect of motivation but a significant one through discipline; the second finds a positive effect. Both see motivation helping performance.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "direct motivation does not affect performance, but indirectly through discipline, motivation can influence a significant effect",
+    "b": "work motivation and discipline positively affected employees’ job performance"
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "The first splits the effect into a direct part and a part that works through discipline."
+  },
+  {
+   "a_paper_id": "openalex:W3176976445",
+   "b_paper_id": "openalex:W3206060544",
+   "a_text_starts": "Remote work in pandemic times reduced work-life balance (β =",
+   "b_text_starts": "Telework does not show a correlation with work-life balance",
+   "verdict": "artifact",
+   "reason": "The Latin American survey finds that remote work demands reduce work-life balance; the Colombian study finds no link with telework. One measures demands, the other how much people telework.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "remote work demands increased perceived stress, reduced work–life balance and work satisfaction, and increased productivity and engagement",
+    "b": "The results do not indicate a correlation between telework and job performance or WLB in the context of the pandemic."
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Demands of remote work versus amount of telework, in different samples."
+  },
+  {
+   "a_paper_id": "openalex:W4289449379",
+   "b_paper_id": "openalex:W4292261475",
+   "a_text_starts": "Productivity fell 8%-19% during the working-from-home period",
+   "b_text_starts": "Productivity increased throughout the working-from-home peri",
+   "verdict": "artifact",
+   "reason": "At one large Indian IT firm, output per hour fell 8 to 19% at home; IT staff in Kerala reported that productivity rose. One uses company records, the other people's own views, so both may be right.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Average output declined slightly and employee productivity fell 8-19%.",
+    "b": "Productivity increased throughout, but in the extended phase of WFH, it has affected the WLB of a major portion of technology-driven employees"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Output per hour from company records versus interviews and a questionnaire about how productive people felt."
+  },
+  {
+   "a_paper_id": "openalex:W4405584860",
+   "b_paper_id": "openalex:W7239458274",
+   "a_text_starts": "The intensity of remote work has a nonsignificant impact on",
+   "b_text_starts": "Remote working intensity directly influences job performance",
+   "verdict": "artifact",
+   "reason": "More remote work had no significant effect on performance among bank staff but a direct one among university staff in three other countries. Different jobs could explain both.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "the intensity of remote work has a positive impact on job satisfaction, a negative impact on engagement and a nonsignificant impact on individual performance",
+    "b": "remote working intensity indirectly affects job engagement and both directly and indirectly influences job performance"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Bank staff in northern Europe versus academics in Taiwan, Japan and the United Kingdom."
+  },
+  {
+   "a_paper_id": "openalex:W3206060544",
+   "b_paper_id": "openalex:W4200088900",
+   "a_text_starts": "Telework does not show a correlation with job performance in",
+   "b_text_starts": "Telework positively influenced job performance among 1309 Ch",
+   "verdict": "artifact",
+   "reason": "A Colombian survey finds no link between telework and performance; a survey of 1309 Chinese employees finds a positive one. Each is a single sample in a different country.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "The results do not indicate a correlation between telework and job performance or WLB in the context of the pandemic.",
+    "b": "telework positively influenced job performance via job crafting"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Large service firms in Colombia versus product and planning jobs in Chinese firms."
+  },
+  {
+   "a_paper_id": "openalex:W7252107428",
+   "b_paper_id": "openalex:W7252596693",
+   "a_text_starts": "Schedule flexibility does not demonstrate a significant dire",
+   "b_text_starts": "Employee task performance has a strong, positive, statistica",
+   "verdict": "artifact",
+   "reason": "In one Malaysian IT organisation flexible schedules had no significant link with performance; in 49 staff of Nigerian IT firms the link was strong. The samples are small and local.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "The second hypothesis examined the impact of Schedule Flexibility on Employee Performance and was not supported (β = 0.058, t = 0.872, p = 0.384).",
+    "b": "A strong, positive, and statistically significant relationship exists between flexible work scheduling and employee task performance"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Local conditions differ: the Nigerian authors point to unreliable power and traffic that flexible hours help avoid."
+  },
+  {
+   "a_paper_id": "openalex:W3164473414",
+   "b_paper_id": "openalex:W4285406601",
+   "a_text_starts": "Intensified telecommuting has a negative relationship with e",
+   "b_text_starts": "Remote working has no significant impact on employees' work-",
+   "verdict": "artifact",
+   "reason": "Call centre staff in the Philippines who teleworked more had worse work-life balance; 96 consultancy staff in Dubai showed no significant effect. Different jobs and a very small second sample.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "intensified telecommuting has a negative relationship with employees’ WLB",
+    "b": "remote working has no significant impact on the employees' work-life balance"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Different industries and countries, and one measures how much people telework."
+  },
+  {
+   "a_paper_id": "openalex:W3023900627",
+   "b_paper_id": "openalex:W3193462094",
+   "a_text_starts": "Working from home is responsible for a decline in employee p",
+   "b_text_starts": "Working from home does not affect work productivity among th",
+   "verdict": "artifact",
+   "reason": "A 2020 Indonesian study based on interviews blames home working for lower productivity; a survey of 135 employees in Jakarta finds no effect. The methods differ and neither measures output.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "being responsible for the decline in employee productivity",
+    "b": "working from home does not affect work productivity"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Interviews in the first weeks of the pandemic versus a questionnaire after a long period at home."
+  },
+  {
+   "a_paper_id": "openalex:W7242025500",
+   "b_paper_id": "openalex:W7249832002",
+   "a_text_starts": "Employee engagement shows a positive but non-significant ass",
+   "b_text_starts": "Employee engagement significantly affects productivity (β =",
+   "verdict": "artifact",
+   "reason": "Both studies find that more engaged employees report higher productivity; the link reaches statistical significance in one sample and not in the other.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Technological adequacy, communication and employee engagement show positive but non-significant associations.",
+    "b": "employee engagement significantly affects productivity (β = 0.491)"
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "The Hungarian model also counts digital skill and commuting stress, which can take up part of the link."
+  },
+  {
+   "a_paper_id": "openalex:W3100428049",
+   "b_paper_id": "openalex:W3211153936",
+   "a_text_starts": "Work from home has a significant effect on employee performa",
+   "b_text_starts": "WFH did not affect employee performance (b = .10, p = .08).",
+   "verdict": "artifact",
+   "reason": "One finds a significant effect of home working on performance; the other finds none directly but a positive one through work discipline. The overall pictures do not clash.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "work from home has a significant effect on employee performance",
+    "b": "WFH has a positive effect on employee performance through work discipline (b = .53, p = .00)"
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "The second study splits the effect into a direct part and a part through discipline."
+  },
+  {
+   "a_paper_id": "openalex:W3176976445",
+   "b_paper_id": "openalex:W4285406601",
+   "a_text_starts": "Remote work in pandemic times reduced work-life balance (β =",
+   "b_text_starts": "Remote working has no significant impact on employees' work-",
+   "verdict": "artifact",
+   "reason": "Remote work demands went with worse work-life balance in 1285 Latin American workers; no significant effect appeared in 96 consultancy staff in Dubai. The second sample is small and measures something else.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "remote work demands increased perceived stress, reduced work–life balance and work satisfaction, and increased productivity and engagement",
+    "b": "remote working has no significant impact on the employees' work-life balance"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Demands felt while working remotely early in the pandemic versus remote work as such in one industry."
+  },
+  {
+   "a_paper_id": "openalex:W3100428049",
+   "b_paper_id": "openalex:W7128596411",
+   "a_text_starts": "Work from home has a significant effect on employee performa",
+   "b_text_starts": "Work-from-home does not have a direct significant relationsh",
+   "verdict": "artifact",
+   "reason": "One finds a significant effect of home working on performance; the other finds no direct effect but one that works through digital literacy. The results can both hold.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "work from home has a significant effect on employee performance",
+    "b": "does not exhibit a direct significant relationship with employee performance, except for an indirect relationship mediated by digital literacy"
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "The second study separates out the part of the effect that depends on digital skills."
+  },
+  {
+   "a_paper_id": "openalex:W3201220071",
+   "b_paper_id": "openalex:W4297818949",
+   "a_text_starts": "Work-life balance (WLB) declined during work from home (WFH)",
+   "b_text_starts": "Federal employees perceive the transition to full-time telew",
+   "verdict": "artifact",
+   "reason": "A survey of employees finds work-life balance fell when working from home; most US federal staff who left comments said it improved, though working parents struggled. The people and methods differ.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Psychological detachment (PD), sleep, stress, social support (SS), WLB, and productivity declined during WFH.",
+    "b": "a positive effect on organizational performance, work productivity and work-life balance for most federal employees"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "Ratings before and during home working versus open comments from volunteers in one public service."
+  },
+  {
+   "a_paper_id": "openalex:W3108033041",
+   "b_paper_id": "openalex:W3153933556",
+   "a_text_starts": "Social isolation is positively associated with stress among",
+   "b_text_starts": "Social isolation is negatively related to WFH stress.",
+   "verdict": "artifact",
+   "reason": "An Italian survey finds that isolation raises stress; the other abstract says isolation goes with less stress at home. That second abstract says the same of family conflict, so its wording may be reversed.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "the responses of 265 employees showed the deleterious role of social isolation in stress",
+    "b": "Family-work conflict and social isolation were negatively related to WFH stress"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "The second abstract may state its direction the wrong way round; its full text was not available."
+  },
+  {
+   "a_paper_id": "openalex:W4390645361",
+   "b_paper_id": "openalex:W4400939154",
+   "a_text_starts": "Remote work has a positive link with innovation.",
+   "b_text_starts": "Remote and hybrid work modes may inhibit collaboration and i",
+   "verdict": "artifact",
+   "reason": "A survey links remote work to more innovation; records of ideas from over 48,000 staff at an Indian IT firm show lower quality at home and fewer ideas in hybrid work. The measures differ.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "the positive link between remote work and innovation was stronger in the presence of knowledge sharing",
+    "b": "remote and hybrid work modes may inhibit collaboration and innovation"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Survey answers about innovation versus a company record of submitted ideas."
+  },
+  {
+   "a_paper_id": "openalex:W4205367441",
+   "b_paper_id": "openalex:W7128596411",
+   "a_text_starts": "Work from home has a significant effect on employee performa",
+   "b_text_starts": "Work-from-home does not have a direct significant relationsh",
+   "verdict": "artifact",
+   "reason": "One finds that home working significantly affects performance; the other finds no direct effect but one that works through digital literacy. The results can both hold.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "work from home, work discipline, and work-life balance significantly affect employee performance",
+    "b": "does not exhibit a direct significant relationship with employee performance, except for an indirect relationship mediated by digital literacy"
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "The second study separates out the part of the effect that depends on digital skills."
+  },
+  {
+   "a_paper_id": "openalex:W1505550093",
+   "b_paper_id": "openalex:W4384007568",
+   "a_text_starts": "Telework is positively related to productivity (rc=0.23, k=5",
+   "b_text_starts": "The amount of telework is negatively correlated with perceiv",
+   "verdict": "artifact",
+   "reason": "The 2012 meta-analysis finds telework goes with higher perceived productivity; a pandemic diary study finds the opposite. The first covers telework before the pandemic, the second telework that was imposed.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Telework is perceived to increase productivity, secure retention, strengthen organizational commitment, and to improve performance within the organization.",
+    "b": "Results revealed negative correlations of telework with productivity and engagement and a positive correlation with social isolation."
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "Earlier telework arrangements versus telework imposed by the pandemic."
+  },
+  {
+   "a_paper_id": "openalex:W1505550093",
+   "b_paper_id": "openalex:W2115516886",
+   "a_text_starts": "Telework is positively related to organizational commitment",
+   "b_text_starts": "Work at home was related to lower organizational commitment",
+   "verdict": "artifact",
+   "reason": "The meta-analysis finds a small positive link between telework and commitment; a 1989 survey found lower commitment among people working at home, but its author urges caution as 84% were self-employed.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Telework is perceived to increase productivity, secure retention, strengthen organizational commitment, and to improve performance within the organization.",
+    "b": "work in the home was related to lower job satisfaction, lower organizational commitment, and higher role conflict"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "The home workers in the 1989 survey were mostly self-employed, unlike the office staff they were compared with."
+  },
+  {
+   "a_paper_id": "openalex:W3206060544",
+   "b_paper_id": "openalex:W4206600517",
+   "a_text_starts": "Telework does not show a correlation with job performance in",
+   "b_text_starts": "Work from home significantly affects employee performance at",
+   "verdict": "artifact",
+   "reason": "A Colombian study finds no link between telework and performance; a survey of 101 staff in one office in Aceh finds a significant effect. Both are single samples from different settings.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "The results do not indicate a correlation between telework and job performance or WLB in the context of the pandemic.",
+    "b": "work from home significantly affects employee performance, work from home significantly affects employee work-life balance"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Large private firms in Colombia versus one public office in Indonesia."
+  },
+  {
+   "a_paper_id": "openalex:W4310214177",
+   "b_paper_id": "openalex:W4408827572",
+   "a_text_starts": "Telework frequency showed a positive association with telewo",
+   "b_text_starts": "Telework does not have a significant positive effect on job",
+   "verdict": "artifact",
+   "reason": "Among US federal employees, more frequent telework went with better performance; among Nigerian university staff telework had no significant effect. Workplaces and periods differ.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Telework frequency, quality of performance management, and quality of supervision showed a positive association with job performance.",
+    "b": "only flexible work has a significant positive effect on job performance"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "US federal staff before the pandemic versus Nigerian universities later on."
+  },
+  {
+   "a_paper_id": "openalex:W3091191819",
+   "b_paper_id": "openalex:W4285406601",
+   "a_text_starts": "There is a significant positive relationship between telecom",
+   "b_text_starts": "Remote working has no significant impact on employees' work-",
+   "verdict": "artifact",
+   "reason": "A survey of 110 Sri Lankan employees links telecommuting to better work-life balance; a survey of 96 consultancy staff in Dubai finds no significant effect. Both samples are small and local.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "there is a significant positive relationship between telecommuting and work-life balance",
+    "b": "remote working has no significant impact on the employees' work-life balance"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Small samples chosen for convenience in different countries, with different questionnaires."
+  },
+  {
+   "a_paper_id": "openalex:W3193462094",
+   "b_paper_id": "openalex:W4285406601",
+   "a_text_starts": "Working from home does not affect work productivity among th",
+   "b_text_starts": "Remote working has a strong positive relation to employees'",
+   "verdict": "artifact",
+   "reason": "A survey of 135 employees in Jakarta finds no effect of home working on productivity; a survey of 96 consultancy staff in Dubai finds a strong positive one. Both rely on small samples and self-ratings.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "working from home does not affect work productivity",
+    "b": "remote working has a strong positive relation to employees' productivity"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Different cities and jobs, and the Jakarta model also counts stress and work-life balance."
+  },
+  {
+   "a_paper_id": "openalex:W3175734399",
+   "b_paper_id": "openalex:W3176976445",
+   "a_text_starts": "Remote working can be detrimental for employee engagement du",
+   "b_text_starts": "Remote work in pandemic times increased engagement (β = 0.12",
+   "verdict": "artifact",
+   "reason": "Interviews with British workers describe how remote work wore down engagement; a Latin American survey found engagement rose with remote work demands. One explores risks, the other measures a link.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "These stress factors are capable of depleting vital social and personal resources, thereby impacting negatively on employee engagement levels.",
+    "b": "remote work demands increased perceived stress, reduced work–life balance and work satisfaction, and increased productivity and engagement"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Interviews about the risks of sudden remote work versus survey scores in several other countries."
+  },
+  {
+   "a_paper_id": "openalex:W4362702399",
+   "b_paper_id": "openalex:W4384007568",
+   "a_text_starts": "Telework does not affect work engagement.",
+   "b_text_starts": "The amount of telework is negatively correlated with work en",
+   "verdict": "artifact",
+   "reason": "A Nigerian university survey finds no support for an effect of telework on engagement; a weekly diary study finds that more imposed telework goes with less. Settings and methods differ.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "the findings do not support the effect of telework on work engagement",
+    "b": "Results revealed negative correlations of telework with productivity and engagement and a positive correlation with social isolation."
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "One survey of university staff versus repeated weekly reports during imposed telework."
+  },
+  {
+   "a_paper_id": "openalex:W3158927529",
+   "b_paper_id": "openalex:W3210431485",
+   "a_text_starts": "Working from home has a negative effect on productivity duri",
+   "b_text_starts": "Working from home improves productivity.",
+   "verdict": "artifact",
+   "reason": "In three Romanian companies 57% of those at home felt less productive; a US survey of 4,508 workers finds that working from home improved productivity. Both report opinions from very different samples.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "The final results indicate a negative effect of working from home on productivity.",
+    "b": "working from home improves job satisfaction, flexibility over when to put in one’s work hours, work-family balance, productivity, and work hours"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Staff new to home working in three firms versus a large national US sample."
+  },
+  {
+   "a_paper_id": "openalex:W3213997577",
+   "b_paper_id": "openalex:W4408827572",
+   "a_text_starts": "WFH has a positive and significant effect on employee perfor",
+   "b_text_starts": "Telework does not have a significant positive effect on job",
+   "verdict": "artifact",
+   "reason": "A survey at one agency in Medan finds that home working improves performance; a survey of Nigerian university staff finds no significant gain from telework. Country and workplace differ.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "WFH has a positive and significant effect on employee performance at the Medan City Research and Development Agency",
+    "b": "only flexible work has a significant positive effect on job performance"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "One Indonesian public agency in the pandemic versus 36 Nigerian universities later."
+  },
+  {
+   "a_paper_id": "openalex:W1505550093",
+   "b_paper_id": "openalex:W3206060544",
+   "a_text_starts": "Telework is positively related to performance (r=0.16, k=10,",
+   "b_text_starts": "Telework does not show a correlation with job performance in",
+   "verdict": "artifact",
+   "reason": "The meta-analysis finds a small average link between telework and performance over ten samples; one Colombian study finding no link in the pandemic fits within that spread.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Telework is perceived to increase productivity, secure retention, strengthen organizational commitment, and to improve performance within the organization.",
+    "b": "The results do not indicate a correlation between telework and job performance or WLB in the context of the pandemic."
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "An average over earlier studies versus one sample in the pandemic."
+  },
+  {
+   "a_paper_id": "openalex:W3210229099",
+   "b_paper_id": "openalex:W3211153936",
+   "a_text_starts": "The effect of Work From Home (WFH) on employee performance a",
+   "b_text_starts": "WFH did not affect employee performance (b = .10, p = .08).",
+   "verdict": "artifact",
+   "reason": "A survey of 31 bank staff finds a positive effect on performance; the other study finds none directly but a positive one through work discipline. Both see some gain.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "WFH has a positive (0,345) and significant (0.000) effect on performance",
+    "b": "WFH has a positive effect on employee performance through work discipline (b = .53, p = .00)"
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "The second study splits the effect into a direct part and a part through discipline."
+  },
+  {
+   "a_paper_id": "openalex:W4220666555",
+   "b_paper_id": "openalex:W7128596411",
+   "a_text_starts": "WFH has a significant direct linkage with employees' job per",
+   "b_text_starts": "Work-from-home does not have a direct significant relationsh",
+   "verdict": "artifact",
+   "reason": "Saudi employees show a significant direct link between home working and performance; Malaysian lecturers show only a link that works through digital literacy. Jobs and models differ.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "the significant association between WFH and job performance",
+    "b": "does not exhibit a direct significant relationship with employee performance, except for an indirect relationship mediated by digital literacy"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Company staff in Saudi Arabia versus university lecturers in Malaysia."
+  },
+  {
+   "a_paper_id": "openalex:W3198754951",
+   "b_paper_id": "openalex:W4285406601",
+   "a_text_starts": "WFH has a negative impact on work life balance (WLB).",
+   "b_text_starts": "Remote working has no significant impact on employees' work-",
+   "verdict": "artifact",
+   "reason": "Bank staff in Jakarta reported worse work-life balance when working from home; consultancy staff in Dubai showed no significant effect. Both are single surveys in different industries.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "results also showed that WFH has a negative impact on WLB",
+    "b": "remote working has no significant impact on the employees' work-life balance"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Jakarta bankers versus a sample of 96 office staff in Dubai."
+  },
+  {
+   "a_paper_id": "openalex:W3210229099",
+   "b_paper_id": "openalex:W7128596411",
+   "a_text_starts": "The effect of Work From Home (WFH) on employee performance a",
+   "b_text_starts": "Work-from-home does not have a direct significant relationsh",
+   "verdict": "artifact",
+   "reason": "A survey of 31 bank staff finds a positive effect on performance; the other finds no direct effect but one that works through digital literacy. The results can both hold.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "WFH has a positive (0,345) and significant (0.000) effect on performance",
+    "b": "does not exhibit a direct significant relationship with employee performance, except for an indirect relationship mediated by digital literacy"
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "The second study separates out the part of the effect that depends on digital skills."
+  },
+  {
+   "a_paper_id": "openalex:W4226061106",
+   "b_paper_id": "openalex:W4309609053",
+   "a_text_starts": "Work from home has a positive and significant effect on job",
+   "b_text_starts": "Time spent teleworking has no significant effect on job sati",
+   "verdict": "artifact",
+   "reason": "One company survey finds that home working raises job satisfaction; a survey of industrial teleworkers finds that the time spent teleworking does not. Working from home at all and for how long are different questions.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "work from home has a positive and significant effect on work-life balance, job satisfaction and employee performance",
+    "b": "communication with coworkers, support from supervisor and time spent teleworking have no significant effect on job satisfaction"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Views of working from home as such versus how many hours people telework."
+  },
+  {
+   "a_paper_id": "openalex:W4294031586",
+   "b_paper_id": "openalex:W4295949475",
+   "a_text_starts": "Telework options improved performance of local government wo",
+   "b_text_starts": "Telework had not improved the efficiency of public service w",
+   "verdict": "artifact",
+   "reason": "At a California local government agency, telework options improved performance; a study of Greek public services finds telework did not improve efficiency, though flexible schedules did. Settings differ.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "telework and telecommute options improved job satisfaction and performance of workers in the local government agency due to flexible work schedules and locations",
+    "b": "telework had not improved the efficiency of public service work performance"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "Telework offered as an option in one US agency versus pandemic telework in Greek public services."
+  },
+  {
+   "a_paper_id": "openalex:W1505550093",
+   "b_paper_id": "openalex:W4362702399",
+   "a_text_starts": "Telework is positively related to performance (r=0.16, k=10,",
+   "b_text_starts": "Telework does not have a significant effect on job performan",
+   "verdict": "artifact",
+   "reason": "The meta-analysis finds a small average link between telework and performance over ten samples; one survey of 277 Nigerian university staff finding no significant effect fits within that spread.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Telework is perceived to increase productivity, secure retention, strengthen organizational commitment, and to improve performance within the organization.",
+    "b": "flexible work, not telework, has a significant and positive effect on job performance"
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "An average over earlier studies versus one survey in one country."
+  },
+  {
+   "a_paper_id": "openalex:W1922652991",
+   "b_paper_id": "openalex:W3164473414",
+   "a_text_starts": "Telecommuting is positively associated with task performance",
+   "b_text_starts": "Telecommuting intensity is not significantly correlated with",
+   "verdict": "artifact",
+   "reason": "A field study with supervisor ratings finds that telecommuters perform better; a study of call centre staff in the Philippines finds that hours telecommuted do not matter for performance. The comparisons differ.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "telecommuting is positively associated with task and contextual performance, directly and indirectly via perceived autonomy",
+    "b": "telecommuting intensity is not significantly correlated with employees’ JP"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Telecommuting before the pandemic in many organizations versus nearly full-time telecommuting in three firms."
+  }
+ ]
+}

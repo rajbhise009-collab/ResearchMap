@@ -50,11 +50,43 @@ def _full_key(a_pid: str, b_pid: str, a_text: str, b_text: str) -> tuple:
     return ("full", a[0], b[0], a[1], b[1])
 
 
+RECHECK = "contradiction_recheck.json"
+
+
+def layer_recheck(audit: dict, recheck: dict | None) -> dict:
+    """The audit as it stands now. The audit file is append-only: an entry is never rewritten. A later check of the same pair is
+    its own dated record in contradiction_recheck.json and is laid over it here, on a copy, with what it replaced under
+    "previous". Rows keep their order and number."""
+    if not recheck or not recheck.get("items"):
+        return audit
+    def key(v):
+        return (_full_key if v.get("full_text") else _key)(v["a_paper_id"], v["b_paper_id"],
+                                                          v.get("a_text_starts", ""), v.get("b_text_starts", ""))
+    later = {key(i): i for i in recheck["items"]}
+    out = []
+    for v in audit.get("verdicts", []):
+        r = later.get(key(v)) if "a_paper_id" in v else None
+        if r:
+            changed = r["verdict"] != v["verdict"]
+            v = {**v, **{k: x for k, x in r.items() if k not in ("a_text_starts", "b_text_starts", "reason")},
+                 **({"reason": r["reason"], "previous": {k: v.get(k) or audit.get(k) for k in ("verdict", "reason", "date", "basis")}}
+                    if changed else {"recheck_reason": r["reason"], "date": v.get("date", audit.get("date")),
+                                     "basis": v.get("basis", audit.get("basis"))})}
+        out.append(v)
+    return {**audit, "verdicts": out}
+
+
+def load_current(slug: str) -> dict:
+    """The audit with every later check laid over it: what the site shows and counts."""
+    p = _audit_path(slug).with_name(RECHECK)
+    return layer_recheck(load_audit(slug), json.loads(p.read_text()) if p.exists() else None)
+
+
 def verdict_lookup(slug: str) -> dict[tuple, dict]:
     """Return a dict keyed by canonical pair-key → verdict record.
     Records include: verdict, reason, topic, basis, date (a verdict's own
     basis and date, when it has them, else the file's)."""
-    audit = load_audit(slug)
+    audit = load_current(slug)
     basis = audit.get("basis")
     date = audit.get("date")
     out: dict[tuple, dict] = {}
@@ -69,6 +101,9 @@ def verdict_lookup(slug: str) -> dict[tuple, dict]:
             "basis": v.get("basis", basis), "date": v.get("date", date),
             # a second read of a set-aside pair: it may still be a disagreement (listed as less sure, never counted)
             **({"less_sure": True} if v.get("second_read") == "less_sure" else {}),
+            # the re-check (tools/launch/apply_recheck.py): what it was read against, and each paper's own words, by paper id
+            **{f: v[f] for f in ("checked_against", "rechecked", "recheck_reason", "why_they_may_differ") if v.get(f)},
+            **({"quotes": {v["a_paper_id"]: v["quotes"]["a"], v["b_paper_id"]: v["quotes"]["b"]}} if v.get("quotes") else {}),
         }
     return out
 
@@ -109,5 +144,5 @@ def audit_summary(slug: str, contradictions: list[dict]) -> dict:
     }
 
 
-__all__ = ["load_audit", "verdict_lookup", "attach_verdicts",
+__all__ = ["load_audit", "load_current", "layer_recheck", "verdict_lookup", "attach_verdicts",
             "audit_summary"]

@@ -18,6 +18,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
+from backend.app.api.contradiction_audit import RECHECK, layer_recheck
 from backend.app.config import REPO_ROOT
 
 PUB = REPO_ROOT / "frontend" / "public" / "data"
@@ -68,8 +69,9 @@ def lead_churn() -> dict | None:
 def disagreement_audit() -> dict:
     by_lib, total, meta, less_sure = {}, Counter(), None, 0
     for lib in _libs():
-        a = _j(DOMAINS / lib["slug"] / "reasoning" / "contradiction_audit.json")
-        if not a:
+        rd = DOMAINS / lib["slug"] / "reasoning"
+        a = layer_recheck(_j(rd / "contradiction_audit.json") or {}, _j(rd / RECHECK))
+        if not a.get("verdicts"):
             continue
         c = Counter(v.get("verdict") for v in a.get("verdicts") or [])
         by_lib[lib["slug"]] = dict(c)

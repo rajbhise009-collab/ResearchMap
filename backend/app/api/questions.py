@@ -132,8 +132,23 @@ def snapshot_state(read) -> dict[str, dict]:
                       "title": (card.get("consumer") or it.get("consumer") or {}).get("headline") or card.get("title"),
                       **_full_title(card.get("consumer") or it.get("consumer") or {}),
                       **_written_title(card.get("consumer") or it.get("consumer") or {}),
-                      "papers": _papers(card), "verdict": _verdict(card) if it["gap_type"] == "disagreement" else None}
+                      "papers": _papers(card), "verdict": _verdict(card) if it["gap_type"] == "disagreement" else None,
+                      **_checked(card.get("audit"))}
     return out
+
+
+def _checked(audit: dict | None) -> dict:
+    """What the AI check was read against and why it ended as it did, when that is on record."""
+    a = audit if isinstance(audit, dict) else {}
+    if not a.get("checked_against"):
+        return {}
+    return {"checked_against": a["checked_against"], "check_reason": a.get("recheck_reason") or a.get("reason") or ""}
+
+
+def _check_detail(cur: dict) -> str:
+    read = {"full text": "both papers' full text", "full text of one paper": "one paper's full text and the other's abstract",
+            "abstracts": "both abstracts"}.get(cur.get("checked_against"))
+    return f"Audit verdict: {cur['verdict']}." + (f" Checked by AI against {read}: {cur['check_reason']}" if read else "")
 
 
 def _working_reader(pub: Path):
@@ -172,7 +187,7 @@ def diff_events(date: str, prev: dict | None, cur: dict | None, *, source: str) 
         ev.append({"event": "first listed", "detail": f"Listed in {cur['library']} as {cur['kind']}.",
                    "paper_ids": cur["papers"]})
         if cur.get("verdict") and cur["verdict"] != "unaudited":
-            ev.append({"event": "audited", "detail": f"Audit verdict: {cur['verdict']}.", "paper_ids": cur["papers"]})
+            ev.append({"event": "audited", "detail": _check_detail(cur), "paper_ids": cur["papers"]})
         ev += _label_event(None, cur)
     elif prev is not None and cur is not None:
         if not prev.get("listed", True):
@@ -185,8 +200,9 @@ def diff_events(date: str, prev: dict | None, cur: dict | None, *, source: str) 
         if gone:
             ev.append({"event": "evidence changed", "detail": f"{len(gone)} paper(s) no longer part of its evidence.",
                        "paper_ids": gone})
-        if (cur.get("verdict") or None) != (prev.get("verdict") or None) and cur.get("verdict") not in (None, "unaudited"):
-            ev.append({"event": "audited", "detail": f"Audit verdict: {cur['verdict']}.", "paper_ids": cur["papers"]})
+        if cur.get("verdict") not in (None, "unaudited") and (
+                cur["verdict"] != prev.get("verdict") or cur.get("checked_against") != prev.get("checked_against")):
+            ev.append({"event": "audited", "detail": _check_detail(cur), "paper_ids": cur["papers"]})
         ev += _label_event(prev, cur)
     elif prev is not None and prev.get("listed", True) and cur is None:
         ev.append({"event": "no longer listed", "detail": "Left the library's results.", "paper_ids": prev["papers"]})
@@ -442,7 +458,7 @@ def write_snapshot(reg: dict, hist: list[dict]) -> None:
         # results that left before pages were kept (2026-12-07) have no page; the record stands in
         has_page = bool(page and page.exists())
         doc = {"qid": r["qid"], "kind": s["kind"], "library": s["library"], "title": s["title"],
-               **{k: s[k] for k in ("title_full", "title_by", "paper_words") if s.get(k)},
+               **{k: s[k] for k in ("title_full", "title_by", "paper_words", "checked_against") if s.get(k)},
                "result_slug": s["slug"], "result_path": f"/gap/{s['slug']}/" if has_page else None,
                "status": status,
                "verdict": s.get("verdict"), "first_seen": r.get("first_seen"), "paper_ids": s["papers"],

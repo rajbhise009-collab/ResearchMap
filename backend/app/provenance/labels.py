@@ -116,6 +116,10 @@ class Context:
         self.slug = slug
 
 
+READ_FROM = {"full text": "against passages from both papers' full text",
+             "full text of one paper": "against passages from one paper's full text and the other's abstract"}
+
+
 def result_id(slug: str, opp_slug: str) -> str:
     return f"result:{slug}/{opp_slug}"
 
@@ -134,9 +138,9 @@ def result_label(ctx: Context, card: dict) -> dict:
                    "Not an outside expert review.")
             return label(REVIEWED, why, since=ctx.audit_date)
         own = card.get("audit") if isinstance(card.get("audit"), dict) else {}
-        when = own.get("date") or ctx.audit_date
+        when = own.get("rechecked") or own.get("date") or ctx.audit_date
         how = ("from the two claims and the papers' titles" if str(own.get("basis") or "").startswith("claims")
-               else "against the two papers' abstracts")
+               else READ_FROM.get(own.get("checked_against"), "against the two papers' abstracts"))
         why = (f"Audited by AI during build{f' on {when}' if when else ''} (Claude, in a build "
                f"session, {how}). Verdict: {_verdict(card)}. No person is recorded as "
                "having reviewed it, so it is not Researcher-reviewed.")

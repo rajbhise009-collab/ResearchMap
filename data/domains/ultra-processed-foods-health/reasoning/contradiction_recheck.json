@@ -1,0 +1,383 @@
+{
+ "domain": "ultra-processed-foods-health",
+ "date": "2026-12-24",
+ "not_expert_review": true,
+ "note": "Read by Claude (AI, in a build session) from passages code pulled out of the papers; not a person's and not an expert's review. Laid over contradiction_audit.json, which is never rewritten. Quotes were found word for word by code.",
+ "items": [
+  {
+   "a_paper_id": "openalex:W3099187574",
+   "b_paper_id": "openalex:W7226046511",
+   "a_text_starts": "Consumption of ultraprocessed food was associated with metab",
+   "b_text_starts": "Ultra-processed food consumption was not clearly associated",
+   "verdict": "artifact",
+   "reason": "The meta-analysis lists a link with metabolic syndrome in adolescents but calls for more study in the young; a thesis on US adolescents finds no clear link. Neither is firm evidence on this point.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "while also being associated with metabolic syndrome in adolescents and dyslipidaemia in children",
+    "b": "Neither ultra-processed food consumption nor overall micronutrient adequacy was clearly associated with metabolic syndrome"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Different samples and measures of intake; the first also says evidence in adolescents needs more study."
+  },
+  {
+   "a_paper_id": "openalex:W4391883887",
+   "b_paper_id": "openalex:W4396779463",
+   "a_text_starts": "Moderate certainty of evidence was found for an association",
+   "b_text_starts": "No associations were found between ultra-processed food cons",
+   "verdict": "artifact",
+   "reason": "The umbrella review finds 5% more cardiovascular deaths per 50 g a day; the US cohorts find no clear link (HR 1.05, CI 0.99 to 1.11). Both results fit a small effect, so they may not clash.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "cardiovascular disease incidence and mortality (per 50 g/d: 1.04; 95% CI: 1.02, 1.06, and 1.05; 95% CI: 1.01, 1.08)",
+    "b": "We found no associations for deaths due to cardiovascular diseases, cancer, or respiratory diseases"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Risk per 50 g a day over many studies versus highest against lowest quarter in two US cohorts."
+  },
+  {
+   "a_paper_id": "openalex:W3134335340",
+   "b_paper_id": "openalex:W4205146764",
+   "a_text_starts": "Consumption of ultra-processed foods and drinks showed no as",
+   "b_text_starts": "Ultra-processed food intake was positively associated with t",
+   "verdict": "artifact",
+   "reason": "A large case-control study finds no link with breast cancer; one in young Latin American women finds nearly double the odds in the top third. Its range is wide and it covers only cancer before menopause.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "The corresponding odds for breast (OR 1.03; 95% CI 0.96 to 1.11) or prostate cancer (OR 1.02; 95% CI 0.93 to 1.12) were indicative of no association.",
+    "b": "Ultra-processed food intake was positively associated with the risk of breast cancer in adjusted models (OR T3-T1=1.93; 95% CI=1.11 to 3.35)."
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Women before menopause in Latin America versus women of all ages in one large study."
+  },
+  {
+   "a_paper_id": "openalex:W3099187574",
+   "b_paper_id": "openalex:W3134335340",
+   "a_text_starts": "Consumption of ultraprocessed food was associated with breas",
+   "b_text_starts": "Consumption of ultra-processed foods and drinks showed no as",
+   "verdict": "artifact",
+   "reason": "The meta-analysis reports a link with breast cancer; one large case-control study finds none (OR 1.03, CI 0.96 to 1.11). That is one study against a pooled result, and a small link would fit both.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "consumption of ultraprocessed food was associated with cardiometabolic diseases, frailty, irritable bowel syndrome, functional dyspepsia and cancer (breast and overall) in adults",
+    "b": "The corresponding odds for breast (OR 1.03; 95% CI 0.96 to 1.11) or prostate cancer (OR 1.02; 95% CI 0.93 to 1.12) were indicative of no association."
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Pooled earlier studies versus a study that asks people about past diet after diagnosis."
+  },
+  {
+   "a_paper_id": "openalex:W2786578873",
+   "b_paper_id": "openalex:W3134335340",
+   "a_text_starts": "Regular consumption of ultra-processed foods was identified",
+   "b_text_starts": "Consumption of ultra-processed foods and drinks showed no as",
+   "verdict": "artifact",
+   "reason": "A study of 118 Brazilian women finds more than double the odds of breast cancer, with a very wide range (1.08 to 5.12); a far larger study finds none. The small one cannot settle the question.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Regular consumption of ultra-processed foods was identified as a risk factor for breast cancer (adjusted OR=2.35, 95%CI 1.08-5.12).",
+    "b": "The corresponding odds for breast (OR 1.03; 95% CI 0.96 to 1.11) or prostate cancer (OR 1.02; 95% CI 0.93 to 1.12) were indicative of no association."
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "59 cases in two hospitals and few adjustments versus a large study with detailed diet data."
+  },
+  {
+   "a_paper_id": "openalex:W3124608917",
+   "b_paper_id": "openalex:W4396779463",
+   "a_text_starts": "Highest vs. lowest quintile of ultra-processed food consumption is associated with higher risk of cardiovascular disease mortality (HR 1.50; 95% CI 1.36-1.64)",
+   "b_text_starts": "No associations were found between ultra-processed food consumption and cardiovascular mortality.",
+   "full_text": true,
+   "verdict": "genuine",
+   "reason": "One large US cohort finds 50% more cardiovascular deaths in the highest intake group; two other US cohorts find no association (HR 1.05, CI 0.99 to 1.11). The ranges do not overlap.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "participants in the highest vs. the lowest quintiles of ultra-processed food consumption had higher risks of death from cardiovascular disease (HRquintile 5 vs. 1, 1.50; 95% CI, 1.36-1.64)",
+    "b": "We found no associations for deaths due to cardiovascular diseases, cancer, or respiratory diseases"
+   },
+   "why_they_may_differ": "Nurses and health professionals with diet asked again over decades versus one diet report in a cancer screening trial."
+  },
+  {
+   "a_paper_id": "openalex:W3173304857",
+   "b_paper_id": "openalex:W4312199661",
+   "a_text_starts": "High ultra-processed food consumption is associated with hig",
+   "b_text_starts": "Consumption of ultra-processed foods is associated with a lo",
+   "verdict": "artifact",
+   "reason": "One study finds higher odds of hypertension at high intake; Brazil's national survey finds slightly less among people who ate more. The survey authors call this unexpected and link it to young age.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "High consumption of UPF was associated with higher odds for metabolic syndrome (OR = 1.88, 95% CI 1.31-2.71, P = .001) and its components; hypertension",
+    "b": "lower among smokers (APR = 0.9; 95%CI: 0.8-0.9); and consumption of ultra-processed foods (APR = 0.9; 95%CI: 0.8-0.9)"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "The survey asks only about the day before and relies on self-reported hypertension."
+  },
+  {
+   "a_paper_id": "openalex:W3069665762",
+   "b_paper_id": "openalex:W3124608917",
+   "a_text_starts": "High ultra-processed food consumption showed no significant association with cardiovascular disease mortality.",
+   "b_text_starts": "Highest vs. lowest quintile of ultra-processed food consumption is associated with higher risk of cardiovascular disease mortality (HR 1.50; 95% CI 1.36-1.64)",
+   "full_text": true,
+   "verdict": "artifact",
+   "reason": "The 2020 review's \"no significant association\" rests on one study (HR 1.13, CI 0.74 to 1.71); the later US cohort finds HR 1.50. The first range includes the second result.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "It showed no significant association with cardiovascular disease mortality, prostate and colorectal cancers, gestational diabetes mellitus and gestational overweight.",
+    "b": "participants in the highest vs. the lowest quintiles of ultra-processed food consumption had higher risks of death from cardiovascular disease (HRquintile 5 vs. 1, 1.50; 95% CI, 1.36-1.64)"
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "The review had a single, imprecise study on this outcome."
+  },
+  {
+   "a_paper_id": "openalex:W2799325102",
+   "b_paper_id": "openalex:W2974370802",
+   "a_text_starts": "The adjusted odds ratio of asthma comparing highest to lowes",
+   "b_text_starts": "In prospective analyses, highest versus lowest quintile of U",
+   "verdict": "artifact",
+   "reason": "In Brazilian adolescents one study finds more asthma at the highest intake (OR 1.27, CI 1.15 to 1.41); the other finds no link (1.00, 0.70 to 1.44). The second range includes the first result.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "The consumption of ultra-processed products was positively associated with the presence of asthma and wheezing in adolescents.",
+    "b": "Our study provided evidence that UPF consumption during childhood or adolescence is not associated with asthma or wheeze among adolescents."
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "A national school survey of 109,104 with a weekly food score versus one birth cohort in one city, also asked at age 6."
+  },
+  {
+   "a_paper_id": "openalex:W3069665762",
+   "b_paper_id": "openalex:W4292452327",
+   "a_text_starts": "High ultra-processed food consumption showed no significant",
+   "b_text_starts": "Maternal consumption of a UPF-rich diet was associated with",
+   "verdict": "artifact",
+   "reason": "The 2020 review finds no clear link with diabetes in pregnancy, from one small study (OR 0.82, CI 0.49 to 1.36); the 2022 meta-analysis of cohorts finds 48% higher odds, with very low certainty.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "no significant association was observed in gestational diabetes mellitus (OR: 0.82, 95% CI: 0.49 to 1.36)",
+    "b": "maternal consumption of UPF-rich diets was associated with an increased risk of gestational diabetes mellitus (odds ratio (OR): 1.48; 95% confidence interval (CI): 1.17, 1.87)"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "One Brazilian study versus ten later cohorts pooled, some with a looser definition of the diet."
+  },
+  {
+   "a_paper_id": "openalex:W3069665762",
+   "b_paper_id": "openalex:W3134335340",
+   "a_text_starts": "High ultra-processed food consumption showed no significant",
+   "b_text_starts": "Consumption of ultra-processed foods and drinks was associat",
+   "verdict": "artifact",
+   "reason": "The 2020 review finds no significant link with colorectal cancer, based on a single French cohort; a large case-control study finds 11% higher odds per 10% more. The review had little evidence to go on.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "It showed no significant association with cardiovascular disease mortality, prostate and colorectal cancers, gestational diabetes mellitus and gestational overweight.",
+    "b": "consumption of ultra-processed foods and drinks was associated with higher risk of colorectal cancer (OR for an increment of 10% in consumption: 1.11; 95% CI 1.04 to 1.18)"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "One cohort available in 2020 versus a later study with many more cases."
+  },
+  {
+   "a_paper_id": "openalex:W4205352490",
+   "b_paper_id": "openalex:W4322622390",
+   "a_text_starts": "A pattern high in cold savory snacks was associated with inc",
+   "b_text_starts": "Packaged sweet and savory snacks were associated with lower",
+   "verdict": "artifact",
+   "reason": "In a Dutch cohort a pattern high in cold savory snacks went with more diabetes; in US cohorts packaged sweet and savory snacks went with less. The food groups are not the same.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "A pattern high in cold savory snacks (OR 1.16 [95% CI 1.09, 1.22]) and a pattern high in warm savory snacks (OR 1.15 [95% CI 1.08, 1.21]) were associated with an increased risk of incident type 2 diabetes",
+    "b": "packaged sweet and savory snacks; fruit-based products; and yogurt and dairy-based desserts were associated with lower T2D risk"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "The US group mixes sweet and savory; sweet snacks also went with less diabetes in the Dutch cohort."
+  },
+  {
+   "a_paper_id": "openalex:W3023742764",
+   "b_paper_id": "openalex:W3130176911",
+   "a_text_starts": "A 10% increase in ultra-processed food consumption is associ",
+   "b_text_starts": "No association between ultra-processed food consumption and",
+   "verdict": "artifact",
+   "reason": "Obesity rises with ultra-processed food intake in UK men but not in Korean men. The countries, foods, intake levels and cut-offs for obesity differ, so both may be right.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "a 10% increase in the consumption of ultra-processed foods being associated with a 18% increase in the prevalence of obesity in men and a 17% increase in women",
+    "b": "However, no association was found in men. These findings provide evidence that high consumption of ultra-processed foods is positively associated with obesity in Korean women."
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Different national diets, and a lower cut-off for obesity (BMI over 25) in Korea."
+  },
+  {
+   "a_paper_id": "openalex:W2807235639",
+   "b_paper_id": "openalex:W3092138219",
+   "a_text_starts": "Adolescents in the 4th quartile of UPF consumption had the l",
+   "b_text_starts": "Adolescents in the upper third of ultra-processed food consu",
+   "verdict": "artifact",
+   "reason": "In one Brazilian study the group eating the most ultra-processed food had the lowest energy intake, though barely below the group eating the least; in the other the top third had a higher one.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Adolescents in the 4th quartile had the greatest level of physical activity and lowest total energy intake.",
+    "b": "individuals in the upper third of UPF consumption had a higher energetic, carbohydrate and sodium intake, with a lower intake of proteins and fibers"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "A questionnaire on usual diet, with underreporting, versus recall of one day."
+  },
+  {
+   "a_paper_id": "openalex:W3069665762",
+   "b_paper_id": "openalex:W4297274102",
+   "a_text_starts": "High ultra-processed food consumption showed no significant",
+   "b_text_starts": "In men, the highest fifth of ultra-processed food consumptio",
+   "verdict": "artifact",
+   "reason": "The 2020 review finds no significant link with colorectal cancer, based on a single cohort; later US cohorts find a higher risk in men but not in women. The evidence grew, and results differ by sex.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "It showed no significant association with cardiovascular disease mortality, prostate and colorectal cancers, gestational diabetes mellitus and gestational overweight.",
+    "b": "men in the highest fifth of consumption had a 29% higher risk of developing colorectal cancer (hazard ratio for highest versus lowest fifth 1.29, 95% confidence interval 1.08 to 1.53; P for trend=0.01)"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "One cohort available in 2020 versus three long US cohorts, where the link shows only in men."
+  },
+  {
+   "a_paper_id": "openalex:W3069665762",
+   "b_paper_id": "openalex:W4391883887",
+   "a_text_starts": "High ultra-processed food consumption showed no significant association with cardiovascular disease mortality.",
+   "b_text_starts": "Moderate certainty of evidence was found for an association between ultra-processed food consumption and cardiovascular disease mortality (per 50 g/d: 1.05; 95% CI: 1.01, 1.08).",
+   "full_text": true,
+   "verdict": "artifact",
+   "reason": "The 2020 review's \"no significant association\" rests on one study (HR 1.13, CI 0.74 to 1.71); the 2024 umbrella review finds 5% more risk per 50 g a day. The two estimates fit together.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "It showed no significant association with cardiovascular disease mortality, prostate and colorectal cancers, gestational diabetes mellitus and gestational overweight.",
+    "b": "cardiovascular disease incidence and mortality (per 50 g/d: 1.04; 95% CI: 1.02, 1.06, and 1.05; 95% CI: 1.01, 1.08)"
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "The earlier review had a single, imprecise study on this outcome."
+  },
+  {
+   "a_paper_id": "openalex:W3069665762",
+   "b_paper_id": "openalex:W4206793787",
+   "a_text_starts": "High ultra-processed food consumption showed no significant",
+   "b_text_starts": "UPF consumption is associated with enhanced risk of cardiova",
+   "verdict": "artifact",
+   "reason": "The 2020 review's \"no significant association\" rests on one study (HR 1.13, CI 0.74 to 1.71); the 2021 meta-analysis finds HR 1.50. The first range includes the second result.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "It showed no significant association with cardiovascular disease mortality, prostate and colorectal cancers, gestational diabetes mellitus and gestational overweight.",
+    "b": "cardiovascular diseases (CVDs)-cause mortality (HR = 1.50; 95% CI: 1.37, 1.63; I2 = 0.0%; p < 0.001)"
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "The earlier review had a single, imprecise study on this outcome."
+  },
+  {
+   "a_paper_id": "openalex:W2792720753",
+   "b_paper_id": "openalex:W3134335340",
+   "a_text_starts": "A 10% increase in the proportion of ultra-processed foods in",
+   "b_text_starts": "Consumption of ultra-processed foods and drinks showed no as",
+   "verdict": "artifact",
+   "reason": "The French cohort finds breast cancer risk 11% higher per 10% more ultra-processed food (CI 1.02 to 1.22); the case-control study finds no link (OR 1.03, 0.96 to 1.11). The ranges overlap a lot.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "breast cancer risk (n=739 cases; hazard ratio 1.11 (1.02 to 1.22); P for trend=0.02)",
+    "b": "The corresponding odds for breast (OR 1.03; 95% CI 0.96 to 1.11) or prostate cancer (OR 1.02; 95% CI 0.93 to 1.12) were indicative of no association."
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Diet recorded before diagnosis in volunteers versus diet recalled afterwards by patients."
+  },
+  {
+   "a_paper_id": "openalex:W4312199661",
+   "b_paper_id": "openalex:W4317035469",
+   "a_text_starts": "Consumption of ultra-processed foods is associated with a lo",
+   "b_text_starts": "Higher ultra-processed food consumption was associated with",
+   "verdict": "artifact",
+   "reason": "Brazil's national survey finds slightly less hypertension among people who ate more ultra-processed food; a study of Quilombola women finds more. The survey authors call their result unexpected.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "lower among smokers (APR = 0.9; 95%CI: 0.8-0.9); and consumption of ultra-processed foods (APR = 0.9; 95%CI: 0.8-0.9)",
+    "b": "Higher UPF consumption was associated with a 30% higher prevalence of hypertension (PR = 1.30; 95%CI: 1.06-1.61)."
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Self-reported hypertension and one day of foods in all adults versus a study of women in Quilombola communities."
+  },
+  {
+   "a_paper_id": "openalex:W2775780063",
+   "b_paper_id": "openalex:W3033830277",
+   "a_text_starts": "Consumption of ultra-processed foods was not associated with",
+   "b_text_starts": "Ultra-processed food contribution was positively associated",
+   "verdict": "artifact",
+   "reason": "In 249 Brazilian adolescents intake was not linked to excess weight; in 260 younger schoolchildren it was, with a wide range (1.01 to 4.20). Both samples are small and the ages differ.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "the consumption of ultra-processed foods was not associated with excess weight",
+    "b": "it was positively associated with the excess of weight and with the habit of eating while watching television"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "Ages 14 to 19 versus 8 to 12, and different ways of measuring intake."
+  },
+  {
+   "a_paper_id": "openalex:W4206793787",
+   "b_paper_id": "openalex:W4396779463",
+   "a_text_starts": "UPF consumption is associated with enhanced risk of cardiova",
+   "b_text_starts": "No associations were found between ultra-processed food cons",
+   "verdict": "genuine",
+   "reason": "The 2021 meta-analysis finds a 50% higher risk of cardiovascular death at high intake; two US cohorts followed for up to 34 years find no association (HR 1.05, CI 0.99 to 1.11).",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "cardiovascular diseases (CVDs)-cause mortality (HR = 1.50; 95% CI: 1.37, 1.63; I2 = 0.0%; p < 0.001)",
+    "b": "We found no associations for deaths due to cardiovascular diseases, cancer, or respiratory diseases"
+   },
+   "why_they_may_differ": "The pooled result draws on four cohorts, one of them a large US trial sample with the same 50% estimate."
+  }
+ ]
+}
