@@ -3,7 +3,7 @@
 // runs in this browser; the words are never sent.
 import type { GapDoc, LibraryManifest, PaperDoc, SearchIndex, SearchResult } from "./types";
 import { loadIndex } from "./otherLibraries";
-import { search } from "./search";
+import { search, stem, tokenizePairs, SPECIFIC_MIN_DOCS } from "./search";
 import { ensureSlices } from "./slices";
 import { correctQuery, forgivingSearch, type Correction } from "./spell";
 import { asset } from "./basePath";
@@ -19,11 +19,28 @@ type Opts = Parameters<typeof search>[3];
 export function couldMatch(index: SearchIndex, query: string, opts: Opts = {}): boolean {
   const g = (index as SearchIndex & { gate?: Record<string, number> }).gate ?? {};
   const least = Math.min(Number(g.in_domain_coverage ?? 0), Number(g.rescue_coverage ?? 0));
-  return [query, correctQuery(index, query, true)?.to, correctQuery(index, query)?.to].some((q) => {
+  const passes = (q?: string) => {
     if (!q) return false;
     const r = search(index, q, 1, opts);
     return r.verdict === "typing" || r.verdict === "empty" || r.coverage >= least;
-  });
+  };
+  return passes(query) || passes(correctQuery(index, query, true)?.to) || passes(correctQuery(index, query)?.to);
+}
+
+/** The extra check for a search over every library. Asking eleven gates at once gives an off-topic pair of words eleven
+ *  chances to pass: "black holes" passed ten of them, because "black" and "holes" are each somewhere in most libraries,
+ *  never together. So with two or more ideas, a library counts only if its papers or questions hold two of them together:
+ *  in SPECIFIC_MIN_DOCS places, or as a phrase of its own word list; in two places it is at the edge; below that, out.
+ *  It can only make a verdict weaker, never stronger. */
+export function togetherVerdict(index: SearchIndex, query: string, r: SearchResult): SearchResult["verdict"] {
+  if ((r.verdict !== "in_domain" && r.verdict !== "borderline") || r.typing || r.known.length < 2) return r.verdict;
+  if (r.known.some((t, i) => i > 0 && `${r.known[i - 1]}__${t}` in index.idf)) return r.verdict;
+  const words = new Map(tokenizePairs(query, new Set(index.stopwords), index.synonyms));
+  const ideas = [...new Set(r.known)].map((t) => [t, ...(index.synonyms[words.get(t) ?? ""] || []).map((s) => stem(s))]);
+  if (ideas.length < 2) return r.verdict;
+  let n = 0;
+  for (const d of index.docs) if (ideas.filter((terms) => terms.some((t) => d.terms[t] !== undefined)).length >= 2) n += 1;
+  return n >= SPECIFIC_MIN_DOCS ? r.verdict : n >= 2 ? "borderline" : "out_of_domain";
 }
 
 const nextTask = () => new Promise<void>((go) => setTimeout(go, 0));
@@ -60,9 +77,10 @@ export async function searchFields(libs: FieldLib[], query: string, opts: Opts, 
     if (!couldMatch(index, query, opts)) return { lib, result: search(index, query, 1, opts), corrected: null };
     const run = () => forgivingSearch(index, query, 24, opts);
     try { await ensureSlices(index, run); } catch { failed += 1; return null; }
+    await nextTask();
     if (!live()) return null;
     const f = run();
-    return { lib, result: f.result, corrected: f.corrected };
+    return { lib, result: { ...f.result, verdict: togetherVerdict(index, f.corrected?.to ?? query, f.result) }, corrected: f.corrected };
   }));
   if (!live()) return null;
   if (failed === libs.length) throw new Error("no search index loaded");

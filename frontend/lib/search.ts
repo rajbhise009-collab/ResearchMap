@@ -22,7 +22,7 @@ const RESCUE_BEST = 0.2;
 // where coverage and best do not.
 const RESCUE_BREADTH = 0.24;
 // The specific-term bypass needs its term in this many papers (search_index.py).
-const SPECIFIC_MIN_DOCS = 3;
+export const SPECIFIC_MIN_DOCS = 3;
 const TOGETHER_FROM_DOCS = 300;   // mirrors search_index.py
 const BREADTH_IN_DOMAIN = 0.18;
 

@@ -25,8 +25,8 @@ export default function PaperWords({ words, source, items = [], more = 0, moreHr
 }) {
   if (!words && !source && !items.length) return null;
   return (
-    <section className="paper-words" aria-label={words || items.length ? "In the paper's words" : "The paper it comes from"}>
-      {(words || items.length > 0) && <p className="pw-k">In the {items.length > 1 ? "papers’" : "paper’s"} words, as extracted</p>}
+    <section className="paper-words" aria-label={words ? "In the paper's words" : items.length ? "What the papers report" : "The paper it comes from"}>
+      {(words || items.length > 0) && <p className="pw-k">{words ? "In the paper’s words" : "What the papers report, as extracted"}</p>}
       {words && <p className="lit lit-md" data-from-paper="">{words}</p>}
       {source && <Source p={source} lead={words ? "From" : "As extracted from"} />}
       {items.map((x, i) => <div className="pw-item" key={i}><p className="lit lit-md" data-from-paper="">{x.text}</p><Source p={x.paper} /></div>)}
