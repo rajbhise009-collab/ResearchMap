@@ -52,14 +52,9 @@ PMC_TURN = threading.Lock()
 # --- which papers -----------------------------------------------------------
 
 def pairs() -> list[dict]:
-    """The listed disagreements as published: [{lib, slug, wids}]."""
-    out = []
-    for f in sorted((PUB / "library").glob("*/opportunities.json")):
-        for i in json.loads(f.read_text())["items"]:
-            if i.get("verdict") == "genuine":
-                out.append({"lib": f.parent.name, "slug": i["slug"],
-                            "wids": [w.upper() for w in re.findall(r"openalex-(w\d+)", i["slug"])]})
-    return out
+    """The 216 disagreements listed on 2026-12-24: [{lib, slug, wids}]. A fixed list, so a pair that leaves the site's list
+    after the re-check still has its papers read."""
+    return json.loads((REPO / "docs" / "launch" / "pairs-2026-12-24.json").read_text())["pairs"]
 
 
 def papers() -> dict[str, dict]:

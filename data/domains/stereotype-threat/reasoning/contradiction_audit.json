@@ -23,11 +23,25 @@
    "b_paper_id": "openalex:W2060614611",
    "a_text_starts": "Math-test scores were significantly higher in the threat con",
    "b_text_starts": "Women under stereotype threat showed reduced math performanc",
-   "verdict": "genuine",
-   "reason": "Scores were higher under threat in one experiment and lower in the other, both on women's math tests against a control condition.",
+   "verdict": "artifact",
+   "reason": "In one of three experiments in China, men and women scored higher under threat; in a different study women did worse. The Chinese authors see no threat problem there and say culture may matter.",
    "topic": "women's math",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Math-test scores were significantly higher in the threat condition for both men and women",
+    "b": "women under threat showed reduced inhibition, reduced updating, and reduced math performance compared with women in a control condition"
+   },
+   "why_they_may_differ": "Students in China on a test that mattered to them versus a different laboratory setting.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Scores were higher under threat in one experiment and lower in the other, both on women's math tests against a control condition.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2157313958",
@@ -46,11 +60,25 @@
    "b_paper_id": "openalex:W2602986045",
    "a_text_starts": "Stereotype threat may impair memory performance in older adu",
    "b_text_starts": "Stereotype threat had no effect on memory performance",
-   "verdict": "genuine",
-   "reason": "One reports impaired controlled memory in older adults under threat; the other found no effect on memory performance.",
+   "verdict": "artifact",
+   "reason": "One study finds that threat weakens older adults' controlled use of memory; the other finds no effect on memory scores in 72 people. They test different kinds of memory measures.",
    "topic": "older adults' memory",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "stereotype threat undermines the controlled use of memory and simultaneously intensifies automatic response tendencies",
+    "b": "ST had no effect on memory and attention performance"
+   },
+   "why_they_may_differ": "A laboratory method that separates controlled from automatic memory versus standard clinical tests.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "One reports impaired controlled memory in older adults under threat; the other found no effect on memory performance.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2170239431",
@@ -73,7 +101,15 @@
    "reason": "Same outcome under threat: reduced inhibition in women in one paper, no significant loss in the other.",
    "topic": "women's inhibitory control",
    "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "women under threat showed reduced inhibition, reduced updating, and reduced math performance compared with women in a control condition",
+    "b": "stereotype threat did not significantly impair women's inhibitory control (Experiments 1 and 2) or mathematical performance (Experiment 2)"
+   },
+   "why_they_may_differ": "Different tests of self-control, and the second paper used stereotypes about spatial as well as math ability.",
+   "recheck_reason": "One paper finds that women under threat hold back automatic responses less well; the other finds no significant loss in two experiments, with analyses that favor no effect."
   },
   {
    "a_paper_id": "openalex:W2058836213",
@@ -169,18 +205,40 @@
    "reason": "One finds reduced working memory explains threat's effect on women's math; the other tested that account in four experiments and did not support it.",
    "topic": "working memory as the mechanism",
    "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "a reduction in working memory capacity mediates the effect of stereotype threat on women's math performance",
+    "b": "Results from 4 experiments support the mere effort but not the working memory interference account."
+   },
+   "why_they_may_differ": "Math tests with a working memory measure versus an eye movement task.",
+   "recheck_reason": "One paper finds that threat hurts women's math by reducing working memory; the other set out to test that explanation in four experiments and reports that its results do not support it."
   },
   {
    "a_paper_id": "openalex:W2102118541",
    "b_paper_id": "openalex:W2113529099",
    "a_text_starts": "Stereotype threat resulted in worse cognitive performance am",
    "b_text_starts": "Stereotype threat significantly improved performance on a po",
-   "verdict": "genuine",
-   "reason": "Threat worsened older adults' cognitive performance in one experiment and, against expectations, improved training performance in the other.",
+   "verdict": "artifact",
+   "reason": "Threat worsened older people's results on cognitive tasks in one experiment and improved learning in computer training in another with 51 people. The tasks are different.",
    "topic": "older adults' performance",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "In line with stereotype threat theory, threat resulted in worse performance.",
+    "b": "stereotype threat was found to improve performance significantly on both training practice exercises and a post‐training knowledge test"
+   },
+   "why_they_may_differ": "Short cognitive tasks versus learning in a training course.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Threat worsened older adults' cognitive performance in one experiment and, against expectations, improved training performance in the other.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2172022992",
@@ -262,7 +320,15 @@
    "reason": "Both manipulate threat in a political-knowledge survey of students: one finds it explains women's lower scores, the other finds the gap in both conditions.",
    "topic": "political knowledge",
    "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "explicit and implicit cues reminding women of the possibility that they might confirm a negative gender stereotype can impair their retrieval of political knowledge",
+    "b": "stereotype threat does not explain the political knowledge gap between men and women; men score significantly higher than women in both conditions"
+   },
+   "why_they_may_differ": "A telephone survey with an interviewer versus an online survey without one.",
+   "recheck_reason": "One experiment finds that reminders of a stereotype can explain women's lower political knowledge scores; the other finds the gap with and without threat and says threat does not explain it."
   },
   {
    "a_paper_id": "openalex:W2095838314",
@@ -365,11 +431,25 @@
    "b_paper_id": "openalex:W2172022992",
    "a_text_starts": "In Experiment 1, expectancy partially mediated the effect of",
    "b_text_starts": "The data were inconsistent with expectancy explanations of t",
-   "verdict": "genuine",
-   "reason": "On women's math under threat, one finds expectancy partly explains the drop; the other's data do not fit an expectancy explanation.",
+   "verdict": "artifact",
+   "reason": "One study finds that lower expectations partly explain why threat hurts women's math; the other finds its data do not fit that explanation. A partial role in one setting may not show in another.",
    "topic": "expectancy as the mechanism",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "expectancy was found to partially mediate the effect of stereotype threat on performance",
+    "b": "Data were inconsistent with expectancy, evaluation apprehension, and persistence explanations of the stereotype threat phenomenon."
+   },
+   "why_they_may_differ": "Different ways of creating threat and different tests; the first study claims only a partial role.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "On women's math under threat, one finds expectancy partly explains the drop; the other's data do not fit an expectancy explanation.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W1857117291",
@@ -425,11 +505,25 @@
    "a_text_starts": "Older adults did not show working memory decrements under stereotype threat.",
    "b_text_starts": "Negative age-based stereotype threat has a reliable effect on older adults' working memory performance (d = 0.253)",
    "full_text": true,
-   "verdict": "genuine",
-   "reason": "A meta-analysis finds a reliable threat effect on older adults' working memory; this experiment found no decrement in older adults.",
+   "verdict": "artifact",
+   "reason": "A meta-analysis finds that threat slightly lowers older adults' working memory (d = 0.253); one experiment finds a drop in young but not older adults. A single null result can fit a small average.",
    "topic": "older adults' working memory",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Age differences emerged when examining the availability of working memory resources under threat, with young adults showing decrements, whereas older adults did not.",
+    "b": "a reliable effect of ST on both older adults' episodic (d = 0.373) and working memory performance (d = 0.253)"
+   },
+   "why_they_may_differ": "The average effect on working memory appeared only when the threat was subtle.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "A meta-analysis finds a reliable threat effect on older adults' working memory; this experiment found no decrement in older adults.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2066640426",
@@ -616,11 +710,25 @@
    "b_paper_id": "openalex:W2602986045",
    "a_text_starts": "Conditions that maximize stereotype threat resulted in lower",
    "b_text_starts": "Stereotype threat had no effect on memory performance",
-   "verdict": "genuine",
-   "reason": "Threat lowered older adults' recall in one experiment and had no effect on memory in the other.",
+   "verdict": "artifact",
+   "reason": "One experiment finds that threat lowers older adults' recall; the other finds no effect on memory scores in 72 people. The samples are small, and the memory tests and comparison groups differ.",
    "topic": "older adults' memory",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Conditions that maximize threat resulted in lower performance in older adults relative to both younger adults and to older adults who did not experience threat.",
+    "b": "ST had no effect on memory and attention performance"
+   },
+   "why_they_may_differ": "Laboratory word recall versus clinical memory tests compared with a positive message.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Threat lowered older adults' recall in one experiment and had no effect on memory in the other.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2170239431",
@@ -699,11 +807,25 @@
    "b_paper_id": "openalex:W2736458983",
    "a_text_starts": "Stereotype threat had no effect on memory performance",
    "b_text_starts": "Negative age-based stereotype threat has a reliable effect o",
-   "verdict": "genuine",
-   "reason": "A meta-analysis finds a reliable threat effect on older adults' episodic memory; this experiment found none.",
+   "verdict": "artifact",
+   "reason": "The meta-analysis finds a modest average effect on older adults' episodic memory; one experiment with 72 people finding none fits within that spread, and the effect was not seen in all kinds of memory test.",
    "topic": "older adults' memory",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "ST had no effect on memory and attention performance",
+    "b": "a reliable effect of ST on both older adults' episodic (d = 0.373) and working memory performance (d = 0.253)"
+   },
+   "why_they_may_differ": "One small study versus an average that depends on the type of memory test.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "A meta-analysis finds a reliable threat effect on older adults' episodic memory; this experiment found none.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "not_a_disagreement"
   },
   {
    "a_paper_id": "openalex:W2132411735",
@@ -926,11 +1048,25 @@
    "b_paper_id": "openalex:W2172022992",
    "a_text_starts": "Evaluation is necessary to produce stereotype threat perform",
    "b_text_starts": "The data were inconsistent with evaluation apprehension expl",
-   "verdict": "genuine",
-   "reason": "One concludes evaluation is necessary for threat effects on performance; the other's data on women's math do not fit an evaluation explanation.",
+   "verdict": "artifact",
+   "reason": "One study finds that threat hurts scores only when the person giving the test can judge the group; the other finds that worry about being judged does not explain its results. These are not the same thing.",
    "topic": "evaluation as a cause",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "performance was debilitated only in the segregated/threat condition, suggesting that evaluation is indeed necessary to produce stereotype threat performance effects",
+    "b": "Data were inconsistent with expectancy, evaluation apprehension, and persistence explanations of the stereotype threat phenomenon."
+   },
+   "why_they_may_differ": "Whether anyone can judge the scores versus how worried people feel about being judged.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "One concludes evaluation is necessary for threat effects on performance; the other's data on women's math do not fit an evaluation explanation.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2463235316",
@@ -989,29 +1125,65 @@
    "reason": "One finds threat uses up older adults' working-memory resources; the other's review concludes it does not seem to reduce executive resources.",
    "topic": "older adults' executive resources",
    "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "we offer evidence that stereotype threat consumes working memory resources in older adults",
+    "b": "stereotype threat does not seem to reduce older adults' executive-control resources"
+   },
+   "why_they_may_differ": "The review says that calling the task a memory test mixes up two different effects of threat.",
+   "recheck_reason": "One experiment reports that threat uses up older adults' working memory; a later review concludes that it does not seem to do so in older adults and questions how that experiment described its tests."
   },
   {
    "a_paper_id": "openalex:W1979858110",
    "b_paper_id": "openalex:W3193898834",
    "a_text_starts": "Experiment 1 provided initial evidence for a decrement in 10",
    "b_text_starts": "The probability of a stereotype threat effect on Italian ado",
-   "verdict": "genuine",
-   "reason": "A larger replication of this Italian study in Italian adolescents did not find its effect.",
+   "verdict": "artifact",
+   "reason": "An Italian study finds that threat lowers 10-year-old girls' math scores; a later one finds practically no chance of an effect at ages 14 and 16. The ages differ, and it is not shown to repeat this very study.",
    "topic": "girls' math",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "a decrement in 10-year-old girls' mathematics performance when stereotype threat was made salient",
+    "b": "the probability of a stereotype threat effect was infinitesimal"
+   },
+   "why_they_may_differ": "Primary and middle school children versus high school students.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "A larger replication of this Italian study in Italian adolescents did not find its effect.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2058836213",
    "b_paper_id": "openalex:W4225000148",
    "a_text_starts": "Stereotype threat impaired girls' performance on math tasks",
    "b_text_starts": "No stereotype threat effect on girls' mathematical performan",
-   "verdict": "genuine",
-   "reason": "Threat lowered primary-school girls' math in one study; in the other it did not, and girls with stereotyped tasks did better.",
+   "verdict": "artifact",
+   "reason": "Threat lowered math scores of girls from kindergarten to 2nd grade in one study; German girls of about ten did better, not worse, with stereotyped tasks. Ages and ways of creating threat differ.",
    "topic": "girls' math in primary school",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "stereotype threat impaired girls' performance on math tasks among students from kindergarten through 2nd grade",
+    "b": "girls calculating stereotypical tasks outperformed girls in the control group"
+   },
+   "why_they_may_differ": "Making gender stand out before a test versus stereotyped content inside the math problems.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Threat lowered primary-school girls' math in one study; in the other it did not, and girls with stereotyped tasks did better.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2037851746",
@@ -1149,11 +1321,25 @@
    "b_paper_id": "openalex:W2208625136",
    "a_text_starts": "Stereotype threat increased false memory rates in older adul",
    "b_text_starts": "Stereotype threat can reduce false memory in older adults.",
-   "verdict": "genuine",
-   "reason": "Threat raised false memory in older adults in one paper and lowered it in the other.",
+   "verdict": "artifact",
+   "reason": "One paper finds that subtle threat raises older adults' false memories; the other finds fewer false memories when people were warned about errors. The second result is tied to that warning.",
    "topic": "older adults' false memories",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "the threat specifically increased false memory rates, particularly for neutral items compared to positive and negative ones",
+    "b": "Relative to the control condition, activating stereotype threat reduced the recognition of both studied and non-studied words"
+   },
+   "why_they_may_differ": "Threat shown too briefly to notice versus a passage read openly, followed by a warning.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Threat raised false memory in older adults in one paper and lowered it in the other.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2132411735",
@@ -1268,11 +1454,25 @@
    "b_paper_id": "openalex:W2045366013",
    "a_text_starts": "Stereotype threat in the mathematics domain does not seem to",
    "b_text_starts": "Women under stereotype threat performed worse on the mathema",
-   "verdict": "genuine",
-   "reason": "Women's math scores did not fall under threat in the Chinese experiments, but did in this experiment with the same men-outperform-women message.",
+   "verdict": "artifact",
+   "reason": "Three experiments in China find no lasting problem with threat for women's math; another study finds that women under threat did worse. Different countries and tests, so both may be right.",
    "topic": "women's math",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Stereotype threat, in the mathematics domain, does not seem to be a problem for women in China.",
+    "b": "Women under stereotype threat performed worse and were less motivated than non-stereotyped women to attend mathematics tutorials after receiving negative feedback."
+   },
+   "why_they_may_differ": "Students in China, often with a test that mattered to them, versus a different setting.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Women's math scores did not fall under threat in the Chinese experiments, but did in this experiment with the same men-outperform-women message.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2147602035",
@@ -1375,11 +1575,25 @@
    "b_paper_id": "openalex:W2889641004",
    "a_text_starts": "Women in the low and control power conditions showed poorer",
    "b_text_starts": "Bayesian analyses provide support for the null hypothesis th",
-   "verdict": "genuine",
-   "reason": "Women in ordinary conditions did worse on math under threat in one paper; the other supports the null for women's math performance.",
+   "verdict": "artifact",
+   "reason": "Women given no sense of power did worse on math under threat in one paper; the other finds no significant loss and analyses that favor no effect. The first paper is mainly about feeling powerful.",
    "topic": "women's math",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "women in the low and control power conditions showed poorer math performance in response to threat",
+    "b": "stereotype threat did not significantly impair women's inhibitory control (Experiments 1 and 2) or mathematical performance (Experiment 2)"
+   },
+   "why_they_may_differ": "Different math tasks and ways of creating threat; the second paper used mental arithmetic.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Women in ordinary conditions did worse on math under threat in one paper; the other supports the null for women's math performance.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2015494976",
@@ -1398,11 +1612,25 @@
    "b_paper_id": "openalex:W2889641004",
    "a_text_starts": "Stereotype threat depresses women's math performance by inte",
    "b_text_starts": "Stereotype threat did not significantly impair women's mathe",
-   "verdict": "genuine",
-   "reason": "Threat lowered women's math problem solving in one paper; the other found no significant drop in women's math performance.",
+   "verdict": "artifact",
+   "reason": "One paper finds that women under high threat came up with fewer ways to solve hard problems; the other finds no significant loss in mental arithmetic. The tasks are not the same.",
    "topic": "women's math",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "When stereo‐type threat was high, women were less able to formulate problem‐solving strategies than when stereotype threat was reduced.",
+    "b": "stereotype threat did not significantly impair women's inhibitory control (Experiments 1 and 2) or mathematical performance (Experiment 2)"
+   },
+   "why_they_may_differ": "Hard word problems scored for strategies versus mental arithmetic.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Threat lowered women's math problem solving in one paper; the other found no significant drop in women's math performance.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W154455252",
@@ -1457,11 +1685,25 @@
    "b_paper_id": "openalex:W2889641004",
    "a_text_starts": "Women experiencing stereotype threat showed poorer math perf",
    "b_text_starts": "Bayesian analyses provide support for the null hypothesis th",
-   "verdict": "genuine",
-   "reason": "Women under threat did worse on math than controls in one paper; the other supports the null for women's math performance.",
+   "verdict": "artifact",
+   "reason": "One paper finds that threat stops women learning new math rules, which lowers their scores; the other finds no significant loss in mental arithmetic. Learning and performing are different tests.",
    "topic": "women's math",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "learned fewer mathematical rules and showed poorer math performance than did controls",
+    "b": "stereotype threat did not significantly impair women's inhibitory control (Experiments 1 and 2) or mathematical performance (Experiment 2)"
+   },
+   "why_they_may_differ": "Learning new rules under threat versus doing familiar arithmetic under threat.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Women under threat did worse on math than controls in one paper; the other supports the null for women's math performance.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2021081799",
@@ -1660,11 +1902,25 @@
    "b_paper_id": "openalex:W4220721297",
    "a_text_starts": "The gender effect in mental rotation is affected by stereoty",
    "b_text_starts": "No effect of stereotype threat activation on mental rotation",
-   "verdict": "genuine",
-   "reason": "Gender-stereotype instructions changed mental-rotation scores in fourth graders; the other study of school students found no effect of activation.",
+   "verdict": "artifact",
+   "reason": "Messages about which sex is better changed fourth graders' mental rotation scores; the other study finds no effect of threat in older pupils. Ages and messages differ.",
    "topic": "mental rotation",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "the male performance advantage disappeared after these two instructions, because girls improved and boys deteriorated",
+    "b": "No effect of the stereotype activation was found."
+   },
+   "why_they_may_differ": "Children of about ten with three different messages versus pupils from grade 5 up.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Gender-stereotype instructions changed mental-rotation scores in fourth graders; the other study of school students found no effect of activation.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W1975240721",
@@ -1696,11 +1952,25 @@
    "b_paper_id": "openalex:W2440422268",
    "a_text_starts": "Results from 4 experiments do not support the working memory",
    "b_text_starts": "The stereotype threat manipulation elicited poorer working m",
-   "verdict": "genuine",
-   "reason": "One finds poorer working memory in women under gender-stereotype threat; the other's four experiments do not support working-memory interference.",
+   "verdict": "artifact",
+   "reason": "The first paper finds no support for a working memory explanation; the second reports poorer working memory in its abstract, but its own results show no difference (p = .954), only slower answers.",
    "topic": "working memory as the mechanism",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Results from 4 experiments support the mere effort but not the working memory interference account.",
+    "b": "Working memory capacity did not vary as a function of the stereotype threat manipulation either"
+   },
+   "why_they_may_differ": "The second paper's abstract does not match its results section.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "One finds poorer working memory in women under gender-stereotype threat; the other's four experiments do not support working-memory interference.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "not_a_disagreement"
   },
   {
    "a_paper_id": "openalex:W2147537006",
@@ -1767,11 +2037,25 @@
    "b_paper_id": "openalex:W2736458983",
    "a_text_starts": "Stereotype threat effects on memory performance were stronge",
    "b_text_starts": "Neither participant age nor education level moderated the as",
-   "verdict": "genuine",
-   "reason": "Same question on older adults' memory under threat: stronger with more education in one study, no moderation by education in the meta-analysis.",
+   "verdict": "artifact",
+   "reason": "One study finds that threat hurt memory most in more educated older adults; the meta-analysis finds no such role for education. One compares people, the other compares whole studies.",
    "topic": "education as a moderator",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "In both cases, the effects were strongest for those with higher levels of education.",
+    "b": "Neither age nor level of education moderated the association between ST and older adults' memory performance."
+   },
+   "why_they_may_differ": "Education of each person in one sample versus average education across studies.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Same question on older adults' memory under threat: stronger with more education in one study, no moderation by education in the meta-analysis.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2132411735",
@@ -1802,11 +2086,25 @@
    "b_paper_id": "openalex:W2774763685",
    "a_text_starts": "Positive self-perception of aging moderates the effects of s",
    "b_text_starts": "Self-perceptions of aging did not moderate the effect of ste",
-   "verdict": "genuine",
-   "reason": "Same question in older adults' memory under threat: one finds that self-perception of aging moderates the effect, the other finds that it does not.",
+   "verdict": "artifact",
+   "reason": "One study finds that a positive view of one's own aging protects memory from threat; the other finds no such protection, but also no overall threat effect to protect against. Both are single studies.",
    "topic": "self-perception of aging as a moderator",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "positive self-perception of aging moderates the effects of stereotype threat",
+    "b": "self-perceptions of aging did not moderate the effect of stereotype threat on the dependent variables"
+   },
+   "why_they_may_differ": "The second study found that threat itself had no effect, which leaves little to moderate.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Same question in older adults' memory under threat: one finds that self-perception of aging moderates the effect, the other finds that it does not.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2106129659",
@@ -1877,7 +2175,15 @@
    "reason": "One finds threat uses up older adults' working memory; the other finds decrements in young adults but not in older adults.",
    "topic": "older adults' working memory",
    "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Age differences emerged when examining the availability of working memory resources under threat, with young adults showing decrements, whereas older adults did not.",
+    "b": "we offer evidence that stereotype threat consumes working memory resources in older adults"
+   },
+   "why_they_may_differ": "A later review says the effect in older adults shows up when the task is described as a memory test.",
+   "recheck_reason": "One experiment finds that threat leaves older adults' working memory intact while lowering that of the young; the other reports that threat does use up older adults' working memory."
   },
   {
    "a_paper_id": "openalex:W2143507558",
@@ -1920,11 +2226,25 @@
    "b_paper_id": "openalex:W2914817272",
    "a_text_starts": "Gender identity moderated effects of stereotype threat on ma",
    "b_text_starts": "Among the girls, there were no moderated stereotype threat e",
-   "verdict": "genuine",
-   "reason": "Same question for school girls' math under threat: gender identity moderated the effect in one study and not in the registered report.",
+   "verdict": "artifact",
+   "reason": "In one study of middle school girls, how much they identified with their gender changed the threat effect, in opposite ways by class level; a study of 2064 Dutch pupils finds no such role. Contexts differ.",
    "topic": "gender identity as a moderator",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Gender identity was protective for girls in honors math for attitudes, discounting, and disengagement but was a risk factor for math performance.",
+    "b": "Among the girls, we found neither an overall effect of stereotype threat on math performance, nor any moderated stereotype threat effects."
+   },
+   "why_they_may_differ": "The first result depends on class level, which the Dutch study did not compare in the same way.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Same question for school girls' math under threat: gender identity moderated the effect in one study and not in the registered report.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2007861205",
@@ -1955,11 +2275,25 @@
    "b_paper_id": "openalex:W2015494976",
    "a_text_starts": "Experiment 2, a replication of Experiment 1, yielded no ster",
    "b_text_starts": "The results confirm stereotype threat theory.",
-   "verdict": "genuine",
-   "reason": "A replication attempt in China found no threat effect on women's math scores; US women with high math identification scored worst under threat.",
+   "verdict": "artifact",
+   "reason": "One of three experiments in China finds no threat effect on women's math; women in advanced science studies with high ability and commitment did worst under threat. The groups are very different.",
    "topic": "women's math",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Experiment 2, a replication of experiment 1, yielded completely different results, with no threat effects at all.",
+    "b": "at high levels of calculus GPA and math identification, women performed the worst in the stereotype threat condition"
+   },
+   "why_they_may_differ": "Students in China versus women far along in science and engineering degrees.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "A replication attempt in China found no threat effect on women's math scores; US women with high math identification scored worst under threat.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2051920772",
@@ -2030,7 +2364,15 @@
    "reason": "Threat lowered older adults' false memories in one paper and raised them in the other.",
    "topic": "older adults' false memories",
    "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "stereotype threat can decrease older adults' false memories, albeit at the cost of fewer veridical memories, as well",
+    "b": "the threat specifically increased false memory rates, particularly for neutral items compared to positive and negative ones"
+   },
+   "why_they_may_differ": "Openly stated threat versus threat words shown too briefly to notice.",
+   "recheck_reason": "One paper finds that threat lowers older adults' false memories; the other finds that threat raises them, above all when it comes just before the memory test."
   },
   {
    "a_paper_id": "openalex:W2132411735",
@@ -2053,7 +2395,15 @@
    "reason": "Girls' math fell under threat in Italian schools; three studies with 931 students found no effect in school-age girls.",
    "topic": "girls' math",
    "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "It also provided initial evidence for a decrement in 10-year-old girls' mathematics performance when stereotype threat was made salient",
+    "b": "we found no evidence that the mathematics performance of school-age girls was impacted by stereotype threat"
+   },
+   "why_they_may_differ": "Different school systems and ages, and three different ways of creating threat in the second paper.",
+   "recheck_reason": "An Italian study finds that reminders of a stereotype lower girls' math scores; three studies with 931 pupils find no evidence of that at school age and warn of publication bias."
   },
   {
    "a_paper_id": "openalex:W1983511315",
@@ -2373,11 +2723,25 @@
    "b_paper_id": "openalex:W2914817272",
    "a_text_starts": "Experiment 1 provided initial evidence for a decrement in 10",
    "b_text_starts": "Among the girls, there was no overall effect of stereotype t",
-   "verdict": "genuine",
-   "reason": "Girls' math fell under threat in Italian schools; a registered report with 2,064 Dutch high-school students found no overall effect.",
+   "verdict": "artifact",
+   "reason": "An Italian study finds that reminders of a stereotype lower 10-year-old girls' math scores; a preregistered study of 2,064 Dutch pupils aged 13 to 14 finds no effect. Country and age differ, as its authors note.",
    "topic": "girls' math",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "It also provided initial evidence for a decrement in 10-year-old girls' mathematics performance when stereotype threat was made salient",
+    "b": "Among the girls, we found neither an overall effect of stereotype threat on math performance, nor any moderated stereotype threat effects."
+   },
+   "why_they_may_differ": "The Dutch authors suggest cultural differences and limit their result to pupils aged 13 to 14.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Girls' math fell under threat in Italian schools; a registered report with 2,064 Dutch high-school students found no overall effect.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W1971733582",
@@ -2484,7 +2848,15 @@
    "reason": "One finds reduced working memory accounts for threat's effect on women's math; the other's four experiments do not support that account.",
    "topic": "working memory as the mechanism",
    "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Results from 4 experiments support the mere effort but not the working memory interference account.",
+    "b": "women showed reduced working memory capacity in response to stereotype threat, accounting for threat's effect on performance"
+   },
+   "why_they_may_differ": "An eye movement task versus math tests with a measure of working memory.",
+   "recheck_reason": "One paper reports four experiments that do not support a working memory explanation of threat effects; the other finds that reduced working memory accounts for women's lower math scores under threat."
   },
   {
    "a_paper_id": "openalex:W2002021389",
@@ -2539,11 +2911,25 @@
    "b_paper_id": "openalex:W2113118428",
    "a_text_starts": "Stereotype threat impaired girls' performance on math tasks",
    "b_text_starts": "Across three studies with a total sample of 931 students, sc",
-   "verdict": "genuine",
-   "reason": "Threat lowered young girls' math in one study; three studies of children and adolescents found no effect.",
+   "verdict": "artifact",
+   "reason": "Threat lowered math scores of girls aged about 5 to 7 in one study of 124 children; three studies with 931 pupils find no effect at school age. The first covers only the youngest classes.",
    "topic": "girls' math",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "stereotype threat impaired girls' performance on math tasks among students from kindergarten through 2nd grade",
+    "b": "we found no evidence that the mathematics performance of school-age girls was impacted by stereotype threat"
+   },
+   "why_they_may_differ": "Very young children versus a wider span of childhood and adolescence.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Threat lowered young girls' math in one study; three studies of children and adolescents found no effect.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2102118541",
@@ -2669,11 +3055,25 @@
    "b_paper_id": "openalex:W2602986045",
    "a_text_starts": "Stereotype threat impacts belief in one's own memory functio",
    "b_text_starts": "Stereotype threat had no effect on memory performance",
-   "verdict": "genuine",
-   "reason": "Threat lowered older adults' story recall in one experiment and had no effect on memory in the other.",
+   "verdict": "artifact",
+   "reason": "In one study threatened older adults remembered less of a story; the other finds no effect on memory scores in 72 people. The first added a stereotype questionnaire and the comparison groups differ.",
    "topic": "older adults' memory",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "had lower scores than the control group on the logical memory task",
+    "b": "ST had no effect on memory and attention performance"
+   },
+   "why_they_may_differ": "A stronger, two-step threat compared with a control versus threat compared with a positive message.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Threat lowered older adults' story recall in one experiment and had no effect on memory in the other.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W1970566412",

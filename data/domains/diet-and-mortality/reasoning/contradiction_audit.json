@@ -11,9 +11,25 @@
    "b_paper_id": "openalex:W2513212958",
    "a_text_starts": "Unprocessed red meat consumption is not associated with incident stroke.",
    "b_text_starts": "Consumption of 100 g/day of unprocessed red meat is associated with an 11% increased risk",
-   "verdict": "genuine",
-   "reason": "Both are meta-analyses of unprocessed red meat and incident stroke on comparable adult populations; a 2010 pooled null vs a 2016 updated point estimate — the canonical time-updated red-meat disagreement.",
-   "topic": "red meat / stroke"
+   "verdict": "artifact",
+   "reason": "The 2010 pooled estimate (RR 1.17, CI 0.40 to 3.43, two studies) is too imprecise to clash with the later 11% higher risk; the numbers agree.",
+   "topic": "red meat / stroke",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "pooling these studies, the risk estimate was not significant (RR=1.17, 95% CI=0.40–3.43)",
+    "b": "varied from nonsignificant to statistically significantly increased risk (11% for stroke and for breast cancer"
+   },
+   "why_they_may_differ": "The 2010 review had only two small red meat and stroke studies; the later review had at least six cohorts.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Both are meta-analyses of unprocessed red meat and incident stroke on comparable adult populations; a 2010 pooled null vs a 2016 updated point estimate — the canonical time-updated red-meat disagreement.",
+    "date": null,
+    "basis": null
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper"
   },
   {
    "a_paper_id": "openalex:W2126726883",
@@ -29,27 +45,75 @@
    "b_paper_id": "openalex:W2787107952",
    "a_text_starts": "Alcohol consumption is not significantly associated with overall incident stroke compared",
    "b_text_starts": "Higher alcohol consumption is roughly linearly associated with a higher risk of stroke",
-   "verdict": "genuine",
-   "reason": "Both are meta-analyses of adult drinkers with comparable methods; an older pooled null vs a newer IPD's linear positive slope. Direct disagreement on whether an aggregate association exists.",
-   "topic": "alcohol / stroke — is there an association?"
+   "verdict": "artifact",
+   "reason": "One compares drinkers with non-drinkers (RR 0.98); the other compares heavier with lighter drinkers and leaves non-drinkers out. Both can be true.",
+   "topic": "alcohol / stroke — is there an association?",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "the overall associations of alcohol intake with stroke incidence and mortality were close to null",
+    "b": "Alcohol consumption was roughly linearly associated with a higher risk of stroke (HR per 100 g per week higher consumption 1·14"
+   },
+   "why_they_may_differ": "Different comparison: drinkers against non-drinkers, versus dose among current drinkers only.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Both are meta-analyses of adult drinkers with comparable methods; an older pooled null vs a newer IPD's linear positive slope. Direct disagreement on whether an aggregate association exists.",
+    "date": null,
+    "basis": null
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text"
   },
   {
    "a_paper_id": "openalex:W2064137374",
    "b_paper_id": "openalex:W2787107952",
    "a_text_starts": "Alcohol consumption exhibits a curvilinear J-shaped dose-response relationship",
    "b_text_starts": "Higher alcohol consumption is roughly linearly associated with a higher risk of stroke",
-   "verdict": "genuine",
-   "reason": "Both meta-analyses on comparable populations; the disagreement is model choice (fractional-polynomial J-shape vs assumed linear). A modelling-choice disagreement on the same construct is a substantive disagreement.",
-   "topic": "alcohol / ischemic stroke dose-shape"
+   "verdict": "artifact",
+   "reason": "One finds a J-shape for ischemic stroke with lower risk at light intake; the other finds a roughly linear rise for all stroke among current drinkers. Stroke type and comparison group differ.",
+   "topic": "alcohol / ischemic stroke dose-shape",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "ischemic stroke showed a curvilinear relationship, with a protective effect of alcohol for low to moderate consumption, and increased risk for higher exposure",
+    "b": "Alcohol consumption was roughly linearly associated with a higher risk of stroke (HR per 100 g per week higher consumption 1·14"
+   },
+   "why_they_may_differ": "Ischemic stroke against abstainers in one; all stroke among current drinkers only in the other.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Both meta-analyses on comparable populations; the disagreement is model choice (fractional-polynomial J-shape vs assumed linear). A modelling-choice disagreement on the same construct is a substantive disagreement.",
+    "date": null,
+    "basis": null
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text"
   },
   {
    "a_paper_id": "openalex:W2109401990",
    "b_paper_id": "openalex:W2955331731",
    "a_text_starts": "Unprocessed red meat intake is not associated with incident diabetes mellitus.",
    "b_text_starts": "Higher intake of red meat is associated with increased incidence of type 2 diabetes.",
-   "verdict": "genuine",
-   "reason": "Same time-updated red-meat pattern as pair #1: 2010 pooled null vs 2019 umbrella-positive on the same construct.",
-   "topic": "red meat / type 2 diabetes"
+   "verdict": "artifact",
+   "reason": "The two estimates are almost the same: RR 1.16 per 100 g a day (CI 0.92 to 1.46) in 2010 and 1.17 (1.08 to 1.26) in 2019. Only the precision changed.",
+   "topic": "red meat / type 2 diabetes",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "diabetes mellitus (n=5; relative risk=1.16; 95% confidence interval, 0.92 to 1.46; P=0.25)",
+    "b": "higher intake of red meat (for an increment of 100 g/day, 1.17 (1.08 to 1.26))"
+   },
+   "why_they_may_differ": "More studies later narrowed the interval around the same size of effect.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Same time-updated red-meat pattern as pair #1: 2010 pooled null vs 2019 umbrella-positive on the same construct.",
+    "date": null,
+    "basis": null
+   },
+   "second_read": "not_a_disagreement",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text"
   },
   {
    "a_paper_id": "openalex:W2109129984",
@@ -58,7 +122,15 @@
    "b_text_starts": "Analyses of higher-quality, bias-free studies fail to find a reduced mortality risk",
    "verdict": "genuine",
    "reason": "Same construct (light drinking vs abstention on all-cause mortality) but with Stockwell's abstainer-bias correction applied. The central controversy in alcohol epidemiology; systematic reviews reaching opposite conclusions after quality adjustment.",
-   "topic": "alcohol / all-cause mortality — J-shape vs quality-adjusted null"
+   "topic": "alcohol / all-cause mortality — J-shape vs quality-adjusted null",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "The pooled estimates from these studies showed a lower risk of all cause mortality for drinkers compared with non-drinkers (relative risk 0.87 (0.83 to 0.92))",
+    "b": "low-volume alcohol consumption has no net mortality benefit compared with lifetime abstention or occasional drinking"
+   },
+   "why_they_may_differ": "The later review corrects for former and occasional drinkers being counted as abstainers.",
+   "recheck_reason": "One review reports 13% lower mortality in drinkers; the other finds that the apparent benefit disappears once former drinkers in the comparison group and study quality are handled."
   },
   {
    "a_paper_id": "openalex:W2109129984",
@@ -107,22 +179,50 @@
    "b_paper_id": "openalex:W4206571140",
    "a_text_starts": "Higher dietary scores for HEI-2015, AMED, HPDI, and AHEI wer",
    "b_text_starts": "hPDI was not significantly associated with incident coronary",
-   "verdict": "genuine",
-   "reason": "The same healthy plant-based index was linked to less coronary heart disease in three US cohorts and showed no association in the Jackson Heart Study.",
+   "verdict": "artifact",
+   "reason": "The large US health-professional cohorts link the healthy plant-based index to less heart disease; the Jackson study sees none, but its interval (0.76 to 1.61) is wide enough to include that benefit.",
    "topic": "healthy plant-based diet and heart disease",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "These dietary scores were statistically significantly associated with lower risk of both CHD and stroke.",
+    "b": "Corresponding HRs (95% CIs) for incident coronary heart disease with overall PDI, hPDI, and uPDI were 1.09 (0.74-1.61), 1.11 (0.76-1.61)"
+   },
+   "why_they_may_differ": "Different populations (health professionals versus African American adults) and far fewer cases in the second.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "The same healthy plant-based index was linked to less coronary heart disease in three US cohorts and showed no association in the Jackson Heart Study.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2049646863",
    "b_paper_id": "openalex:W2340016801",
    "a_text_starts": "A serum-cholesterol-lowering diet exerts a substantial preve",
    "b_text_starts": "In a meta-analysis of five randomized controlled trials (n=1",
-   "verdict": "genuine",
-   "reason": "The Finnish hospital trial reports a substantial preventive effect of swapping saturated for polyunsaturated fat; the 2016 meta-analysis of trials finds no benefit on heart-disease deaths.",
+   "verdict": "artifact",
+   "reason": "The Finnish trial halved heart disease events on a cholesterol-lowering diet; the later meta-analysis found no benefit on heart disease deaths. Outcomes and trial designs differ.",
    "topic": "cholesterol-lowering diet and heart disease",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "the use of the serum-cholesterol-lowering diet exerted a substantial preventive effect on CHD",
+    "b": "there was no evidence of benefit on mortality from coronary heart disease (hazard ratio 1.13, 95% confidence interval 0.83 to 1.54)"
+   },
+   "why_they_may_differ": "ECG changes plus deaths in a two-hospital crossover versus deaths only in trials that randomized individuals.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "The Finnish hospital trial reports a substantial preventive effect of swapping saturated for polyunsaturated fat; the 2016 meta-analysis of trials finds no benefit on heart-disease deaths.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W4318678064",
@@ -177,11 +277,25 @@
    "b_paper_id": "openalex:W7241582280",
    "a_text_starts": "Alcohol consumption is associated with a lower risk of all-c",
    "b_text_starts": "Compared with current drinkers consuming 1 to less than 25 g",
-   "verdict": "genuine",
-   "reason": "Drinkers had lower mortality than non-drinkers in the meta-analysis; in the 28-year Swedish cohorts never drinkers had lower mortality than the lightest drinkers.",
+   "verdict": "artifact",
+   "reason": "The Swedish study also finds moderate drinkers (HR 0.79) below never drinkers (0.90); never drinkers only beat the very lightest drinkers. That fits the meta-analysis.",
    "topic": "alcohol and all-cause mortality",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "the association was J shaped, with the lowest risk for those consuming 2.5–14.9 g/day",
+    "b": "never drinkers had lower all-cause (HR, 0.90 [CI, 0.87 to 0.93])"
+   },
+   "why_they_may_differ": "The reference group is the lightest drinkers in one and non-drinkers in the other.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Drinkers had lower mortality than non-drinkers in the meta-analysis; in the 28-year Swedish cohorts never drinkers had lower mortality than the lightest drinkers.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "not_a_disagreement"
   },
   {
    "a_paper_id": "openalex:W4206571140",
@@ -204,7 +318,15 @@
    "reason": "The umbrella review reports a 50% higher risk of cardiovascular death; the two US cohorts find no association.",
    "topic": "ultra-processed food and cardiovascular mortality",
    "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "greater exposure to ultra-processed foods and higher risks of incident cardiovascular disease related mortality (dose-response risk ratio 1.05, 1.02 to 1.08; class IV; low and non-dose-response risk ratio 1.50, 1.37 to 1.63",
+    "b": "We found no associations for deaths due to cardiovascular diseases, cancer, or respiratory diseases."
+   },
+   "why_they_may_differ": "The review rates the 50% estimate as very low certainty; the US cohorts were health professionals with repeated diet records.",
+   "recheck_reason": "The umbrella review reports a 50% higher risk of cardiovascular death at high intake; two US cohorts followed for up to 34 years find no association."
   },
   {
    "a_paper_id": "openalex:W4318678064",
@@ -216,18 +338,40 @@
    "reason": "One cohort finds overall cancer mortality rising with intake; the two US cohorts find no association with cancer mortality.",
    "topic": "ultra-processed food and cancer mortality",
    "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "associations persisted for overall cancer mortality (HR, 1.06; 95% CI, 1.03–1.09)",
+    "b": "We found no associations for mortality due to cancer or cardiovascular diseases."
+   },
+   "why_they_may_differ": "Diet came from a few 24 hour recalls in the UK study and from repeated questionnaires over decades in the US cohorts.",
+   "recheck_reason": "UK Biobank finds overall cancer deaths rising with ultra-processed food intake (HR 1.06 per 10 points); the two US cohorts find no association with cancer deaths (HR 0.95, CI 0.91 to 1.00)."
   },
   {
    "a_paper_id": "openalex:W4396779463",
    "b_paper_id": "openalex:W4411640277",
    "a_text_starts": "No associations were found between ultra-processed food cons",
    "b_text_starts": "Higher relative intake of ultra-processed food was prospecti",
-   "verdict": "genuine",
-   "reason": "The Australian cohort finds a higher risk at higher intake; the two US cohorts find no association.",
+   "verdict": "artifact",
+   "reason": "The US cohorts find no clear link with cardiovascular death (HR 1.05, CI 0.99 to 1.11); the Australian cohort finds 19% higher risk (CI 1.09 to 1.29). The ranges just meet, so a small effect could fit both.",
    "topic": "ultra-processed food and cardiovascular mortality",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "We found no associations for mortality due to cancer or cardiovascular diseases.",
+    "b": "participants with the highest relative intake of ultra-processed food had 19% higher risk of cardiovascular mortality"
+   },
+   "why_they_may_differ": "US health professionals with diet updated over time versus a general Australian sample with diet measured once.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "The Australian cohort finds a higher risk at higher intake; the two US cohorts find no association.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W3035463546",
@@ -269,22 +413,50 @@
    "b_paper_id": "openalex:W4396779463",
    "a_text_starts": "Comparing the two extreme categories of ultra-processed food",
    "b_text_starts": "No associations were found between ultra-processed food cons",
-   "verdict": "genuine",
-   "reason": "The Italian Moli-sani cohort finds higher cardiovascular mortality at high intake; the two US cohorts find no association.",
+   "verdict": "artifact",
+   "reason": "The Italian cohort finds higher cardiovascular mortality (HR 1.27, CI 1.02 to 1.58) and the US cohorts none (1.05, 0.99 to 1.11), but the intervals overlap, so both could reflect a small effect.",
    "topic": "ultra-processed food and cardiovascular mortality",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "cardiovascular disease mortality (1.27, 1.02 to 1.58; 5.0%, 1.2% to 8.8%)",
+    "b": "We found no associations for deaths due to cardiovascular diseases, cancer, or respiratory diseases."
+   },
+   "why_they_may_differ": "A smaller general Italian sample versus US health professionals with repeated diet measures.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "The Italian Moli-sani cohort finds higher cardiovascular mortality at high intake; the two US cohorts find no association.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2109129984",
    "b_paper_id": "openalex:W4286480273",
    "a_text_starts": "Alcohol consumption is associated with a lower risk of cardi",
    "b_text_starts": "Risks due to alcohol consumption increase for most cardiovas",
-   "verdict": "genuine",
-   "reason": "The 2011 meta-analysis finds lower cardiovascular mortality in drinkers; the 2022 paper calls the protective effect a myth and says risk rises for most cardiovascular diseases.",
+   "verdict": "artifact",
+   "reason": "One pools cohorts and finds 25% fewer cardiovascular deaths in drinkers; the other is a policy brief saying risk rises for most heart conditions, citing others. Overall deaths and single diseases can differ.",
    "topic": "alcohol and cardiovascular disease",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "For cardiovascular disease mortality and both end points for coronary heart disease, alcohol consumption was associated with lower risk, with relative risks of about 0.75",
+    "b": "Risks due to alcohol consumption increase for most cardiovascular diseases, including hypertensive heart disease, cardiomyopathy, atrial fibrillation and flutter, and stroke."
+   },
+   "why_they_may_differ": "Total cardiovascular deaths against non-drinkers versus a policy summary of separate diseases by dose.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "The 2011 meta-analysis finds lower cardiovascular mortality in drinkers; the 2022 paper calls the protective effect a myth and says risk rises for most cardiovascular diseases.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2964742986",
@@ -431,11 +603,25 @@
    "a_text_starts": "The risk of all-cause mortality rises with increasing levels of alcohol consumption",
    "b_text_starts": "Compared with current drinkers consuming 1 to less than 25 g per week, consumption of 100 to less than 200 g per week was associated with lower all-cause mortality (HR 0.78, 95% CI 0.75 to 0.81).",
    "full_text": true,
-   "verdict": "genuine",
-   "reason": "The Global Burden of Disease study finds risk rising with every increase in drinking; the Swedish cohorts find lower mortality at 100-200 g a week than below 25 g.",
+   "verdict": "artifact",
+   "reason": "Side A is a journal comment passing on the Global Burden of Disease result that mortality risk rises with drinking; the Swedish cohorts find fewer deaths in moderate than very light drinkers.",
    "topic": "alcohol and all-cause mortality",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "We found that the risk of all-cause mortality, and of cancers specifically, rises with increasing levels of consumption",
+    "b": "moderate alcohol consumption was associated with lower all-cause and cardiovascular mortality"
+   },
+   "why_they_may_differ": "Modelled health loss across 195 countries versus deaths in two Swedish cohorts compared with the lightest drinkers.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "The Global Burden of Disease study finds risk rising with every increase in drinking; the Swedish cohorts find lower mortality at 100-200 g a week than below 25 g.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2749030620",
@@ -478,11 +664,25 @@
    "b_paper_id": "openalex:W2581745547",
    "a_text_starts": "Higher dietary intake of major saturated fatty acids is asso",
    "b_text_starts": "Higher intakes of saturated fatty acids are not associated w",
-   "verdict": "genuine",
-   "reason": "Two large US cohorts link higher saturated fat intake to more coronary heart disease; the 2017 science update says higher intake is not associated with it.",
+   "verdict": "artifact",
+   "reason": "US cohorts link saturated fat to more heart disease; the workshop summary reports no apparent association but says the studies ignored what replaced the fat, which may explain the gap.",
    "topic": "saturated fat and heart disease",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Intakes of 12:0, 14:0, 16:0, 18:0, and the sum of 12:0-18:0 were all associated with a higher risk of coronary heart disease in age and multivariate adjusted models",
+    "b": "Higher intakes of SAFA were not associated with higher risks of CHD or stroke apparently, but studies did not take macronutrient replacement into account."
+   },
+   "why_they_may_differ": "What replaces saturated fat in the diet was not accounted for in the studies behind the null result.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "Two large US cohorts link higher saturated fat intake to more coronary heart disease; the 2017 science update says higher intake is not associated with it.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2109129984",
@@ -536,11 +736,25 @@
    "b_paper_id": "openalex:W7239442703",
    "a_text_starts": "The Mediterranean diet's effect on atherosclerosis occurs ir",
    "b_text_starts": "The cardiovascular benefits of Mediterranean dietary interve",
-   "verdict": "genuine",
-   "reason": "One review says the diet slows atherosclerosis irrespective of weight change; the other says its cardiovascular benefits have not been shown to be independent of weight change.",
+   "verdict": "artifact",
+   "reason": "One review says the diet slows atherosclerosis whatever happens to weight; the other says trials do not show heart benefits are independent of weight. They cover different outcomes and strength of proof.",
    "topic": "Mediterranean diet and weight change",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "impacts on atherosclerosis progression, likely through reduction of systemic inflammation and irrespective of changes in cholesterol or weight",
+    "b": "the trials do not demonstrate that cardiovascular protection was independent of changes"
+   },
+   "why_they_may_differ": "Atherosclerosis progression in one, cardiovascular events in the other.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "One review says the diet slows atherosclerosis irrespective of weight change; the other says its cardiovascular benefits have not been shown to be independent of weight change.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2151604950",
@@ -588,7 +802,15 @@
    "reason": "The American Heart Association says trials cut cardiovascular disease by about 30%; the Minnesota re-analysis says those benefits were overestimated and finds none on deaths.",
    "topic": "replacing saturated fat with vegetable oil",
    "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Meta-analyses of randomized controlled trials that specifically tested replacement of saturated fat with vegetable oil rich in linoleic acid showed no indication of benefit.",
+    "b": "randomized controlled trials that lowered intake of dietary saturated fat and replaced it with polyunsaturated vegetable oil reduced CVD by ≈30%, similar to the reduction achieved by statin treatment"
+   },
+   "why_they_may_differ": "They choose different trials: the advisory leaves out the Minnesota trial as too short; the re-analysis counts it.",
+   "recheck_reason": "The heart association says swapping saturated fat for vegetable oil cut heart disease by about 30% in trials; the Minnesota re-analysis finds no benefit in trials and says it was overestimated."
   },
   {
    "a_paper_id": "openalex:W4318678064",
@@ -631,33 +853,75 @@
    "b_paper_id": "openalex:W4206571140",
    "a_text_starts": "Highest versus lowest quintile adherence to the overall plan",
    "b_text_starts": "Overall PDI was not significantly associated with all-cause",
-   "verdict": "genuine",
-   "reason": "The same diet index was linked to lower all-cause mortality in one US community cohort and showed no association in another, of African American adults.",
+   "verdict": "artifact",
+   "reason": "One US cohort finds a quarter fewer deaths with the most plant-based diets; the Jackson study finds no clear link (HR 0.96, CI 0.78 to 1.18) in a smaller African American sample.",
    "topic": "plant-based diets and mortality",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "those in the highest versus lowest quintiles of PDI and provegetarian diet index had a 16% and 16% lower risk of incident cardiovascular disease, a 32% and 31% lower risk of cardiovascular mortality, and a 25% and 18% lower risk of all‐cause mortality",
+    "b": "there were no significant differences in risk of incident CVD or all-cause mortality by tertiles of plant-based diet"
+   },
+   "why_they_may_differ": "Different populations, narrower diet contrast (thirds, not fifths) and about a tenth as many deaths in the second.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "The same diet index was linked to lower all-cause mortality in one US community cohort and showed no association in another, of African American adults.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2109129984",
    "b_paper_id": "openalex:W2888455354",
    "a_text_starts": "Alcohol consumption is associated with a lower risk of all-c",
    "b_text_starts": "The level of alcohol consumption that minimises health loss",
-   "verdict": "genuine",
-   "reason": "One meta-analysis finds lower mortality in drinkers than non-drinkers; the Global Burden of Disease study finds that risk rises with consumption and the best level is zero.",
+   "verdict": "artifact",
+   "reason": "One finds lower mortality in drinkers; the other is a comment passing on the burden study's result that zero alcohol minimises overall health loss. Deaths and total health loss are different outcomes.",
    "topic": "alcohol and all-cause mortality",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "The pooled estimates from these studies showed a lower risk of all cause mortality for drinkers compared with non-drinkers (relative risk 0.87 (0.83 to 0.92))",
+    "b": "The level of consumption that minimises an individual's risk is 0 g of ethanol per week"
+   },
+   "why_they_may_differ": "All-cause deaths in cohorts versus modelled health loss from all alcohol-related causes including cancer.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "One meta-analysis finds lower mortality in drinkers than non-drinkers; the Global Burden of Disease study finds that risk rises with consumption and the best level is zero.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2109401990",
    "b_paper_id": "openalex:W3107159782",
    "a_text_starts": "Unprocessed red meat intake is not associated with incident",
    "b_text_starts": "Unprocessed red meat intake is associated with a modestly hi",
-   "verdict": "genuine",
-   "reason": "The 2010 meta-analysis finds no association; the later cohort of US men finds a modestly higher risk (HR 1.11 per daily serving).",
+   "verdict": "artifact",
+   "reason": "The 2010 pooled estimate is flat but imprecise (RR 1.00, CI 0.81 to 1.23); the later cohort finds HR 1.11 (1.02 to 1.21), which lies inside that range.",
    "topic": "unprocessed red meat and heart disease",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Consumption of red meat was not associated with CHD (RR=1.00 per serving/day, 95% CI=0.81–1.23)",
+    "b": "total, unprocessed, and processed red meat intake were each associated with a modestly higher risk of CHD"
+   },
+   "why_they_may_differ": "The 2010 review had few cases (769 events); the cohort had 4456 events and repeated diet measures.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "The 2010 meta-analysis finds no association; the later cohort of US men finds a modestly higher risk (HR 1.11 per daily serving).",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W2553787900",
@@ -709,11 +973,25 @@
    "b_paper_id": "openalex:W2109401990",
    "a_text_starts": "Higher intakes of red meat excluding processed meat were sig",
    "b_text_starts": "Unprocessed red meat intake is not associated with incident",
-   "verdict": "genuine",
-   "reason": "The Nurses' Health Study links unprocessed red meat to higher heart-disease risk; the 2010 meta-analysis finds no association.",
+   "verdict": "artifact",
+   "reason": "The nurses study links unprocessed red meat to more heart disease; the meta-analysis finds none, but its wide interval (0.81 to 1.23) leaves room for a modest rise.",
    "topic": "unprocessed red meat and heart disease",
-   "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "higher intakes of red meat, red meat excluding processed meat, and high-fat dairy were significantly associated with elevated risk of CHD",
+    "b": "Consumption of red meat was not associated with CHD (RR=1.00 per serving/day, 95% CI=0.81–1.23)"
+   },
+   "why_they_may_differ": "One large cohort of women with repeated diet measures versus a pool of a few small studies.",
+   "previous": {
+    "verdict": "genuine",
+    "reason": "The Nurses' Health Study links unprocessed red meat to higher heart-disease risk; the 2010 meta-analysis finds no association.",
+    "date": "2026-12-23",
+    "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   },
+   "second_read": "less_sure"
   },
   {
    "a_paper_id": "openalex:W1600958960",
@@ -749,7 +1027,15 @@
    "reason": "One large US cohort finds 50% higher cardiovascular mortality in the highest intake group; two others with over 30 years of follow-up find no association.",
    "topic": "ultra-processed food and cardiovascular mortality",
    "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "participants in the highest vs. the lowest quintiles of ultra-processed food consumption had higher risks of death from cardiovascular disease (HRquintile 5 vs. 1, 1.50; 95% CI, 1.36-1.64)",
+    "b": "We found no associations for mortality due to cancer or cardiovascular diseases."
+   },
+   "why_they_may_differ": "Health professionals with repeated diet records versus a cancer-screening trial sample with diet measured once.",
+   "recheck_reason": "One large US cohort finds 50% more cardiovascular deaths in the highest intake group; two other US cohorts find no association (HR 1.05, CI 0.99 to 1.11)."
   },
   {
    "a_paper_id": "openalex:W2787107952",
@@ -821,7 +1107,15 @@
    "reason": "A meta-analysis of cohorts finds no association with coronary heart disease; two large US cohorts find that higher intake raises the risk.",
    "topic": "saturated fat and heart disease",
    "date": "2026-12-23",
-   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)"
+   "basis": "builder's hand review by Claude (AI) against the source abstracts (population, exposure, outcome, design, which question each claim answers)",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Saturated fats are not associated with all cause mortality, CVD, CHD, ischemic stroke, or type 2 diabetes, but the evidence is heterogeneous with methodological limitations.",
+    "b": "Intakes of 12:0, 14:0, 16:0, 18:0, and the sum of 12:0-18:0 were all associated with a higher risk of coronary heart disease in age and multivariate adjusted models"
+   },
+   "why_they_may_differ": "Repeated diet measures and adjustment for other nutrients in the US cohorts; mixed methods in the pooled studies.",
+   "recheck_reason": "A meta-analysis concludes that saturated fat is not associated with heart disease (RR 1.06, CI 0.95 to 1.17); two US cohorts conclude that it raises the risk (HR 1.18, 1.09 to 1.28). Ranges overlap, conclusions clash."
   },
   {
    "a_paper_id": "openalex:W2049646863",
