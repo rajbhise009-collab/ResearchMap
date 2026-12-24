@@ -5,12 +5,15 @@
 //  - on a library's own pages (/library/<slug>/, /papers/<slug>/): that library's count and name, known from the address;
 //  - on the pages that show whichever library was chosen (/library/, /gaps/, /matrix/): the chosen library, once the
 //    browser knows it;
+//  - on /papers/: the library picked there (?lib= in the address), if one is; not a remembered one;
 //  - everywhere else: the whole site ("N papers in M libraries"), whatever library was looked at before.
 //
 // The prefix/suffix strings come from the language pack; the numbers come from the library list the layout passes
 // in (read from the data files at build time).
 
+import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
+import { libParam, LIBRARY_EVENT } from "../../lib/activeLibrary";
 import { useLibraries, useCurrentLibrary } from "./LibrarySwitcher";
 
 export interface FooterLib { slug: string; name: string; n_papers: number }
@@ -25,7 +28,14 @@ export default function FooterScope({ prefix, suffix, libs, total }: {
   const manifest = useLibraries();
   const chosen = useCurrentLibrary(manifest);
   const path = (usePathname() || "/").toLowerCase();
-  const slug = path.match(/^\/(?:library|papers)\/([^/]+)/)?.[1];
+  const [picked, setPicked] = useState<string | null>(null);
+  useEffect(() => {
+    const on = () => setPicked(libParam());
+    on();
+    window.addEventListener(LIBRARY_EVENT, on);
+    return () => window.removeEventListener(LIBRARY_EVENT, on);
+  }, [path]);
+  const slug = path.match(/^\/(?:library|papers)\/([^/]+)/)?.[1] ?? (/^\/papers\/?$/.test(path) ? picked : null);
   const follows = /^\/(library|gaps|matrix)\/?$/.test(path);
   const current = slug ? libs.find((l) => l.slug === slug) : follows ? chosen : null;
   if (!current) {
