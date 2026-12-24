@@ -1,5 +1,15 @@
 # PROGRESS
 
+## Launch-ready (2026-12-24 to 2026-12-25)
+
+**Phase 6 (validation) is still outstanding.** Nothing below is validated; every check named here was made by AI, not a person.
+
+- Built: re-check of the 216 listed disagreements (37 stand), 564 question titles, study-specific notes, claims-first records, all 5,023 papers
+  listed, search across libraries, `/check/`, new home page, share images with the question, weekly run that survives an empty credit balance.
+- Paid API calls made: none. Waiting for the owner: `tools/launch/disagreement_papers.py --pay --cap-usd 0.95` (study design, expected $0.27).
+- What changed and why: `docs/decisions.md` (2026-12-25). For launch posts: `docs/launch/flagship-12.md`.
+- Next: a person checks the twelve flagship pairs; then Phase 6.
+
 ## Haiku 5.5 vs Gemini: token fit, cost to 5,000, A/B harness (2026-12-19) — STOP for owner dispatch
 
 **Phase 6 (validation) is still outstanding.** PR #67 and its e2e are parked until this is decided.

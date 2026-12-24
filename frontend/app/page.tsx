@@ -12,8 +12,8 @@ import {
   featuredOpen, specimens, kindCounts, followUpCheck, latestEvents, libraryTiles,
   emptyCheck, plural, drawnTraces, limitSpecimen, methodSpecimen,
 } from "../lib/survey";
-import Ask from "./components/Ask";
 import LibraryCard from "./components/LibraryCard";
+import Ask from "./components/Ask";
 // below the fold: loads when it scrolls near, so it never counts against the home page's first JavaScript
 import WatchLazy from "./components/WatchLazy";
 import { Glyph, type GlyphShape } from "./components/Glyph";
@@ -180,7 +180,7 @@ export default function Landing() {
               <p>Each gap is listed with the papers it came from, how it was checked, its limits, and a dated history.</p></div></li>
           </ol>
           <div className="lp-try" id="try">
-            <p className="lp-try-k">Try it: search a library for what is still open</p>
+            <p className="lp-try-k">Try it: search every library for what is still open</p>
             <Ask lang={lang} gaps={[]} papers={[]} hero />
             <LibraryCard facts={facts} />
           </div>

@@ -25,6 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...statics.map((p) => ({ url: absUrl(p) })),
     ...librarySlugs().map((s) => ({ url: absUrl(`/library/${s}/`), lastModified: when(s) })),
+    ...librarySlugs().map((s) => ({ url: absUrl(`/papers/${s}/`), lastModified: when(s) })),
     { url: absUrl("/briefs/") },
     { url: absUrl("/questions/") },
     { url: absUrl("/accuracy/") },

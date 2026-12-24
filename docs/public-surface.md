@@ -11,11 +11,12 @@ build).
 
 | served | why |
 |:--|:--|
-| HTML pages (`/`, `/gaps/`, `/gap/<id>/`, `/paper/<id>/`, `/papers/`, `/findings/…`, `/method/`, `/about/`, `/contact/`, `/privacy/`, `/terms/`, `404`) and their `index.txt` (Next's page payload) | the pages themselves |
+| HTML pages (`/`, `/gaps/`, `/gap/<id>/`, `/paper/<id>/`, `/papers/`, `/findings/…`, `/method/`, `/about/`, `/check/`, `/papers/<library>/`, `/contact/`, `/privacy/`, `/terms/`, `404`) and their `index.txt` (Next's page payload) | the pages themselves |
 | `_next/static/…` | the compiled site (JavaScript and CSS); no source maps are built or shipped |
 | `og/*.png`, icons, `manifest.webmanifest` | share images, browser icons |
 | `robots.txt`, `sitemap.xml` | search-engine indexing of the pages |
 | `prefetch.js` | warms the library list before the page script runs |
+| `data/home.json` | which disagreement the home page opens with, and the dates of what really happened last (papers added, corrections checked) |
 | `data/libraries.json`, `data/site-facts.json`, `data/language.json` | library list, the facts and wording every page shows |
 | per library (`data/` for the default, `data/library/<slug>/` for the rest): `opportunities.json`, `clues.json` (next steps partly taken up, or with too few later papers to judge; not counted), `opportunity/<id>.json`, `papers.json`, `paper/<id>.json`, `stats.json`, `findings.json`, `search-index.json`, `language.json`, `meta.json`; plus `data/validation.json` (the method page) | what the pages fetch: results, their evidence trail, the papers behind them, the counts and caveats, the published findings, in-browser search |
 

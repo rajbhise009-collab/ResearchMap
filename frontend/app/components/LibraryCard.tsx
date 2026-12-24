@@ -1,24 +1,34 @@
 "use client";
-// The library being searched: its name, what it covers, the health note where it has one (shown before any
-// result) and "how this library was built". Compact, under the search box on the home page.
-import { useLibraries, useCurrentLibrary, LibrarySwitcher } from "./LibrarySwitcher";
+// The library a search is limited to: its name, what it covers, the health note where it has one (shown before any
+// result) and "how this library was built". Compact, under the search box on the home page. Searching covers every
+// library until the reader picks one (Ask.tsx, "Search in"), so without a pick there is no card.
+import { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
-const LibrarySummary = dynamic(() => import("./LibrarySummary"), { ssr: false });
+import { useLibraries } from "./LibrarySwitcher";
+import { LIBRARY_EVENT } from "../../lib/activeLibrary";
 import type { SiteFactsLibrary } from "../../lib/types";
+const LibrarySummary = dynamic(() => import("./LibrarySummary"), { ssr: false });
 
 export default function LibraryCard({ facts }: { facts: SiteFactsLibrary[] }) {
   const libraries = useLibraries();
-  const current = useCurrentLibrary(libraries);
-  const fact = current ? facts.find((f) => f.slug === current.slug) : undefined;
+  const [slug, setSlug] = useState<string | null>(null);
+  useEffect(() => {
+    const read = () => setSlug(new URLSearchParams(window.location.search).get("lib"));
+    read();
+    window.addEventListener(LIBRARY_EVENT, read);
+    window.addEventListener("popstate", read);
+    return () => { window.removeEventListener(LIBRARY_EVENT, read); window.removeEventListener("popstate", read); };
+  }, []);
+  const current = libraries?.libraries.find((l) => l.slug === slug);
+  if (!current) return null;
+  const fact = facts.find((f) => f.slug === current.slug);
   return (
     <aside className="about-card lib-card" aria-label="About the selected library">
-      {/* one row: what is being searched, and the control that changes it (the name is not repeated above it) */}
       <div className="lib-card-head">
         <span className="lib-card-label">Searching in</span>
-        <LibrarySwitcher />
-        {!libraries && <span className="lib-card-name">{current?.name ?? ""}</span>}
+        <span className="lib-card-name">{current.name}</span>
       </div>
-      {current?.not_advice_note && (
+      {current.not_advice_note && (
         <p className="not-advice card-note" role="note"><strong>Note:</strong> {current.not_advice_note}</p>
       )}
       {fact ? <LibrarySummary fact={fact} /> : null}

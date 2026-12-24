@@ -101,21 +101,22 @@ for (const l of libs) {
   }
 }
 
-// 5. /papers/: the default library's list, and every other library's list, are in the HTML
+// 5. every library's whole paper list is in the HTML of its own page, and /papers/ links to each of them
 for (const l of libs) {
   const items = read(path.join(dirOf(l), "papers.json")).items;
   const missing = [];
-  const t = visible(path.join(OUT, "papers", "index.html"));
+  const t = visible(path.join(OUT, "papers", l.slug, "index.html"));
   counts["paper list"] = (counts["paper list"] || 0) + 1;
   for (const it of items) if (it.title && !t.includes(snippet(plain(it.title)))) missing.push(it.title);
-  if (missing.length) errors.push(`paper list /papers/ (${l.slug}): ${missing.length} of ${items.length} papers missing, e.g. "${snippet(missing[0])}"`);
-  if (l.not_advice_note && !t.includes(snippet(l.not_advice_note)) && l.slug !== def.slug)
-    errors.push(`paper list /papers/ (${l.slug}): its note is missing`);
+  if (missing.length) errors.push(`paper list /papers/${l.slug}/: ${missing.length} of ${items.length} papers missing, e.g. "${snippet(missing[0])}"`);
+  if (l.not_advice_note && !t.includes(snippet(l.not_advice_note)))
+    errors.push(`paper list /papers/${l.slug}/: its note is missing`);
 }
 {
   const raw = fs.readFileSync(path.join(OUT, "papers", "index.html"), "utf8");
   if (/Loading the paper list/.test(raw.replace(/<script\b[\s\S]*?<\/script>/gi, " ")))
     errors.push("paper list /papers/: still ships 'Loading the paper list'");
+  for (const l of libs) if (!raw.includes(`/papers/${l.slug}/"`)) errors.push(`paper list /papers/: no link to /papers/${l.slug}/`);
 }
 
 for (const t of ["library", "question record", "paper", "result", "paper list"]) {
