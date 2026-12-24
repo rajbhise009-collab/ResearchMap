@@ -5,7 +5,7 @@ import path from "path";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getLibraries, readFromLibrary } from "../../../lib/data";
-import { getRecord, getRecords, hasShareImage, longDate, plain, statusOf, STATUS, type QuestionRecord } from "../../../lib/records";
+import { getRecord, getRecords, hasShareImage, longDate, plain, statusOf, statusWord, plainCheck, STATUS, type QuestionRecord } from "../../../lib/records";
 import { pageMeta, clip, clipTitle } from "../../../lib/meta";
 import { absUrl } from "../../../lib/site";
 import StatusLine from "../../components/StatusLine";
@@ -102,7 +102,8 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
   const compared = card?.compared_papers ?? null;
   const sinceYear = card?.supporting_papers?.[0]?.year ?? src?.year ?? null;
   const dateOf = (d?: string | null) => longDate(d ?? null);
-  const checked = r.history.find((e) => /hand|checked|audit/i.test(e.event + " " + e.detail));
+  const word = statusWord(status, r.verdict);
+  const checked = [...r.history].reverse().find((e) => /hand|checked|audit/i.test(e.event + " " + e.detail));
   const bibPapers = rows.map((p) => ({ wid: p.wid, paper_id: `openalex:${p.wid}`, title: p.title, year: p.year, doi: p.doi, venue: p.venue ?? null }));
   const moreFromLib = getRecords().filter((x) => x.library === r.library && x.kind === r.kind && x.status === "listed" && x.qid !== r.qid)
     .sort((a, b) => b.events - a.events || a.qid.localeCompare(b.qid)).slice(0, 3);
@@ -132,7 +133,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
                                  more={r.paper_words ? 0 : Math.max(0, said.length - 2)} />}
           <LibraryNote note={lib.not_advice_note} />
           <p className="rec-status">
-            <StatusLine status={status} />
+            <StatusLine status={status} word={word} />
             <span className="muted">
               {isDis && r.verdict && r.verdict !== "unaudited" ? ` checked by AI during the build${checked?.date ? ` on ${dateOf(checked.date)}` : ""}`
                 : isOpen ? " no later paper here was found to take it up"
@@ -158,13 +159,13 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
           <section className="block why-status" aria-labelledby="why-status">
             <h2 id="why-status">Why this status</h2>
             <dl>
-              <div><dt>Status</dt><dd>{STATUS[status].word}: {STATUS[status].explain}</dd></div>
+              <div><dt>Status</dt><dd>{word}: {STATUS[status].explain}</dd></div>
               {r.label && <div><dt>Label</dt><dd>
-                <LabelBadgeView name={r.label.name} definition={r.label.why} since={r.label.since ?? null}
+                <LabelBadgeView name={r.label.name} definition={plainCheck(r.label.why)} since={r.label.since ?? null}
                                 pending={r.label.pending_since ?? null} pendingNote="Queued for a person to audit; not yet read by a person." />
               </dd></div>}
               {r.checked_against && CHECKED[r.checked_against] && <div><dt>Checked against</dt><dd>{CHECKED[r.checked_against]}</dd></div>}
-              {r.status === "no longer listed" && last && <div><dt>Left the results</dt><dd>{last.detail}</dd></div>}
+              {r.status === "no longer listed" && last && <div><dt>Left the results</dt><dd>{plainCheck(last.detail)}</dd></div>}
             </dl>
             <p><CheckLink id={r.qid} /></p>
             <p className="small muted">The label says how far the record has been checked; the dated history on the right lists every
@@ -218,7 +219,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
               </>)}
               <div className="verdicts">
                 <div className="verdict"><p className="small muted">The AI check result</p>
-                  <p><StatusLine status={status} /></p>
+                  <p><StatusLine status={status} word={word} /></p>
                   <p className="small">{explainer.audit_verdict ? "Checked by AI during the build. " : "Not checked yet. "}{explainer.note}</p></div>
                 <div className="verdict"><p className="small muted">The code label</p>
                   <p><strong>{explainer.label}</strong></p>
@@ -281,7 +282,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
                 <li key={i}>
                   <time dateTime={e.date ?? undefined}>{longDate(e.date)}</time>
                   <span className="ev">{e.event[0].toUpperCase() + e.event.slice(1)}.</span>{" "}
-                  {plain(e.detail).replace(new RegExp(`^${e.event.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}:\\s*`, "i"), "").replace(r.library, lib.name)
+                  {plain(plainCheck(e.detail)).replace(new RegExp(`^${e.event.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}:\\s*`, "i"), "").replace(r.library, lib.name)
                     .replace(/ as open question\./, " as an open question.")
                     .replace(/ as (disagreement|limitation)\./, " as a $1.")}
                   {e.paper_ids.length > 0 && (

@@ -18,7 +18,7 @@ const KIND_COLS: Array<{ id: keyof CovLibrary["kinds"]; role: Role; label: strin
   { id: "open", role: "open", label: "Open questions", qkind: "open question", qstatus: "open",
     means: "A paper said this needed studying, and we found no later paper in the library that took it up." },
   { id: "real", role: "conflict", label: "Disagreements", qkind: "disagreement", qstatus: "real",
-    means: "Two papers' findings conflict; an AI audit during the build confirmed the conflict. No person has reviewed it yet." },
+    means: "Two papers' findings conflict; an AI check during the build found the conflict likely. No person has reviewed it yet." },
   { id: "limit", role: "limit", label: "Recurring limits", qkind: "limitation", qstatus: "limit",
     means: "Several independent teams report the same limitation." },
   { id: "method", role: "transfer", label: "Might transfer",

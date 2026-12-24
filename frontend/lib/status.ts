@@ -8,7 +8,7 @@ export const STATUS: Record<StatusKey, { word: string; shape: GlyphShape; explai
   open: { word: "Open", shape: "circle", explain: "No paper in this library was found to take it up." },
   partly: { word: "Partly addressed", shape: "half", explain: "A later paper took up part of it." },
   addressed: { word: "Addressed", shape: "dot", explain: "A later paper in this library was judged to address it." },
-  real: { word: "Likely disagreement (AI-checked)", shape: "diamond", explain: "An AI compared the two claims with the papers’ abstracts during the build and found that they conflict. No person has reviewed it yet." },
+  real: { word: "Likely disagreement (AI-checked)", shape: "diamond", explain: "An AI compared the two claims with the papers’ own words (full text where it could be read, otherwise the abstract) and found that they conflict. No person has reviewed it yet." },
   "less-sure": { word: "Possible disagreement (less sure)", shape: "diamond-open",
                  explain: "Less sure means the findings differ, but so does something else: who was studied, what was measured, or how. An AI judged this during the build. It is not counted as a disagreement." },
   "set-aside": { word: "Set aside: not a disagreement", shape: "diamond-open",

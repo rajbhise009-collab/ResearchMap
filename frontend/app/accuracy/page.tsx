@@ -69,7 +69,7 @@ export default function AccuracyPage() {
         <dl className="stamp" aria-label="Four facts">
           <div><dt>The pre-registered test</dt><dd>{v.verdict}</dd></div>
           <div><dt>Open questions tested</dt><dd>{v.n}, of which {v.addressed} were later addressed</dd></div>
-          <div><dt>Disagreements audited by AI during the build</dt><dd>{au.audited}, {au.by_verdict.genuine ?? 0} real (Claude, in build sessions; no person has reviewed them)</dd></div>
+          <div><dt>Disagreements audited by AI during the build</dt><dd>{au.audited}, {au.by_verdict.genuine ?? 0} likely disagreements (Claude, in build sessions; no person has reviewed them)</dd></div>
           <div><dt>Independent expert benchmark</dt><dd>{a.benchmark.status}</dd></div>
         </dl>
       </div>
@@ -108,9 +108,9 @@ export default function AccuracyPage() {
       <section className="block" aria-labelledby="audits">
         <h2 id="audits">Are the disagreements real?<span className="h2-sub">Audits so far, all by AI</span></h2>
         <p><strong>Disagreements.</strong> Of {au.audited} disagreements the code flagged and an AI
-          audited during the build, {au.by_verdict.genuine ?? 0} were real conflicts ({pct(au.genuine_share)}). The others were
+          audited during the build, {au.by_verdict.genuine ?? 0} were likely disagreements ({pct(au.genuine_share)}). The others were
           set aside: {au.by_verdict.artifact ?? 0} compared different things or had compatible results ({au.less_sure} of them may still be disagreements, and are listed as less sure, not counted), {au.by_verdict.duplicate ?? 0} restated the same finding.
-          {" "}These audits were done by Claude in build sessions. The conflicts counted as real were checked against both abstracts; most of the others were set aside from the claims and titles alone, then read a second time. No person and no expert has reviewed them, so none is labelled Researcher-reviewed.</p>
+          {" "}These audits were done by Claude in build sessions. The pairs counted as likely disagreements were checked twice, the second time against passages from the papers&apos; full text where a free copy could be read and against the abstracts otherwise; most of the others were set aside from the claims and titles alone, then read a second time. No person and no expert has reviewed them, so none is labelled Researcher-reviewed.</p>
         <p><strong>Method-transfer leads.</strong> A language model read {mt.checked} leads the code proposed:
           {" "}{mt.by_verdict.substantive ?? 0} looked worth a look ({pct(mt.worth_a_look_share)}), {mt.by_verdict.not_addressing ?? 0} did not.
           The similarity shortlist alone is a weak signal, which is why every lead is checked before it is shown.</p>
