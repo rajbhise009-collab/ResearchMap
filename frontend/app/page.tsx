@@ -10,7 +10,7 @@ import type { LibraryManifest } from "../lib/types";
 import { plain, longDate, getLabelsSummary, getRecord, STATUS } from "../lib/records";
 import {
   featuredOpen, specimens, kindCounts, followUpCheck, latestEvents, libraryTiles,
-  plural, drawnTraces, limitSpecimen, methodSpecimen,
+  emptyCheck, plural, drawnTraces, limitSpecimen, methodSpecimen,
 } from "../lib/survey";
 import Ask from "./components/Ask";
 import LibraryCard from "./components/LibraryCard";
@@ -82,6 +82,8 @@ export default function Landing() {
   const total = siteTotals();
   const addedOn = home.papers_added_on ?? facts.map((f) => f.growth?.last_added ?? null).filter(Boolean).sort().slice(-1)[0] ?? null;
   const fup = followUpCheck();
+  const zero = emptyCheck();
+  const maxPapers = Math.max(1, ...facts.map((f) => f.papers));
   // the disagreement at the top: the first of config/flagship.json that is still listed as one, else the first listed
   const specs = specimens();
   const spec = (home.flagship ?? []).map((q) => specs.find((s) => s.qid === q)).find(Boolean) ?? specs[0] ?? null;
@@ -262,6 +264,24 @@ export default function Landing() {
               <span className="more-a">Every mark leads to the papers and sentences behind it. <strong>Not yet validated</strong>: see what has been measured.</span></summary>
             <div className="more-body">
             <p>{lang.ui.what_it_does}</p>
+          <article className="card concept">
+            <p className="concept-k">Evidence boundaries</p>
+            <h3 className="card-h">What each library holds, and what it does not</h3>
+            <ul className="bounds" aria-label="Papers per library, full text and abstract only">
+              {facts.map((f) => (
+                <li key={f.slug}>
+                  <Link prefetch={false} href={`/library/${f.slug}/`} className="bounds-name">{f.short_name ?? f.name}</Link>
+                  <span className="bounds-bar" aria-hidden="true" style={{ width: `${(f.papers / maxPapers) * 100}%` }}>
+                    <span className="bb-full" style={{ width: `${f.papers ? (f.full_text / f.papers) * 100 : 0}%` }} />
+                  </span>
+                  <span className="bounds-n mono">{f.papers}</span>
+                  <span className="sr-only">{f.papers} papers: {f.full_text} read in full text, {f.abstract_only} from the abstract only</span>
+                </li>
+              ))}
+            </ul>
+            <p className="small muted"><span className="key-swatch full" aria-hidden="true" /> full text
+              <span className="key-swatch abs" aria-hidden="true" /> abstract only. Nothing outside a library is searched.</p>
+          </article>
             <dl className="ledger" aria-label="How to check this site">
               <div className="ledger-row">
                 <dt>Where the papers come from</dt>
@@ -283,6 +303,13 @@ export default function Landing() {
                   : "The follow-up check has not been measured."}{" "}
                   <strong>Not yet validated.</strong> <Link prefetch={false} href="/accuracy/">See what has and hasn&rsquo;t been measured</Link>.</p></dd>
               </div>
+              {zero && (
+                <div className="ledger-row">
+                  <dt>When it finds nothing</dt>
+                  <dd><p>In the {zero.library} library the check found 0 disagreements in {zero.classified.toLocaleString("en")} closely
+                    matched claim pairs, so the map shows none.</p></dd>
+                </div>
+              )}
             </dl>
             </div>
           </details>
