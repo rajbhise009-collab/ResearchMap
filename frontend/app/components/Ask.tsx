@@ -328,6 +328,7 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
     setBannerAllowed(false);
     let cancelSlices = () => {};
     const t = setTimeout(() => {
+      if (submitted.current === q) return;              // Enter came first: its answer stands
       // prefixLast: expand the last typed word as a prefix so "alc"
       // retrieves the alcohol gaps mid-typing. The verdict is still
       // computed from complete tokens only; a half-typed trailing word

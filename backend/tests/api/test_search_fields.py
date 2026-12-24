@@ -22,6 +22,9 @@ OFF_TOPIC = ["quantum error correction", "melanoma treatment", "best pizza in na
              "black holes", "capital of france", "dog training", "string theory"]
 EDGE_AT_MOST = ["protein folding", "sleep apnea"]           # two mentions in one library: shown as "at the edge", not covered
 
+TYPING_OFF = ["black holes~", "capital of france~", "string theory~"]                   # no Enter pressed, typing stopped
+TYPING_ON = ["social media and teen~", "red meat and mort~", "ego deple~", "halluc~", "fair~"]
+
 HARNESS = r"""
 const fs = require("fs"); const path = require("path");
 const [pub, queries] = process.argv.slice(2);
@@ -34,7 +37,8 @@ const { searchFields } = require("./searchFields.js");
   const out = {};
   for (const q of JSON.parse(queries)) {
     fetched = [];
-    const r = await searchFields(libs, q, { expandTrailing: true }, () => true);
+    const half = q.endsWith("~");                         // "~": still typing, as the search box asks before Enter
+    const r = await searchFields(libs, half ? q.slice(0, -1) : q, half ? { prefixLast: true } : { expandTrailing: true }, () => true);
     out[q] = { verdict: r.verdict, searched: r.searched, slices: fetched.filter((u) => u.includes("/search-index/")).length,
       groups: r.groups.map((g) => ({ slug: g.lib.slug, corrected: !!g.corrected, gaps: g.result.hits.filter((h) => h.type === "opportunity").length })) };
   }
@@ -54,7 +58,7 @@ def browser():
                        cwd=FRONTEND, check=False, capture_output=True, timeout=180)
         js = next(out.rglob("searchFields.js"))
         (js.parent / "harness.js").write_text(HARNESS)
-        r = subprocess.run(["node", "harness.js", str(PUBLIC), json.dumps(COVERED + OFF_TOPIC + EDGE_AT_MOST)], cwd=js.parent, check=True,
+        r = subprocess.run(["node", "harness.js", str(PUBLIC), json.dumps(COVERED + OFF_TOPIC + EDGE_AT_MOST + TYPING_OFF + TYPING_ON)], cwd=js.parent, check=True,
                            capture_output=True, text=True, timeout=120)
     return json.loads(r.stdout)
 
@@ -98,3 +102,19 @@ def test_an_off_topic_question_is_refused_by_every_library(browser, q):
 @pytest.mark.parametrize("q", EDGE_AT_MOST)
 def test_a_passing_mention_is_never_called_covered(browser, q):
     assert browser[q]["verdict"] in ("borderline", "out_of_domain")
+
+
+@pytest.mark.parametrize("q", TYPING_OFF)
+def test_words_never_found_together_are_refused_before_enter_too(browser, q):
+    assert browser[q]["verdict"] not in ("in_domain", "typing"), browser[q]
+
+
+@pytest.mark.parametrize("q", TYPING_ON)
+def test_a_half_typed_question_still_finds_its_library(browser, q):
+    assert browser[q]["groups"] and browser[q]["verdict"] in ("in_domain", "typing"), browser[q]
+
+
+def test_an_answer_to_enter_is_not_replaced_by_the_search_that_was_waiting_for_a_pause():
+    ask = (FRONTEND / "app" / "components" / "Ask.tsx").read_text()
+    wait = ask[ask.index("const t = setTimeout(() => {"):]
+    assert wait.index("if (submitted.current === q) return;") < wait.index("runFields(q, { prefixLast: true }")

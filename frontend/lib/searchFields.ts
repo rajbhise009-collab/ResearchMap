@@ -31,12 +31,16 @@ export function couldMatch(index: SearchIndex, query: string, opts: Opts = {}): 
  *  chances to pass: "black holes" passed ten of them, because "black" and "holes" are each somewhere in most libraries,
  *  never together. So with two or more ideas, a library counts only if its papers or questions hold two of them together:
  *  in SPECIFIC_MIN_DOCS places, or as a phrase of its own word list; in two places it is at the edge; below that, out.
- *  It can only make a verdict weaker, never stronger. */
+ *  It can only make a verdict weaker, never stronger. While the last word may be half typed, it counts as any word that
+ *  starts like it. */
 export function togetherVerdict(index: SearchIndex, query: string, r: SearchResult): SearchResult["verdict"] {
-  if ((r.verdict !== "in_domain" && r.verdict !== "borderline") || r.typing || r.known.length < 2) return r.verdict;
+  if ((r.verdict !== "in_domain" && r.verdict !== "borderline")) return r.verdict;
+  const pairs = tokenizePairs(query, new Set(index.stopwords), index.synonyms);
+  const half = r.typing ? pairs[pairs.length - 1]?.[0] : undefined;
   if (r.known.some((t, i) => i > 0 && `${r.known[i - 1]}__${t}` in index.idf)) return r.verdict;
-  const words = new Map(tokenizePairs(query, new Set(index.stopwords), index.synonyms));
-  const ideas = [...new Set(r.known)].map((t) => [t, ...(index.synonyms[words.get(t) ?? ""] || []).map((s) => stem(s))]);
+  const words = new Map(pairs);
+  const ideas = [...new Set(r.known)].filter((t) => t !== half).map((t) => [t, ...(index.synonyms[words.get(t) ?? ""] || []).map((s) => stem(s))]);
+  if (half) ideas.push(r.expanded.filter((t) => t.startsWith(half)));
   if (ideas.length < 2) return r.verdict;
   let n = 0;
   for (const d of index.docs) if (ideas.filter((terms) => terms.some((t) => d.terms[t] !== undefined)).length >= 2) n += 1;
