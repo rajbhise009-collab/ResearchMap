@@ -31,7 +31,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(REPO_ROOT))
 
-from backend.app.api.contradiction_audit import attach_verdicts  # noqa: E402
+from backend.app.api.contradiction_audit import _key, attach_verdicts, load_audit  # noqa: E402
 from backend.app.review.build_diet_packet import (  # noqa: E402
     DIET_REASONING, RESPONSE_OPTIONS, _html_packet, _load_papers_index, _md_item,
     _pair_to_item, _response_form_csv,
@@ -58,14 +58,19 @@ def doubted_items() -> list[dict]:
     raw = json.loads((DIET_REASONING / "contradictions.json").read_text())["items"]
     audited = attach_verdicts("diet-and-mortality", raw)
     papers = _load_papers_index()
+    rows = load_audit("diet-and-mortality")["verdicts"]      # the audit as first made: a later re-check does not change the packet
+
+    def row_key(d: dict) -> tuple:
+        v = rows[d["audit_pair"] - 1]
+        return _key(v["a_paper_id"], v["b_paper_id"], v["a_text_starts"], v["b_text_starts"])
     out = []
     for d in doubts:
         match = [c for c in audited
                  if {c["a_paper_id"], c["b_paper_id"]} == {d["a_paper_id"], d["b_paper_id"]}
-                 and c["audit"]["verdict"] == "genuine"]
+                 and _key(c["a_paper_id"], c["b_paper_id"], c["a_text"], c["b_text"]) == row_key(d)]
         if len(match) != 1:
             raise RuntimeError(f"audit pair {d['audit_pair']}: {len(match)} matching flags")
-        it = _pair_to_item(match[0], papers, provenance="genuine-doubted")
+        it = _pair_to_item({**match[0], "audit": rows[d["audit_pair"] - 1]}, papers, provenance="genuine-doubted")
         it["audit_pair"] = d["audit_pair"]
         it["doubt"] = d["text"]
         out.append(it)

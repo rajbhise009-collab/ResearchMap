@@ -18,7 +18,7 @@ export function oaWords(isOa: boolean | null | undefined): string | null {
   if (isOa == null) return null;
   return isOa ? "Free to read" : "No free copy known";
 }
-export const OA_NOTE = "From OpenAlex: a free copy of this paper exists online. It is not what ResearchMap read.";
+export const OA_NOTE = "OpenAlex, an open catalogue of research, lists a free copy of this paper online. It is not what ResearchMap read.";
 
 // The longer form for a paper page: up to `max` names, then "and N others".
 export function authorLineLong(names: string[] | null | undefined, total?: number | null, max = 12): string | null {

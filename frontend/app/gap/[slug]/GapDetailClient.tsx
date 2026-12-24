@@ -186,7 +186,7 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, lea
           {titleBy}
         </header>
         {contradictionPair ? (
-          <section id="disagreement" aria-label="The two claims">
+          <section id="disagreement" aria-label={showFace ? undefined : "The two claims"}>{/* FaceOff names itself */}
             {showFace ? face : (
               <>
                 <div className="evidence-item">

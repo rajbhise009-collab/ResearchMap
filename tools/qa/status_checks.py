@@ -53,7 +53,7 @@ def main(argv: list[str]) -> int:
     items = json.loads((DATA / "questions" / "index.json").read_text())["items"]
     dis = [x for x in items if x["kind"] == "disagreement" and x["status"] == "listed"]
     unchecked = [x for x in dis if x["verdict"] == "unaudited"]
-    is_less = lambda x: x["verdict"] == "artifact" and x["title"].lower().startswith("less sure:")   # noqa: E731
+    is_less = lambda x: x["verdict"] == "artifact" and x["title"].lower().startswith(("less sure:", "possible disagreement (less sure):"))   # noqa: E731
     less, aside = [x for x in dis if is_less(x)], [x for x in dis if x["verdict"] in ("artifact", "duplicate") and not is_less(x)]
     rec(bool(less and aside), "the data has a listed less sure pair and one set aside to check")
     if not (less and aside):

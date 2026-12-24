@@ -85,6 +85,10 @@ def test_site_never_claims_validated_unless_supported():
     qi = out.parent / "public" / "data" / "questions" / "index.json"
     titles = sorted({i["title"] for i in json.loads(qi.read_text())["items"]} if qi.exists() else set(),
                     key=len, reverse=True)
+    # A record's next step in the paper's words (its title until titles became questions, 2026-12): the questions list
+    # carries it for rows not drawn yet, so it is removed as the exact string, like the titles.
+    words = sorted({w for p in (qi.parent).glob("Q*.json") if (w := json.loads(p.read_text()).get("paper_words")) and "validated" in w.lower()},
+                   key=len, reverse=True)
     bad = []
     for f in out.rglob("*.html"):
         rel = f.relative_to(out).as_posix()
@@ -105,6 +109,9 @@ def test_site_never_claims_validated_unless_supported():
         for q in sorted({q for q in quoted_from_papers if len(q) > 12}, key=len, reverse=True):
             for form in (q, q.replace("&", "&amp;"), json.dumps(q)[1:-1]):   # as shown, and in the page's data
                 text = text.replace(form, " ")
+        for w in words:
+            for form in (w, w.replace("&", "&amp;").replace("'", "&#x27;").replace('"', "&quot;"), json.dumps(w)[1:-1], json.dumps(json.dumps(w))[3:-3]):
+                text = text.replace(re.sub(r"\s+", " ", form), " ")
         for t in titles:
             i = t.lower().find("validated")
             if i >= 0:              # the title up to its "validated", full or clipped, in any of its forms

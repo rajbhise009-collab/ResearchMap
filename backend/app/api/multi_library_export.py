@@ -67,7 +67,19 @@ def _doubt_for(slug: str, a_pid: str | None, b_pid: str | None, verdict: str) ->
 
 def _audit_doubts(slug: str) -> list[str]:
     p = REPO_ROOT / "data" / "domains" / slug / "reasoning" / "audit_doubts.json"
-    return [it["text"] for it in json.loads(p.read_text())["items"]] if p.exists() else []
+    if not p.exists():
+        return []
+    from backend.app.api.contradiction_audit import load_current
+    rows = load_current(slug).get("verdicts", [])
+    out = []
+    for it in json.loads(p.read_text())["items"]:
+        now = rows[it["audit_pair"] - 1] if it.get("audit_pair") else None
+        if now and now["verdict"] != it["verdict"]:      # a doubt that a later check settled says so
+            out.append(f"{it['text'].split(' The verdict is unchanged')[0]} It was read again on {now['rechecked']} and "
+                       f"set aside: {now['reason']}")
+        else:
+            out.append(it["text"])
+    return out
 
 
 def _prelabel_count(slug: str) -> int:

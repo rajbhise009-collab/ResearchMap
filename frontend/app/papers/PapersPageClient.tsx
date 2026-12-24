@@ -9,6 +9,7 @@ import { Select, TextInput } from "../components/Controls";
 import ExportButtons from "../components/ExportButtons";
 import LibraryNote from "../components/LibraryNote";
 import PaperLine from "./PaperLine";
+import { OA_NOTE } from "../../lib/authors";
 import { asset } from "../../lib/basePath";
 import { libParam, LIBRARY_EVENT } from "../../lib/activeLibrary";
 import { FIRST_ROWS, mergePapers, pickPapers, type PaperRow, type PaperSort, type PaperSource } from "../../lib/papersList";
@@ -158,6 +159,7 @@ export default function PapersPageClient({ lang, first, total, abstractOnly, lib
         <div className="page-main">
           {lib ? <LibraryNote note={lib.not_advice_note} />
                : <p className="small muted">These are research papers, not advice. Each library&apos;s own list carries its note.</p>}
+          <p className="small muted">“Free to read”: {OA_NOTE}</p>
           {failed && (
             <p role="alert">Some of the paper lists did not load. <button type="button" className="btn btn-quiet" onClick={fetchScope}>Try again</button></p>
           )}
@@ -166,7 +168,7 @@ export default function PapersPageClient({ lang, first, total, abstractOnly, lib
           {rows && shown.length === 0 && <p role="status" className="muted">No paper in this list matches. Clear the filter or the words above.</p>}
           <div className="paper-lines" aria-busy={waiting || undefined}>
             {shown.slice(0, limit).map((p) => (
-              <PaperLine key={p.wid} p={p} lib={lib ? lib.slug : p.libs[0]} where={all ? p.libs.map((s) => short.get(s) ?? s).join(", ") : undefined}>
+              <PaperLine key={p.wid} note={false} p={p} lib={lib ? lib.slug : p.libs[0]} where={all ? p.libs.map((s) => short.get(s) ?? s).join(", ") : undefined}>
                 <DevKV title="" data={p as any} />
               </PaperLine>
             ))}

@@ -106,7 +106,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
   const checked = [...r.history].reverse().find((e) => /hand|checked|audit/i.test(e.event + " " + e.detail));
   const bibPapers = rows.map((p) => ({ wid: p.wid, paper_id: `openalex:${p.wid}`, title: p.title, year: p.year, doi: p.doi, venue: p.venue ?? null }));
   const moreFromLib = getRecords().filter((x) => x.library === r.library && x.kind === r.kind && x.status === "listed" && x.qid !== r.qid)
-    .sort((a, b) => b.events - a.events || a.qid.localeCompare(b.qid)).slice(0, 3);
+    .sort((a, b) => Number(b.verdict === "genuine") - Number(a.verdict === "genuine") || b.events - a.events || a.qid.localeCompare(b.qid)).slice(0, 3);
   // the papers' words first: the original sentence where the title is a plain one, else (a limit) what each paper said
   const said = isDis || isOpen ? [] : [...new Map(evidence.map((e) => [e.wid, e])).values()];
   const rowsOf = explainer?.rows ?? [];

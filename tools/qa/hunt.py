@@ -397,7 +397,7 @@ def env(p, br):
     settle(pg)
     pg.emulate_media(media="print")
     hidden = pg.evaluate("getComputedStyle(document.querySelector('header.masthead')).display")
-    rec(S, hidden == "none" and "Red meat" in body(pg), "print stylesheet hides chrome, keeps content", f"masthead={hidden}")
+    rec(S, hidden == "none" and "red meat" in body(pg).lower(), "print stylesheet hides chrome, keeps content", f"masthead={hidden}")
     c.close()
     c = ctx(br, forced_colors="active")
     pg = c.new_page()

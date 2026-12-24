@@ -133,7 +133,7 @@ def run(base: str, engines: list[str]) -> None:
                 rec(3 <= n_cards <= 4, f"{tag} home: 3-4 highlight cards", str(n_cards))
                 rec(pg.locator(".lib-pill").count() == len(json.loads((DATA / "libraries.json").read_text())["libraries"]),
                     f"{tag} home: one pill per library")
-                href = pg.locator("a.request-link").first.get_attribute("href") or ""
+                href = pg.locator("a.request-link, a:has-text('Ask for a field')").first.get_attribute("href") or ""
                 rec(href.startswith("mailto:contact@research-map.com?subject=") and "body=" in href,
                     f"{tag} home: request link opens a prefilled email")
                 # compact caveat opens on tap; the health note stays visible
