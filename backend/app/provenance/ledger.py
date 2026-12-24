@@ -31,7 +31,7 @@ UNKNOWN = "unknown"
 # fields that make up a record's content (a change in any of them is a new version)
 CONTENT = ("kind", "library", "paper_id", "doi", "text", "source_sentence", "evidence_note", "input_source",
            "model", "prompt_version", "extracted_at", "made_by", "audit", "paper_ids", "claim_ids",
-           "label", "label_why", "label_since", "pending_since")
+           "label", "label_why", "label_since", "pending_since", "title_by", "paper_words")
 _CACHE_RX = re.compile(r"^(?P<prov>[a-z]+)_(?P<model>.+)__(?P<src>abstract|fulltext)__(?P<hash>[0-9a-f]+)\.json$")
 AUDITED = {"genuine", "artifact", "duplicate"}          # disagreement verdicts set by an audit
 
@@ -112,6 +112,9 @@ def current(pub: Path | None = None, cache: Path | None = None) -> dict[str, dic
                 "model": "none: made by deterministic code", "prompt_version": "not applicable",
                 "audit": "human-audited" if human else "ai-audited" if audited else "machine",
                 **({"audit_verdict": verdict} if audited else {}),
+                # the result is code's, but a question title was written by AI: said here, with the extracted text it stands for
+                **({"title_by": "Claude (AI), in session"} if (o.get("consumer") or {}).get("title_by") == "ai" else {}),
+                **({"paper_words": o["consumer"]["paper_words"]} if (o.get("consumer") or {}).get("paper_words") else {}),
             }
             if lab:       # a label change is a new version of the item, with the reason and the date it was set
                 out[f"result:{slug}/{o.get('slug') or f.stem}"].update(

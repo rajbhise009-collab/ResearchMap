@@ -10,6 +10,9 @@ Statuses (deterministic, from the recorded data; never an LLM judgement):
 
   now addressed     an open question a later paper was judged to address
   partly addressed  the same, judged a partial answer
+  study-specific note  a next step that is only the authors' own to-do for their
+                    one study or tool (data/titles/study_notes.json, each with
+                    its reason and date)
   merged            a paper merged into another record (docs/merge-policy.md),
                     or a result built on such a paper
   set aside         the result no longer meets its rule: method-transfer
@@ -32,13 +35,14 @@ import os
 import re
 from pathlib import Path
 
+from backend.app.api import display_titles
 from backend.app.config import REPO_ROOT
 
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 
-NOW_ADDRESSED, PARTLY_ADDRESSED, MERGED, SET_ASIDE, NO_LONGER_LISTED = (
-    "now addressed", "partly addressed", "merged", "set aside", "no longer listed")
-STATUSES = (NOW_ADDRESSED, PARTLY_ADDRESSED, MERGED, SET_ASIDE, NO_LONGER_LISTED)
+NOW_ADDRESSED, PARTLY_ADDRESSED, MERGED, SET_ASIDE, NO_LONGER_LISTED, STUDY_NOTE = (
+    "now addressed", "partly addressed", "merged", "set aside", "no longer listed", "study-specific note")
+STATUSES = (NOW_ADDRESSED, PARTLY_ADDRESSED, MERGED, SET_ASIDE, NO_LONGER_LISTED, STUDY_NOTE)
 
 
 def today() -> str:
@@ -129,8 +133,16 @@ def _orphan_rule(slug: str, fw_id: str) -> dict | None:
         return None
 
 
+def study_note(fw_id: str, root: Path | None = None) -> dict | None:
+    """The entry of data/titles/study_notes.json for a next step that is only the authors' own to-do."""
+    return display_titles.study_notes((root or REPO_ROOT) / "data" / "titles" / "study_notes.json").get(fw_id)
+
+
 def left_out_reason(slug: str, fw_id: str, root: Path | None = None) -> str | None:
     """Why a next step was left out of the open questions after reading it."""
+    note = study_note(fw_id, root)
+    if note:
+        return f"It is a study-specific note. {note['reason']}"
     p = _domain(slug, root) / "reasoning" / "fw_unclear.json"
     return json.loads(p.read_text())["items"].get(fw_id) if p.exists() else None
 
@@ -174,6 +186,12 @@ def _wids(item_slug: str) -> list[str]:
 def result_status(slug: str, item_slug: str, root: Path | None = None) -> dict:
     """{status, reason, cause_paper_ids} for a result that left the list."""
     wids = _wids(item_slug)
+    m = re.search(r"-orphan-(openalex)-(w\d+)-(f\d+)$", item_slug)
+    note = study_note(f"{m.group(1)}:{m.group(2).upper()}:{m.group(3)}", root) if m else None
+    if note:                          # dated by the file: the day it was read, whenever the export runs
+        return {"status": STUDY_NOTE, "cause_paper_ids": [m.group(2).upper()], "date": note["date"],
+                "reason": f"{note['reason']} It is not a question the wider field could take up, so it is "
+                          "no longer listed as an open question."}
     removed = _removed(slug, root)
     for w in wids:
         if w in removed:

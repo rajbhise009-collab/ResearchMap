@@ -61,7 +61,7 @@ const pairs = new Map(read(path.join(DATA, "questions", "index.json")).items.fil
   const slug = r.result_path.replace(/^\/gap\/|\/$/g, "");
   const names = [...slug.matchAll(/openalex-(w\d+)/g)].map((m) => titleOf.get(m[1].toUpperCase()));
   if (names.length !== 2 || names.some((n) => !n)) errors.push(`question record /q/${r.qid}/: its two papers are not in the library`);
-  return [slug, [r.verdict === "unaudited" ? "Possible disagreement: “" : /^less sure:/i.test(r.title) ? "Less sure: “" : "Set aside: “", ...names.map((n) => "“" + plain(n).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim().slice(0, 15))]];
+  return [slug, [r.verdict === "unaudited" ? "Not yet checked: “" : /^less sure:/i.test(r.title) ? "Possible disagreement (less sure): “" : "Set aside: “", ...names.map((n) => "“" + plain(n).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim().slice(0, 15))]];
 }));
 for (const r of read(path.join(DATA, "questions", "index.json")).items) {
   test("question record", `/q/${r.qid}/`, path.join(OUT, "q", r.qid, "index.html"),

@@ -8,7 +8,7 @@ sentence, and one label made by code:
 
   python -m backend.app.api.explainer    # writes frontend/public/data/explainers/<result slug>.json
 
-The label never changes the owner's audit verdict; it is shown beside it.
+The label never changes the AI check result (the audit verdict); it is shown beside it.
 Rules (deterministic):
   1. Fewer than COMPARABLE_MIN of the compared fields described by BOTH
      studies (a text value needs at least 2 descriptive words; a bare head
@@ -111,7 +111,7 @@ def explain(slug: str, card: dict) -> dict:
     verdict = card.get("verdict") or (card.get("consumer") or {}).get("verdict")
     return {"result_slug": card.get("slug"), "a_paper": wa, "b_paper": wb, "label": lab, "label_rule": why,
             "audit_verdict": verdict, "audit_unchanged": True, "rows": rows,
-            "note": "The label is made by code from the extracted study designs. It never changes the audit verdict."}
+            "note": "The label is made by code from the extracted study designs. It never changes the AI check result."}
 
 
 def main() -> int:

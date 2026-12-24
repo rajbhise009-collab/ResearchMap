@@ -3,6 +3,7 @@ import "../../components/launch.css";
 import PrintButton from "../../components/PrintButton";
 import { recordForResult, getRecord, statusOf } from "../../../lib/records";
 import StatusLine from "../../components/StatusLine";
+import TitleSource from "../../components/TitleSource";
 import { Glyph } from "../../components/Glyph";
 import Link from "next/link";
 import CopyLink from "../../components/CopyLink";
@@ -68,7 +69,8 @@ export default function BriefPage({ params }: { params: { slug: string } }) {
                       : k === "method_transfer" ? <span className="status"><Glyph shape="bridge" /><span>Method that might transfer</span></span> : null}
                     {k === "unfollowed_future_work" && <span className="small muted"> Future-work item, as extracted</span>}
                   </p>
-                  <Link prefetch={false} className={k === "unfollowed_future_work" ? "lit lit-md" : "brief-headline"} href={`/gap/${r.slug}/${lib}`} title={r.headline_full}>{r.headline}</Link>
+                  <Link prefetch={false} className={k === "unfollowed_future_work" && !r.title_by ? "lit lit-md" : "brief-headline"} href={`/gap/${r.slug}/${lib}`} title={r.headline_full}>{r.headline}</Link>
+                  <TitleSource by={r.title_by} words={r.paper_words} />
                   <p className="brief-meta small">
                     {r.papers.length > 0 && (
                       <span>Papers: {r.papers.map((w, j) => (

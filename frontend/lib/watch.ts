@@ -4,6 +4,7 @@
 import { asset } from "./basePath";
 import { getLibraries } from "./prefetch";
 import { pairTitle, pairWids, unnamedPair } from "./pairTitle";
+import { plainCheck } from "./status";
 
 export const WATCH_KEY = "rm.watch.v1";
 export const WATCH_EVENT = "researchmap:watch";
@@ -38,7 +39,8 @@ export async function changesSince(): Promise<{ watching: Array<{ qid: string; t
     try {
       const q = await fetch(asset(`/data/questions/${qid}.json`)).then((r) => (r.ok ? r.json() : null));
       if (!q) return null;
-      return { qid, title: await recordTitle(q), events: (q.history || []).filter((e: { date: string | null }) => e.date && e.date > since) };
+      return { qid, title: await recordTitle(q), events: (q.history || []).filter((e: { date: string | null }) => e.date && e.date > since)
+        .map((e: { detail: string }) => ({ ...e, detail: plainCheck(e.detail ?? "") })) };
     } catch { return null; }
   }));
   const ok = rows.filter((r): r is NonNullable<typeof r> => !!r);

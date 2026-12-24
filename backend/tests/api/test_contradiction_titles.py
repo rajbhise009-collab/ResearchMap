@@ -60,12 +60,11 @@ def test_fallback_generic_still_safe_without_verdict_words():
 
 
 def test_verdict_label_distinct_from_title():
-    assert make_verdict_label("genuine") == (
-        "Audited by AI against the abstracts during the build: a real disagreement")
+    assert make_verdict_label("genuine") == "Likely disagreement (AI-checked)"
     assert make_verdict_label("artifact") == (
-        "Set aside: the two papers measure different things")
+        "Set aside: not a disagreement")
     assert make_verdict_label("duplicate") == (
-        "Set aside: duplicate of another pair")
+        "Set aside: same as another pair")
     # The LLM-cal library has no audit data; the label must not render.
     assert make_verdict_label("whatever") is None
 

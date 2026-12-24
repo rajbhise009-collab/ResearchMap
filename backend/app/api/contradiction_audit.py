@@ -13,6 +13,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from backend.app.api import display_titles
 from backend.app.config import REPO_ROOT
 
 _UNAUDITED_DEFAULT = {"verdict": "unaudited",
@@ -85,6 +86,10 @@ def attach_verdicts(slug: str, contradictions: list[dict]) -> list[dict]:
              or _UNAUDITED_DEFAULT.copy())
         merged = dict(c)
         merged["audit"] = v
+        # the hand-written question title, while its two claims are still the ones it was written from
+        title = display_titles.for_pair(slug, c)
+        if title:
+            merged["display_title"] = title
         out.append(merged)
     return out
 

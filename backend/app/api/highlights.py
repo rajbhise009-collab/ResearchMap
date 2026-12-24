@@ -10,7 +10,7 @@ gives a new draw; the same data always gives the same cards.
 
 Slots (each only when its pool is not empty):
   open question       a listed open question
-  disagreement        a listed disagreement audited (by AI during the build) as a real conflict
+  disagreement        a listed disagreement the AI check found likely (verdict "genuine")
   limitation          a listed limitation reported by several papers
   open question       a listed open question from a library not shown yet
 Libraries already shown are avoided where the pool allows.
@@ -29,7 +29,7 @@ RUNS = REPO_ROOT / "data" / "grow" / "runs.json"
 
 SLOTS = [
     ("open-question", "An open question", lambda r: r["kind"] == "open question"),
-    ("disagreement", "A disagreement audited as real",
+    ("disagreement", "A likely disagreement (AI-checked)",
      lambda r: r["kind"] == "disagreement" and r.get("verdict") == "genuine"),
     ("limitation", "A limitation several papers report", lambda r: r["kind"] == "limitation"),
     ("open-question-2", "Another open question", lambda r: r["kind"] == "open question"),

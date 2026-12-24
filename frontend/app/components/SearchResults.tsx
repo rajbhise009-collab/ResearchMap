@@ -14,7 +14,8 @@ import { toast } from "../../lib/toast";
 import { buildSearchLink } from "../../lib/shareLink";
 import { saveForBack, peekForBack, justTraversed, clearForBack } from "../../lib/searchState";
 import { Glyph, type GlyphShape } from "./Glyph";
-import { STATUS } from "../../lib/status";
+import { STATUS, statusForResult, statusWord } from "../../lib/status";
+import TitleSource from "./TitleSource";
 import { Caveats } from "./plain";
 import Terrain from "./Terrain";
 import { Select } from "./Controls";
@@ -37,12 +38,10 @@ const groupOf = (g: GapDoc): Group => {
   if (c.kind_id === "method_transfer") return c.strength === "Unverified lead" ? "aside" : "method";
   return "disagree";
 };
-/** The glyph and word of one result row. Status decides for a disagreement, never the group it sits in: checked by
- *  hand and real = filled diamond, anything else in the disagreement group = Not yet checked with the dashed circle. */
-function rowStatus(grp: { id: Group; shape: GlyphShape; word: string }, verdict: string | null | undefined): { shape: GlyphShape; word: string } {
-  if (grp.id !== "disagree") return { shape: grp.shape, word: grp.word };
-  if (verdict === "genuine") return { shape: STATUS.real.shape, word: "Real" };
-  return { shape: STATUS.unchecked.shape, word: STATUS.unchecked.word };
+/** The glyph and word of one result row. Status decides for a disagreement, never the group it sits in (lib/status.ts). */
+function rowStatus(grp: { shape: GlyphShape; word: string }, c: GapDoc["consumer"]): { shape: GlyphShape; word: string } {
+  const key = c.kind_id === "disagreement" ? statusForResult(c.kind_id, c.verdict, c.headline) : null;
+  return key ? { shape: STATUS[key].shape, word: statusWord(key, c.verdict) } : { shape: grp.shape, word: grp.word };
 }
 const LITERATURE = new Set<Group>(["open", "limit"]);
 
@@ -169,6 +168,7 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
           return (
             <section key={grp.id} className={`res-group${grp.id === "aside" ? " is-aside" : ""}`} aria-label={grp.label}>
               <h3 className="res-group-h">{grp.label}</h3>
+              {grp.id === "aside" && <p className="small muted">Set aside means a check did not support it. It is shown so nothing is hidden, and it is not counted.</p>}
               <div className="results-list res-list">
                 {items.map(({ g, id }) => {
                   const c = g.consumer, href = `/gap/${g.slug}/`;
@@ -176,14 +176,15 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
                     <article key={g.slug} data-mark={id} className={`result res${hover === id ? " is-hover" : ""}`} onMouseEnter={() => setHover(id)} onMouseLeave={() => setHover(undefined)}
                         onFocus={() => setHover(id)} onBlur={() => setHover(undefined)}>
                       <div className="res-row">
-                        <h4 className={LITERATURE.has(grp.id) ? "lit res-title" : "res-title"}>
+                        <h4 className={LITERATURE.has(grp.id) && !c.title_by ? "lit res-title" : "res-title"}>
                           <Link prefetch={false} href={href} title={c.headline_full}><Marked text={c.headline} terms={terms} /></Link>
                         </h4>
-                        <span className="status res-status"><Glyph shape={rowStatus(grp, c.verdict).shape} />
-                          {rowStatus(grp, c.verdict).word}</span>
+                        <span className="status res-status"><Glyph shape={rowStatus(grp, c).shape} />
+                          {rowStatus(grp, c).word}</span>
                       </div>
+                      <TitleSource by={c.title_by} words={c.paper_words} />
                       <p className="small muted">{c.paper_count} {c.paper_count === 1 ? "paper" : "papers"}
-                        {c.verdict_label ? ` · ${c.verdict_label}` : ""}{c.strength ? ` · ${c.strength}` : ""}
+                        {c.verdict_label && c.verdict_label !== rowStatus(grp, c).word ? ` · ${c.verdict_label}` : ""}{c.strength ? ` · ${c.strength}` : ""}
                         {recMap[href] && <> · <Link prefetch={false} href={`/q/${recMap[href]}/`}>Question record {recMap[href]}</Link></>}</p>
                       <p className="small"><LabelBadge slug={g.slug} /></p>
                       <Caveats items={c.caveats} />

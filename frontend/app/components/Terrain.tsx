@@ -27,7 +27,7 @@ const WORD: Record<TerrainMark["kind"], string> = {
 export function disagreementStatus(m: Pick<TerrainMark, "status">): "real" | "less-sure" | "set-aside" | "unchecked" {
   return m.status === "real" || m.status === "less-sure" || m.status === "set-aside" ? m.status : "unchecked";
 }
-const DIS_WORD = { real: "Disagreement", "less-sure": "Disagreement, less sure", "set-aside": "Disagreement, set aside", unchecked: "Disagreement, not yet checked" } as const;
+const DIS_WORD = { real: STATUS.real.word, "less-sure": STATUS["less-sure"].word, "set-aside": "Set aside", unchecked: STATUS.unchecked.word } as const;
 /** The words a mark is announced with: tooltip, aria-label and the plain list. */
 export function markWord(m: TerrainMark): string {
   return m.kind === "disagreement" ? DIS_WORD[disagreementStatus(m)] : WORD[m.kind];
@@ -40,7 +40,8 @@ export function markShape(m: TerrainMark): GlyphShape {
 
 function Mark({ m, featured }: { m: TerrainMark; featured: boolean }) {
   const [a, b] = [m.pts[0], m.pts[1]];
-  const label = `${markWord(m)}: ${m.title_full ?? m.title}`;
+  const word = markWord(m), title = m.title_full ?? m.title;
+  const label = title.startsWith(`${word}: `) ? title : `${word}: ${title}`;   // a flagged pair's own title already says its status
   const dis = m.kind === "disagreement" ? disagreementStatus(m) : null;
   let glyph;
   if (m.kind === "open") {

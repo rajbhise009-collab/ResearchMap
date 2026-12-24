@@ -76,10 +76,10 @@ def _disagreement(slug: str) -> dict | None:
     return {"shortlisted": cov["shortlist_pairs"], "classified": cov["classified_pairs"],
             "flagged": flagged, "hand_checked": len(v), "confirmed": v.count("genuine"),
             "set_aside": v.count("artifact") + v.count("duplicate"),
-            "checked_how": (("audited by AI during build (Claude, in a build session): the disagreements kept, against the "
+            "checked_how": (("checked by AI (Claude) during the build: the disagreements kept, against the "
                              "two papers' abstracts; most pairs set aside, from the claims and titles; no person has reviewed them")
                             if any(str(a.get("basis") or "").startswith("claims") for a in audit) else
-                            ("audited by AI during build (Claude, in a build session), against the "
+                            ("checked by AI (Claude) during the build, against the "
                              "two papers' abstracts; no person has reviewed them")) if v else None}
 
 
