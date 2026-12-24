@@ -4,13 +4,14 @@ import { getSiteFacts } from "../../lib/data";
 import { pageMeta } from "../../lib/meta";
 import { site, NON_AFFILIATION } from "../../lib/site";
 import DocLayout from "../components/DocLayout";
+import { reportMailto } from "../components/RequestLink";
 import { shortDate } from "../components/StatusChange";
 
 // The meta description (search snippet) carries the non-affiliation notice;
 // the Open Graph and Twitter descriptions are left as they were.
 const aboutMeta = pageMeta({
   title: "About",
-  description: `What ${site.siteName} is and is not, how it works in five steps, and what each library covers.`,
+  description: `Who made ${site.siteName} and why, what it is and is not, how it works, and how to report an error.`,
   path: "/about/",
 });
 export const metadata = { ...aboutMeta, description: `${aboutMeta.description} ${NON_AFFILIATION}` };
@@ -27,6 +28,12 @@ export default function About() {
         appear to disagree. Each result links to the papers and sentences behind it.
       </p>
       <p className="trust-status">{NON_AFFILIATION}</p>
+
+      <h2>Who made it, and why</h2>
+      <p>{site.copyrightOwner} made {site.siteName}. The reason was a paper about light and gravity.</p>
+      <p>AI tools built it and audited it. Google Gemini and Claude, made by Anthropic, did the reading and the
+        checking: a model takes notes on each paper, and Claude audited flagged disagreements during the build. An AI
+        audit can be wrong, and it is not the same as a review by a researcher.</p>
 
       <h2>What it is not</h2>
       <ul>
@@ -57,6 +64,11 @@ export default function About() {
           reviewed them yet. See <Link prefetch={false} href="/method/">Method</Link>.</li>
       </ol>
 
+      <h2>How to report an error</h2>
+      <p>If a result looks wrong, <Link prefetch={false} href="/check/">check the record in ten minutes</Link> and send what
+        you found, or just <a href={reportMailto()}>email us about it</a> at {site.contactEmail}. The email
+        has a short form in it; the page address is the most useful thing to include.</p>
+
       <h2>The libraries</h2>
       <table>
         <thead><tr><th>Library</th><th>What it covers</th><th>Papers</th><th>Built</th></tr></thead>
@@ -73,8 +85,8 @@ export default function About() {
       </table>
       <p className="small muted">
         Libraries are built one subject at a time.{" "}
-        {facts.libraries.filter((l) => l.growth.grows).map((l) => l.name).join(" and ")} are set up
-        to add new papers once a week, and a week&apos;s additions are published only when every
+        {facts.libraries.filter((l) => l.growth.grows).map((l) => l.name).join(" and ")} can
+        take new papers in a weekly run. Some weeks add none, and additions are published only when every
         automated check passes (see <Link prefetch={false} href="/method/">Method</Link>).{" "}
         {facts.libraries.filter((l) => !l.growth.grows).map((l) => l.name).join(" and ")} is kept
         fixed.
