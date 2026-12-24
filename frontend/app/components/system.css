@@ -514,7 +514,8 @@ html[data-enter="app"] .side-nav .side-link.on .side-ic { animation: side-pulse 
 .lp-stats > div:first-child { border-left: 0; }
 .lp-stats dt { order: 2; font: 500 0.875rem/1.3 var(--font-sans); color: var(--muted); }
 .lp-stats dd { order: 1; margin: 0; font-size: clamp(2rem, 1.4rem + 1.8vw, 2.75rem); line-height: 1; letter-spacing: -0.02em; color: var(--ink-strong); }
-.lp-stats .lp-date { font: 400 clamp(1.25rem, 1rem + 0.8vw, 1.625rem)/1.15 var(--font-display); padding-top: 0.35em; }
+.lp-stats .lp-date { font: 400 clamp(1.125rem, 0.75rem + 0.8vw, 1.5rem)/1.15 var(--font-display); padding-top: 0.35em; white-space: nowrap; }   /* "24 December 2026" stays on one line */
+@media (max-width: 380px) { .lp-stats .lp-date { font-size: 1rem; white-space: normal; } .lp-stats > div { padding-inline: var(--s-3); } }
 @media (max-width: 760px) { .lp-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--s-5); } .lp-stats > div:nth-child(3) { border-left: 0; } }
 
 /* every section */
@@ -625,6 +626,10 @@ html[data-searching] .lp-try .lib-card { border-left: 0; border-top: 1px solid v
 .hero.page-head h1, .doc .hero h1 { font-size: clamp(2.25rem, 1.2rem + 3.4vw, 3.25rem); line-height: 1.05; }
 .masthead .site-links { gap: var(--s-6); }
 @media (min-width: 621px) and (max-width: 1180px) { .masthead .site-links { gap: var(--s-4); } }
+/* The landing page's header also holds the public links and the button, so it needs more room than the others: the
+   search keeps only its icon until 1400 px, and the two links to places on the same page wait until 1120 px. */
+@media (max-width: 1399px) { .site-links ~ .kbd-hint :is(.kbd-hint-text, kbd) { display: none; } .site-links ~ .kbd-hint { width: var(--ctl-h, 44px); padding: 0; justify-content: center; } }
+@media (max-width: 1119px) { .masthead .site-links a[href^="#"] { display: none; } }
 
 /* =====================================================================================================
    Final pass (2026-12-18, unslop): one title system, one kicker, quiet caveats and tags, controls sized by role,
@@ -771,6 +776,7 @@ select.ctl-select:focus-visible, input.ctl-input:focus-visible { border-color: v
 @media (max-width: 900px) { select.ctl-select, input.ctl-input, .filters select, .filters input { font-size: 16px; } }
 /* questions: filters on one row, then the counts and the exports on one quiet toolbar line */
 form.filters { display: grid; grid-template-columns: minmax(12rem, 1.4fr) repeat(3, minmax(9rem, 1fr)); gap: 12px; padding: 16px 0 12px; }
+@media (max-width: 720px) { form.filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } form.filters label:first-child { grid-column: 1 / -1; } }
 .list-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px;
   padding: 8px 0 16px; border-bottom: 1px solid var(--rule); margin-bottom: 8px; }
 .list-toolbar .counts { flex: 1 1 28rem; min-width: 0; margin: 0; gap: 4px 16px; color: var(--muted); font: 400 0.8125rem/1.5 var(--font-sans); }
@@ -930,7 +936,7 @@ html, body { overflow-x: clip; }
 /* on a phone the record's action bar is two rows when it sticks to the bottom; a toast rises above it */
 @media (max-width: 620px) and (min-height: 40.0625em) { body:has(.rec-actions) .toaster { bottom: calc(141px + env(safe-area-inset-bottom)); } }
 /* the home map on a phone: one column that cannot be widened by the library pills' scroll row (it was 1,800 px wide) */
-@media (max-width: 900px) { .home-map-frame { grid-template-columns: minmax(0, 1fr); } .home-map-frame > * { min-width: 0; } }
+@media (max-width: 1100px) { .home-map-frame { grid-template-columns: minmax(0, 1fr); } .home-map-frame > * { min-width: 0; } .home-map-aside { order: -1; } }
 /* the home map's figures: two to a row on a phone, so "disagreements" is never broken mid-word */
 @media (max-width: 620px) { .map-side-figs { grid-template-columns: repeat(2, minmax(0, 1fr)); } .map-side-figs li { overflow-wrap: normal; } }
 
@@ -973,8 +979,11 @@ html, body { overflow-x: clip; }
 .detail-top { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-bottom: var(--s-3); }
 .detail-top > * { margin-block: 0; }
 /* on a phone the line above already names the library */
-@media (max-width: 620px) { .detail-top:has(.lib-switch-notice) + .detail-head .result-head > .small.muted:last-child { display: none; } }
-.detail-head + .not-advice { margin: 0 0 var(--s-6); }
+@media (max-width: 620px) { .detail-top:has(.lib-switch-notice) ~ .detail-about .result-head > .small.muted:last-child { display: none; } }
+.detail-grid > div > .not-advice { margin: 0 0 var(--s-5); }
+.detail-about { margin-bottom: var(--s-6); }
+.detail-head .title-by { margin: 8px 0 0; }
+.detail-top + .detail-head { margin-bottom: var(--s-5); }
 
 /* ---- cards in one row are one height ---- */
 .next-steps ul, .keep-grid, .card-grid { align-items: stretch; }
@@ -1078,9 +1087,12 @@ main#main .lib-wide { padding-top: 0; }   /* the title starts where every other 
 @keyframes gt-land { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: none; } }
 .gt-axis { display: flex; justify-content: space-between; margin: 10px 0 0; font-size: 0.8125rem; color: var(--muted); }
 .gt-year .gt-tick { display: none; position: absolute; bottom: -36px; font-size: 0.8125rem; line-height: 1; color: var(--muted); }
-.gt-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: var(--s-5) 0 0; }
+.gt-facts { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); row-gap: var(--s-4); margin: var(--s-5) 0 0; }
 .gt-facts > div { display: grid; align-content: start; gap: 4px; padding: 0 var(--s-4); border-left: 1px solid var(--rule); }
 .gt-facts > div:first-child { padding-left: 0; border-left: 0; }
+/* three or four facts: one row where the card is wide enough, else two by two */
+@container (max-width: 519px) { .gt-facts:has(> :nth-child(4)) { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gt-facts:has(> :nth-child(4)) > div:nth-child(3) { padding-left: 0; border-left: 0; } }
 .gt-facts dt { order: 2; font: 500 0.875rem/1.35 var(--font-sans); color: var(--muted); }
 .gt-facts dd { order: 1; margin: 0; font-size: clamp(1.625rem, 1.3rem + 1vw, 2.125rem); line-height: 1; letter-spacing: -0.02em; color: var(--ink-strong); }
 #why .gtrace { margin-top: var(--s-5); padding: var(--s-5); border: 1px solid var(--rule); border-radius: var(--r-lg); background: var(--raise-1); }
@@ -1132,7 +1144,6 @@ main#main .lib-wide { padding-top: 0; }   /* the title starts where every other 
    ===================================================================================================== */
 .foot-libs-now { padding-top: var(--s-5); }
 .foot-libs-now .foot-libs-compact { margin-top: 0; gap: 0 var(--s-6); }
-.foot-libs-compact + .foot-support { margin-top: var(--s-3); }
 .foot-srcline { margin: var(--s-5) 0 0; }
 .foot-more { margin-top: var(--s-3); }
 .foot-more > summary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; list-style: none; color: var(--ink-soft); font-weight: 500; border-radius: var(--r-sm); }
@@ -1192,3 +1203,23 @@ main#main .lib-wide { padding-top: 0; }   /* the title starts where every other 
 .lmap-main:has(#tg-lesssure:not(:checked)) :is(.mark-lesssure, .mark-list li[data-status="less-sure"]) { display: none; }
 .lp-sub strong { white-space: nowrap; }
 .home-map .map-note { margin: 10px 0 0; padding-inline: var(--s-3); }
+
+/* ---- search over every library: where to search, and results grouped by library ---- */
+.ask-scope { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0 0; color: var(--muted); font: 400 0.875rem/1.4 var(--font-ui); }
+.ask-scope .ctl-select { width: auto; max-width: 100%; min-width: 0; }
+.field-group { margin: 0 0 40px; padding-top: 24px; border-top: 1px solid var(--rule); }
+main#main .field-h { margin: 0 0 12px; font: 400 1.375rem/1.25 var(--font-display); color: var(--ink-strong); }
+.field-group .results-list.papers { margin-top: 16px; }
+.fields { margin-top: 32px; }
+.fields .scope-line { margin: 0 0 12px; max-width: none; }
+.fields .scope-line + p { margin: 0 0 24px; }
+
+/* =====================================================================================================
+   Text under 16 px is set in Inter, whatever it sits in: the reading face (Newsreader) starts at 16 px
+   ===================================================================================================== */
+main#main :is(.small, .not-advice, .support-line, .crumbs, .cav-text, .trust-status, .more-a, .flow-box, .mx-read, .mx-cell,
+  .lmap-caption, .trail-label, .legend, .byline, .how-to-cite, .src-passage, .src-passage q, .face-head, .pl-authors, .gt-scope,
+  .map-side-figs, .ov-empty p, .glance-steps span, .mini-hist, .ov-events, .bounds, .trust-row, .ledger-sources, .changed-list,
+  .timeline, .timeline .ev, .keep-card > span, .rec-status, .sp-status, figcaption, caption, dl.facts dt, dl.stamp dt, dl.ids, .rec dt,
+  .cap-grid a > span, .mark-list a, .md table, .matrix-scroll th, .matrix-scroll td, .data-table th, .data-table td, .cmp td .src),
+.crumbs-slot .crumbs, .next-steps a > span { font-family: var(--font-ui); }

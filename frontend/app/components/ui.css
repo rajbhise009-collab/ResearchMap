@@ -7,7 +7,7 @@
 
 /* ---- type: one display face for headings, one body face, one mono face for IDs, DOIs, dates, counts ---- */
 :root {
-  --font-display: var(--rm-display), "Charter", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, ui-serif, serif;
+  --font-display: var(--rm-display), Georgia, serif;
   --font-mono: var(--rm-mono), ui-monospace, "SF Mono", "Menlo", "Consolas", monospace;
 }
 .mono, .tnum, time, .qid { font-variant-numeric: tabular-nums; }

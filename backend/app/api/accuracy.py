@@ -163,9 +163,13 @@ def not_measured() -> list[str]:
 
 NOT_MEASURED = not_measured()
 
+def library_sizes() -> str:
+    """"113 to 737": the smallest and largest library today, from the data (a fixed phrase went out of date)."""
+    n = sorted(r["papers"] for r in coverage()["libraries"])
+    return f"{n[0]} to {n[-1]}" if n and n[0] != n[-1] else str(n[0] if n else 0)
+
+
 LIMITATIONS = [
-    "Libraries are small (tens to about a hundred papers each), so a paper outside a library can answer a "
-    "question the site still lists as open.",
     "Many papers were read from the abstract only; abstracts state fewer limitations and open questions than "
     "full text.",
     "A language model reads the papers. It can misread, and its own confidence is never used to rank anything.",
@@ -185,7 +189,9 @@ def build() -> dict:
             "measurements": (_j(QA / "measurements.json") or {}).get("measurements", []),
             "coverage": coverage(), "paper_flags": paper_flags(),
             "brief_costs": brief_costs(),
-            "not_yet_measured": not_measured(), "known_limitations": LIMITATIONS}
+            "not_yet_measured": not_measured(), "known_limitations": [
+                f"Libraries are small ({library_sizes()} papers each), so a paper outside a library can answer a "
+                "question the site still lists as open.", *LIMITATIONS]}
 
 
 def main() -> int:

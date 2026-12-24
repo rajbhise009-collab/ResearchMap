@@ -1,0 +1,78 @@
+"""Search over every library at once (frontend/lib/searchFields.ts): each library keeps its own honesty gate, so the
+browser must show exactly the libraries that the Python twin says cover the words, and nothing for an off-topic query."""
+from __future__ import annotations
+
+import json
+import shutil
+import subprocess
+import tempfile
+from pathlib import Path
+
+import pytest
+
+from backend.app.api import search_index as S
+
+FRONTEND = Path(__file__).resolve().parents[3] / "frontend"
+PUBLIC = FRONTEND / "public"
+COVERED = ["red meat and mortality", "demographic parity", "telecommuting", "does screen time cause depression in teens",
+           "default options organ donation", "hallucination detection"]
+OFF_TOPIC = ["quantum error correction", "melanoma treatment", "best pizza in naples", "how do volcanoes erupt", "bitcoin price"]
+
+HARNESS = r"""
+const fs = require("fs"); const path = require("path");
+const [pub, queries] = process.argv.slice(2);
+let fetched = [];
+global.fetch = async (url) => { const f = path.join(pub, url); fetched.push(url);
+  return { ok: fs.existsSync(f), status: 200, json: async () => JSON.parse(fs.readFileSync(f, "utf8")) }; };
+const { searchFields } = require("./searchFields.js");
+(async () => {
+  const libs = JSON.parse(fs.readFileSync(path.join(pub, "data/libraries.json"), "utf8")).libraries;
+  const out = {};
+  for (const q of JSON.parse(queries)) {
+    fetched = [];
+    const r = await searchFields(libs, q, { expandTrailing: true }, () => true);
+    out[q] = { verdict: r.verdict, searched: r.searched, slices: fetched.filter((u) => u.includes("/search-index/")).length,
+      groups: r.groups.map((g) => ({ slug: g.lib.slug, corrected: !!g.corrected, gaps: g.result.hits.filter((h) => h.type === "opportunity").length })) };
+  }
+  process.stdout.write(JSON.stringify(out));
+})();
+"""
+
+
+@pytest.fixture(scope="module")
+def browser():
+    if not shutil.which("node") or not (FRONTEND / "node_modules" / "typescript").exists():
+        pytest.skip("needs node and the frontend's TypeScript compiler")
+    with tempfile.TemporaryDirectory() as tmp:
+        out = Path(tmp)
+        subprocess.run([str(FRONTEND / "node_modules" / ".bin" / "tsc"), "lib/searchFields.ts", "--outDir", str(out), "--module",
+                        "commonjs", "--target", "es2020", "--moduleResolution", "node", "--skipLibCheck", "--jsx", "preserve"],
+                       cwd=FRONTEND, check=False, capture_output=True, timeout=180)
+        js = next(out.rglob("searchFields.js"))
+        (js.parent / "harness.js").write_text(HARNESS)
+        r = subprocess.run(["node", "harness.js", str(PUBLIC), json.dumps(COVERED + OFF_TOPIC)], cwd=js.parent, check=True,
+                           capture_output=True, text=True, timeout=120)
+    return json.loads(r.stdout)
+
+
+@pytest.fixture(scope="module")
+def indexes():
+    libs = json.loads((PUBLIC / "data/libraries.json").read_text())["libraries"]
+    return {l["slug"]: S.load(PUBLIC / l["snapshot_path"].lstrip("/") / "search-index.json") for l in libs}
+
+
+@pytest.mark.parametrize("q", COVERED)
+def test_shows_exactly_the_libraries_that_pass_their_own_gate(browser, indexes, q):
+    twin = {s: S.search(ix, q, 24, expand_trailing=True) for s, ix in indexes.items()}
+    passing = {s for s, r in twin.items() if r["verdict"] == "in_domain"} or {s for s, r in twin.items() if r["verdict"] == "borderline"}
+    got = [g for g in browser[q]["groups"] if not g["corrected"]]
+    assert {g["slug"] for g in got} == passing and len(got) == len(browser[q]["groups"])
+    assert browser[q]["searched"] == len(indexes)
+    counts = [g["gaps"] for g in got]
+    assert counts == sorted(counts, reverse=True)          # most matching results first
+    assert counts == [sum(h["type"] == "opportunity" for h in twin[g["slug"]]["hits"]) for g in got]
+
+
+@pytest.mark.parametrize("q", OFF_TOPIC)
+def test_an_off_topic_question_is_refused_by_every_library(browser, q):
+    assert browser[q]["verdict"] == "out_of_domain" and browser[q]["groups"] == []

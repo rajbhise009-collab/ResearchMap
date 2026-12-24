@@ -3,9 +3,10 @@
 import { download, toCSV } from "../../lib/saved";
 import { toast } from "../../lib/toast";
 
-export default function ExportButtons({ name, rows }: { name: string; rows: () => Array<Record<string, unknown>> }) {
-  const go = (kind: "csv" | "json") => {
-    const r = rows();
+export default function ExportButtons({ name, rows }: { name: string; rows: () => Array<Record<string, unknown>> | Promise<Array<Record<string, unknown>>> }) {
+  const go = async (kind: "csv" | "json") => {
+    let r: Array<Record<string, unknown>>;
+    try { r = await rows(); } catch { toast("The list did not load, so nothing was exported. Try again.", "info"); return; }
     if (!r.length) { toast("Nothing on screen to export", "info"); return; }
     if (kind === "csv") download(`${name}.csv`, toCSV(r), "text/csv");
     else download(`${name}.json`, JSON.stringify(r, null, 2), "application/json");

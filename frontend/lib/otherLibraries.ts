@@ -10,12 +10,13 @@ export interface OtherLib { slug: string; name: string; snapshot_path: string; b
 
 const cache = new Map<string, Promise<any | null>>();
 
-function loadIndex(path: string): Promise<any | null> {
+export function loadIndex(path: string): Promise<any | null> {
   let p = cache.get(path);
   if (!p) {
     p = fetch(asset(`${path}/search-index.json`))
       .then((r) => (r.ok ? r.json() : null))
-      .catch(() => null);
+      .catch(() => null)
+      .then((j) => { if (!j) cache.delete(path); return j; });   // a failed load can be tried again
     cache.set(path, p);
   }
   return p;

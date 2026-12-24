@@ -5,8 +5,8 @@
 // <head>. It
 // starts fetching /data/libraries.json at once and, on the home page only and
 // just after the first paint (so it never competes with the page's own CSS),
-// the active library's search-index.json at low priority (chosen the same way
-// as everywhere else: ?lib=, then the remembered library, then the default). Both are
+// the search-index.json of the library named in the address (?lib=) at low
+// priority; without one, search covers every library and starts on first use. Both are
 // same-origin static files; nothing about the visitor or any query is sent.
 // The app then reuses those requests instead of starting its own after
 // hydration, which is what made the first search wait.

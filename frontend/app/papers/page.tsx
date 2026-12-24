@@ -2,55 +2,34 @@ import "../components/pages.css";   // styles for every page except home (first 
 import { getLanguage, getLibraries, readFromLibrary } from "../../lib/data";
 import PapersPageClient from "./PapersPageClient";
 import { pageMeta } from "../../lib/meta";
-import { doiUrl, bareDoi } from "../../lib/doi";
+import { FIRST_ROWS, mergePapers, pickPapers } from "../../lib/papersList";
 import type { PaperSummary } from "../../lib/types";
 
 export const metadata = pageMeta({
   title: "Papers",
-  description: "Every paper in the selected library, with what each one claims, the limits it states and what it suggests should be studied next.",
+  description: "Every paper in every library, newest first, with what was read of each one. Filter by library, by what was read, or by words in the title.",
   path: "/papers/",
 });
 
-type PapersFile = { total: number; items: PaperSummary[] };
-
-// The default library's paper list is rendered here at build time (complete
-// without JavaScript, nothing "loading"); the page then switches to the
-// reader's own library if it is another one. The other libraries' lists are
-// in the page too, inside <noscript>, so a reader without JavaScript (and a
-// crawler reading the raw HTML) can see every paper, each under its library's
-// name and, where it has one, its note (not advice) first.
+// Every paper on the site, newest first. The first rows and the true totals are drawn at build time; the browser reads
+// the libraries' own lists (papers.json, one file each) only when the reader asks for more, filters, sorts or picks a
+// library. Without JavaScript: the first rows, and a link to each library's full list (/papers/<slug>/).
 export default function PapersPage() {
-  const manifest = getLibraries();
-  const libs = manifest.libraries;
-  const def = libs.find((l) => l.slug === manifest.default_slug) ?? libs[0];
-  // The list rows do not show the abstract excerpt (search rows do), so it is left out of the page's own copy.
-  const file = readFromLibrary<PapersFile>(def, "papers.json");
-  const initial = { data: { ...file, items: file.items.map(({ excerpt: _e, ...p }) => p) }, library: def };
-  const others = libs.filter((l) => l.slug !== def.slug)
-    .map((l) => ({ lib: l, papers: readFromLibrary<PapersFile>(l, "papers.json").items }));
+  const libs = getLibraries().libraries;
+  const lists = libs.map((l) => ({ slug: l.slug, items: readFromLibrary<{ items: PaperSummary[] }>(l, "papers.json").items }));
+  const all = mergePapers(lists);
+  const first = pickPapers(all, { source: "all", sort: "listed", find: "", all: true }).slice(0, FIRST_ROWS);
   return (
     <>
-      <PapersPageClient lang={getLanguage()} initial={initial} />
-      <noscript>
-        <section aria-label="The other libraries">
-          <h2>The papers in the other libraries</h2>
-          {others.map(({ lib, papers }) => (
-            <div key={lib.slug}>
-              <h3><a href={`/library/${lib.slug}/`}>{lib.name}</a> ({papers.length} papers)</h3>
-              {lib.not_advice_note && <p className="not-advice" role="note"><strong>Note:</strong> {lib.not_advice_note}</p>}
-              <ul>
-                {papers.map((p) => (
-                  <li key={p.wid}>
-                    <a href={`/paper/${p.wid}/?lib=${lib.slug}`}>{p.title}</a>
-                    {" "}({[p.year, p.venue, p.abstract_only ? "Summary only" : "Full text read"].filter(Boolean).join(", ")}
-                    {doiUrl(p.doi) && <>, <a href={doiUrl(p.doi) ?? undefined}>doi:{bareDoi(p.doi)}</a></>})
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </section>
-      </noscript>
+      <PapersPageClient lang={getLanguage()} first={first} total={all.length} abstractOnly={all.filter((p) => p.abstract_only).length}
+        libs={libs.map((l, i) => ({ slug: l.slug, name: l.name, short_name: l.short_name, n_papers: l.n_papers,
+                                 n_summary: lists[i].items.filter((p) => p.abstract_only).length,
+                                 snapshot_path: l.snapshot_path, not_advice_note: l.not_advice_note ?? null }))} />
+      <section className="block papers-by-lib" aria-labelledby="papers-by-lib">
+        <h2 id="papers-by-lib">Each library&apos;s full list</h2>
+        <ul>{libs.map((l) => <li key={l.slug}><a href={`/papers/${l.slug}/`}>{l.name}</a> <span className="small muted">{l.n_papers} papers</span></li>)}</ul>
+        <p className="small muted">A paper in two libraries is in both lists, and counts once in the total above.</p>
+      </section>
     </>
   );
 }

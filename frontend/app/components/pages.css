@@ -117,6 +117,8 @@ section.block p { color: var(--ink-soft); }
   display: flex; gap: var(--s-3); align-items: baseline; flex-wrap: wrap;
 }
 .paper-line:first-of-type { border-top: 0; }
+.papers-by-lib ul { list-style: none; margin: 12px 0; padding: 0; columns: 20rem 3; column-gap: 32px; }
+.papers-by-lib li { break-inside: avoid; padding: 6px 0; }
 .paper-line .t { flex: 1; min-width: 60%; font-size: var(--step-0); }
 .paper-line .t a { color: var(--ink); text-decoration: none; }
 .paper-line .t a:hover { text-decoration: underline; text-underline-offset: 3px; }

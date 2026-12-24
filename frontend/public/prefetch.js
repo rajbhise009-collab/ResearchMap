@@ -2,8 +2,8 @@
 // app/layout.tsx; the logic is documented in lib/prefetch.ts).
 //  - Starts fetching /data/libraries.json once, for the whole page.
 //  - On the home page, just after the first paint and at low priority, starts
-//    the active library's search-index.json (?lib=, then the remembered
-//    library, then the default; the key matches lib/storage.ts LIBRARY_KEY).
+//    the search-index.json of the library named in the address (?lib=). With
+//    none named, search covers every library and nothing is fetched early.
 //  - An opened "Copy link to this search" link (#q=... in the fragment, lib/shareLink.ts): takes q out of the
 //    address bar at once (history.replaceState; ?lib= and other fragment parameters stay) and keeps the text in
 //    memory for the app. A fragment is never sent anywhere; the address bar still must not keep the query.
@@ -42,8 +42,7 @@
         .then(function (m) {
           if (!m) return null;
           var s = new URLSearchParams(location.search).get("lib");
-          if (!s) { try { s = localStorage.getItem("researchmap.library"); } catch (e) {} }
-          s = s || m.default_slug;
+          if (!s) return null;            // all fields: the word lists load when the box is used (lib/searchFields.ts)
           var L = m.libraries || [], l = null;
           for (var k = 0; k < L.length; k++) if (L[k].slug === s) l = L[k];
           l = l || L[0];

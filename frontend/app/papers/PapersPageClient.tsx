@@ -1,38 +1,51 @@
 "use client";
 import { cleanTitle } from "../../lib/text";
-import { authorLine, OA_NOTE } from "../../lib/authors";
-import Link from "next/link";
-import type { LanguagePack, PaperSummary } from "../../lib/types";
+import { authorLine } from "../../lib/authors";
+import type { LanguagePack, LibraryManifest, PaperSummary } from "../../lib/types";
 import { DevKV } from "../components/DevMode";
-import { useLibraryData, type InitialLibraryData } from "../components/useLibraryData";
-import { doiUrl, bareDoi } from "../../lib/doi";
-import { useEffect, useMemo, useState } from "react";
-import { LoadingCards, LoadError } from "../components/States";
+import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
+import { LoadingCards } from "../components/States";
 import { Select, TextInput } from "../components/Controls";
 import ExportButtons from "../components/ExportButtons";
+import LibraryNote from "../components/LibraryNote";
+import PaperLine from "./PaperLine";
+import { asset } from "../../lib/basePath";
+import { libParam, LIBRARY_EVENT } from "../../lib/activeLibrary";
+import { FIRST_ROWS, mergePapers, pickPapers, type PaperRow, type PaperSort, type PaperSource } from "../../lib/papersList";
 
-type PapersFile = { total: number; items: PaperSummary[] };
+type Lib = Pick<LibraryManifest, "slug" | "name" | "short_name" | "n_papers" | "snapshot_path" | "not_advice_note"> & { n_summary: number };
+const SORTS = ["title", "year-new", "year-old", "full-first"];
+const n = (x: number) => x.toLocaleString("en");
 
-// `initial`: the default library's list, read at build time, so the page is
-// complete without JavaScript. If the reader's library is another one, the
-// list is swapped for it after the page loads.
-export default function PapersPageClient({ lang, initial }: {
-  lang: LanguagePack; initial?: InitialLibraryData<PapersFile> | null;
+// Every paper by default; one library when the address says so (?lib=) or the reader picks one here. `first`: the newest
+// papers of the whole site, drawn at build time. The rest comes from the libraries' own lists, read when needed.
+export default function PapersPageClient({ lang, first, total, abstractOnly, libs }: {
+  lang: LanguagePack; first: PaperRow[]; total: number; abstractOnly: number; libs: Lib[];
 }) {
-  const res = useLibraryData<PapersFile>("papers.json", undefined, initial);
-  // What we had (src) and the order (sort) are kept in the address (?src=full&sort=year-new), so a copied link shows
-  // the same list. The words typed into "Find a title" are not: they stay in the page.
-  const [source, setSource] = useState("all");
-  const [sort, setSort] = useState("listed");
+  // The library (lib), what we had (src) and the order (sort) are kept in the address, so a copied link shows the same
+  // list. The words typed into "Find a title" are not: they stay in the page.
+  const [slug, setSlug] = useState<string | null>(null);
+  const [source, setSource] = useState<PaperSource>("all");
+  const [sort, setSort] = useState<PaperSort>("listed");
   const [find, setFind] = useState("");
-  const [limit, setLimit] = useState(Infinity);          // the page is complete without JavaScript; long lists are cut after load
+  const wanted = useDeferredValue(find);
+  const [limit, setLimit] = useState(FIRST_ROWS);
+  const [ready, setReady] = useState(false);            // the page's JavaScript runs: buttons can be offered
+  const [files, setFiles] = useState<Record<string, PaperSummary[]>>({});
+  const [failed, setFailed] = useState(false);
+  const asked = useRef(new Map<string, Promise<PaperSummary[]>>());
+
   useEffect(() => {
+    const readLib = () => { const s = libParam(); setSlug(libs.some((l) => l.slug === s) ? s : null); setLimit(FIRST_ROWS); };
     const q = new URLSearchParams(window.location.search);
     const s = q.get("src"), o = q.get("sort");
     if (s === "full" || s === "abstract") setSource(s);
-    if (o && ["title", "year-new", "year-old", "full-first"].includes(o)) setSort(o);
-    setLimit(60);
-  }, []);
+    if (o && SORTS.includes(o)) setSort(o as PaperSort);
+    readLib(); setReady(true);
+    window.addEventListener(LIBRARY_EVENT, readLib);
+    window.addEventListener("popstate", readLib);
+    return () => { window.removeEventListener(LIBRARY_EVENT, readLib); window.removeEventListener("popstate", readLib); };
+  }, [libs]);
   const remember = (key: string, value: string, dflt: string) => {
     try {
       const u = new URL(window.location.href);
@@ -41,48 +54,84 @@ export default function PapersPageClient({ lang, initial }: {
     } catch { /* sandboxed */ }
   };
 
-  const papers = res.state === "ready" ? res.data.items : [];
-  const shown = useMemo(() => {
-    const f = find.trim().toLowerCase();
-    const out = papers.filter((p) =>
-      (source === "all" || (source === "full" ? !p.abstract_only : p.abstract_only)) &&
-      (!f || (p.title ?? "").toLowerCase().includes(f)));
-    if (sort === "title") out.sort((a, b) => (a.title ?? "").localeCompare(b.title ?? ""));
-    else if (sort === "year-new") out.sort((a, b) => (b.year ?? 0) - (a.year ?? 0));
-    else if (sort === "year-old") out.sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999));
-    else if (sort === "full-first") out.sort((a, b) => Number(a.abstract_only) - Number(b.abstract_only));
-    return out;
-  }, [papers, source, sort, find]);
-  const abstractOnly = papers.filter((p) => p.abstract_only).length;
-  const libName = res.state === "ready" ? res.library.name : "this library";
-  const librarySlug = res.state === "ready" ? res.library.slug : null;
-  const suffix = librarySlug ? `?lib=${encodeURIComponent(librarySlug)}` : "";
+  /** One library's list, asked for once; a failed request may be tried again. */
+  const load = useCallback((l: Lib): Promise<PaperSummary[]> => {
+    let p = asked.current.get(l.slug);
+    if (!p) {
+      p = fetch(asset(`${l.snapshot_path}/papers.json`)).then(async (r) => {
+        if (!r.ok) throw new Error(String(r.status));
+        const items = ((await r.json()) as { items: PaperSummary[] }).items;
+        setFiles((f) => ({ ...f, [l.slug]: items }));
+        return items;
+      });
+      p.catch(() => asked.current.delete(l.slug));
+      asked.current.set(l.slug, p);
+    }
+    return p;
+  }, []);
+  const lib = libs.find((l) => l.slug === slug) ?? null;
+  const all = !lib;
+  const scope = useMemo(() => (lib ? [lib] : libs), [lib, libs]);
+  // with every library together, the first rows are already here: nothing is fetched until they are not enough
+  const [more, setMore] = useState(false);
+  const need = ready && (!all || more || source !== "all" || sort !== "listed" || find.trim() !== "");
+  const fetchScope = useCallback(() => {
+    setFailed(false);
+    Promise.all(scope.map(load)).catch(() => setFailed(true));
+  }, [scope, load]);
+  useEffect(() => { if (need) fetchScope(); }, [need, fetchScope]);
+
+  const have = scope.filter((l) => files[l.slug]).length;
+  const complete = have === scope.length;
+  const rows = useMemo(() => (complete ? mergePapers(scope.map((l) => ({ slug: l.slug, items: files[l.slug] }))) : null), [complete, scope, files]);
+  const shown = useMemo(() => (rows ? pickPapers(rows, { source, sort, find: wanted, all }) : all && !(failed && need) ? first : []), [rows, source, sort, wanted, all, first, failed, need]);
+  const waiting = need && !complete && !failed;
+  const count = rows ? shown.length : total;            // before the lists are read, only the unfiltered total is known
+  const papersIn = rows ? rows.length : lib ? lib.n_papers : total;
+  const onlySummary = lib ? lib.n_summary : abstractOnly;
+  const short = new Map(libs.map((l) => [l.slug, l.short_name]));
+
+  const pickLibrary = (s: string) => {
+    remember("lib", s, "");
+    window.dispatchEvent(new CustomEvent(LIBRARY_EVENT, { detail: { slug: s || null } }));   // this page and the footer
+  };
+  const pickSort = (v: string) => {
+    const s = (all && v === "year-new" ? "listed" : v) as PaperSort;
+    setSort(s); remember("sort", s, "listed");
+  };
+  const exportRows = async () => {
+    const lists = await Promise.all(scope.map(async (l) => ({ slug: l.slug, items: await load(l) })));
+    return pickPapers(mergePapers(lists), { source, sort, find, all }).map((p) => ({
+      paper_id: p.wid, title: cleanTitle(p.title), authors: authorLine(p.authors, p.n_authors) ?? "",
+      year: p.year ?? "", venue: p.venue ?? "", doi: p.doi ?? "",
+      text_read: p.abstract_only ? "abstract only" : "full text",
+      free_copy_openalex: p.is_oa == null ? "" : p.is_oa ? "yes" : "none known",
+      libraries: (all ? p.libs : [lib!.slug]).join("; ") }));
+  };
 
   return (
     <>
       <div className="hero page-head">
-        <h1>
-          {lang.ui.all_papers}
-        </h1>
+        <h1>{lang.ui.all_papers}</h1>
         <p className="lede">
-          {res.state === "ready" && (
-            <>The {papers.length} papers in the <em>{libName}</em> library. For {abstractOnly} of them we only had the summary — those are marked, because we know less about them than the rest.</>
-          )}
+          {lib ? <>The {n(papersIn)} papers in the <em>{lib.name}</em> library.</>
+               : <>All {n(total)} papers, from {libs.length} libraries, newest first unless you sort them.</>}
+          {" "}For {n(onlySummary)} of them we only had the summary; those are marked, because we know less about them than the rest.
         </p>
       </div>
-
-      {res.state === "ready" && res.library.not_advice_note && (
-        <p className="not-advice" role="note"><strong>Note:</strong> {res.library.not_advice_note}</p>
-      )}
-      {res.state === "loading" && <LoadingCards label="Loading the paper list…" count={4} />}
-      {res.state === "error" && <LoadError what="the paper list" />}
-      {res.state === "ready" && (
-        <div className="page-grid">
-          <aside className="page-aside" aria-label="Filters">
+      <div className="page-grid">
+        <aside className="page-aside" aria-label="Filters">
           <div className="filters">
             <label>
+              Library
+              <Select value={slug ?? ""} onChange={(e) => pickLibrary(e.target.value)}>
+                <option value="">All libraries</option>
+                {libs.map((l) => <option key={l.slug} value={l.slug}>{l.name}</option>)}
+              </Select>
+            </label>
+            <label>
               What we had
-              <Select value={source} onChange={(e) => { setSource(e.target.value); remember("src", e.target.value, "all"); }}>
+              <Select value={source} onChange={(e) => { setSource(e.target.value as PaperSource); setLimit(FIRST_ROWS); remember("src", e.target.value, "all"); }}>
                 <option value="all">Everything</option>
                 <option value="full">{lang.full_text.label}</option>
                 <option value="abstract">{lang.abstract_only.label}</option>
@@ -90,8 +139,8 @@ export default function PapersPageClient({ lang, initial }: {
             </label>
             <label>
               Sort
-              <Select value={sort} onChange={(e) => { setSort(e.target.value); remember("sort", e.target.value, "listed"); }}>
-                <option value="listed">As listed</option>
+              <Select value={all && sort === "listed" ? "year-new" : sort} onChange={(e) => pickSort(e.target.value)}>
+                {!all && <option value="listed">As listed</option>}
                 <option value="title">title, A to Z</option>
                 <option value="year-new">year, newest first</option>
                 <option value="year-old">year, oldest first</option>
@@ -100,42 +149,35 @@ export default function PapersPageClient({ lang, initial }: {
             </label>
             <label>
               Find a title
-              <TextInput value={find} onChange={(e) => setFind(e.target.value)} placeholder="Words in a title" />
+              <TextInput value={find} onChange={(e) => { setFind(e.target.value); setLimit(FIRST_ROWS); }} placeholder="Words in a title" />
             </label>
-            <span className="count">{shown.length} of {papers.length}</span>
-            <ExportButtons name={`researchmap-papers-${librarySlug ?? "library"}`} rows={() => shown.map((p) => ({
-              paper_id: p.wid, title: cleanTitle(p.title), authors: authorLine(p.authors, p.n_authors) ?? "",
-              year: p.year ?? "", venue: p.venue ?? "", doi: p.doi ?? "",
-              text_read: p.abstract_only ? "abstract only" : "full text",
-              free_copy_openalex: p.is_oa == null ? "" : p.is_oa ? "yes" : "none known" }))} />
+            <span className="count">{waiting ? "Counting…" : need && !rows ? "Not counted" : `${n(count)} of ${n(papersIn)}`}</span>
+            <ExportButtons name={`researchmap-papers-${slug ?? "all"}`} rows={exportRows} />
           </div>
-          </aside>
-          <div className="page-main">
-          {shown.length === 0 && <p role="status" className="muted">No paper in this list matches. Clear the filter or the words above.</p>}
-          {shown.slice(0, limit).map((p) => (
-            <div className="paper-line" key={p.wid}>
-              <span className="t">
-                <Link prefetch={false} href={`/paper/${p.wid}/${suffix}`}>{cleanTitle(p.title) || p.wid}</Link>
-                {authorLine(p.authors, p.n_authors) && <span className="pl-authors">{authorLine(p.authors, p.n_authors)}</span>}
-              </span>
-              <span className="chip chip-fid">
-                {p.abstract_only ? "Summary only" : "Full text read"}</span>
-              {p.year && <span className="y">{p.year}</span>}
-              {p.venue && <span className="y">{p.venue}</span>}
-              {doiUrl(p.doi) && (
-                <a className="y" href={doiUrl(p.doi) ?? undefined} target="_blank" rel="noopener noreferrer">
-                  doi:{bareDoi(p.doi)}</a>
-              )}
-              {p.is_oa && <span className="y" title={OA_NOTE}>Free to read</span>}
-              <DevKV title="" data={p as any} />
-            </div>
-          ))}
-          {shown.length > limit && (
-            <p><button type="button" className="cta" onClick={() => setLimit((n) => n + 60)}>Show {Math.min(60, shown.length - limit)} more ({shown.length - limit} left)</button></p>
+        </aside>
+        <div className="page-main">
+          {lib ? <LibraryNote note={lib.not_advice_note} />
+               : <p className="small muted">These are research papers, not advice. Each library&apos;s own list carries its note.</p>}
+          {failed && (
+            <p role="alert">Some of the paper lists did not load. <button type="button" className="btn btn-quiet" onClick={fetchScope}>Try again</button></p>
           )}
+          {waiting && all && <p role="status" className="small muted">Reading the lists: {have} of {scope.length} libraries.</p>}
+          {waiting && !all && <LoadingCards label="Loading the paper list…" count={4} />}
+          {rows && shown.length === 0 && <p role="status" className="muted">No paper in this list matches. Clear the filter or the words above.</p>}
+          <div className="paper-lines" aria-busy={waiting || undefined}>
+            {shown.slice(0, limit).map((p) => (
+              <PaperLine key={p.wid} p={p} lib={lib ? lib.slug : p.libs[0]} where={all ? p.libs.map((s) => short.get(s) ?? s).join(", ") : undefined}>
+                <DevKV title="" data={p as any} />
+              </PaperLine>
+            ))}
           </div>
+          {ready && !failed && (all || rows) && count > limit && (
+            <p><button type="button" className="cta" disabled={waiting} onClick={() => { setMore(true); setLimit((x) => x + FIRST_ROWS); }}>
+              Show {Math.min(FIRST_ROWS, count - limit)} more ({n(count - limit)} left)</button></p>
+          )}
+          <noscript><p>These are the {first.length} newest of {n(total)} papers. Every paper is in its library&apos;s full list, below.</p></noscript>
         </div>
-      )}
+      </div>
     </>
   );
 }
