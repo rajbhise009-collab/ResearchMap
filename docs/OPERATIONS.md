@@ -141,6 +141,9 @@ It uses OpenAlex filter calls (credits) and no Gemini call.
    appended to `data/corrections/events.jsonl` as dated events, never
    rewritten; `data/corrections/state.json` records the last check. A failed
    check never blocks the run (`python -m backend.app.corpus.corrections`).
+   The same step asks OpenAlex, for free, whether any paper is now marked
+   retracted (`data/retractions.json`). A partial answer never replaces the
+   last complete check.
 6. **Rebuild** site data, docs numbers and (when needed) share images. The
    rebuild also syncs the **provenance ledger**
    (`data/provenance/ledger.jsonl`): one append-only record per displayed
@@ -214,10 +217,16 @@ It uses OpenAlex filter calls (credits) and no Gemini call.
 | OpenAlex or Gemini hiccup | Retries with backoff (four tries). | Nothing. |
 | Still failing after retries | Stops. Commits only the bookkeeping under `data/` to main (ledger, batch states, extractions), so paid work is kept. The site is unchanged, and next week resumes. | Nothing, unless it repeats for weeks. |
 | Money runs out (at the start or mid-run) | No new spending. Batches already submitted are still collected. The site stays live. The Issue status says **BUDGET EXHAUSTED**. | Either enter the console's real spend in `config/money.json` (`console_spent_inr` plus `console_spent_date`; the ledger usually overstates, so this frees money), or add money and raise `account_total_inr`. Commit. |
+| The provider refuses for lack of credit (Gemini or Claude), even though our own ledger says there is money | The first refusal stops every paid step at that provider; it is not called again in that run. Batches already paid for are still collected. Papers that were read but could not be indexed wait in `data/domains/<library>/grow/waiting.json`, off the site, and the next run adds them without paying for them again. The free steps go on: corrections (Crossref), retractions (OpenAlex), rebuilding, the gates and the publish. The run ends normally (exit 0). The Issue status says **OUT OF CREDIT** and lists what was skipped. | Add credit at the provider named in the Issue, then record it in `config/money.json` (`tools/money/topup.py`). |
 | A publish gate fails | Site unchanged. Branch `grow/<date>` plus an Issue with the failing output. The next run recovers by itself (self-recovery, above) once the cause is fixed. | Fix the cause on main. Optionally republish sooner (below). |
 | A push fails | Network errors: retried with backoff. main moved underneath: rebuilt on the new main, at most 3 times. | Nothing. |
 | Missing or invalid secret | Stops before doing anything. | Add or replace the secret. |
 | Live site fails after publishing | Reports it; nothing is auto-reverted. | Roll back (below). |
+
+**Dates on the site.** The home page never says that a weekly redraw happened. `python -m backend.app.grow.home`
+(part of every rebuild) writes `frontend/public/data/home.json` from the records on disk: the day a paper last joined
+a library, the last run that finished its search for new papers, and the last completed corrections and retractions
+checks. A run cut short for lack of money moves only the dates of what it did.
 
 ## The terrain maps (Survey)
 
@@ -237,6 +246,7 @@ never imported by the site or the daily health check). The design spec: `docs/de
 |---|---|---|
 | Weekly grow — <date> | **published to main** | Read the new items. Audit any flagged pairs. |
 | Weekly grow — <date> | **… BUDGET EXHAUSTED** | See the money row above. |
+| Weekly grow — <date> | **… OUT OF CREDIT, paid steps skipped** | The provider's account is empty. Not a site failure. See "The provider refuses" above. |
 | Weekly grow — <date> | **publish gates failed — the site was not changed** | See "A run failed". |
 | Weekly grow — <date> | **stopped cleanly — the site was not changed** | Read "What you need to do" in the Issue. |
 | Weekly grow — <date> | **paused** | Nothing; set `paused` to false to resume. |
@@ -631,3 +641,4 @@ stand-in for GitHub:
 5. A failing gate and the run after it.
 6. Pause and resume.
 7. The health check going down and up.
+8. The provider out of credit mid-run, and the next run picking up what waited (scenario 22).
