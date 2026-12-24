@@ -272,7 +272,7 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
         if verdict in ("artifact", "duplicate"):
             base = make_set_aside_title(verdict, topic, a_text, b_text, c["audit"].get("less_sure", False))
         else:
-            base = make_title(topic, a_text, b_text)
+            base = c.get("display_title") or make_title(topic, a_text, b_text)
         # The whole first sentence of the reason; dedupe_titles_both cuts it
         # at a word boundary for the short title and keeps it whole for
         # `title_full` (shown on hover and on the record page).
@@ -324,6 +324,7 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
             "consumer": {
                 "headline": headline,
                 **({"headline_full": headline_full} if headline_full != headline else {}),
+                **({"title_by": "ai"} if headline == c.get("display_title") else {}),
                 "kind": "A disagreement between papers",
                 "kind_id": "disagreement",
                 "strength": _verdict_strength.get(verdict, "Unverified lead"),

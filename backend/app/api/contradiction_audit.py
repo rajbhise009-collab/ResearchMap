@@ -102,7 +102,8 @@ def verdict_lookup(slug: str) -> dict[tuple, dict]:
             # a second read of a set-aside pair: it may still be a disagreement (listed as less sure, never counted)
             **({"less_sure": True} if v.get("second_read") == "less_sure" else {}),
             # the re-check (tools/launch/apply_recheck.py): what it was read against, and each paper's own words, by paper id
-            **{f: v[f] for f in ("checked_against", "rechecked", "recheck_reason", "why_they_may_differ") if v.get(f)},
+            # (its guess at why they differ stays in the re-check file: only the twelve in docs/launch/flagship-12.md were read again)
+            **{f: v[f] for f in ("checked_against", "rechecked", "recheck_reason") if v.get(f)},
             **({"quotes": {v["a_paper_id"]: v["quotes"]["a"], v["b_paper_id"]: v["quotes"]["b"]}} if v.get("quotes") else {}),
         }
     return out

@@ -330,3 +330,9 @@ Pair 37 also needs its claim reworded, as described above.
 | 213 | opp-contra-ultra-processed-foods-health-244-openalex-w2792720753-openalex-w3134335340 | The French cohort finds breast cancer risk 11% higher per 10% more ultra-processed food (CI 1.02 to 1.22); the case-control study finds no link (OR 1.03, 0.96 to 1.11). The ranges overlap a lot. |
 | 214 | opp-contra-ultra-processed-foods-health-255-openalex-w4312199661-openalex-w4317035469 | Brazil's national survey finds slightly less hypertension among people who ate more ultra-processed food; a study of Quilombola women finds more. The survey authors call their result unexpected. |
 | 215 | opp-contra-ultra-processed-foods-health-258-openalex-w2775780063-openalex-w3033830277 | In 249 Brazilian adolescents intake was not linked to excess weight; in 260 younger schoolchildren it was, with a wide range (1.01 to 4.20). Both samples are small and the ages differ. |
+
+## Corrected on reading again
+
+The "why they may differ" notes of the twelve flagship pairs were read again against the papers. Two were corrected: pair 143 (it said
+the second paper saw a link in Ireland only; its table shows one in the UK too) and pair 154. The first wording is kept beside each as
+`why_as_first_written`. The notes of the other 25 kept pairs were not read again, so they are not shown on the site.
