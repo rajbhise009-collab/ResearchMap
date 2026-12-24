@@ -58,9 +58,10 @@ def load_fw_checked(slug: str) -> set[str]:
 
 def fw_unclear(slug: str) -> set[str]:
     """Suggested next steps read and found to name nothing to study (fw_unclear.json, with a reason each):
-    never listed as open questions."""
+    never listed as open questions. Nor are study-specific notes (data/titles/study_notes.json)."""
+    from backend.app.api.display_titles import study_notes
     p = _dir(slug) / "fw_unclear.json"
-    return set(json.loads(p.read_text())["items"]) if p.exists() else set()
+    return (set(json.loads(p.read_text())["items"]) if p.exists() else set()) | set(study_notes())
 
 
 def mark_fw_checked(slug: str, ids) -> int:
