@@ -5,7 +5,7 @@ import { site } from "../lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: `Page not found — ${site.siteName}` },
-  description: "This page does not exist. Every page ResearchMap has published still works; check the address.",
+  description: "This page does not exist. Search the libraries, read the questions, or report the broken link.",
   robots: { index: false, follow: true },
 };
 
