@@ -46,3 +46,12 @@
   text-decoration-color: var(--rule-strong); text-underline-offset: 4px; }
 .fs-do a:hover { color: var(--accent); }
 .fs-do span { color: var(--ink-soft); line-height: 1.5; }
+
+/* ---- /check/ ---- */
+.ck-record { margin: var(--s-5) 0; padding: var(--s-4); border: 1px solid var(--rule); border-radius: var(--r-lg); background: var(--raise-1); }
+@media (max-width: 639px) { .ck-record { min-height: 5.25rem; } }   /* two lines with or without an id: nothing below moves */
+.trust ol.ck-steps { list-style: none; counter-reset: ck; margin: var(--s-6) 0; padding: 0; }
+.trust ol.ck-steps > li { counter-increment: ck; position: relative; margin: 0; padding: var(--s-4) 0 var(--s-4) 3.25rem; border-top: 1px solid var(--rule); }
+.ck-steps > li::before { content: counter(ck); position: absolute; left: 0; top: var(--s-4); font: 500 1.25rem/1.4 var(--font-mono); color: var(--accent); }
+.trust .ck-steps h2 { margin: 0 0 4px; font: 600 1.125rem/1.4 var(--font-sans); color: var(--ink-strong); }
+.ck-steps p { margin: 0 0 var(--s-2); }
