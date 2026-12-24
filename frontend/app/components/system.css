@@ -1203,3 +1203,13 @@ main#main .lib-wide { padding-top: 0; }   /* the title starts where every other 
 .lmap-main:has(#tg-lesssure:not(:checked)) :is(.mark-lesssure, .mark-list li[data-status="less-sure"]) { display: none; }
 .lp-sub strong { white-space: nowrap; }
 .home-map .map-note { margin: 10px 0 0; padding-inline: var(--s-3); }
+
+/* =====================================================================================================
+   Text under 16 px is set in Inter, whatever it sits in: the reading face (Newsreader) starts at 16 px
+   ===================================================================================================== */
+main#main :is(.small, .not-advice, .support-line, .crumbs, .cav-text, .trust-status, .more-a, .flow-box, .mx-read, .mx-cell,
+  .lmap-caption, .trail-label, .legend, .byline, .how-to-cite, .src-passage, .src-passage q, .face-head, .pl-authors, .gt-scope,
+  .map-side-figs, .ov-empty p, .glance-steps span, .mini-hist, .ov-events, .bounds, .trust-row, .ledger-sources, .changed-list,
+  .timeline, .timeline .ev, .keep-card > span, .rec-status, .sp-status, figcaption, caption, dl.facts dt, dl.stamp dt, dl.ids, .rec dt,
+  .cap-grid a > span, .mark-list a, .md table, .matrix-scroll th, .matrix-scroll td, .data-table th, .data-table td, .cmp td .src),
+.crumbs-slot .crumbs, .next-steps a > span { font-family: var(--font-ui); }

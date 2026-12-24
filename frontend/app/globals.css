@@ -18,6 +18,13 @@
    1. Tokens
    ========================================================================== */
 
+/* What Android shows until the self-hosted faces arrive (it has neither Times New Roman nor Arial, which next/font scales
+   for the others): its own Noto Serif and Roboto, scaled the same way to Newsreader's and Inter's width and line height. */
+@font-face { font-family: "Newsreader Android"; src: local("Noto Serif"), local("NotoSerif"), local("NotoSerif-Regular");
+  size-adjust: 88.5%; ascent-override: 83%; descent-override: 29.9%; line-gap-override: 0%; }
+@font-face { font-family: "Inter Android"; src: local("Roboto"), local("Roboto-Regular");
+  size-adjust: 108.1%; ascent-override: 89.6%; descent-override: 22.3%; line-gap-override: 0%; }
+
 :root {
   /* --- Palette: warm off-white light, restrained warm-neutral dark ------ */
   --paper: #f7f5ef;         /* the page */
@@ -62,11 +69,8 @@
   --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent);
   --shade: #0b0a05;         /* what shadows and scrims are mixed from, in both themes */
 
-  /* --- Type: local-only stacks, no network ---------------------------- */
-  /* Charter and Iowan Old Style are bundled with macOS. Palatino is the
-     legacy fallback. Everything else falls back to a serviceable serif. */
-  --font-serif: "Charter", "Iowan Old Style", "Palatino Linotype", Palatino,
-                Georgia, "Source Serif Pro", ui-serif, serif;
+  /* --- Type: self-hosted faces (app/fonts.ts), the same on every system --- */
+  --font-serif: var(--rm-display), Georgia, serif;
   --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI",
                ui-sans-serif, system-ui, "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", "Menlo",
