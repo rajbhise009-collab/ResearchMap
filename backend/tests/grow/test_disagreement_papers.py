@@ -1,0 +1,106 @@
+"""The paid command for the disagreement papers: hard cap, resumable, nothing paid twice, one read for two libraries."""
+import json
+
+import pytest
+
+from backend.app.extraction import anthropic_client as A
+from backend.app.extraction import anthropic_money as M
+from backend.app.studydesign import v3
+from tools.launch import disagreement_papers as D
+
+TEXT = "We randomly assigned 40 adults to two groups. " * 40
+
+
+def _req(n, src="abstract", slugs=("lib",)):
+    return {"key": f"SD|W{n}|{src}", "paper_id": f"openalex:W{n}", "wid": f"W{n}", "slugs": list(slugs), "src": src,
+            "text": TEXT, "prompt": "p" * 6600}
+
+
+@pytest.fixture
+def world(monkeypatch, tmp_path):
+    monkeypatch.setenv("RM_ANTHROPIC_LEDGER_PATH", str(tmp_path / "ledger.json"))
+    monkeypatch.setattr(D, "STATE", tmp_path / "state")
+    monkeypatch.setattr(D.SDS, "SD_DIR", tmp_path / "sd")
+    monkeypatch.setattr(D.SDS, "REPO", tmp_path)
+    monkeypatch.setattr(A, "preflight_formats", lambda c, s: {k: (None, None) for k in s})
+    w = {"sent": [], "running": False, "fail": set(), "reqs": [], "out": 1000}
+    monkeypatch.setattr(D, "requests", lambda: w["reqs"])
+    ans = {f: {"value": "not reported", "source_sentence": "not reported"} for f in v3.FIELDS}
+    ans["sample_size"] = {"value": 40, "source_sentence": "We randomly assigned 40 adults to two groups."}
+
+    class HB:
+        def __init__(self, **k):
+            self._schema = k["schema"]
+
+        def _client(self):
+            return None
+
+        def submit(self, reqs, display_name):
+            w["sent"].append(sorted(reqs))
+            return f"b{len(w['sent'])}"
+
+        def poll(self, bid):
+            return type("J", (), {"done": not w["running"], "bid": bid})()
+
+        def results_with_usage(self, job, key_of=None):
+            return {k: (json.dumps(ans), {"input_tokens": 2000, "output_tokens": w["out"]})
+                    for k in w["sent"][int(job.bid[1:]) - 1] if k not in w["fail"]}
+
+    monkeypatch.setattr(A, "AnthropicBatchClient", HB)
+    return w
+
+
+def test_reads_each_paper_once_and_stores_it_for_both_libraries(world, tmp_path):
+    world["reqs"] = [_req(1, slugs=("a", "b")), _req(2)]
+    D.pay(0.95, "r")
+    D.pay(0.95, "r")
+    assert world["sent"] == [["SD|W1|abstract", "SD|W2|abstract"]]
+    assert len(json.loads((tmp_path / "ledger.json").read_text())["entries"]) == 2
+    for lib in ("a", "b"):
+        d = json.loads((tmp_path / "sd" / lib / "W1.json").read_text())
+        assert d["fields"]["sample_size"]["value"] == 40 and d["input_source"] == "abstract"
+
+
+def test_a_running_batch_is_collected_later_never_sent_again(world):
+    world["reqs"], world["running"] = [_req(1)], True
+    D.pay(0.95, "r", wait=False)
+    D.pay(0.95, "r", wait=False)
+    assert len(world["sent"]) == 1 and D.stage_spent() == 0
+    world["running"] = False
+    D.pay(0.95, "r")
+    assert len(world["sent"]) == 1 and D.stage_spent() > 0
+
+
+def test_a_failed_request_is_sent_again(world):
+    world["reqs"], world["fail"] = [_req(1), _req(2)], {"SD|W2|abstract"}
+    D.pay(0.95, "r")
+    world["fail"] = set()
+    D.pay(0.95, "r")
+    assert world["sent"][1] == ["SD|W2|abstract"]
+
+
+def test_the_cap_holds_across_slices_and_runs(world):
+    world["reqs"], world["out"] = [_req(n) for n in range(400)], 2250           # every answer as long as the padding allows
+    cap = 0.05
+    st = D.pay(cap, "r")
+    assert 0 < D.stage_spent() <= cap and "cap" in st["stopped"]
+    n = len(world["sent"])
+    D.pay(cap, "r")
+    assert len(world["sent"]) == n and D.stage_spent() <= cap
+
+
+def test_the_owner_cap_cannot_be_raised():
+    with pytest.raises(SystemExit, match="0.95"):
+        D.main(["--pay", "--cap-usd", "2"])
+
+
+def test_a_different_document_is_refused():
+    a = " ".join(f"word{chr(97 + i % 26)}{chr(97 + i // 26)}xx" for i in range(60))
+    assert D.is_the_paper("Ego depletion replication project\n" + a, "Ego Depletion Replication Project", "")
+    assert not D.is_the_paper("Subscribe to our journal. Cookies policy and terms." * 50, "Ego Depletion Replication Project", a)
+
+
+def test_references_are_dropped_but_the_paper_is_kept():
+    body = "Results. " * 500
+    assert D.trim_references(body + "\nReferences\nSmith 1999. " * 1 + "x " * 300).strip() == body.strip()
+    assert D.trim_references("Intro\nReferences\n" + body) == "Intro\nReferences\n" + body
