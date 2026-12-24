@@ -118,24 +118,48 @@ def test_real_sizes_are_counted_and_a_long_paper_is_cut_below_the_price_step():
     assert r["tokens"] <= A.CHUNK_LIMIT_TOKENS and r["prompt"] == "head " + r["text"]
 
 
-@pytest.mark.parametrize("url", ["http://127.0.0.1/x.pdf", "http://169.254.169.254/latest", "http://[::1]/", "http://10.0.0.5/a", "file:///etc/hosts"])
-def test_only_public_addresses_are_opened(url):
+@pytest.fixture
+def local_site():
+    import http.server
+    import threading
+    hits = []
+
+    class H(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):  # noqa: N802
+            hits.append(self.path)
+            self.send_response(200)
+            self.end_headers()
+
+        def log_message(self, *a):
+            pass
+    srv = http.server.HTTPServer(("127.0.0.1", 0), H)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    yield srv.server_port, hits
+    srv.shutdown()
+
+
+@pytest.mark.parametrize("host", ["127.0.0.1", "localhost", "[::1]", "169.254.169.254", "10.0.0.5", "\u24db\u24de\u24d2\u24d0\u24db\u24d7\u24de\u24e2\u24e3"])
+def test_a_private_address_is_never_connected_to(local_site, host):
     import httpx
-    with pytest.raises(httpx.TransportError):
-        D.public_only(httpx.Request("GET", url))
+    port, hits = local_site
+    with D.public_client(timeout=3) as c, pytest.raises((httpx.TransportError, httpx.InvalidURL)):
+        c.get(f"http://{host}:{port}/x.pdf")
+    assert hits == []
 
 
-def test_a_redirect_to_a_private_address_is_refused():
+def test_the_address_checked_is_the_address_connected_to(local_site, monkeypatch):
+    """A name that answers public first and private later (DNS rebinding) is looked up once, and that answer is used."""
+    import httpcore
     import httpx
     import socket
-    from unittest import mock
-    seen = []
+    port, hits = local_site
+    answers, opened = [["93.184.215.14"], ["127.0.0.1"]], []
+    monkeypatch.setattr(socket, "getaddrinfo", lambda h, p, *a, **k: [(2, 1, 6, "", (x, p)) for x in answers.pop(0)])
 
-    def serve(req):
-        seen.append(req.url.host)
-        return httpx.Response(302, headers={"location": "http://127.0.0.1/secret"})
-    real = socket.getaddrinfo
-    with mock.patch("socket.getaddrinfo", lambda h, *a, **k: [(0, 0, 0, "", ("93.184.215.14", 0))] if h == "paper.test" else real(h, *a, **k)):
-        with httpx.Client(transport=httpx.MockTransport(serve), follow_redirects=True, event_hooks={"request": [D.public_only]}) as c:
-            assert D._from_url("http://paper.test/a.pdf", c) is None
-    assert seen == ["paper.test"]
+    def connect(self, host, port, **k):
+        opened.append(host)
+        raise httpcore.ConnectError("test stops here")
+    monkeypatch.setattr(httpcore.SyncBackend, "connect_tcp", connect)
+    with D.public_client(timeout=3) as c, pytest.raises(httpx.ConnectError):
+        c.get(f"http://rebind.test:{port}/x.pdf")
+    assert opened == ["93.184.215.14"] and hits == []

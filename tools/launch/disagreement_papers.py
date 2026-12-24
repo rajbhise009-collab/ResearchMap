@@ -117,21 +117,46 @@ def _candidates(rec: dict) -> list[str]:
     return urls + [u for u in dict.fromkeys(pages) if u and u not in urls]
 
 
-def public_only(request) -> None:
-    """httpx request hook, run on every request and every redirect hop: only http(s) to a public address."""
+def public_client(**kw):
+    """An httpx client that connects only to public addresses. The check is on the address the socket is opened to: the name is
+    looked up once, every address found must be public, and that address (not the name) is connected to. It holds for every
+    redirect, and no proxy setting is read."""
     import ipaddress
     import socket
 
+    import httpcore
     import httpx
-    host = request.url.host
-    if request.url.scheme not in ("http", "https") or not host:
-        raise httpx.UnsupportedProtocol(f"refused address: {request.url.scheme}", request=request)
-    try:
-        found = {i[4][0].split("%")[0] for i in socket.getaddrinfo(host, None)}
-    except OSError as ex:
-        raise httpx.ConnectError(f"no such host: {host}", request=request) from ex
-    if not found or any(not ipaddress.ip_address(a).is_global for a in found):
-        raise httpx.ConnectError(f"refused: {host} is not a public address", request=request)
+
+    class PublicOnly(httpcore.SyncBackend):
+        def connect_tcp(self, host, port, **k):
+            try:
+                found = [i[4][0].split("%")[0] for i in socket.getaddrinfo(host, port, type=socket.SOCK_STREAM)]
+            except (OSError, UnicodeError) as ex:
+                raise httpcore.ConnectError(f"no such host: {host}") from ex
+            if not found or any(not ipaddress.ip_address(a).is_global for a in found):
+                raise httpcore.ConnectError(f"refused: {host} is not a public address")
+            found.sort(key=lambda a: ":" in a)          # IPv4 first
+            return super().connect_tcp(found[0], port, **k)
+
+        def connect_unix_socket(self, *a, **k):
+            raise httpcore.ConnectError("refused: not a public address")
+
+    tr = httpx.HTTPTransport()
+    tr._pool._network_backend = PublicOnly()            # httpx has no public option for it; the tests fail if this stops working
+    return httpx.Client(transport=tr, trust_env=False, follow_redirects=True, **kw)
+
+
+def _get(client, url: str, seconds: float = 30, limit: int = 40_000_000):
+    """(final url, body) or None. A slow drip or a huge file is given up, so one site never holds the run."""
+    t0, body = time.time(), b""
+    with client.stream("GET", url) as r:
+        if r.status_code != 200:
+            return None
+        for part in r.iter_bytes():
+            body += part
+            if time.time() - t0 > seconds or len(body) > limit:
+                return None
+        return str(r.url), body
 
 
 def _from_url(url: str, client) -> str | None:
@@ -142,31 +167,34 @@ def _from_url(url: str, client) -> str | None:
 
     from backend.app.ingestion.fulltext import _pdf_bytes_to_text
     try:
-        r = client.get(url)
-        if r.status_code != 200:
+        if not (got := _get(client, url)):
             return None
-        if r.content[:4] == b"%PDF":
-            return _pdf_bytes_to_text(r.content)
-        m = re.search(r'<meta[^>]+name=["\']citation_pdf_url["\'][^>]+content=["\']([^"\']+)', r.text, re.I) or \
-            re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']citation_pdf_url', r.text, re.I)
+        at, body = got
+        if body[:4] == b"%PDF":
+            return _pdf_bytes_to_text(body)
+        page = body.decode("utf-8", "replace")
+        m = re.search(r'<meta[^>]+name=["\']citation_pdf_url["\'][^>]+content=["\']([^"\']+)', page, re.I) or \
+            re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']citation_pdf_url', page, re.I)
         if m:
-            r = client.get(urljoin(str(r.url), m.group(1)))
-            if r.status_code == 200 and r.content[:4] == b"%PDF":
-                return _pdf_bytes_to_text(r.content)
+            got = _get(client, urljoin(at, m.group(1)))
+            if got and got[1][:4] == b"%PDF":
+                return _pdf_bytes_to_text(got[1])
     except (httpx.HTTPError, ValueError, UnicodeError):
         return None
     return None
 
 
-def fetch_one(wid: str, entry: dict, rec: dict, client) -> dict:
+def fetch_one(wid: str, entry: dict, rec: dict, client, free: bool = True, seconds: float = 100) -> dict:
     """Free full text for one paper, kept only when it is this paper. Tries Europe PMC, arXiv, then open copies OpenAlex lists."""
     from backend.app.corpus.multi_domain import _arxiv_id_from_openalex_record
-    from backend.app.ingestion.fulltext import fetch_pdf_text, load_cached_fulltext, store_fulltext
+    from backend.app.ingestion.fulltext import load_cached_fulltext, store_fulltext
     from backend.app.ingestion.oa_fulltext import _epmc_fulltext
     title, abstract = entry.get("title") or "", entry.get("abstract") or ""
     if (t := load_cached_fulltext(_pid(wid))) and len(t) >= MIN_CHARS:
         return {"wid": wid, "ok": True, "via": "already downloaded", "chars": len(t)}
-    why = []
+    if not free:
+        return {"wid": wid, "ok": False, "why": "not free to read"}
+    why, t0 = [], time.time()
     doi = (entry.get("doi") or "").replace("https://doi.org/", "")
 
     def keep(text: str | None, via: str, front: str = "") -> dict | None:
@@ -181,9 +209,12 @@ def fetch_one(wid: str, entry: dict, rec: dict, client) -> dict:
 
     if doi and (r := keep(_epmc_fulltext(doi, client=client), "Europe PMC", front=title + "\n")):
         return r                    # looked up by DOI: the body XML does not repeat the title
-    if (aid := _arxiv_id_from_openalex_record(rec)) and (r := keep(fetch_pdf_text(aid, client=client), "arXiv")):
+    if (aid := _arxiv_id_from_openalex_record(rec)) and (r := keep(_from_url(f"https://arxiv.org/pdf/{aid}", client), "arXiv")):
         return r
     for u in _candidates(rec)[:6]:
+        if time.time() - t0 > seconds:
+            why.append("gave up after the time limit")
+            break
         if (r := keep(_from_url(u, client), u.split("/")[2])):
             return r
     return {"wid": wid, "ok": False, "why": "; ".join(why)[:400] or "no open copy listed"}
@@ -202,12 +233,11 @@ def fetch() -> dict:
                                   select="id,doi,open_access,best_oa_location,primary_location,locations"):
                 recs[r["id"].rsplit("/", 1)[-1]] = r
     free = [w for w in P if ((recs.get(w) or {}).get("open_access") or {}).get("is_oa")]
-    with httpx.Client(timeout=httpx.Timeout(40, connect=10), follow_redirects=True,
-                      event_hooks={"request": [public_only]},
-                      headers={"User-Agent": "Mozilla/5.0 (compatible; paper-reader/1.0)",
+    with public_client(timeout=httpx.Timeout(15, connect=6),
+                       headers={"User-Agent": "Mozilla/5.0 (compatible; paper-reader/1.0)",
                                "Accept": "application/pdf,text/html;q=0.9,*/*;q=0.8"}) as c:
-        with cf.ThreadPoolExecutor(12) as x:
-            res = list(x.map(lambda w: fetch_one(w, P[w]["entry"], recs.get(w) or {}, c), sorted(P)))
+        with cf.ThreadPoolExecutor(20) as x:
+            res = list(x.map(lambda w: fetch_one(w, P[w]["entry"], recs.get(w) or {}, c, w in set(free)), sorted(P)))
     out = {"date": dt.date.today().isoformat(), "papers": len(P), "free_to_read": len(free),
            "read_in_full": sum(r["ok"] for r in res), "free_but_not_downloaded": sorted(w for w in free for r in res if r["wid"] == w and not r["ok"]),
            "note": "Free copies only. A paper not downloaded is read from its abstract and labelled so. The text itself is not published.",
