@@ -1239,6 +1239,10 @@ def main() -> int:
         # split by fair rotation, a widening search per library, then the
         # budget shared round-robin (a library that ran out frees its share)
         prepared, errs = {}, []
+        if cl.purse and "gemini" in cl.purse.refused:
+            # new papers could be read (Claude) but not indexed (Gemini): none is bought
+            budget.weekly_inr = 0.0
+            note = note or money_note(cl)
         if budget.weekly_inr > 0:
             plan_info = plan_phase2(cl, budget, ref=ref, target=target, mode=mode, settings=settings,
                                     available=mstat["available_inr"], errs=errs)

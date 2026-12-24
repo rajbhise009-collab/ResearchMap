@@ -3,9 +3,9 @@
 `wrap` puts one guard in front of each paid client. The first refusal that is
 about money (not an ordinary rate limit) is turned into ProviderRefused, a
 SpendCapExceededError: every paid step already stops cleanly on that class,
-so the run goes on with its free steps. After it, the same provider is not
-called again in this run. Only the calls that START paid work are guarded:
-a batch that was already paid for is still polled and collected.
+so the run goes on with its free steps. After it, nothing paid is started at
+that provider again in this run; a batch that was already paid for is still
+polled and collected if the provider answers.
 
 What providers send (the status code alone does not tell):
   Gemini     429 or 402 "Your prepayment credits are depleted", 429 "Your
@@ -72,18 +72,19 @@ class Purse:
 
 
 class Guard:
-    """A paid client whose `paid` methods stop at the first refusal; everything else passes through."""
+    """A paid client. A refusal from any call is recorded; after it the `paid` calls (those that start
+    paid work) are not made again, the others (polling, collecting) still are."""
 
     def __init__(self, inner, provider: str, purse: Purse, paid: tuple[str, ...]):
         self._inner, self._provider, self._purse, self._paid = inner, provider, purse, paid
 
     def __getattr__(self, name):
         attr = getattr(self._inner, name)
-        if name not in self._paid:
+        if not callable(attr):
             return attr
 
         def call(*a, **k):
-            if self._provider in self._purse.refused:
+            if name in self._paid and self._provider in self._purse.refused:
                 raise self._purse.refuse(self._provider, "")
             try:
                 return attr(*a, **k)

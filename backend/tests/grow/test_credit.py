@@ -100,6 +100,32 @@ def test_after_a_refusal_that_provider_is_not_called_again_but_paid_batches_stil
     assert cl.haiku.submit({}) == "submit" and list(cl.purse.refused) == ["gemini"]     # the other account is separate
 
 
+def test_a_refusal_while_waiting_for_a_paid_batch_names_the_provider():
+    class B(_Paid):
+        def poll(self, *a):
+            return self._go("poll")
+    g = B(NO_CREDIT[0])
+    cl = credit.wrap(core.Clients(openalex=None, batch=g, embed=None, llm=None, fulltext=None))
+    for _ in range(2):
+        with pytest.raises(credit.ProviderRefused):
+            cl.batch.poll("b")
+    assert g.calls == ["poll", "poll"] and list(cl.purse.refused) == ["gemini"]     # still asked: it was paid for
+    with pytest.raises(credit.ProviderRefused):
+        cl.batch.submit({})
+    assert g.calls == ["poll", "poll"]
+
+
+def test_the_mock_provider_refuses_the_way_the_end_to_end_test_needs(monkeypatch, tmp_path):
+    from backend.app.grow.mocks import MockBatch, MockLLM
+    bid = MockBatch(tmp_path).submit({"k": "p"}, display_name="researchmap-grow-x")
+    cl = credit.wrap(core.Clients(openalex=None, batch=MockBatch(tmp_path), embed=None, llm=MockLLM(), fulltext=None))
+    monkeypatch.setenv("GROW_MOCK_FAIL", "credit")
+    for call in (lambda: cl.llm.generate("p"), lambda: cl.batch.submit({"k": "p"}, display_name="x")):
+        with pytest.raises(credit.ProviderRefused):
+            call()
+    assert cl.batch.poll(bid).succeeded and len(list(tmp_path.glob("*.json"))) == 1
+
+
 def test_an_ordinary_error_passes_through_the_guard_unchanged():
     cl = credit.wrap(core.Clients(openalex=None, batch=None, embed=_Paid(ORDINARY[0]), llm=None, fulltext=None))
     with pytest.raises(httpx.HTTPStatusError):
@@ -151,6 +177,21 @@ def test_unindexed_new_papers_wait_and_come_back(library):
     assert [e["added_on"] for e in back] == ["2027-01-04"]         # the day it really joins
     assert _wids(library) == ["W1", "W2", "W3", "W4"] and core.waiting(SLUG) == []
     assert core.release_waiting(SLUG, ref=REF) == []
+
+
+def test_what_is_held_is_exactly_what_the_free_rebuild_refuses(library):
+    """claim_vectors() raises on a claim with no saved vector: with the unindexed paper set aside it must pass."""
+    from backend.app.corpus import multi_domain_reason as R
+    from backend.app.reasoning import library_corpus as L
+    vec = library / "vectors.json"
+    vec.write_text(json.dumps({**json.loads(vec.read_text()), R._claim_seed("W1:c1", "t"): [0.1]}))
+
+    def corpus():
+        return NS(extractions={e.paper_id: e for e in R.load_extractions(SLUG)})
+    with pytest.raises(RuntimeError, match="no cached embedding"):
+        L.claim_vectors(SLUG, corpus())
+    core.hold_waiting(SLUG, published={"W1", "W2"}, ref=REF)
+    assert len(L.claim_vectors(SLUG, corpus())[0]) == 3
 
 
 def test_a_waiting_paper_is_never_added_or_bought_twice(library, monkeypatch):
@@ -415,6 +456,12 @@ def test_refused_while_collecting_the_paid_batch_waits(run, tmp_path):
     assert run.rw.main() == 0
     assert "its batch waits, already paid for" in run.posted["body"] and "SECRET-KEY" not in run.posted["body"]
     assert p.exists() and "publish" in run.did and "plan" not in run.did
+
+
+def test_an_account_found_empty_at_the_start_buys_no_new_papers(run):
+    run.cl.purse.refuse("gemini", "no credit left (429)")
+    assert run.rw.main() == 0
+    assert "plan" not in run.did and "OUT OF CREDIT" in run.posted["body"].splitlines()[0] and "publish" in run.did
 
 
 def test_a_normal_run_has_no_money_section_and_records_its_search(run):
