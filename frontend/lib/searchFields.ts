@@ -70,10 +70,11 @@ export function pickGroups(all: FieldGroup[], searched: number, failed = 0): Fie
 /** Start fetching every library's word list (called when the search box gets the focus). */
 export function warmFields(libs: FieldLib[]): void { for (const l of libs) void loadIndex(l.snapshot_path); }
 
-/** Search every library. Returns null when `live` says a newer search has started. Throws when no index loads. */
-export async function searchFields(libs: FieldLib[], query: string, opts: Opts, live: () => boolean): Promise<FieldResult | null> {
-  let failed = 0;
-  const groups = await Promise.all(libs.map(async (lib): Promise<FieldGroup | null> => {
+/** Search every library. Returns null when `live` says a newer search has started. Throws when no index loads.
+ *  `step` hears how many libraries have answered so far. */
+export async function searchFields(libs: FieldLib[], query: string, opts: Opts, live: () => boolean, step?: (n: number) => void): Promise<FieldResult | null> {
+  let failed = 0, answered = 0;
+  const ask = async (lib: FieldLib): Promise<FieldGroup | null> => {
     const index = (await loadIndex(lib.snapshot_path)) as SearchIndex | null;
     if (!index) { failed += 1; return null; }
     await nextTask();                                   // one library per task, so typing stays quick
@@ -85,7 +86,8 @@ export async function searchFields(libs: FieldLib[], query: string, opts: Opts, 
     if (!live()) return null;
     const f = run();
     return { lib, result: { ...f.result, verdict: togetherVerdict(index, f.corrected?.to ?? query, f.result) }, corrected: f.corrected };
-  }));
+  };
+  const groups = await Promise.all(libs.map((lib) => ask(lib).finally(() => { answered += 1; if (live()) step?.(answered); })));
   if (!live()) return null;
   if (failed === libs.length) throw new Error("no search index loaded");
   return pickGroups(groups.filter((g): g is FieldGroup => g !== null), libs.length - failed, failed);

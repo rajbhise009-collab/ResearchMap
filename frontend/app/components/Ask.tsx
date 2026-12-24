@@ -259,17 +259,25 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
   // misspelt words the search corrected (lib/spell.ts), shown above the results; null when the query ran as typed
   const [corrected, setCorrected] = useState<Correction | null>(null);
 
+  // libraries that have answered, shown only when a search takes over a second (a slow connection); null otherwise
+  const [reading, setReading] = useState<number | null>(null);
+
   /** Search every library; the result is dropped if a newer search has started. */
   const runFields = useCallback((text: string, opts: Parameters<typeof search>[3], then: () => void) => {
     const mine = ++seq.current;
-    searchFields(libs ?? [], text, opts, () => seq.current === mine).then(async (f) => {
+    let n = 0;
+    setReading(null);
+    const slow = setTimeout(() => { if (seq.current === mine) setReading(n); }, 1000);
+    const step = (k: number) => { n = k; setReading((r) => (r === null ? r : k)); };
+    searchFields(libs ?? [], text, opts, () => seq.current === mine, step).then(async (f) => {
       if (!f) return;
       // the first cards' data comes with the result, so the cards are drawn once, whole
       await Promise.all(f.groups.slice(0, 4).map((g) => fieldCards(g.lib))).catch(() => undefined);
       if (seq.current !== mine) return;
       done.current = mine;
       setIndexError(false); setFields(f); setCommitted(text); setAsking(false); then();
-    }).catch(() => { if (seq.current === mine) { setAsking(false); setIndexError(true); } });
+    }).catch(() => { if (seq.current === mine) { setAsking(false); setIndexError(true); } })
+      .finally(() => { clearTimeout(slow); if (seq.current === mine) setReading(null); });
   }, [libs]);
 
   const run = useCallback((text: string) => {
@@ -525,6 +533,11 @@ export default function Ask({ lang, gaps, papers, hero = false }: {
           }} />
         )}
 
+        {asking && reading !== null && libs && (
+          <p className="small muted" style={{ marginTop: "var(--s-5)" }}>
+            <span role="status">Reading the word lists of {libs.length} libraries. The first search takes longest on a slow connection.</span>
+            {" "}<span aria-hidden="true">{reading} of {libs.length} done.</span></p>
+        )}
         {((asking && !result && !fields) || pending) && <ResultsSkeleton />}
 
         {verdict === "empty" && (

@@ -14,6 +14,8 @@ JS chunks the page has not loaded yet (what an old tab sees after a deploy) and 
     python tools/qa/prod_clicks.py --profile phone --out out.json          # iPhone 13, 4x CPU, Fast 3G
     python tools/qa/prod_clicks.py --gate --out out.json                   # exit 1 if a target is missed
 
+On a local build, start the server as `RM_GZIP=1 python tools/qa/serve.py PORT`: the live site sends its files compressed.
+
 Never run against anything but a site you own. Search text is typed into the page only (it is never in a URL).
 """
 import argparse, json, re, statistics, sys, time
