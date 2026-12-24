@@ -26,6 +26,7 @@ import json
 import os
 import re
 import sys
+import threading
 import time
 from pathlib import Path
 
@@ -45,6 +46,7 @@ OUT_TOKENS = {"fulltext": 1700, "abstract": 1500}    # measured, test 3 (Haiku m
 CHARS_PER_TOKEN = 3.3               # low on purpose: over-counts the tokens of English text
 MAX_TEXT_CHARS = 270_000            # about 82K tokens: under the 100K price step
 SLICE = 75
+PMC_TURN = threading.Lock()
 
 
 # --- which papers -----------------------------------------------------------
@@ -146,17 +148,52 @@ def public_client(**kw):
     return httpx.Client(transport=tr, trust_env=False, follow_redirects=True, **kw)
 
 
-def _get(client, url: str, seconds: float = 30, limit: int = 40_000_000):
-    """(final url, body) or None. A slow drip or a huge file is given up, so one site never holds the run."""
-    t0, body = time.time(), b""
-    with client.stream("GET", url) as r:
-        if r.status_code != 200:
-            return None
-        for part in r.iter_bytes():
-            body += part
-            if time.time() - t0 > seconds or len(body) > limit:
+PAGE_LIMIT = 300_000            # a landing page: its meta tags are at the top
+
+
+def _get(client, url: str, seconds: float = 30, limit: int = 40_000_000, hops: int = 6):
+    """(final url, body) or None. One time limit for all redirects, whose bodies are never read; the body is asked for
+    uncompressed and refused if it is not, so the size limit counts real bytes; anything that is not a PDF is read only as far
+    as its head."""
+    from urllib.parse import urljoin
+    t0 = time.time()
+    for _ in range(hops):
+        with client.stream("GET", url, follow_redirects=False, headers={"Accept-Encoding": "identity"}) as r:
+            if r.status_code in (301, 302, 303, 307, 308) and r.headers.get("location"):
+                url = urljoin(str(r.url), r.headers["location"])
+                if time.time() - t0 > seconds:
+                    return None
+                continue
+            if r.status_code != 200 or r.headers.get("content-encoding", "identity").lower() != "identity":
                 return None
-        return str(r.url), body
+            parts, size, pdf = [], 0, None
+            for part in r.iter_raw():
+                parts.append(part)
+                size += len(part)
+                if pdf is None and size >= 4:
+                    pdf = b"".join(parts)[:4] == b"%PDF"
+                if time.time() - t0 > seconds or size > limit:
+                    return None
+                if pdf is False and size > PAGE_LIMIT and "xml" not in r.headers.get("content-type", ""):
+                    break
+            return str(r.url), b"".join(parts)
+    return None
+
+
+def _pdf_link(page: str) -> str | None:
+    """The page's citation_pdf_url meta tag, read by an HTML parser."""
+    from html.parser import HTMLParser
+
+    class Meta(HTMLParser):
+        found = None
+
+        def handle_starttag(self, tag, attrs):
+            a = dict(attrs)
+            if tag == "meta" and not self.found and (a.get("name") or "").lower() == "citation_pdf_url":
+                self.found = a.get("content")
+    m = Meta()
+    m.feed(page[:PAGE_LIMIT])
+    return m.found
 
 
 def _from_url(url: str, client) -> str | None:
@@ -167,21 +204,39 @@ def _from_url(url: str, client) -> str | None:
 
     from backend.app.ingestion.fulltext import _pdf_bytes_to_text
     try:
-        if not (got := _get(client, url)):
-            return None
-        at, body = got
-        if body[:4] == b"%PDF":
-            return _pdf_bytes_to_text(body)
-        page = body.decode("utf-8", "replace")
-        m = re.search(r'<meta[^>]+name=["\']citation_pdf_url["\'][^>]+content=["\']([^"\']+)', page, re.I) or \
-            re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']citation_pdf_url', page, re.I)
-        if m:
-            got = _get(client, urljoin(at, m.group(1)))
-            if got and got[1][:4] == b"%PDF":
+        for step in range(2):
+            if not (got := _get(client, url)):
+                return None
+            if got[1][:4] == b"%PDF":
                 return _pdf_bytes_to_text(got[1])
-    except (httpx.HTTPError, ValueError, UnicodeError):
+            link = _pdf_link(got[1].decode("utf-8", "replace")) if step == 0 else None
+            if not link:
+                return None
+            url = urljoin(got[0], link)
+    except (httpx.HTTPError, httpx.InvalidURL, ValueError):
         return None
     return None
+
+
+def _pmc_text(rec: dict, client) -> str | None:
+    """Full text from PubMed Central's own service for programs (E-utilities). It returns the body only where that is allowed."""
+    import httpx
+
+    from backend.app.ingestion.oa_fulltext import _jats_body_text
+    pid = next((m.group(1) for l in rec.get("locations") or [] for u in ((l or {}).get("landing_page_url"), (l or {}).get("pdf_url"))
+                if u and "ncbi.nlm.nih.gov" in u and (m := re.search(r"(?:PMC|articles/)(\d+)", u))), None)
+    if not pid:
+        return None
+    try:
+        with PMC_TURN:                              # at most three requests a second, as the service asks
+            time.sleep(0.4)
+            got = _get(client, f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id={pid}&rettype=xml")
+    except httpx.HTTPError:
+        return None
+    if not got:
+        return None
+    xml = got[1].decode("utf-8", "replace")
+    return None if "<!ENTITY" in xml else _jats_body_text(xml)
 
 
 def fetch_one(wid: str, entry: dict, rec: dict, client, free: bool = True, seconds: float = 100) -> dict:
@@ -209,6 +264,8 @@ def fetch_one(wid: str, entry: dict, rec: dict, client, free: bool = True, secon
 
     if doi and (r := keep(_epmc_fulltext(doi, client=client), "Europe PMC", front=title + "\n")):
         return r                    # looked up by DOI: the body XML does not repeat the title
+    if (r := keep(_pmc_text(rec, client), "PubMed Central", front=title + "\n")):
+        return r
     if (aid := _arxiv_id_from_openalex_record(rec)) and (r := keep(_from_url(f"https://arxiv.org/pdf/{aid}", client), "arXiv")):
         return r
     for u in _candidates(rec)[:6]:

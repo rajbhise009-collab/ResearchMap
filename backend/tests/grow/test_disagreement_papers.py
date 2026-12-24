@@ -163,3 +163,35 @@ def test_the_address_checked_is_the_address_connected_to(local_site, monkeypatch
     with D.public_client(timeout=3) as c, pytest.raises(httpx.ConnectError):
         c.get(f"http://rebind.test:{port}/x.pdf")
     assert opened == ["93.184.215.14"] and hits == []
+
+
+def _client(serve):
+    import httpx
+    return httpx.Client(transport=httpx.MockTransport(serve))
+
+
+def test_downloads_are_bounded(monkeypatch):
+    import httpx
+    big = b"<html>" + b"a" * 5_000_000
+
+    def serve(req):
+        p = req.url.path
+        if p == "/loop":
+            return httpx.Response(302, headers={"location": "/loop"})
+        if p == "/zip":
+            return httpx.Response(200, headers={"content-encoding": "gzip"}, stream=httpx.ByteStream(b"x"))
+        return httpx.Response(200, stream=httpx.ByteStream(big if p == "/page" else b"%PDF" + b"0" * 2000))
+    with _client(serve) as c:
+        assert D._get(c, "https://x.test/loop") is None                      # endless redirects
+        assert D._get(c, "https://x.test/zip") is None                       # compressed although asked not to
+        assert D._get(c, "https://x.test/pdf", limit=1000) is None           # over the size limit
+        assert D._get(c, "https://x.test/pdf")[1][:4] == b"%PDF"
+        assert D._get(c, "https://x.test/page", limit=len(big)) is not None  # a page is not a PDF: only its head is needed
+
+
+def test_the_pdf_link_is_read_from_the_page_head_quickly():
+    import time as T
+    assert D._pdf_link('<head><META content="/a.pdf" NAME="citation_pdf_url"></head>') == "/a.pdf"
+    t0 = T.time()
+    assert D._pdf_link("<meta" * 400_000) is None
+    assert T.time() - t0 < 3
