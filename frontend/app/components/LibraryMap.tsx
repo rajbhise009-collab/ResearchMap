@@ -75,7 +75,7 @@ export default function LibraryMap({ slug }: { slug: string }) {
               <p className="lmap-caption">Each dot is one of {terrain.n} papers. {terrain.caption.replace(/^Each dot is one paper\.\s*/, "")}</p>
             </>
           ) : (
-            <><p className="muted">This library&rsquo;s map is drawn on the next weekly update. Until then its marks are listed below.</p>{zero}</>
+            <><p className="muted">This library&rsquo;s map is drawn with the next update. Until then its marks are listed below.</p>{zero}</>
           )}
         </div>
         <aside className="lmap-side">

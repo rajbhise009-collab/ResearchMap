@@ -39,7 +39,7 @@ export default function Method() {
           <li><strong>Collect</strong><span>Papers on one subject come from open sources and are sorted by fixed keyword rules.</span></li>
           <li><strong>Read</strong><span>A language model turns each paper into notes (claims, methods, limits, open questions) and answers narrow yes-or-no questions about one pair at a time. It never counts, ranks or picks what to show.</span></li>
           <li><strong>Connect and count</strong><span>Ordinary code links the notes across papers, counts, ranks and picks what to show. Every rule is written below.</span></li>
-          <li><strong>Redraw weekly</strong><span>New papers are added each week; every change to a question is dated and kept.</span></li>
+          <li><strong>Look again weekly</strong><span>A weekly run looks for new papers. The maps are redrawn when it adds some; every change to a question is dated and kept.</span></li>
         </ol>
         <p className="small muted">Open any part below for the detail: <a href="#pipeline">the pipeline</a>,{" "}
           <a href="#checked">what was checked</a>, <a href="#tested">whether it has been tested</a>,{" "}
@@ -75,7 +75,7 @@ export default function Method() {
           page sets the two studies side by side, field by field, with the sentence behind
           every value, and code adds one label (for example &ldquo;differs in
           population&rdquo; or &ldquo;not enough information&rdquo;). The label never changes
-          the AI check result. Each week the papers are also checked against Crossref and OpenAlex
+          the AI check result. A weekly run also checks the papers against Crossref and OpenAlex
           for corrections and retractions. A retracted paper is flagged on its page, and a
           correction or retraction appears in the history of each question that rests on it.</li>
         <li><strong>Record.</strong> Every open question, disagreement and recurring limit

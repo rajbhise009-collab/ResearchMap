@@ -16,7 +16,7 @@ export interface FooterLibItem { slug: string; name: string; n_papers: number; r
 // Only real, statically known routes: a not-found page is prerendered once but shown at any address, so the address the
 // browser has (/gap/no-such-gap) never equals the one it was built for, and choosing a variant from it would make the
 // server and client HTML differ (React error 418). Unknown addresses therefore get the full variant on both sides.
-const COMPACT = new Set(["/about", "/method", "/accuracy", "/privacy", "/terms", "/contact"]);
+const COMPACT = new Set(["/about", "/method", "/accuracy", "/privacy", "/terms", "/contact", "/check"]);
 
 export default function FooterLibs({ label, intro, items, sources, children }: {
   label: string; intro: string; items: FooterLibItem[]; sources: string[]; children: ReactNode;

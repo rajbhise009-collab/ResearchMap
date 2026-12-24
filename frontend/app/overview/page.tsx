@@ -50,7 +50,7 @@ export default function Overview() {
             ))}
           </ul>
           <p><Link prefetch={false} href="/questions/?status=open">All {kindCounts().open} open questions</Link>{" "}
-            <span className="small muted">Shown here: picked by code each week, not ranked.</span></p>
+            <span className="small muted">Shown here: picked by code, not ranked.</span></p>
         </section>
       )}
 

@@ -291,7 +291,7 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
                   )}
                 </li>
               ))}
-              <li className="recheck"><time>Every week</time>Rechecked when new papers join the library. Changes appear here with a date.</li>
+              <li className="recheck"><time>Next</time>Rechecked when new papers join the library. Changes appear here with a date.</li>
             </ol>
           </section>
           <details className="rail-card panel" open>

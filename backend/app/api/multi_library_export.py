@@ -49,6 +49,11 @@ def _slug(text: str) -> str:
 # The one place that lists all three libraries. If a fourth is added, the
 # manifest grows here and the frontend selector picks it up automatically.
 
+# what a pair checked a second time was read against (contradiction_recheck.json), in the reader's words
+AGAINST = {"full text": "AI-checked against the full text of both papers", "abstracts": "AI-checked against the abstracts",
+           "full text of one paper": "AI-checked against the full text of one paper and the abstract of the other"}
+
+
 def _doubt_for(slug: str, a_pid: str | None, b_pid: str | None, verdict: str) -> str | None:
     p = REPO_ROOT / "data" / "domains" / slug / "reasoning" / "audit_doubts.json"
     if not p.exists():
@@ -331,8 +336,8 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
                 "why": c.get("explanation", "")[:400],
                 "verdict": verdict,
                 "verdict_label": make_verdict_label(verdict, c["audit"].get("less_sure", False)),
-                "verdict_reason": c["audit"].get("reason", ""),
-                "verdict_basis": c["audit"].get("basis", ""),
+                "verdict_reason": c["audit"].get("recheck_reason") or c["audit"].get("reason", ""),
+                "verdict_basis": (AGAINST.get(c["audit"].get("checked_against")) or c["audit"].get("basis", "")),
                 "verdict_topic": c["audit"].get("topic", ""),
                 # Our own published doubt about this verdict, if any
                 # (reasoning/audit_doubts.json); the verdict is unchanged.

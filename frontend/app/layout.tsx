@@ -63,7 +63,7 @@ export const viewport: Viewport = {
 // The footer's links, in the sidebar's own order and words: the application, how it is checked, the project.
 const FOOT_LINKS: Array<[string, Array<[string, string]>]> = [
   ["ResearchMap", [["/overview/", "Product"], ["/gaps/", "What we found"], ["/papers/", "Papers"], ["/saved/", "Saved"]]],
-  ["How it is checked", [["/method/", "Methodology"], ["/accuracy/", "Accuracy"], ["/documentation/", "Documentation"]]],
+  ["How it is checked", [["/method/", "Methodology"], ["/accuracy/", "Accuracy"], ["/check/", "Check a record"], ["/documentation/", "Documentation"]]],
   ["About", [["/about/", "About"], ["/contact/", "Contact · report a problem"], ["/privacy/", "Privacy"], ["/terms/", "Terms"]]],
 ];
 // Next's metadata.icons doesn't apply basePath — it emits the raw URL as
