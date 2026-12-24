@@ -160,7 +160,7 @@ if (built) {
       const title = unescape((page.match(/<title>([^<]*)<\/title>/) || [])[1] || "");
       const generic = /two papers (disagree on the finding|may disagree)/i.test(it.consumer.headline);
       if (it.verdict === "unaudited" || (generic && ["artifact", "duplicate"].includes(it.verdict))) {
-        const kind = it.verdict === "unaudited" ? "Possible disagreement: “" : it.less_sure ? "Less sure: “" : "Set aside: “";
+        const kind = it.verdict === "unaudited" ? "Not yet checked: “" : it.less_sure ? "Possible disagreement (less sure): “" : "Set aside: “";
         // a pair without a title of its own is named by its two papers (lib/pairTitle.ts): both must be in the page's heading
         const h1 = unescape((page.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || "").replace(/<!-- -->/g, "");
         const pair = [...it.slug.matchAll(/openalex-(w\d+)/g)].map((m) => names.get(m[1].toUpperCase()) ?? "");

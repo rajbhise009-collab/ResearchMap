@@ -27,14 +27,14 @@ export default function Terms() {
           without any guarantee that they are complete, correct or fit for a purpose.</li>
         <li><strong>Check the sources.</strong> Every result links to the papers behind it.
           Read them before relying on anything shown here.</li>
-        <li><strong>Data.</strong> Paper metadata comes from OpenAlex (CC0), with further
+        <li><strong>Data.</strong> Paper metadata comes from OpenAlex and is free to reuse with no conditions (CC0), with further
           sources credited in the footer of every page. Paper text belongs to its authors and
           publishers; this site shows short extracted claims and links, never full text.</li>
         <li><strong>Copyright.</strong> The site&rsquo;s code and the original text written for it
           are &copy; {site.copyrightYear} {site.copyrightOwner}, all rights reserved; they are not
           licensed for reuse{licence && site.repoIsPublic ? <> (<a href={licence}>licence</a>)</> : null}.
           This does not extend to material that belongs to others: paper metadata comes from
-          OpenAlex (CC0), and paper titles, abstracts and quoted text belong to their authors and
+          OpenAlex and is free to reuse with no conditions (CC0), and paper titles, abstracts and quoted text belong to their authors and
           publishers.</li>
         <li><strong>Not affiliated.</strong> {NON_AFFILIATION}</li>
         <li><strong>Using the site.</strong> You are welcome to read, link to and share individual

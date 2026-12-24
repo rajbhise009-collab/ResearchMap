@@ -15,12 +15,17 @@ function readJson<T>(rel: string, fallback: T): T {
 export interface HistoryEvent {
   date: string | null; event: string; detail: string; paper_ids: string[]; source?: string;
 }
+export type CheckedAgainst = "full text" | "abstracts" | "full text of one paper";
 export interface RecordSummary {
   qid: string; kind: "open question" | "disagreement" | "limitation"; library: string; title: string; title_full?: string;
+  /** "ai": a plain title written by AI from the paper's sentence or the two claims (data/titles/) */
+  title_by?: "ai"; checked_against?: CheckedAgainst;
   status: "listed" | "no longer listed"; verdict: string | null; first_seen: string | null;
   result_path: string | null; events: number;
 }
 export interface QuestionRecord extends Omit<RecordSummary, "events"> {
+  /** the paper's own sentence an open question's title was written from */
+  paper_words?: string;
   result_slug: string; paper_ids: string[]; history: HistoryEvent[];
   label?: { name: string; why: string; since?: string; pending_since?: string };
   related_proposals: Array<{ qid: string; why: string }>; related_note: string;
@@ -62,8 +67,8 @@ export function recordForResult(slug: string): string | null {
 // A word first, a shape second, never colour alone (the colour only tints
 // the shape). Used by every template.
 
-import { STATUS, type StatusKey } from "./status";
-export { STATUS };
+import { STATUS, statusWord, plainCheck, type StatusKey } from "./status";
+export { STATUS, statusWord, plainCheck };
 export type { StatusKey };
 
 export function statusOf(r: Pick<RecordSummary, "kind" | "status" | "verdict" | "title">, history?: HistoryEvent[]): StatusKey {
@@ -72,6 +77,7 @@ export function statusOf(r: Pick<RecordSummary, "kind" | "status" | "verdict" | 
     const d = (last?.detail || "").toLowerCase();
     if (d.startsWith("now addressed")) return "addressed";
     if (d.startsWith("partly addressed")) return "partly";
+    if (d.startsWith("study-specific note")) return "study-note";
     return "gone";
   }
   if (r.kind === "disagreement") {

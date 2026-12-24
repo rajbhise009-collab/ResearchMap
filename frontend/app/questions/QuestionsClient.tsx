@@ -4,15 +4,20 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import ExportButtons from "../components/ExportButtons";
 import StatusLine from "../components/StatusLine";
+import TitleSource from "../components/TitleSource";
 import { shortDate } from "../components/StatusChange";
 import { Glyph } from "../components/Glyph";
 import { STATUS, type StatusKey } from "../../lib/status";
 import { Select, TextInput } from "../components/Controls";
 
 interface Item { qid: string; kind: string; library: string; title: string; title_full?: string; first_seen: string | null;
-                 statusKey: string; events: number; raised?: number | null }
-// The kind as a visitor names it (the spec's vocabulary); only open questions are the papers' own words.
+                 statusKey: string; events: number; raised?: number | null;
+                 word?: string; title_by?: "ai"; paper_words?: string }
+// The kind as a visitor names it (the spec's vocabulary). A title is set as the paper's own words only where nobody rewrote it.
 const KIND: Record<string, string> = { "open question": "Open question", disagreement: "Disagreement", limitation: "Recurring limit" };
+
+/** Each explained in one sentence above the list whenever it holds any. */
+const EXPLAINED: StatusKey[] = ["less-sure", "set-aside", "study-note"];
 
 const saysKind = (status: string | undefined, kind: string) =>
   !!status && (status.startsWith(KIND[kind] ?? kind) || (KIND[kind] ?? kind).startsWith(status));
@@ -42,7 +47,9 @@ export default function QuestionsClient({ items, libs, statuses }: {
     if (u.href !== window.location.href) history.replaceState(history.state, "", u.pathname + u.search + u.hash);
   }, [ready, lib, kind, status]);
   const shown = items.filter((i) => (!lib || i.library === lib) && (!kind || i.kind === kind)
-    && (!status || i.statusKey === status) && (!q || i.title.toLowerCase().includes(q.toLowerCase())));
+    && (status ? i.statusKey === status : i.statusKey !== "study-note")
+    && (!q || `${i.title} ${i.paper_words ?? ""}`.toLowerCase().includes(q.toLowerCase())));
+  const notes = items.filter((i) => i.statusKey === "study-note").length;
   const counts = shown.reduce<Record<string, number>>((m, i) => ({ ...m, [i.statusKey]: (m[i.statusKey] || 0) + 1 }), {});
   return (
     <>
@@ -66,9 +73,11 @@ export default function QuestionsClient({ items, libs, statuses }: {
         {(counts.unchecked ?? 0) > 0 && shown.length > counts.unchecked &&
           <span className="counts-note">Flagged pairs that nobody has checked yet come last.</span>}
       </p>
-        <ExportButtons name="researchmap-questions" rows={() => shown.map((i) => ({ record: i.qid, title: i.title, kind: i.kind,
-          library: libName.get(i.library) ?? i.library, status: statuses[i.statusKey] ?? i.statusKey, first_seen: i.first_seen ?? "", link: `/q/${i.qid}/` }))} />
+        <ExportButtons name="researchmap-questions" rows={() => shown.map((i) => ({ record: i.qid, title: i.title, title_by: i.title_by ? "AI" : "", paper_words: i.paper_words ?? "", kind: i.kind,
+          library: libName.get(i.library) ?? i.library, status: i.word ?? statuses[i.statusKey] ?? i.statusKey, first_seen: i.first_seen ?? "", link: `/q/${i.qid}/` }))} />
       </div>
+      {EXPLAINED.filter((k) => counts[k]).map((k) => <p key={k} className="small muted">{STATUS[k].explain}</p>)}
+      {!status && notes > 0 && <p className="small muted">{notes} study-specific notes are not in this list. Choose that status to see them.</p>}
       {shown.length === 0 ? (
         <p className="empty-state">No record matches these filters. Clear the search or choose “All”.</p>
       ) : (
@@ -76,10 +85,13 @@ export default function QuestionsClient({ items, libs, statuses }: {
         <ul className="record-list cap-list stagger">
           {shown.map((i) => (
             <li key={i.qid}>
-              <span className="rl-meta"><StatusLine status={i.statusKey as StatusKey} />
+              <span className="rl-meta">{i.word
+                ? <span className={`status status-${i.statusKey}`}><Glyph shape={STATUS[i.statusKey as StatusKey].shape} /><span>{i.word}</span></span>
+                : <StatusLine status={i.statusKey as StatusKey} />}
                 {saysKind(statuses[i.statusKey], i.kind) ? "" : ` · ${KIND[i.kind] ?? i.kind}`} · {libName.get(i.library) ?? i.library}
                 {i.kind === "open question" && ` · Raised in ${i.raised ? `a ${i.raised} paper` : "a paper"}, as extracted`}</span>
-              <Link prefetch={false} className={i.kind === "open question" ? "rl-title" : "rl-title rl-ours"} href={`/q/${i.qid}/`} title={i.title_full}>{i.title}</Link>
+              <Link prefetch={false} className={i.kind === "open question" && !i.title_by ? "rl-title" : "rl-title rl-ours"} href={`/q/${i.qid}/`} title={i.title_full}>{i.title}</Link>
+              <TitleSource by={i.title_by} words={i.paper_words} />
               <span className="rl-meta">Record {i.qid} · first seen {shortDate(i.first_seen)} · {i.events} event{i.events === 1 ? "" : "s"}</span>
             </li>
           ))}

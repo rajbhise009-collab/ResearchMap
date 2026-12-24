@@ -3,6 +3,7 @@
 // here looks like a score, a rank or a grade.
 import { useId, useState } from "react";
 import { useLabels, labelOf } from "../../lib/labels";
+import { plainCheck } from "../../lib/status";
 import { longDate } from "./StatusChange";
 
 export function LabelBadgeView({ name, definition, since, pending, pendingNote }: {
@@ -18,7 +19,7 @@ export function LabelBadgeView({ name, definition, since, pending, pendingNote }
       {pending && <span className="lbl-pending">Pending review since {longDate(pending)}</span>}
       {open && (
         <span id={id} className="lbl-why" role="note">
-          {definition}{since ? ` Set on ${longDate(since)}.` : ""}{pending && pendingNote ? ` ${pendingNote}` : ""}
+          {plainCheck(definition)}{since ? ` Set on ${longDate(since)}.` : ""}{pending && pendingNote ? ` ${pendingNote}` : ""}
         </span>
       )}
     </span>
