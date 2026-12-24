@@ -211,8 +211,8 @@ written down so a reader can weigh them (generated from each library's
 `reasoning/audit_doubts.json` by `backend/app/corpus/audit_doubts.py`):
 
 <!-- gen:audit-doubts -->
-- **Diet & mortality.** We doubt our own "disagreement" verdict on red meat / stroke: one paper reports no link while the other gives a risk per 100 g a day — the same kind of difference in how results were measured that got the triglyceride pair set aside. The verdict is unchanged; the pair has been added to a packet for expert review (not yet sent).
-- **Diet & mortality.** We doubt our own "disagreement" verdict on red meat / type 2 diabetes: one paper is about unprocessed red meat and the other about red meat in general, which may not be the same exposure. The verdict is unchanged; the pair has been added to a packet for expert review (not yet sent).
+- **Diet & mortality.** We doubt our own "disagreement" verdict on red meat / stroke: one paper reports no link while the other gives a risk per 100 g a day — the same kind of difference in how results were measured that got the triglyceride pair set aside. It was read again on 2026-12-24 and set aside: The 2010 pooled estimate (RR 1.17, CI 0.40 to 3.43, two studies) is too imprecise to clash with the later 11% higher risk; the numbers agree.
+- **Diet & mortality.** We doubt our own "disagreement" verdict on red meat / type 2 diabetes: one paper is about unprocessed red meat and the other about red meat in general, which may not be the same exposure. It was read again on 2026-12-24 and set aside: The two estimates are almost the same: RR 1.16 per 100 g a day (CI 0.92 to 1.46) in 2010 and 1.17 (1.08 to 1.26) in 2019. Only the precision changed.
 - **ML fairness.** 123 of this library's classifier verdicts are for pairs outside the ones we report: 113 were made with a looser matching setting than the library's documented one (similarity below 0.80; iteration 3 ran at 0.72 with up to 4 matches per claim), and 10 no longer rank among each claim's top 2 matches. None of them is a disagreement, and none is counted.
 <!-- /gen:audit-doubts -->
 
