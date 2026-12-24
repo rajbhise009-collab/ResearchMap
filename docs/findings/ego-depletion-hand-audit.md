@@ -105,7 +105,7 @@ the label is "not enough information" rather than a guess.
 | `differs in measurement` | 1 | 0 | 0 |
 | `differs in outcome definition` | 0 | 1 | 0 |
 | `differs in population` | 0 | 1 | 0 |
-| `not enough information` | 13 | 40 | 6 |
+| `not enough information` | 7 | 46 | 6 |
 <!-- /gen:ego-labels -->
 
 Read the table as a limit of the notes, not as a second opinion on the

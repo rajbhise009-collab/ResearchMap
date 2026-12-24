@@ -353,7 +353,7 @@ export default function Landing() {
         <header className="lp-head"><p className="lp-k">Capabilities</p>
           <h2 id="final-h" className="lp-h2">Start with a question you care about</h2></header>
         <ul className="fs-do">
-          {[["/library/", "Search one field's papers", "Typo-forgiving, in your browser; says plainly when nothing matches."],
+          {[["/library/", "Open one field", "Its map, its papers and everything found in it, with the limits stated."],
             ["/explore/", "Explore the evidence", "A coverage map by library, and a sortable matrix of findings by paper."],
             ["/questions/", "Read question records", "Status, why it has that status, the papers behind it and a dated history."],
             ["/papers/", "Check a paper", "What was extracted, what was not, and the closest source sentence for each claim."],

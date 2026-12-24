@@ -275,7 +275,9 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
         a_text = c.get("a_text", "")
         b_text = c.get("b_text", "")
         if verdict in ("artifact", "duplicate"):
-            base = make_set_aside_title(verdict, topic, a_text, b_text, c["audit"].get("less_sure", False))
+            # a pair that has its own written question keeps it, after the words that say how it was judged
+            base = ((f"Possible disagreement (less sure): {c['display_title']}" if c["audit"].get("less_sure") else f"Set aside: {c['display_title']}")
+                    if c.get("display_title") else make_set_aside_title(verdict, topic, a_text, b_text, c["audit"].get("less_sure", False)))
         else:
             base = c.get("display_title") or make_title(topic, a_text, b_text)
         # The whole first sentence of the reason; dedupe_titles_both cuts it
@@ -329,7 +331,7 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
             "consumer": {
                 "headline": headline,
                 **({"headline_full": headline_full} if headline_full != headline else {}),
-                **({"title_by": "ai"} if headline == c.get("display_title") else {}),
+                **({"title_by": "ai"} if c.get("display_title") and headline.endswith(c["display_title"]) else {}),
                 "kind": "A disagreement between papers",
                 "kind_id": "disagreement",
                 "strength": _verdict_strength.get(verdict, "Unverified lead"),

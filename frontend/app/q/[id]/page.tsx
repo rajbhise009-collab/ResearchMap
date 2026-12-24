@@ -63,7 +63,7 @@ function readOptional<T>(rel: string): T | null {
 // Written by track B's and the lead's steps when they have run; absent until then.
 type Extra = { title_by?: "ai"; paper_words?: string; checked_against?: "full text" | "abstracts" | "full text of one paper" };
 const CHECKED: Record<string, string> = { "full text": "AI-checked against full text", abstracts: "AI-checked against abstracts",
-  "full text of one paper": "AI-checked against the full text of one paper" };
+  "full text of one paper": "AI-checked against the full text of one paper and the abstract of the other" };
 type Cell = "none yet" | "not reported" | "value";
 const cellState = (v: unknown): Cell => (v === "not yet extracted" ? "none yet"
   : v == null || v === "null" || v === "not reported" || (Array.isArray(v) && !v.length) ? "not reported" : "value");
@@ -135,8 +135,9 @@ export default function QuestionRecordPage({ params }: { params: { id: string } 
           <p className="rec-status">
             <StatusLine status={status} word={word} />
             <span className="muted">
-              {isDis && r.verdict && r.verdict !== "unaudited" ? ` checked by AI during the build${checked?.date ? ` on ${dateOf(checked.date)}` : ""}`
-                : isOpen ? " no later paper here was found to take it up"
+              {isDis && r.verdict && r.verdict !== "unaudited" ? ` checked by AI ${r.checked_against && CHECKED[r.checked_against] ? CHECKED[r.checked_against].replace("AI-checked ", "") : "during the build"}${checked?.date ? ` on ${dateOf(checked.date)}` : ""}`
+                : status === "study-note" ? " the authors’ own to-do for their one study; not counted as an open question"
+                : status === "open" ? " no later paper here was found to take it up"
                 : status === "unchecked" ? " flagged by code; not checked by AI or a person" : ""}
             </span>
           </p>
