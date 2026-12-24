@@ -29,14 +29,20 @@ def real_clients() -> Clients:
     from backend.app.extraction.llm_client import GeminiLLMClient
     from backend.app.refresh.weekly_candidates import LiveOpenAlexClient
     from backend.app.relationships.embeddings import GeminiEmbeddingClient
-    model = get_settings().gemini_model
+    from backend.app.grow import credit
+    model, purse = get_settings().gemini_model, credit.Purse()
     try:
         batch = GeminiBatchClient(model_name=model)          # validates the model exists
     except Exception as e:  # noqa: BLE001
-        raise GrowStop(f"Gemini model unavailable: {type(e).__name__}",
-                       f"The configured model ({model}) could not be used. Check that the "
-                       "GEMINI_API_KEY secret is valid and that the model still exists; "
-                       "change GEMINI_MODEL in the workflow if Google retired it.") from None
+        why = credit.refusal(e)
+        if why:                                              # out of credit: the free steps still run
+            purse.refuse("gemini", why)
+            batch = GeminiBatchClient(model_name=model, validate_model=False)
+        else:
+            raise GrowStop(f"Gemini model unavailable: {type(e).__name__}",
+                           f"The configured model ({model}) could not be used. Check that the "
+                           "GEMINI_API_KEY secret is valid and that the model still exists; "
+                           "change GEMINI_MODEL in the workflow if Google retired it.") from None
     http = httpx.Client(timeout=25.0, follow_redirects=True,
                         headers={"User-Agent": "ResearchMap/0.3 weekly-grow"})
     from backend.app.grow import haiku
@@ -47,11 +53,13 @@ def real_clients() -> Clients:
         embed=GeminiEmbeddingClient(stage="grow_embed"),
         llm=GeminiLLMClient(validate_model=False),
         fulltext=lambda e, r: retrieve_fulltext_one(e, r, client=http),
+        purse=purse,
     )
 
 
 def make_clients() -> Clients:
+    from backend.app.grow import credit
     if os.environ.get("GROW_MOCK") == "1":
         from backend.app.grow.mocks import mock_clients
-        return mock_clients(os.environ.get("GROW_MOCK_FIXTURE"))
-    return real_clients()
+        return credit.wrap(mock_clients(os.environ.get("GROW_MOCK_FIXTURE")))
+    return credit.wrap(real_clients())

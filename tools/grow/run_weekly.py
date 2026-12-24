@@ -282,6 +282,7 @@ def regenerate() -> None:
     sh([PY, "-m", "backend.app.api.accuracy"])                    # /accuracy figures, from data only
     sh([PY, "-m", "backend.app.api.datasets"])                    # shared-data counts per library
     sh([PY, "-m", "backend.app.api.explainer"])                   # disagreement explainers (code-made labels)
+    sh([PY, "-m", "backend.app.grow.home"])                       # home page: first disagreement, and dates of what really happened
     # Share images only when what they show changed (PNG bytes churn otherwise).
     facts = {l["slug"]: l for l in json.loads((DATA / "site-facts.json").read_text())["libraries"]}
     mp = FE / "public" / "og" / "manifest.json"
@@ -447,6 +448,60 @@ def claims_gate(built: bool) -> dict:
            check=False, timeout=600, no_secrets=True)
     say(f"gate {'PASS' if r.returncode == 0 else 'FAIL'}: {CLAIMS_GATE}")
     return _gate_result(CLAIMS_GATE, r)
+
+
+def retractions_step() -> str:
+    """OpenAlex's is_retracted flag for every paper on the site (free: 50 ids
+    per call). Never blocks the run, and never replaces the last complete
+    check with a partial one."""
+    if os.environ.get("GROW_MOCK") == "1":
+        return "retractions check: not run in a mock run"
+    from backend.app.corpus import retractions as R
+    from backend.app.ingestion.openalex import OpenAlexClient
+    try:
+        papers, old = R.library_papers(), R.load()
+        owners: dict[str, list[str]] = {}
+        for slug, wids in papers.items():
+            for w in wids:
+                owners.setdefault(w, []).append(slug)
+        with OpenAlexClient() as c:
+            rec = R.check(c, papers)
+            if rec["n_found"] < 0.9 * rec["n_checked"]:
+                return (f"retractions check incomplete ({rec['n_found']} of {rec['n_checked']} papers answered); "
+                        "the last complete check is kept")
+            rec["resolved"] = R.resolve_missing(c, rec, owners)
+        # an id that could not be looked up today keeps what is known about it
+        known = (old.get("resolved") or {}).get("merged") or {}
+        rec["resolved"]["merged"] = {**{w: known[w] for w in rec["not_found_in_openalex"] if w in known},
+                                     **rec["resolved"]["merged"]}
+        R.RECORD.write_text(json.dumps(rec, indent=1, ensure_ascii=False) + "\n")
+        return f"retractions check: {rec['n_checked']} papers, {len(rec['retracted'])} flagged by OpenAlex"
+    except Exception as e:  # noqa: BLE001
+        return f"retractions check failed ({type(e).__name__}); the next run tries again"
+
+
+def site_papers() -> dict[str, set[str]]:
+    """The papers each library shows on the site as it stands."""
+    return {slug: {p["wid"] for p in json.loads((d / "papers.json").read_text())["items"]} for slug, d in libs_built()}
+
+
+def hold_papers(p1: list[dict], published: dict[str, set[str]], ref: dt.date, slugs=None) -> None:
+    """Before any rebuild: a paper read but not indexed yet (no money for the
+    embedding) waits off the site, and this run's report says so instead of
+    counting it as added (core.hold_waiting)."""
+    from backend.app.grow import core
+    for slug in slugs or core.grow_slugs():
+        for e in core.hold_waiting(slug, published=published.get(slug, set()), ref=ref):
+            pid = f"openalex:{e['wid']}"
+            row = next((r for r in p1 if r["slug"] == slug and pid in r.get("added", [])), None)
+            if row is None:
+                row = next((r for r in p1 if r["slug"] == slug), None)
+                if row is None:
+                    p1.append(row := {"slug": slug, "status": "nothing pending", "added": []})
+            row["added"] = [x for x in row.get("added", []) if x != pid]
+            row["added_titles"] = [t for t in row.get("added_titles", []) if t != e.get("title")]
+            row.setdefault("waiting", []).append(e.get("title") or e["wid"])
+            say(f"waiting {slug}: {e['wid']} is read but not indexed yet; it is not on the site")
 
 
 def fingerprint(date: str, gate_res: list[dict] | None, ledger: tuple[float, float],
@@ -626,12 +681,16 @@ def unexplained(diff: dict) -> list[str]:
 
 
 def issue_body(date, status, *, p1, p2, diff, spent, ledger, budget, gate_res, branch=None,
-               stop=None, live=None, money=None, builds=None, note=None, plan_info=None) -> str:
+               stop=None, live=None, money=None, builds=None, note=None, plan_info=None, skipped=None) -> str:
     L = [f"**Status:** {status}", ""]
     if note:
         L += [f"> {note}", ""]
     if stop:
         L += ["## What stopped the run", "", stop[0], "", "## What you need to do", "", stop[1], ""]
+    if skipped:
+        L += ["## Skipped for lack of money", ""] + [f"- {x}" for x in skipped] + [
+              "", "Nothing already paid for was lost, and nothing is paid for twice. The free steps still ran: "
+              "corrections and retractions, rebuilding the site, the publish checks.", ""]
     if money:
         L += ["## Money", "",
               f"- remaining: **₹{money['remaining_inr']:.2f}** of the ₹{money['ceiling_inr']:.0f} ceiling "
@@ -913,6 +972,45 @@ def recover_on_main(date: str) -> dict:
     return {"ok": True, "gate_res": res, "branches": names, "sha": sha, "diff": diff}
 
 
+def money_note(cl, why: str | None = None) -> str:
+    """The Issue's first line when paid steps were skipped: the provider
+    refused (its account is empty), or our own money rule said no."""
+    from backend.app.grow import credit
+    refused = getattr(getattr(cl, "purse", None), "refused", None) or {}
+    if refused:
+        who = "; ".join(f"{credit.NAMES[p]}: {w}" for p, w in sorted(refused.items()))
+        return (f"Out of credit at the provider ({who}). Paid steps stopped there; the free steps ran and the site "
+                "says only what really happened. This is not a site failure. " + " ".join(
+                    CREDIT_ACTION[p] for p in sorted(refused)) + " The next run picks up what was skipped.")
+    if "Anthropic:" in (why or ""):
+        return "Budget exhausted (Claude, Anthropic): " + CREDIT_ACTION["anthropic"]
+    return "Budget exhausted: " + BUDGET_EXHAUSTED_ACTION
+
+
+def skipped_lines(p1: list[dict], p2: list[dict], builds: list[dict], *, searched: bool) -> list[str]:
+    """What this run did not do for lack of money, one line each."""
+    out = [] if searched else ["new papers: none searched for, none sent for reading (no money this run)"]
+    for r in p1:
+        fo = r.get("followon") or {}
+        if fo.get("money_refused"):
+            n = fo.get("disagreement_unchecked_pairs")
+            out.append(f"{r['slug']}: paid checks of its papers stopped ({redact(fo['money_refused'])})"
+                       + (f"; {n} pairs of claims not compared yet" if n else ""))
+        if r.get("waiting"):
+            out.append(f"{r['slug']}: {len(r['waiting'])} paper(s) read but not on the site yet (their claims could "
+                       "not be indexed): " + "; ".join(r["waiting"]))
+    out += [f"{r['slug']}: new papers found but not sent for reading ({r['note']})" for r in p2
+            if r.get("no_money")]
+    out += [f"new library {b['slug']}: {b['status']}" for b in builds if b.get("no_money")]
+    return out
+
+
+CREDIT_ACTION = {
+    "gemini": ("Add credit for the Gemini API in Google AI Studio (Billing), then record the top-up in "
+               "config/money.json (tools/money/topup.py --provider gemini)."),
+    "anthropic": ("Add credit in the Claude Console (Billing), then record the top-up in config/money.json "
+                  "(tools/money/topup.py --provider anthropic)."),
+}
 BUDGET_EXHAUSTED_ACTION = (
     "No new spending until there is money. The site stays as it is, and batches already submitted are still "
     "collected. To continue, either (a) open the Google Cloud console's billing page, read what has actually "
@@ -941,6 +1039,7 @@ def main() -> int:
     budget = core.Budget(0.0)
     mstat: dict = {}
     note = None
+    published: dict[str, set[str]] = {}
     recovery_failed: dict | None = None
     recovered: dict | None = None
     dry_fail: list[dict] = []
@@ -1051,6 +1150,7 @@ def main() -> int:
         cl = make_clients()
         record_run(date)       # clients built (secrets present): pushed with the first checkpoint
         before = items_snapshot()
+        published = site_papers()
         # Phase 1a: collect earlier runs' growth batches (already paid for),
         # and finish any sync extraction a stopped run left (free, from the cache)
         collected: dict[str, dict] = {}
@@ -1062,10 +1162,25 @@ def main() -> int:
             try:
                 r = core.collect(slug, cl, ref=ref)
             except Exception as e:  # noqa: BLE001
-                raise core.GrowStop(f"Gemini or data error while collecting {slug}: {type(e).__name__}: {e}",
-                                    "Usually transient (retried with backoff already). Nothing is lost: the "
-                                    "saved batch state and the ledger were committed, and next week's run "
-                                    "resumes. To retry sooner, run “Weekly grow” from the Actions tab.") from None
+                why = core.money_error(e)
+                if why is None:
+                    raise core.GrowStop(f"Gemini or data error while collecting {slug}: {type(e).__name__}: {e}",
+                                        "Usually transient (retried with backoff already). Nothing is lost: the "
+                                        "saved batch state and the ledger were committed, and next week's run "
+                                        "resumes. To retry sooner, run “Weekly grow” from the Actions tab.") from None
+                holder = json.loads(core.pending_path(slug).read_text()).get("provider") or "gemini"
+                cl.purse.refuse(holder, why)               # it answers nothing without credit: start no paid work there
+                note = money_note(cl)
+                if holder == "gemini":
+                    budget.weekly_inr = 0.0
+                r = {"slug": slug, "status": f"its batch waits, already paid for ({why})", "added": []}
+            back = core.release_waiting(slug, ref=ref)     # read by an earlier run, not indexed then
+            if back:
+                r["added"] = r["added"] + [f"openalex:{e['wid']}" for e in back]
+                r["added_titles"] = r.get("added_titles", []) + [e["title"] for e in back]
+                r["status"] = "collected" if r["status"] == "nothing pending" else r["status"]
+                r.setdefault("failed", [])
+                say(f"collect {slug}: {len(back)} paper(s) that waited for an earlier run's money are back")
             say(f"collect {slug}: {r['status']} added={len(r['added'])}")
             collected[slug] = r
         # Phase 1b: budget-gated follow-on checks, in the FAIR order (owed work
@@ -1076,7 +1191,7 @@ def main() -> int:
         for slug in core.fair_order(list(collected), "followon"):
             r = collected[slug]
             try:
-                r["followon"] = core.followon(slug, cl, budget)
+                r["followon"] = core.followon(slug, cl, budget, hold=lambda s_: hold_papers(p1 + [r], published, ref, [s_]))
             except Exception as e:  # noqa: BLE001
                 raise core.GrowStop(f"Gemini or data error in the follow-on checks for {slug}: "
                                     f"{type(e).__name__}: {e}",
@@ -1088,33 +1203,37 @@ def main() -> int:
             if owed:
                 r["followon_owed"] = owed
             if r["followon"].get("money_refused"):
-                note = "Budget exhausted: " + BUDGET_EXHAUSTED_ACTION
-                budget = core.Budget(0.0)          # nothing new for the rest of this run
+                note = money_note(cl, r["followon"]["money_refused"])
+                budget.weekly_inr = 0.0            # nothing new for the rest of this run
         budget.held = 0.0
         p1.extend(collected[s_] for s_ in collected)
+        hold_papers(p1, published, ref)
         checkpoint(date, "collected and checked")
         # Libraries being built by the workflow: finish them (already paid for)
         for lib in queued.building():
             fo_ok, fo_why = queued_finish_followon(manual=manual, build_queued=build_queued, no_new_paid=no_new_paid)
+            broke = bool(cl.purse and "gemini" in cl.purse.refused)
+            if broke:
+                fo_ok, fo_why = False, "the provider is out of credit"
             try:
                 with queued_money(run_budget):
                     r = queued.finish(lib, cl, mock=cl.mock, paid_followon=fo_ok, why_not=fo_why)
             except Exception as e:  # noqa: BLE001
-                from backend.app.extraction.spend_gate import SpendGateRefused
-                from backend.app.extraction.spend_ledger import SpendCapExceededError
-                if isinstance(e, (SpendGateRefused, SpendCapExceededError)):
-                    note = "Budget exhausted: " + BUDGET_EXHAUSTED_ACTION
-                    budget = core.Budget(0.0)
+                if core.money_error(e):
+                    broke = True
+                    note = money_note(cl, core.money_error(e))
+                    budget.weekly_inr = 0.0
                     r = {"status": "waiting for money (stays 'building'; resumes when money is available)"}
                 else:
                     raise core.GrowStop(f"error while finishing the {lib['slug']} library: {type(e).__name__}: {e}",
                                         "Usually transient. The batch state was saved; next week's run resumes.") from None
             say(f"build {lib['slug']}: {r.get('status')}")
-            builds.append({"slug": lib["slug"], "status": r.get("status"),
+            builds.append({"slug": lib["slug"], "status": r.get("status"), "no_money": broke,
                            "detail": "new library published" if r.get("status") == "built" else None})
         if builds:
             checkpoint(date, "queued library steps")
         say(corrections_step())
+        say(retractions_step())
         regenerate()
         # Phase 2: new candidates for every growing library: the run's target
         # split by fair rotation, a widening search per library, then the
@@ -1128,24 +1247,36 @@ def main() -> int:
                 raise core.GrowStop("OpenAlex errors (after retries): " + "; ".join(errs[:5]),
                                     "Check that the OPENALEX_API_KEY secret is valid and that api.openalex.org is "
                                     "up. Nothing is lost; the next run tries again.")
+            if not any(": OpenAlex" in x for x in errs):
+                record_searched(date, ref)
             if errs:
                 note = ((note or "") + " OpenAlex notes (search continued): " + "; ".join(errs[:5])).strip()
+            broke = None                  # set once the provider refuses: no other library is tried
             for slug in order:
                 pr = prepared[slug]
                 try:
-                    if mode == "sync":
+                    if broke:
+                        r = {"slug": slug, "submitted": 0, "note": broke, "no_money": bool(picked[slug])}
+                    elif mode == "sync":
                         r = core.extract_sync(slug, cl, budget, picked[slug], ref=ref,
                                               checkpoint=lambda what: checkpoint(date, what))
                         if r.get("added") or r.get("failed"):
                             p1.append({"slug": slug, **{k: r[k] for k in ("status", "added", "added_titles",
                                                                           "failed", "scope_excluded") if k in r}})
+                        if r.get("money_refused"):
+                            broke = "stopped: no money for paid steps"
+                            note = money_note(cl, r["money_refused"])
+                            r.update(note=broke, no_money=True)
                     else:
                         r = core.submit(slug, cl, budget, picked[slug], ref=ref)
                 except Exception as e:  # noqa: BLE001
-                    from backend.app.extraction.spend_gate import SpendGateRefused
-                    if isinstance(e, SpendGateRefused):
-                        note = "Budget exhausted: " + BUDGET_EXHAUSTED_ACTION
-                        r = {"slug": slug, "submitted": 0, "note": "refused by the money rule"}
+                    why = core.money_error(e)
+                    if why:
+                        note = money_note(cl, why)
+                        refused = bool(cl.purse and cl.purse.refused)
+                        r = {"slug": slug, "submitted": 0, "no_money": True,
+                             "note": "refused by the provider: out of credit" if refused else "refused by the money rule"}
+                        broke = "not tried: the provider is out of credit" if refused else None
                     else:
                         raise core.GrowStop(f"Gemini error while submitting {slug}: {type(e).__name__}: {e}",
                                             "Usually transient; next week's run tries again.") from None
@@ -1161,8 +1292,14 @@ def main() -> int:
             if mode == "sync" and any(r.get("added") for r in p2):
                 # the new papers' follow-on checks, in this run (budget-gated, bounded per run)
                 for slug in [r["slug"] for r in p2 if r.get("added")]:
-                    fo = core.followon(slug, cl, budget)
+                    row = next(r for r in reversed(p1) if r["slug"] == slug)
+                    fo = core.followon(slug, cl, budget, hold=lambda s_: hold_papers(p1, published, ref, [s_]))
+                    row["followon"] = fo
+                    if fo.get("money_refused"):
+                        note = money_note(cl, fo["money_refused"])
+                        budget.weekly_inr = 0.0
                     say(f"follow-on {slug} (sync papers): {json.dumps(fo, default=str)[:300]}")
+                hold_papers(p1, published, ref)
                 checkpoint(date, "follow-on checks for the sync papers")
                 regenerate()
         # A queued library: at most one per run, only if allowed at all
@@ -1173,12 +1310,15 @@ def main() -> int:
                                              recovery_failed=bool(recovery_failed),
                                              building=bool(queued.building()), build_queued=build_queued,
                                              started_this_run=started)
+        if cl.purse and "gemini" in cl.purse.refused:
+            allowed, why = False, "the provider is out of credit"
         if infra:
             allowed, why = False, f"{INFRA_BROWSER} (no new paid work)"
         q = registry_queued()
         if not allowed and q:
             say(f"queued libraries: none started ({why})")
-            builds.append({"slug": q[0]["slug"], "status": "not started this run", "detail": why})
+            builds.append({"slug": q[0]["slug"], "status": "not started this run", "detail": why,
+                           "no_money": why in ("no money this run", "the provider is out of credit")})
         if allowed:
             rem = money.status(ref)["remaining_inr"] - budget.committed
             for lib in q:
@@ -1215,11 +1355,13 @@ def main() -> int:
                     with queued_money(run_budget):
                         r = queued.start(lib, cl)
                 except Exception as e:  # noqa: BLE001
-                    from backend.app.extraction.spend_gate import SpendGateRefused
-                    if not isinstance(e, SpendGateRefused):
+                    if not core.money_error(e):
                         raise
-                    builds.append({"slug": lib["slug"], "status": "waiting for money",
-                                   "detail": "refused by the money rule"})
+                    refused = bool(cl.purse and cl.purse.refused)
+                    if refused:
+                        note = money_note(cl)
+                    builds.append({"slug": lib["slug"], "status": "waiting for money", "no_money": True,
+                                   "detail": "the provider is out of credit" if refused else "refused by the money rule"})
                     break
                 started += 1
                 queued.record_start(lib["slug"], date, f"weekly run of {date}: projected ₹{proj:.2f}")
@@ -1229,6 +1371,7 @@ def main() -> int:
                 builds.append({"slug": lib["slug"], "status": "building (extraction submitted)",
                                "detail": f"free dry run: {dg['detail']}; projected ₹{proj:.2f}; finishes next week"})
                 break
+        sh([PY, "-m", "backend.app.grow.home"])         # the search date is known only now
         diff = diff_items(before, items_snapshot())
     except Exception as exc:  # noqa: BLE001  (GrowStop or anything unexpected)
         stop = exc if isinstance(exc, core.GrowStop) else core.GrowStop(
@@ -1241,6 +1384,11 @@ def main() -> int:
             mstat = money.status(ref, manual_cap_inr=run_controls()[1])   # after this run's spending
         except Exception:  # noqa: BLE001
             pass
+        if published:
+            try:                    # the data left on main must stay buildable for free
+                hold_papers(p1, published, ref)
+            except Exception as e:  # noqa: BLE001
+                say(f"could not set the unindexed papers aside: {type(e).__name__}")
         kept = publish_bookkeeping(date, f"weekly grow {date}: bookkeeping only ({stop.what[:50]})")
         body = issue_body(date, "stopped cleanly — the site was not changed", p1=p1, p2=p2, diff=diff,
                           spent=l1[0] - l0[0], ledger=l1, budget=budget, gate_res=None,
@@ -1252,7 +1400,9 @@ def main() -> int:
 
     l1 = ledger_inr()
     mstat = money.status(ref, manual_cap_inr=run_controls()[1])
-    added = {r["slug"]: len(r.get("added", [])) for r in p1}
+    added: dict[str, int] = {}
+    for r in p1:
+        added[r["slug"]] = added.get(r["slug"], 0) + len(r.get("added", []))
     changelog(date, [f"{s_}: {n} papers added" for s_, n in added.items()]
               + [f"new library {b['slug']}: {b['status']}" for b in builds]
               + diff_lines(diff)
@@ -1293,6 +1443,8 @@ def main() -> int:
                        "regenerated; the next run republishes it)")
     if note and note.startswith("Budget exhausted"):
         status += " — BUDGET EXHAUSTED"
+    elif note and note.startswith("Out of credit"):
+        status += " — OUT OF CREDIT, paid steps skipped"
     if recovered:
         note = (f"Self-recovery: {', '.join(recovered['branches'])} republished to main "
                 f"({recovered['sha'][:7]}) before any new paid work; every gate passed; ₹0. "
@@ -1303,7 +1455,8 @@ def main() -> int:
         gate_res = gate_res + [g for g in d.get("gate_res", []) if not g["ok"]]
     body = issue_body(date, status, p1=p1, p2=p2, diff=diff, spent=l1[0] - l0[0], ledger=l1,
                       budget=budget, gate_res=gate_res, branch=branch, live=live, money=mstat,
-                      builds=builds, note=note, plan_info=plan_info)
+                      builds=builds, note=note, plan_info=plan_info, skipped=skipped_lines(
+                          p1, p2, builds, searched=no_new_paid or plan_info is not None))
     needs = not ok or (live is not None and not live[0]) or bool(note) or bool(unexplained(diff))
     labels = ["weekly-grow"] + (["needs-action"] if needs else [])
     say(f"issue: {issues.upsert(title, body, labels)}")
@@ -1512,6 +1665,14 @@ def record_run(label: str) -> None:
                       "event": os.environ.get("GROW_EVENT", "workflow_dispatch"),
                       "mode": (os.environ.get("GROW_MODE") or "").strip() or None})
     rp.parent.mkdir(parents=True, exist_ok=True)
+    rp.write_text(json.dumps(d, indent=1) + "\n")
+
+
+def record_searched(label: str, ref: dt.date) -> None:
+    """This run's search for new papers finished in every library (home.json)."""
+    rp = ROOT / "data" / "grow" / "runs.json"
+    d = json.loads(rp.read_text())
+    next(r for r in reversed(d["runs"]) if r["label"] == label)["searched_on"] = ref.isoformat()
     rp.write_text(json.dumps(d, indent=1) + "\n")
 
 

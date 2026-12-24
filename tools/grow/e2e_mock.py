@@ -61,6 +61,11 @@ build. Scenarios:
      same target for the next run
  21  dry run: candidates and kept per library, batch and sync cost, run time
      and the money verdict, with nothing spent or changed
+ 22  the provider refuses mid-run for lack of credit: batches already paid for
+     are collected and billed once, the papers that could not be indexed wait
+     off the site, nothing new is submitted, the site is still published with
+     no new "papers added" date, and the Issue says what was skipped and why;
+     the next run adds the waiting papers without paying for them again
  18  the test browser could not be installed (infrastructure): the run
      collects what was already paid for and starts nothing new; the browser
      gates fail as infrastructure (site unchanged, grow/<date> branch, the
@@ -813,6 +818,50 @@ def main() -> int:
               and len(list(MOCKST.glob("*.json"))) == jobs_b and remote_head() == head_b
               and not git("status", "--porcelain"),
               "and spends nothing: ledger, batches, main and the checkout untouched")
+        # 22 OUT OF CREDIT at the provider, mid-run -----------------------------
+        sync_main()
+        _set_money(1050)                                   # our own money rule has plenty: only the provider refuses
+        d = "2027-03-25"
+
+        def home():
+            return json.loads((WORK / "frontend/public/data/home.json").read_text())
+
+        def on_site():
+            return {p_["wid"] for f in (WORK / "frontend/public/data/library").glob("*/papers.json")
+                    for p_ in json.loads(f.read_text())["items"]}
+
+        def waiting():
+            return {e["wid"] for p in (WORK / "data/domains").glob("*/grow/waiting.json")
+                    for e in json.loads(p.read_text())["entries"]}
+        home0, jobs0 = home(), len(list(MOCKST.glob("*.json")))
+        batches = {p["batch_id"] for p in pend}            # scenario 20's: submitted, not collected yet
+        r = run_weekly(d, GROW_GATES="skip", GROW_MOCK_FAIL="credit")
+        sync_main()
+        it, held = issue(d), waiting()
+        done = [json.loads(p.read_text()) for p in (WORK / "data/domains").glob("*/grow/history/*.json")]
+        got = {x.split(":")[-1] for h in done if h.get("batch_id") in batches for x in h["outcome"]["added"]}
+        check(22, r.returncode == 0 and it["body"].startswith("**Status:** published"),
+              "the run ends normally and publishes (exit 0)", (r.stdout[-400:], it["body"][:200]))
+        check(22, "OUT OF CREDIT" in it["body"].splitlines()[0] and "## Skipped for lack of money" in it["body"]
+              and "Google AI Studio" in it["body"] and "not a site failure" in it["body"]
+              and "needs-action" in it["labels"], "the Issue says what was skipped, why, and what to do", it["body"][:600])
+        check(22, "mock-key" not in it["body"] + r.stdout + r.stderr, "the refused request's address is not printed")
+        check(22, len(got) > 0 and got == held and not (got & on_site()) and not list(
+              (WORK / "data/domains").glob("*/grow/pending.json")),
+              "paid batches collected; their papers wait and are not on the site", (len(got), len(held)))
+        check(22, len(list(MOCKST.glob("*.json"))) == jobs0, "nothing new was submitted")
+        check(22, home()["papers_added_on"] == home0["papers_added_on"] and home()["searched_on"] == home0["searched_on"],
+              "the site claims no new papers and no new search", (home0, home()))
+        d = "2027-04-01"
+        r = run_weekly(d, GROW_GATES="skip")
+        sync_main()
+        done = [json.loads(p.read_text()) for p in (WORK / "data/domains").glob("*/grow/history/*.json")]
+        times = [h["batch_id"] for h in done if h.get("batch_id") in batches]
+        check(22, r.returncode == 0 and not waiting() and got <= on_site() and "OUT OF CREDIT" not in issue(d)["body"],
+              "with credit again, the next run puts the waiting papers on the site", r.stdout[-400:])
+        check(22, sorted(times) == sorted(batches), "each batch was collected and billed once, over both runs", times)
+        check(22, home()["papers_added_on"] == d and home()["searched_on"] == d, "and the site gives that run's date",
+              home())
         # 10 --------------------------------------------------------------
         e = env("x", NEXT_PUBLIC_SITE_URL="http://127.0.0.1:9")
         r = subprocess.run([PY, "tools/grow/health.py"], cwd=WORK, capture_output=True, text=True, env=e)

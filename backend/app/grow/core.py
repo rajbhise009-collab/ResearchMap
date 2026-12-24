@@ -32,6 +32,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
 import time
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -77,6 +78,7 @@ class Clients:
     fulltext: Callable[[dict, dict], str | None]   # (entry, raw record) -> source tag
     mock: bool = False
     haiku: Any = None                   # set: extraction batches go to Claude Haiku (grow/haiku.py); the rest stays Gemini
+    purse: Any = None                   # credit.Purse: which providers refused for lack of credit (grow/credit.py)
 
 
 @dataclass
@@ -111,6 +113,16 @@ def grow_dir(slug: str) -> Path:
 
 def pending_path(slug: str) -> Path:
     return grow_dir(slug) / "pending.json"
+
+
+def waiting_path(slug: str) -> Path:
+    """Papers read and paid for that the site cannot show yet (see hold_waiting)."""
+    return grow_dir(slug) / "waiting.json"
+
+
+def waiting(slug: str) -> list[dict]:
+    p = waiting_path(slug)
+    return _read(p)["entries"] if p.exists() else []
 
 
 def backlog_path(slug: str) -> Path:
@@ -480,6 +492,7 @@ def select(slug: str, cands: list[dict], records: dict[str, dict], *,
     pend = pending_path(slug)
     if pend.exists():
         known_wids |= {e["wid"] for e in _read(pend)["entries"]}
+    known_wids |= {e["wid"] for e in waiting(slug)}      # read and paid for, not on the site yet
     known_dois = {(e.get("doi") or "").lower().removeprefix("https://doi.org/") for e in entries} - {""}
     known_titles = {normalize_title(e.get("title") or "") for e in entries} - {""}
 
@@ -649,7 +662,7 @@ def followon_owed(r: dict) -> list[str]:
     if r.get("disagreement_unchecked_pairs"):
         owed.append("disagreement")
     if r.get("money_refused"):
-        owed.append("all (money rule)")
+        owed.append("every paid check that was left (no money)")
     return owed
 
 
@@ -717,8 +730,20 @@ def submit(slug: str, cl: Clients, budget: Budget, items: list[dict], *, ref: dt
     return res
 
 
+def money_error(e: Exception) -> str | None:
+    """Why this error means "no money for a paid step" (our money rule, or the
+    provider's own refusal), or None: any other error."""
+    from backend.app.extraction.spend_gate import SpendGateRefused
+    from backend.app.extraction.spend_ledger import SpendCapExceededError
+    from backend.app.grow import credit
+    if isinstance(e, (SpendGateRefused, SpendCapExceededError)):
+        return str(e)[:200]
+    return credit.refusal(e)
+
+
 def with_retry(fn, *, tries: int = 4, base_s: float | None = None):
-    """Self-heal transient API errors (timeouts, 429, 5xx) with backoff."""
+    """Self-heal transient API errors (timeouts, 429, 5xx) with backoff. A
+    refusal for lack of credit is not transient: it is raised at once."""
     import os
     base = float(os.environ.get("GROW_RETRY_BASE_S", "20")) if base_s is None else base_s
     for k in range(tries):
@@ -728,7 +753,7 @@ def with_retry(fn, *, tries: int = 4, base_s: float | None = None):
             transient = any(t in f"{type(e).__name__} {e}" for t in
                             ("Timeout", "ConnectError", "429", " 50", "503", "502", "500", "Unavailable",
                              "RemoteProtocolError", "ReadError"))
-            if not transient or k == tries - 1:
+            if not transient or k == tries - 1 or money_error(e):
                 raise
             time.sleep(base * (2 ** k))
 
@@ -749,7 +774,7 @@ def add_to_library(slug: str, pairs: list[tuple[dict, dict]], *, ref: dt.date | 
     pre_p = domains_dir() / slug / "prelabelled.json"
     pre = _read(pre_p)
     have = ({e["wid"] for e in pre["entries"]} | {r["wid"] for r in pre.get("removed", [])}
-            | {r["wid"] for r in pre.get("scope_excluded", [])})
+            | {r["wid"] for r in pre.get("scope_excluded", [])} | {e["wid"] for e in waiting(slug)})
     new_recs, wids = [], []
     for e, r in pairs:
         if e["wid"] in have:
@@ -766,6 +791,7 @@ def add_to_library(slug: str, pairs: list[tuple[dict, dict]], *, ref: dt.date | 
             if excluded is not None:
                 excluded.append({k: v for k, v in x.items() if k != "entry"})
             continue
+        e["added_on"] = (ref or dt.date.today()).isoformat()     # the day it joined, not the day it was picked
         pre["entries"].append(e)
         wids.append(e["wid"])
     pre["n_kept"] = len(pre["entries"])
@@ -773,6 +799,54 @@ def add_to_library(slug: str, pairs: list[tuple[dict, dict]], *, ref: dt.date | 
     from backend.app.corpus import records
     records.append(slug, new_recs)
     return wids
+
+
+def hold_waiting(slug: str, *, published: set[str], ref: dt.date) -> list[dict]:
+    """Before the site is rebuilt: a paper that has never been on the site and
+    whose claims have no saved vector (the paid embedding was refused, or the
+    run stopped before it) is moved out of the library into grow/waiting.json,
+    because the free rebuild cannot place it. Nothing is lost or paid again:
+    its reading stays in the cache and release_waiting puts it back in the
+    next run. A paper that is already on the site is never moved. Returns the
+    entries moved now."""
+    from backend.app.corpus import multi_domain_reason as R
+    pre_p = domains_dir() / slug / "prelabelled.json"
+    pre = _read(pre_p)
+    new = {e["wid"] for e in pre["entries"]} - set(published)
+    if not new:
+        return []
+    vp = R._embedding_cache_path(slug)
+    have = _read(vp) if vp.exists() else {}
+    hold = {_wid(x.paper_id) for x in R.load_extractions(slug)
+            if _wid(x.paper_id) in new and any(R._claim_seed(c.id, c.text) not in have for c in x.claims)}
+    if not hold:
+        return []
+    moved = [e for e in pre["entries"] if e["wid"] in hold]
+    _write(waiting_path(slug), {
+        "note": "Read and paid for, not on the site yet: their claims still need a (paid) embedding. "
+                "The next run adds them; nothing is paid twice.",
+        "since": ref.isoformat(), "entries": waiting(slug) + moved})
+    pre["entries"] = [e for e in pre["entries"] if e["wid"] not in hold]
+    pre["n_kept"] = len(pre["entries"])
+    pre_p.write_text(json.dumps(pre))
+    return moved
+
+
+def release_waiting(slug: str, *, ref: dt.date) -> list[dict]:
+    """Put the waiting papers back in the library (their records are already
+    in it), before the follow-on checks try to embed their claims again."""
+    back = waiting(slug)
+    if not back:
+        return []
+    pre_p = domains_dir() / slug / "prelabelled.json"
+    pre = _read(pre_p)
+    have = {e["wid"] for e in pre["entries"]} | {r["wid"] for r in pre.get("removed", [])}
+    back = [{**e, "added_on": ref.isoformat()} for e in back if e["wid"] not in have]
+    pre["entries"] += back
+    pre["n_kept"] = len(pre["entries"])
+    pre_p.write_text(json.dumps(pre))
+    waiting_path(slug).unlink()
+    return back
 
 
 def collect(slug: str, cl: Clients, *, ref: dt.date) -> dict:
@@ -894,7 +968,14 @@ def extract_sync(slug: str, cl: Clients, budget: Budget, items: list[dict], *, r
     cache = ExtractionCache()
     ok, fails = [], []
     for n, it in enumerate(items, 1):
-        out = _sync_one(it, cl, slug=slug, cache=cache)
+        try:
+            out = _sync_one(it, cl, slug=slug, cache=cache)
+        except Exception as e:  # noqa: BLE001
+            res["money_refused"] = money_error(e)
+            if not res["money_refused"]:
+                raise
+            res["submitted"] = n - 1          # what was read is kept; the rest stay candidates
+            break
         (ok if out in ("ok", "cached") else fails).append(it if out in ("ok", "cached") else
                                                           (f"openalex:{it['entry']['wid']}", out))
         if checkpoint and n % SYNC_CHECKPOINT_EVERY == 0 and n < len(items):
@@ -957,29 +1038,61 @@ def followon_wait_s() -> float:
     return max(0.0, min(FOLLOWON_WAIT_S, float(dl) - time.time() - GATE_RESERVE_S))
 
 
-def followon(slug: str, cl: Clients, budget: Budget) -> dict:
-    """Each paid step is gated by the run's budget; if the money rule itself
-    refuses (the money ran out mid-run), the step is skipped and reported as
-    `money_refused` — never an error."""
-    from backend.app.extraction.spend_gate import SpendGateRefused
-    from backend.app.extraction.spend_ledger import SpendCapExceededError
+def followon(slug: str, cl: Clients, budget: Budget, *, hold: Callable[[str], Any] | None = None) -> dict:
+    """Each paid step is gated by the run's budget. If the money rule or the
+    provider refuses mid-run, no further paid step starts: what was done is
+    kept, a batch that was already paid for is still collected, and the
+    reason is reported as `money_refused` (never an error). `hold`: called
+    when new claims could not be embedded, so that the free steps left can
+    read the library without those papers (hold_waiting)."""
+    out: dict[str, Any] = {"slug": slug}
     try:
-        return _followon(slug, cl, budget)
-    except (SpendGateRefused, SpendCapExceededError) as e:
-        return {"slug": slug, "money_refused": str(e)[:200]}
+        _followon(slug, cl, budget, out, hold)
+    except Exception as e:  # noqa: BLE001
+        why = money_error(e)
+        if why is None:
+            raise
+        out.setdefault("money_refused", why)
+    return out
 
 
-def _followon(slug: str, cl: Clients, budget: Budget) -> dict:
+def _retire_dead_batch(slug: str, stage: str, e: RuntimeError) -> str:
+    """A follow-on batch the provider ended without results (failed, expired):
+    its state moves to grow/history, so the next run sends the checks again
+    instead of stopping on the same dead batch every week."""
+    from backend.app.reasoning import run_library_scorers as S
+    m = re.match(r"batch \S+ ended (\S+)", str(e))
+    sp = S._state(slug, stage)
+    if not m or not sp.exists():
+        raise e
+    st = _read(sp)
+    _write(grow_dir(slug) / "history" / f"{stage}-{str(st['batch_id']).rsplit('/', 1)[-1]}.json",
+           {**st, "stage": stage, "outcome": {"state": m.group(1)}})
+    sp.unlink()
+    return f"skipped: its batch ended {m.group(1)} without results; sent again by the next run"
+
+
+def _followon(slug: str, cl: Clients, budget: Budget, out: dict[str, Any],
+              hold: Callable[[str], Any] | None = None) -> None:
     from backend.app.corpus import multi_domain_reason as R
     from backend.app.corpus.multi_domain_reason_incremental import write_coverage
     from backend.app.reasoning import run_library_scorers as S
-    from backend.app.reasoning.library_corpus import embed_future_work
+    from backend.app.reasoning.library_corpus import embed_claims, embed_future_work
     from backend.app.grow import plan
     st = plan.load()
-    out: dict[str, Any] = {"slug": slug}
+    no_money = "skipped: no money for paid steps"
 
-    # a. disagreement check on new claim pairs (new claims embedded first;
-    #    embeddings cost about half a paisa per claim and are ledgered by the client)
+    # a. disagreement check on new claim pairs (new claims embedded first, saved
+    #    chunk by chunk; about half a paisa per claim, ledgered by the client)
+    try:
+        embed_claims(slug, dry_run=False, client=cl.embed)
+    except Exception as e:  # noqa: BLE001
+        out["money_refused"] = money_error(e)
+        if not out["money_refused"]:
+            raise
+        if hold is None:
+            return
+        hold(slug)
     exts = R.load_extractions(slug)
     pairs = R.compute_shortlist(exts, use_real_embeddings=True, slug=slug, embed_client=cl.embed)
     done = R.load_classified_keys(slug)
@@ -995,18 +1108,23 @@ def _followon(slug: str, cl: Clients, budget: Budget) -> dict:
     # bounded per run as libraries grow: the rest stay unchecked (hidden,
     # never counted) and are carried over to the next run
     n_fit = min(n_fit, st.max_disagreement_pairs_per_run)
-    todo = unseen[:n_fit]
+    todo = [] if out.get("money_refused") else unseen[:n_fit]
+    checked = len(todo)
     if todo:
         if hasattr(cl.llm, "set_run_context"):
             from backend.app.extraction.pricing import OUT_TOKENS_PAIR
             cl.llm.set_run_context(stage=f"grow_contradiction_{slug}",
                                    est_output_tokens=OUT_TOKENS_PAIR)
         r = R.classify_pairs(slug, exts, todo, llm=cl.llm)
-        budget.commit(f"disagreement_{slug}", per * len(todo), CLASSIFY_MULT)
+        halted = str(r["halted"] or "")
+        if halted.startswith(("spend cap", "gate refused", "daily quota")):    # no money, mid-check
+            out["money_refused"] = halted[:200]
+            checked = r["stats"].get("calls", 0)
+        budget.commit(f"disagreement_{slug}", per * checked, CLASSIFY_MULT)
         out["disagreement"] = {"classified": r["stats"].get("calls", 0),
                                "new_flagged": r["stats"].get("contradicts", 0),
                                "halted": r["halted"]}
-    out["disagreement_unchecked_pairs"] = len(unseen) - len(todo)
+    out["disagreement_unchecked_pairs"] = len(unseen) - checked
     write_coverage(slug, exts, pairs, threshold=R.LIBRARY_THRESHOLD,
                    max_per_claim=R.LIBRARY_MAX_PER_CLAIM,
                    note="updated by the weekly growth run")
@@ -1014,24 +1132,40 @@ def _followon(slug: str, cl: Clients, budget: Budget) -> dict:
     # b. future-work matcher (embed new items, then classify new pairs)
     dry = embed_future_work(slug, dry_run=True)
     if dry["to_embed"]:
-        if budget.fits(dry["projected_inr"] * EXTRACTION_MULT):
-            embed_future_work(slug, dry_run=False, client=cl.embed)
-            budget.commit(f"embed_fw_{slug}", dry["projected_inr"], EXTRACTION_MULT)
+        if out.get("money_refused"):
+            out["fw_embed"] = no_money
+        elif budget.fits(dry["projected_inr"] * EXTRACTION_MULT):
+            try:
+                embed_future_work(slug, dry_run=False, client=cl.embed)
+                budget.commit(f"embed_fw_{slug}", dry["projected_inr"], EXTRACTION_MULT)
+            except Exception as e:  # noqa: BLE001
+                out["money_refused"] = money_error(e)
+                if not out["money_refused"]:
+                    raise
+                out["fw_embed"] = no_money
         else:
             out["fw_embed"] = "skipped: over this run's budget"
     fwd = S.fwmatch(slug, dry_run=True, max_items=st.max_fw_pairs_per_run, skip_among=old)
     if fwd["to_classify"] or S._state(slug, "fw_match").exists():
-        if S._state(slug, "fw_match").exists() or budget.fits(fwd["projected_inr"] * CLASSIFY_MULT):
-            if not S._state(slug, "fw_match").exists():
-                budget.commit(f"fw_match_{slug}", fwd["projected_inr"], CLASSIFY_MULT)
+        if S._state(slug, "fw_match").exists() or (not out.get("money_refused")
+                                                   and budget.fits(fwd["projected_inr"] * CLASSIFY_MULT)):
+            submitted = S._state(slug, "fw_match").exists()
             try:
                 out["fw_match"] = S.fwmatch(slug, dry_run=False, client=cl.batch,
                                             wait_timeout_s=followon_wait_s(), max_items=st.max_fw_pairs_per_run,
                                             skip_among=old)
             except S.BatchPending as e:
                 out["fw_match"] = f"pending: {e}"
+            except RuntimeError as e:
+                if money_error(e):
+                    out["money_refused"] = money_error(e)
+                    out["fw_match"] = no_money
+                else:
+                    out["fw_match"] = _retire_dead_batch(slug, "fw_match", e)
+            if not submitted and out["fw_match"] != no_money:
+                budget.commit(f"fw_match_{slug}", fwd["projected_inr"], CLASSIFY_MULT)
         else:
-            out["fw_match"] = "skipped: over this run's budget"
+            out["fw_match"] = no_money if out.get("money_refused") else "skipped: over this run's budget"
     elif not fwd["left_unchecked"]:
         # nothing to classify: every embedded item has been looked at
         from backend.app.reasoning.library_corpus import load_library_corpus, mark_fw_checked
@@ -1040,14 +1174,21 @@ def _followon(slug: str, cl: Clients, budget: Budget) -> dict:
     # c. confirmation of method-transfer leads (unconfirmed leads stay hidden)
     cd = S.confirm(slug, dry_run=True, max_items=st.max_confirm_leads_per_run)
     if cd["to_confirm"] or S._state(slug, "hole_confirm").exists():
-        if S._state(slug, "hole_confirm").exists() or budget.fits(cd["projected_inr"] * CLASSIFY_MULT):
-            if not S._state(slug, "hole_confirm").exists():
-                budget.commit(f"hole_confirm_{slug}", cd["projected_inr"], CLASSIFY_MULT)
+        if S._state(slug, "hole_confirm").exists() or (not out.get("money_refused")
+                                                       and budget.fits(cd["projected_inr"] * CLASSIFY_MULT)):
+            submitted = S._state(slug, "hole_confirm").exists()
             try:
                 out["confirm"] = S.confirm(slug, dry_run=False, client=cl.batch,
                                            wait_timeout_s=followon_wait_s(), max_items=st.max_confirm_leads_per_run)
             except S.BatchPending as e:
                 out["confirm"] = f"pending: {e}"
+            except RuntimeError as e:
+                if money_error(e):
+                    out["money_refused"] = money_error(e)
+                    out["confirm"] = no_money
+                else:
+                    out["confirm"] = _retire_dead_batch(slug, "hole_confirm", e)
+            if not submitted and out["confirm"] != no_money:
+                budget.commit(f"hole_confirm_{slug}", cd["projected_inr"], CLASSIFY_MULT)
         else:
-            out["confirm"] = "skipped: over this run's budget"
-    return out
+            out["confirm"] = no_money if out.get("money_refused") else "skipped: over this run's budget"

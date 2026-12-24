@@ -37,6 +37,17 @@ def _fail(kind: str) -> bool:
     return kind in (os.environ.get("GROW_MOCK_FAIL") or "").split(",")
 
 
+def _refuse_credit() -> None:
+    """GROW_MOCK_FAIL=credit: every call that starts paid Gemini work is
+    refused the way Google words it when the account is empty. Polling and
+    collecting a batch that was already paid for still work."""
+    if _fail("credit"):
+        req = httpx.Request("POST", "https://generativelanguage.googleapis.com/v1beta/mock", params={"key": "mock-key"})
+        raise httpx.HTTPStatusError("Client error '429 Too Many Requests'", request=req, response=httpx.Response(
+            429, request=req, json={"error": {"code": 429, "status": "RESOURCE_EXHAUSTED",
+                                              "message": "Your prepayment credits are depleted."}}))
+
+
 class MockOpenAlex:
     def __init__(self):
         self.requests_made = 0
@@ -197,6 +208,7 @@ class MockBatch:
         return self.dir / (bid.replace("/", "_") + ".json")
 
     def submit(self, prompts: dict[str, str], *, display_name: str) -> str:
+        _refuse_credit()
         if _fail("gemini"):
             raise RuntimeError("mock: Gemini batch submit failed (503)")
         n = len(list(self.dir.glob("*.json"))) + 1
@@ -270,6 +282,7 @@ class MockEmbed(MockEmbeddingClient):
                         self.by_text.setdefault(c.text, np.asarray(v, dtype=np.float32))
 
     def embed(self, texts: list[str]) -> list[list[float]]:
+        _refuse_credit()
         if _fail("gemini"):
             raise RuntimeError("mock: Gemini embedding failed (503)")
         return [self.by_text[t].tolist() if t in self.by_text else super(MockEmbed, self).embed([t])[0] for t in texts]
@@ -286,6 +299,7 @@ class MockLLM:
         self.stage = stage
 
     def generate(self, prompt: str, *, validate=None) -> str:
+        _refuse_credit()
         m = re.search(r'"?paper_id"?\s*[:=]\s*"?(openalex:W\d+)', prompt) or re.search(r"(openalex:W\d+)", prompt)
         stage = getattr(self, "stage", "")
         if stage.startswith("grow_extract_sync") and m:
