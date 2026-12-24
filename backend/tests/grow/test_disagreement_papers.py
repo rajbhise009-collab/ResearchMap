@@ -195,3 +195,24 @@ def test_the_pdf_link_is_read_from_the_page_head_quickly():
     t0 = T.time()
     assert D._pdf_link("<meta" * 400_000) is None
     assert T.time() - t0 < 3
+
+
+def test_a_wrong_pubmed_central_link_never_stores_another_paper(monkeypatch):
+    from backend.app.ingestion import fulltext, oa_fulltext
+    stored = []
+    monkeypatch.setattr(fulltext, "store_fulltext", lambda pid, text: stored.append(pid))
+    monkeypatch.setattr(fulltext, "load_cached_fulltext", lambda pid: None)
+    monkeypatch.setattr(oa_fulltext, "_epmc_fulltext", lambda doi, client: None)
+    monkeypatch.setattr(D, "_pmc_text", lambda rec, client: "Another article about soil bacteria. " * 300)
+    got = D.fetch_one("W1", {"title": "Ego depletion replication project", "doi": "10.1/x", "abstract": ""}, {}, None)
+    assert not got["ok"] and "a different document" in got["why"] and stored == []
+
+
+def test_only_a_real_pubmed_central_address_gives_an_article_number(monkeypatch):
+    asked = []
+    monkeypatch.setattr(D, "_get", lambda c, url: asked.append(url))
+    for u in ("https://evil.test/ncbi.nlm.nih.gov/articles/PMC1", "https://ncbi.nlm.nih.gov.evil.test/articles/PMC1"):
+        D._pmc_text({"locations": [{"landing_page_url": u}]}, None)
+    assert asked == []
+    D._pmc_text({"locations": [{"landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/7012345"}]}, None)
+    assert len(asked) == 1 and "id=7012345&" in asked[0]

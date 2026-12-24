@@ -220,11 +220,14 @@ def _from_url(url: str, client) -> str | None:
 
 def _pmc_text(rec: dict, client) -> str | None:
     """Full text from PubMed Central's own service for programs (E-utilities). It returns the body only where that is allowed."""
+    from urllib.parse import urlsplit
+
     import httpx
 
     from backend.app.ingestion.oa_fulltext import _jats_body_text
-    pid = next((m.group(1) for l in rec.get("locations") or [] for u in ((l or {}).get("landing_page_url"), (l or {}).get("pdf_url"))
-                if u and "ncbi.nlm.nih.gov" in u and (m := re.search(r"(?:PMC|articles/)(\d+)", u))), None)
+    urls = [urlsplit(u) for l in rec.get("locations") or [] for k in ("landing_page_url", "pdf_url") if (u := (l or {}).get(k))]
+    pid = next((m.group(1) for u in urls if f".{u.hostname or ''}".endswith(".ncbi.nlm.nih.gov")
+                and (m := re.search(r"/articles/(?:PMC)?(\d+)", u.path))), None)
     if not pid:
         return None
     try:
@@ -252,19 +255,19 @@ def fetch_one(wid: str, entry: dict, rec: dict, client, free: bool = True, secon
     why, t0 = [], time.time()
     doi = (entry.get("doi") or "").replace("https://doi.org/", "")
 
-    def keep(text: str | None, via: str, front: str = "") -> dict | None:
+    def keep(text: str | None, via: str) -> dict | None:
         if not text or len(text) < MIN_CHARS:
             why.append(f"{via}: no text")
             return None
-        if not is_the_paper(front + text, title, abstract):
+        if not is_the_paper(text, title, abstract):
             why.append(f"{via}: a different document")
             return None
         store_fulltext(_pid(wid), text)
         return {"wid": wid, "ok": True, "via": via, "chars": len(text)}
 
-    if doi and (r := keep(_epmc_fulltext(doi, client=client), "Europe PMC", front=title + "\n")):
-        return r                    # looked up by DOI: the body XML does not repeat the title
-    if (r := keep(_pmc_text(rec, client), "PubMed Central", front=title + "\n")):
+    if doi and (r := keep(_epmc_fulltext(doi, client=client), "Europe PMC")):
+        return r
+    if (r := keep(_pmc_text(rec, client), "PubMed Central")):
         return r
     if (aid := _arxiv_id_from_openalex_record(rec)) and (r := keep(_from_url(f"https://arxiv.org/pdf/{aid}", client), "arXiv")):
         return r
