@@ -70,8 +70,8 @@ export default function FieldResults({ found, query, lang, onScope }: {
     <div className="res-main fields" onClickCapture={(e) => { if ((e.target as Element).closest("a[href]")) saveForBack(query, null); }}>
       <h2 className="res-h">What {found.groups.length === 1 ? "one library holds" : `${found.groups.length} libraries hold`} on <span className="lit">‘<bdi>{echoQuery(query)}</bdi>’</span></h2>
       <p className="scope-line small muted">Searched all {found.searched} libraries; {found.verdict === "borderline" ? "these are at the edge of what they cover" : "only those that cover these words are shown, most matches first"}.
-        {found.failed > 0 && ` ${found.failed} did not load and ${found.failed === 1 ? "is" : "are"} not included.`}{" "}
-        <button type="button" className="cite-btn" onClick={copy}>Copy link to this search</button></p>
+        {found.failed > 0 && ` ${found.failed} did not load and ${found.failed === 1 ? "is" : "are"} not included.`}</p>
+      <p><button type="button" className="cite-btn" onClick={copy}>Copy link to this search</button></p>
       {failed && <p role="alert">The results did not load. The connection may have dropped; search again to retry.</p>}
       {!ready && !failed && <p className="loading-line" role="status"><span className="swatch" aria-hidden /> Loading the results…</p>}
       {ready && shown.map((g, i) => {

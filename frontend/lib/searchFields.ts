@@ -37,9 +37,10 @@ export function pickGroups(all: FieldGroup[], searched: number, failed = 0): Fie
   const asTyped = (gs: FieldGroup[]) => (gs.some((g) => !g.corrected) ? gs.filter((g) => !g.corrected) : gs);
   // the library with the most matching results first (as the scope line counts them), then the closest match
   const inOrder = (gs: FieldGroup[]) => [...gs].sort((a, b) => results(b) - results(a) || strength(b) - strength(a) || (a.lib.slug < b.lib.slug ? -1 : 1));
-  for (const v of ["in_domain", "typing", "borderline"] as const) {
-    const gs = asTyped(having([v]));
-    if (gs.length) return { verdict: v, groups: inOrder(gs), searched, failed };
+  // a half-typed last word ("fair") is "typing" in the library that has longer words like it, and that library belongs here
+  for (const tier of [["in_domain", "typing"], ["borderline"]] as SearchResult["verdict"][][]) {
+    const gs = asTyped(having(tier));
+    if (gs.length) return { verdict: tier.find((v) => gs.some((g) => g.result.verdict === v))!, groups: inOrder(gs), searched, failed };
   }
   const empty = all.length > 0 && all.every((g) => g.result.verdict === "empty");
   return { verdict: empty ? "empty" : "out_of_domain", groups: [], searched, failed };
