@@ -475,6 +475,7 @@ def test_a_normal_run_has_no_money_section_and_records_its_search(run):
 def test_an_incomplete_retraction_check_never_replaces_the_last_complete_one(monkeypatch, tmp_path):
     from backend.app.corpus import retractions as R
     from backend.app.ingestion import openalex
+    monkeypatch.delenv("GROW_MOCK", raising=False)       # the check itself is under test, also inside a mock run
     rw, rec = _rw(), tmp_path / "retractions.json"
     rec.write_text(json.dumps({"retracted": {"W1": {}}, "checked_on": "2026-12-08",
                                "resolved": {"merged": {"W2": {"into": "W3", "is_retracted": True}}}}))
