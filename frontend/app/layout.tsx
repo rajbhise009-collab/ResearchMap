@@ -64,7 +64,7 @@ export const viewport: Viewport = {
 const FOOT_LINKS: Array<[string, Array<[string, string]>]> = [
   ["ResearchMap", [["/overview/", "Product"], ["/gaps/", "What we found"], ["/papers/", "Papers"], ["/saved/", "Saved"]]],
   ["How it is checked", [["/method/", "Methodology"], ["/accuracy/", "Accuracy"], ["/check/", "Check a record"], ["/documentation/", "Documentation"]]],
-  ["About", [["/about/", "About"], ["/contact/", "Contact · report a problem"], ["/privacy/", "Privacy"], ["/terms/", "Terms"]]],
+  ["About", [["/about/", "About"], ["/contact/", "Contact · report a problem"], ["/updates/", "Email updates"], ["/privacy/", "Privacy"], ["/terms/", "Terms"]]],
 ];
 // Next's metadata.icons doesn't apply basePath — it emits the raw URL as
 // given. For a subpath deploy that would 404. Compose the correct URL

@@ -31,4 +31,4 @@ export const TRUST: NavItem[] = [
   { href: "/method/", label: "Methodology", also: [], icon: icon(P.method), what: "How results are made" },
   { href: "/accuracy/", label: "Accuracy", also: ["/findings/"], icon: icon(P.accuracy), what: "What has been measured" },
 ];
-export const MORE: Array<[string, string]> = [["/briefs/", "Proposal check"], ["/documentation/", "Documentation"], ["/about/", "About"], ["/contact/", "Contact"]];
+export const MORE: Array<[string, string]> = [["/briefs/", "Proposal check"], ["/documentation/", "Documentation"], ["/about/", "About"], ["/contact/", "Contact"], ["/updates/", "Email updates"]];

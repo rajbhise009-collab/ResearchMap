@@ -21,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return d ? new Date(`${d}T00:00:00Z`) : undefined;
   };
   const statics = ["/", "/gaps/", "/papers/", "/library/", "/about/", "/method/",
-                   "/privacy/", "/terms/", "/contact/", "/overview/", "/explore/", "/documentation/", "/check/"];
+                   "/privacy/", "/terms/", "/contact/", "/updates/", "/overview/", "/explore/", "/documentation/", "/check/"];
   return [
     ...statics.map((p) => ({ url: absUrl(p) })),
     ...librarySlugs().map((s) => ({ url: absUrl(`/library/${s}/`), lastModified: when(s) })),

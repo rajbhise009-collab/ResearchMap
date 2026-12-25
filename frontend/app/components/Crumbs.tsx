@@ -12,6 +12,7 @@ const SECTIONS: Record<string, [string, string]> = {
   briefs: ["Proposal check", "/briefs/"], accuracy: ["Accuracy", "/accuracy/"], findings: ["Accuracy", "/accuracy/"],
   method: ["Methodology", "/method/"], about: ["About", "/about/"], privacy: ["Privacy", "/privacy/"],
   terms: ["Terms", "/terms/"], contact: ["Contact", "/contact/"], check: ["Check a record", "/check/"],
+  updates: ["Email updates", "/updates/"],
 };
 const LEAF: Record<string, string> = { gaps: "Everything we found", matrix: "Evidence matrix", gap: "Result", paper: "Paper", findings: "Finding" };
 

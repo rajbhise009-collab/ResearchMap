@@ -1,5 +1,11 @@
 # Decisions log
 
+## 2026-12-26 — email updates, without a script
+
+- **`/updates/` posts straight to Kit, the mailing service.** A plain HTML form: no Kit script, styles or images, so the site still loads nothing
+  from other companies beyond page-view counts, and never sees or stores an address. `/privacy/` names Kit. With no form address in
+  `frontend/site.config.json` the page shows an email link instead.
+
 ## 2026-12-25 — launch: fewer disagreements, plainer pages
 
 - **216 to 37 disagreements.** The owner asked for every listed disagreement to be read again and for failures to get a dated status

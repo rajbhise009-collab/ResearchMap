@@ -18,6 +18,12 @@ export interface SiteConfig {
   vercelHost: string;
   /** A form for asking for a free brief; empty = briefs are by invitation. */
   briefRequestUrl?: string;
+  /** Where the email-updates form posts (an https address from the mailing service). Empty = a plain email link instead. */
+  updatesFormAction?: string;
+  /** The name that service expects for the address field. */
+  updatesFormField?: string;
+  /** The service's name, shown beside the form and on /privacy. */
+  updatesProvider?: string;
 }
 
 export const site: SiteConfig = config as SiteConfig;
@@ -26,6 +32,10 @@ export const site: SiteConfig = config as SiteConfig;
  *  (backend/tests/api/test_disclaimer.py fails if any of them loses it). */
 export const NON_AFFILIATION =
   "ResearchMap (research-map.com) is an independent project. It is not affiliated with, endorsed by, or connected to researchmap, the researcher database at researchmap.jp.";
+
+/** The form's address when it is set up and safe to post to; otherwise null. */
+export const UPDATES_FORM: string | null =
+  /^https:\/\/[^\s"'<>]+$/.test((site.updatesFormAction || "").trim()) ? site.updatesFormAction!.trim() : null;
 
 /** Fallback when NEXT_PUBLIC_SITE_URL is not set at build time. */
 export const DEFAULT_SITE_URL = site.siteUrl;
