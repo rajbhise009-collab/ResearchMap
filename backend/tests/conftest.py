@@ -14,6 +14,11 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
+# Inside a git hook, git points every git command at the repository being pushed. Tests that build throwaway
+# repositories must never act on the real one.
+for _var in ("GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE", "GIT_COMMON_DIR", "GIT_OBJECT_DIRECTORY", "GIT_PREFIX"):
+    os.environ.pop(_var, None)
+
 
 @pytest.fixture(autouse=True)
 def _isolated_env(monkeypatch):

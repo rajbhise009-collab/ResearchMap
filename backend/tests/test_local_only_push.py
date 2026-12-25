@@ -90,3 +90,16 @@ def test_other_work_still_pushes(repo):
     run(repo, "git", "add", "c.txt")
     run(repo, "git", "commit", "-qm", "three")
     run(repo, "git", "push", "origin", "main")
+
+
+def test_the_hook_does_not_hand_its_repository_to_the_tests(repo, tmp_path):
+    """From a linked worktree git sets GIT_DIR for the hook; a test suite inheriting it would commit to the real repo."""
+    seen = tmp_path / "seen"
+    (tmp_path / "true").write_text(f"#!/bin/sh\necho \"dir=$GIT_DIR\" >> '{seen}'\n")
+    run(repo, "git", "worktree", "add", "-q", "-b", "side", str(tmp_path / "side"), "origin/main")
+    side = tmp_path / "side"
+    (side / "d.txt").write_text("d")
+    run(side, "git", "add", ".")
+    run(side, "git", "commit", "-qm", "side")
+    run(side, "git", "push", "origin", "side")
+    assert seen.read_text().split() and set(seen.read_text().split()) == {"dir="}
