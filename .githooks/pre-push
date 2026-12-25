@@ -12,21 +12,29 @@ fail() { echo "pre-push: $*" >&2; exit 1; }
 
 # Branches this machine marks local-only never leave it, under any name:
 #   git config --add researchmap.localonly <branch>
-# Their commits are refused, and so are their files if copied into another branch.
+# Refused: their commits, their files (by name), and the content of any file they add or change (under any name).
+# Everything is measured from origin/main, never from other local branches: a backup branch must not hide anything.
 refuse_local_only() {
-  local sha="$1" branch new own files
+  local sha="$1" branch new sent own base files blobs
   new="$(git rev-list "$sha" --not --remotes)"
   [ -z "$new" ] && return 0
   while read -r branch; do
     [ -z "$branch" ] && continue
     git rev-parse -q --verify "refs/heads/$branch" >/dev/null || continue
-    own="$(git rev-list "refs/heads/$branch" --not --remotes $(git for-each-ref --format='%(refname)' refs/heads | grep -vxF "refs/heads/$branch" | while read -r r; do [ "$(git rev-parse "$r")" = "$sha" ] || echo "$r"; done))"
+    base="$(git merge-base "refs/heads/$branch" refs/remotes/origin/main)" \
+      || fail "cannot compare with the local-only branch '$branch' (no origin/main here): fetch first"
+    own="$(git rev-list "refs/heads/$branch" --not --remotes)"
     if [ -n "$own" ] && grep -qxF -f <(printf '%s\n' "$own") <(printf '%s\n' "$new"); then
       fail "'$branch' is local-only on this machine and must not be pushed"
     fi
-    files="$(git diff --name-only --diff-filter=A "$(git merge-base "refs/heads/$branch" "$sha")" "refs/heads/$branch")"
+    files="$(git diff --no-renames --name-only --diff-filter=A "$base" "refs/heads/$branch")"
     if [ -n "$files" ] && grep -qxF -f <(printf '%s\n' "$files") <(git ls-tree -r --name-only "$sha"); then
       fail "this push contains files that belong to the local-only branch '$branch'"
+    fi
+    blobs="$(git diff --no-renames --raw --no-abbrev --diff-filter=AM "$base" "refs/heads/$branch" | awk '{print $4}')"
+    sent="$(git rev-list --objects "$sha" --not --remotes | awk '{print $1}')"
+    if [ -n "$blobs" ] && grep -qxF -f <(printf '%s\n' "$blobs") <(printf '%s\n' "$sent"); then
+      fail "this push contains content that belongs to the local-only branch '$branch'"
     fi
   done < <(git config --get-all researchmap.localonly || true)
 }

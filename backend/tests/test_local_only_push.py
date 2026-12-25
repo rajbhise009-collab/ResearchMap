@@ -60,6 +60,22 @@ def test_merged_or_copied_work_is_refused(repo):
     assert "local-only" in run(repo, "git", "push", "origin", "copy", ok=False).stderr
 
 
+@pytest.mark.parametrize("refspec", ["secret-work", "backup", "derived"])
+def test_a_second_local_branch_does_not_hide_it(repo, refspec):
+    run(repo, "git", "branch", "backup")                 # the same commits under another name
+    run(repo, "git", "checkout", "-qb", "derived")       # and more work on top of them
+    run(repo, "git", "commit", "-q", "--allow-empty", "-m", "more")
+    assert "local-only" in run(repo, "git", "push", "origin", refspec, ok=False).stderr
+
+
+def test_a_copy_under_another_name_is_refused(repo):
+    run(repo, "git", "checkout", "-qb", "copy", "origin/main")
+    (repo / "renamed.txt").write_text("s")               # the content of secret.txt
+    run(repo, "git", "add", ".")
+    run(repo, "git", "commit", "-qm", "renamed")
+    assert "local-only" in run(repo, "git", "push", "origin", "copy", ok=False).stderr
+
+
 def test_other_work_still_pushes(repo):
     run(repo, "git", "checkout", "-q", "main")
     (repo / "b.txt").write_text("b")
