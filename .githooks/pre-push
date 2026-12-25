@@ -10,6 +10,11 @@ PY="${PY:-$ROOT/.venv/bin/python}"
 ZERO=0000000000000000000000000000000000000000
 fail() { echo "pre-push: $*" >&2; exit 1; }
 
+# git hands a hook its own repository (GIT_DIR and friends). Tests that build throwaway repositories would then work on
+# the real one: on 2026-12-26 they committed to it and tried to push to main.
+unset $(git rev-parse --local-env-vars)
+cd "$ROOT"
+
 # Branches this machine marks local-only never leave it, under any name:
 #   git config --add researchmap.localonly <branch>
 # Refused: their commits, their files (by name), and the content of any file they add or change (under any name).
