@@ -74,3 +74,21 @@ def test_the_longest_titles_fit_and_an_impossible_one_is_refused():
         with pytest.raises(ValueError):
             draw("far too long " * 200, w, r["library"])
         br.close()
+
+
+def test_a_shrunk_card_is_smaller_and_keeps_its_rare_colours(tmp_path):
+    """Drawn on Linux, library cards were over the size limit and stopped the weekly run; the palette must not cost the
+    small orange dot in the mark."""
+    import numpy as np
+    from PIL import Image
+    rng = np.random.default_rng(1)
+    px = np.full((630, 1200, 3), (250, 246, 236), dtype=np.uint8)
+    px[100:500, 100:1100] = rng.integers(200, 216, (400, 1000, 1), dtype=np.uint8)      # the soft edges Linux draws
+    px[40:46, 60:66] = (232, 119, 34)
+    f = tmp_path / "card.png"
+    Image.fromarray(px).save(f)
+    before = f.stat().st_size
+    og.shrink(f)
+    after = np.asarray(Image.open(f).convert("RGB")).astype(int)
+    assert f.stat().st_size < before and after.shape == px.shape
+    assert abs(after - px.astype(int)).max() <= 8

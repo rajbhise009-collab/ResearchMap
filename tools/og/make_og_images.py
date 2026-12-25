@@ -49,6 +49,16 @@ def fit_title(pg) -> int:
     return int(size)
 
 
+def shrink(path: Path) -> None:
+    """Save the card with 256 colours. The same card is about a third bigger when drawn on Linux (the weekly run) than on
+    a Mac, which put library cards over MAX_BYTES and stopped the run; with a palette both are well under it. This
+    method keeps the rare colours (the mark's orange dot): no pixel moves by more than a few steps in 255."""
+    from PIL import Image
+    with Image.open(path) as im:
+        small = im.convert("RGB").quantize(256, method=Image.Quantize.MAXCOVERAGE, kmeans=3, dither=Image.Dither.NONE)
+    small.save(path, optimize=True)
+
+
 def tokens() -> dict:
     css = (FE / "app" / "globals.css").read_text()
     root = css[css.index(":root"):]
@@ -213,6 +223,7 @@ def main() -> int:
             pg.wait_for_timeout(150)
             fit_title(pg)
             pg.screenshot(path=str(path), type="png")
+            shrink(path)
         for path, size in icons:
             ip = br.new_page(viewport={"width": size, "height": size}, device_scale_factor=1)
             ip.set_content(f"<html><body style='margin:0;background:{t['paper']}'>"
