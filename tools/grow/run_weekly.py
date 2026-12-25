@@ -1954,6 +1954,7 @@ def _mock_move_main(at: str) -> None:
     if not MOCK or os.environ.get("GROW_MOCK_MOVE_MAIN") != at or at in _MOVED:
         return
     _MOVED.add(at)
+    import shutil
     import tempfile
     side = Path(tempfile.mkdtemp(prefix="owner-")) / "c"
     url = git("remote", "get-url", "origin")
@@ -1964,6 +1965,7 @@ def _mock_move_main(at: str) -> None:
     sh(["git", "-C", str(side), "-c", "user.name=owner", "-c", "user.email=owner@example.invalid", "commit",
         "-q", "-m", f"owner: cosmetic edit during a run ({at})"])
     sh(["git", "-C", str(side), "push", "-q", "origin", "HEAD:main"])
+    shutil.rmtree(side.parent, ignore_errors=True)       # a full copy of the project: three of them nearly filled the disk
     say(f"(mock) the owner pushed a cosmetic edit to main during this run ({at})")
 
 

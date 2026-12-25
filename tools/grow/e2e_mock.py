@@ -308,7 +308,8 @@ def main() -> int:
         return 2
     tested = git("rev-parse", "HEAD", cwd=ROOT)      # what setup() clones; fixed before anything runs
     setup()
-    srv = subprocess.Popen([PY, "tools/qa/serve.py", PORT], cwd=WORK,
+    # compressed, as the live site is: scenario 10 times a search on a slow phone (see tools/qa/prod_clicks.py)
+    srv = subprocess.Popen([PY, "tools/qa/serve.py", PORT], cwd=WORK, env={**os.environ, "RM_GZIP": "1"},
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     real_ledger_before = (ROOT / "data" / "spend_ledger.json").read_bytes()
     reg0 = registry()
