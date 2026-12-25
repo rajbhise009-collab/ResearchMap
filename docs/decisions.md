@@ -13,6 +13,8 @@
 - **Two study-specific notes stay listed** in language-model reliability (Q63LQSDH, QEM6XERV): that library is frozen and its results are not retired.
 - **"Why they may differ" notes are not on the site.** When twelve were read again, one was wrong and one overstated; the other 25 have not been read again.
 - **Twelve flagship pairs** for launch, both papers free, eight from psychology: `docs/launch/flagship-12.md`. A person still has to check them.
+- **A verb is not an idea in search.** A long question counts as covered only if three documents hold most of its ideas. Words like "increase"
+  counted as one, so "does alcohol increase stroke risk" hung on three papers and would have tipped over as the library grew (found in the launch rehearsal).
 - **Study design for the 293 papers** needs the owner's paid run (`tools/launch/disagreement_papers.py`, cap $0.95). Until then those rows say "not extracted yet".
 
 ## 2026-12-23 — the site speaks for 5,000 papers, and says what is not checked

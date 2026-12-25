@@ -146,3 +146,21 @@ def test_the_rare_term_bypass_needs_three_papers(k, want):
     r = search(idx, "zorblaxine", limit=100)
     assert len(r["hits"]) == (k if k > 1 else 0), (k, len(r["hits"]))
     assert r["verdict"] == want, (k, r["verdict"], r["coverage"], r["best"], r["breadth"])
+
+
+def test_a_question_does_not_lean_on_its_verb_as_the_library_grows():
+    """The launch rehearsal (2026-12-25) found "does alcohol increase stroke risk" held up by exactly the three papers
+    whose shipped words included "increase": a few more papers and it read as the edge of the library. The verb says how
+    the topics relate; it is not a topic. Every size in between must hold, not only the three sizes above."""
+    cards, papers = _inputs("diet-and-mortality")
+    donors = [p for q in _core_queries("diet-and-mortality") for p in _donors(papers, q)[:3]]
+    for k in range(0, 11):
+        idx = build_index(cards, _grow(papers, donors, k))
+        assert search(idx, "does alcohol increase stroke risk")["verdict"] == "in_domain", k
+
+
+@pytest.mark.parametrize("slug,query", [("diet-and-mortality", "do taxes reduce smoking"), ("social-media-teen-mental-health", "do phones affect driving"),
+                                        ("diet-and-mortality", "does immigration lower wages")])
+def test_a_verb_does_not_help_an_off_topic_question_in(slug, query):
+    cards, papers = _inputs(slug)
+    assert search(build_index(cards, papers), query)["verdict"] != "in_domain"

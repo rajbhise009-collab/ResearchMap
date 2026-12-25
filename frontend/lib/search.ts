@@ -24,6 +24,9 @@ const RESCUE_BREADTH = 0.24;
 // The specific-term bypass needs its term in this many papers (search_index.py).
 export const SPECIFIC_MIN_DOCS = 3;
 const TOGETHER_FROM_DOCS = 300;   // mirrors search_index.py
+// Words that say what one thing does to another; they are not a subject of their own (mirrors search_index.py).
+const EFFECT_VERBS = new Set(("increase increases decrease decreases raise raises lower lowers reduce reduces improve improves "
+  + "worsen worsens affect affects cause causes change changes influence influences").split(" "));
 const BREADTH_IN_DOMAIN = 0.18;
 
 const SUFFIXES: [string, string][] = [
@@ -295,9 +298,12 @@ export function search(index: SearchIndex, query: string, limit = 20,
   // A large library uses almost every everyday word somewhere: a question of three or more ideas is in-domain only
   // if SPECIFIC_MIN_DOCS documents each hold two thirds of them (mirrors search_index.py).
   if (verdict === "in_domain" && nDocs >= TOGETHER_FROM_DOCS) {
-    const ideas = verdictPairs.filter(([t, w]) => understood(t, w))
+    const pairs = verdictPairs.filter(([t, w]) => understood(t, w));
+    const topics = pairs.filter(([, w]) => !EFFECT_VERBS.has(w));
+    // "does alcohol increase stroke risk" is about alcohol, stroke and risk: the verb is not a fourth idea
+    const ideas = (topics.length >= 2 ? topics : pairs)
       .map(([t, w]) => [t, ...(syn[w] || []).map((s) => stem(s))].filter((x) => x in idf));
-    if (ideas.length >= 3) {
+    if (pairs.length >= 3) {
       const need = Math.ceil((2 * ideas.length) / 3);
       let together = 0;
       for (const d of index.docs) {
