@@ -37,6 +37,8 @@ class H(http.server.SimpleHTTPRequestHandler):
         raw = self.path.split("?", 1)[0].split("#", 1)[0]
         path = urllib.parse.unquote(raw)
         fs = OUT / path.lstrip("/")
+        if not exact_case(fs, path):
+            fs = OUT / "no such file"
         if not path.endswith("/") and "." not in path.rsplit("/", 1)[-1] and (fs / "index.html").exists():
             self.send_response(308)
             q = self.path[len(raw):]
@@ -66,6 +68,19 @@ class H(http.server.SimpleHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(body)
         return None
+
+
+def exact_case(fs: Path, path: str) -> bool:
+    """A Mac opens /About/ as /about/; the live host and Linux do not. Refuse it here too, so checks see the real 404."""
+    if sys.platform != "darwin" or not path.strip("/") or not fs.exists():
+        return True
+    import fcntl
+    fd = os.open(fs, os.O_RDONLY)
+    try:
+        real = fcntl.fcntl(fd, fcntl.F_GETPATH, bytes(1024)).rstrip(b"\0").decode()
+    finally:
+        os.close(fd)
+    return real.endswith(os.path.normpath("/" + path.strip("/")))
 
 
 class TS(socketserver.ThreadingMixIn, http.server.HTTPServer):

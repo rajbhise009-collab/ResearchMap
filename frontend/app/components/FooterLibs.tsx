@@ -21,9 +21,8 @@ const COMPACT = new Set(["/about", "/method", "/accuracy", "/privacy", "/terms",
 export default function FooterLibs({ label, intro, items, sources, children }: {
   label: string; intro: string; items: FooterLibItem[]; sources: string[]; children: ReactNode;
 }) {
-  // Lower-cased: some hosts and local servers answer /About/ with the About page, and the browser then has a different
-  // address from the one the page was built for.
-  const path = (usePathname() || "/").toLowerCase().replace(/\/+$/, "") || "/";
+  // Never lower-cased: /About/ is a not-found page on the live host, so it must not get the About page's variant.
+  const path = (usePathname() || "/").replace(/\/+$/, "") || "/";
   const compact = COMPACT.has(path);
   const name = (lib: FooterLibItem) => (
     <><Link prefetch={false} href={`/library/${lib.slug}/`}>{lib.name}</Link> <span className="foot-sources-note">({lib.n_papers} papers)</span></>
