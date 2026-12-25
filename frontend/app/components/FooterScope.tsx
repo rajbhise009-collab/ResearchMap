@@ -27,7 +27,7 @@ export default function FooterScope({ prefix, suffix, libs, total }: {
 }) {
   const manifest = useLibraries();
   const chosen = useCurrentLibrary(manifest);
-  const path = (usePathname() || "/").toLowerCase();
+  const path = usePathname() || "/";   // as it is: /Library/<slug>/ is a not-found page (see FooterLibs.tsx)
   const [picked, setPicked] = useState<string | null>(null);
   useEffect(() => {
     const on = () => setPicked(libParam());
