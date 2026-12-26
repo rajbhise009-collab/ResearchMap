@@ -70,10 +70,20 @@ Project → **Analytics** → **Enable**. The site already loads the page-view
 script; nothing else to change. It records page views only (no cookies), as
 the /privacy page says.
 
-## 7. Optional: Google Search Console
+## 7. Google Search Console
 
-1. Add the domain property and verify it with the DNS TXT record Google gives.
-2. **Sitemaps** → submit `https://<your canonical host>/sitemap.xml`.
+Search Console is set up as a domain property for `research-map.com`, so it
+covers every host and both http and https. Keep its DNS TXT record: removing it
+ends the verification.
+
+**Sitemaps** → submit both, once each:
+
+- `https://www.research-map.com/sitemap-main.xml`: the pages to read first
+  (home, main pages, libraries, listed records, briefs, findings);
+- `https://www.research-map.com/sitemap.xml`: every page.
+
+`backend/tests/api/test_search_engines.py` fails if a production build is
+noindex, blocks crawlers or loses either sitemap.
 
 ## 8. Test share previews
 

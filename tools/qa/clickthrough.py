@@ -51,9 +51,9 @@ def fresh(pg, url: str) -> None:
 
 def status_here(pg) -> int:
     """The status of the page the browser is on. A navigation that lands late destroys the script asking for it, so it is
-    asked once more after the page has loaded; a second failure is the caller's to report."""
+    asked again, twice at most, after the page has loaded; a third failure is the caller's to report."""
     pg.wait_for_timeout(300)
-    for last in (False, True):
+    for last in (False, False, True):
         try:
             return pg.evaluate("fetch(location.href).then(r => r.status)")
         except Exception:  # noqa: BLE001

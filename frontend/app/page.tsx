@@ -98,7 +98,7 @@ export default function Landing() {
 
   return (
     <div className="home lp">
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: site.siteName, url: `${SITE_URL}/`,
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: site.siteName, alternateName: ["Research Map", "research-map.com"], url: `${SITE_URL}/`,
         description: "Find research questions nobody has answered yet: open questions, apparent disagreements and recurring limits across the papers of one subject, each traced to its source." }} />
 
       {/* ---- 1. hero: the lead message, one action, and one real disagreement under it ---- */}
