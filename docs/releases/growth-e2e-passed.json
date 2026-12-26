@@ -1,11 +1,11 @@
 {
  "what": "tools/grow/e2e_mock.py full run (every publish gate in scenarios 1, 2 and 7), mocked OpenAlex and Gemini, temporary ledger and money config, local stand-in for GitHub",
- "date": "2026-12-23",
- "tested_commit": "dc2acb8e2ea1c47cf8f9e41eeb4be436db3f8aef",
- "tested_tree": "0031e09ab4986314b766b1b69455fbdc343c29a3",
+ "date": "2026-12-26",
+ "tested_commit": "3514524c1adb2ab59f430805238b7ca9f3058c3a",
+ "tested_tree": "6caa16d69015d76d4c3e77f4ed7ab170588b69d0",
  "tested_tree_note": "git tree of tested_commit with this file left out; check a commit with python tools/grow/e2e_mock.py --verify-marker <rev>",
  "full": true,
- "passed": 106,
+ "passed": 115,
  "failed": 0,
  "scenarios": [
   "1",
@@ -21,6 +21,7 @@
   "2",
   "20",
   "21",
+  "22",
   "3",
   "4",
   "5",
