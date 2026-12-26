@@ -211,8 +211,8 @@ written down so a reader can weigh them (generated from each library's
 `reasoning/audit_doubts.json` by `backend/app/corpus/audit_doubts.py`):
 
 <!-- gen:audit-doubts -->
-- **Diet & mortality.** We doubt our own "disagreement" verdict on red meat / stroke: one paper reports no link while the other gives a risk per 100 g a day — the same kind of difference in how results were measured that got the triglyceride pair set aside. The verdict is unchanged; the pair has been added to a packet for expert review (not yet sent).
-- **Diet & mortality.** We doubt our own "disagreement" verdict on red meat / type 2 diabetes: one paper is about unprocessed red meat and the other about red meat in general, which may not be the same exposure. The verdict is unchanged; the pair has been added to a packet for expert review (not yet sent).
+- **Diet & mortality.** We doubt our own "disagreement" verdict on red meat / stroke: one paper reports no link while the other gives a risk per 100 g a day — the same kind of difference in how results were measured that got the triglyceride pair set aside. It was read again on 2026-12-24 and set aside: The 2010 pooled estimate (RR 1.17, CI 0.40 to 3.43, two studies) is too imprecise to clash with the later 11% higher risk; the numbers agree.
+- **Diet & mortality.** We doubt our own "disagreement" verdict on red meat / type 2 diabetes: one paper is about unprocessed red meat and the other about red meat in general, which may not be the same exposure. It was read again on 2026-12-24 and set aside: The two estimates are almost the same: RR 1.16 per 100 g a day (CI 0.92 to 1.46) in 2010 and 1.17 (1.08 to 1.26) in 2019. Only the precision changed.
 - **ML fairness.** 123 of this library's classifier verdicts are for pairs outside the ones we report: 113 were made with a looser matching setting than the library's documented one (similarity below 0.80; iteration 3 ran at 0.72 with up to 4 matches per claim), and 10 no longer rank among each claim's top 2 matches. None of them is a disagreement, and none is counted.
 <!-- /gen:audit-doubts -->
 
@@ -229,16 +229,16 @@ reputational grounds that meta-analyses in this field famously disagree.
 | library | predictor contested score | AI-audited confirmed contradictions |
 |:--|--:|--:|
 | LLM calibration | 0.818 (high) | 0 |
-| Diet & mortality | 0.44 (moderate) | 23 |
+| Diet & mortality | 0.44 (moderate) | 6 |
 | ML fairness | 0.667 (high) | 0 |
-| Nudges | 0.504 (moderate) | 6 |
-| Social media & teens | 0.833 (high) | 25 |
-| Ego depletion | 0.5 (moderate) | 14 |
-| Growth mindset | 0.465 (moderate) | 20 |
-| Stereotype threat | 0.585 (moderate) | 32 |
-| Moderate drinking | 0.577 (moderate) | 32 |
-| Ultra-processed foods | 0.72 (high) | 21 |
-| Remote work | 0.741 (high) | 43 |
+| Nudges | 0.504 (moderate) | 0 |
+| Social media & teens | 0.833 (high) | 4 |
+| Ego depletion | 0.5 (moderate) | 8 |
+| Growth mindset | 0.465 (moderate) | 2 |
+| Stereotype threat | 0.585 (moderate) | 8 |
+| Moderate drinking | 0.577 (moderate) | 7 |
+| Ultra-processed foods | 0.72 (high) | 2 |
+| Remote work | 0.741 (high) | 0 |
 <!-- /gen:predictor -->
 
 On these three libraries the predictor's ordering does not match the
@@ -440,16 +440,16 @@ translation as LLM calibration (`backend/app/api/library_cards.py`,
 | library | disagreements kept after checking | recurring limitations | method-transfer leads | unfollowed questions | set aside after checking | total results |
 |:--|--:|--:|--:|--:|--:|--:|
 | LLM calibration | 0 | 1 | 2 | 63 | 10 | 66 |
-| Diet & mortality | 23 | 17 | 0 | 29 | 55 | 69 |
-| ML fairness | 0 | 4 | 0 | 71 | 6 | 75 |
-| Nudges | 6 | 7 | 0 | 27 | 26 | 40 |
-| Social media & teens | 25 | 23 | 0 | 41 | 350 | 89 |
-| Ego depletion | 14 | 3 | 0 | 29 | 48 | 46 |
-| Growth mindset | 20 | 8 | 0 | 19 | 198 | 47 |
-| Stereotype threat | 32 | 3 | 0 | 15 | 196 | 50 |
-| Moderate drinking | 32 | 12 | 0 | 21 | 390 | 65 |
-| Ultra-processed foods | 21 | 10 | 0 | 20 | 260 | 51 |
-| Remote work | 43 | 8 | 0 | 14 | 281 | 65 |
+| Diet & mortality | 6 | 17 | 0 | 29 | 72 | 52 |
+| ML fairness | 0 | 4 | 0 | 68 | 6 | 72 |
+| Nudges | 0 | 7 | 0 | 27 | 32 | 34 |
+| Social media & teens | 4 | 23 | 0 | 41 | 371 | 68 |
+| Ego depletion | 8 | 3 | 0 | 29 | 54 | 40 |
+| Growth mindset | 2 | 8 | 0 | 16 | 216 | 26 |
+| Stereotype threat | 8 | 3 | 0 | 15 | 220 | 26 |
+| Moderate drinking | 7 | 12 | 0 | 21 | 415 | 40 |
+| Ultra-processed foods | 2 | 10 | 0 | 20 | 279 | 32 |
+| Remote work | 0 | 8 | 0 | 14 | 324 | 22 |
 <!-- /gen:scorer-yields -->
 
 - **Persistent limitations** — free, code only, same minimum of 3

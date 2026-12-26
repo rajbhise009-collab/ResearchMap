@@ -11,6 +11,7 @@ import { LabelBadge } from "../../components/LabelBadge";
 import { plain } from "../../../lib/plainIds";
 import { DevKV, DevJSON } from "../../components/DevMode";
 import GapSidebar from "../../gap/[slug]/GapSidebar";
+import LibraryNote from "../../components/LibraryNote";
 import { useLibraryData, LibrarySwitchNotice, type InitialLibraryData } from "../../components/useLibraryData";
 import NotFoundBody from "../../components/NotFoundBody";
 import { site } from "../../../lib/site";
@@ -117,11 +118,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
             <div><dt>Library</dt><dd>{res.library.name}</dd></div>
           </dl>
         </header>
-        {res.library.not_advice_note && (
-          <p className="not-advice" role="note">
-            <strong>Note:</strong> {res.library.not_advice_note}
-          </p>
-        )}
+        <LibraryNote note={res.library.not_advice_note} />
 
         {p.abstract_only && (
           <Caveat label={c.fidelity.label}>{c.fidelity.text}</Caveat>

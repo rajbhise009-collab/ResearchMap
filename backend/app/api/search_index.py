@@ -181,6 +181,9 @@ SPECIFIC_MIN_DOCS = PHRASE_MIN_DOC_FREQ
 # search()). Smaller libraries keep the gate as it was: their vocabulary is narrow enough for unknown words to refuse
 # a foreign question. Set between the libraries of 2026-12-22 (179 documents, then 387 and up).
 TOGETHER_FROM_DOCS = 300
+# Words that say what one thing does to another; they are not a subject of their own (mirrored in lib/search.ts).
+EFFECT_VERBS = frozenset("increase increases decrease decreases raise raises lower lowers reduce reduces improve improves "
+                         "worsen worsens affect affects cause causes change changes influence influences".split())
 
 
 def expand_query(tokens: Iterable[str], raw_words: Iterable[str]) -> list[str]:
@@ -632,9 +635,12 @@ def search(index: dict[str, Any], query: str, limit: int = 20,
     # "social media and teenage depression"). In-domain then needs
     # SPECIFIC_MIN_DOCS documents that each hold two thirds of the ideas.
     if verdict == "in_domain" and n >= TOGETHER_FROM_DOCS:
-        ideas = [{t, *(_stem(s) for s in DOMAIN_SYNONYMS.get(w, []))} & idf.keys()
-                 for t, w in verdict_pairs if understood(t, w)]
-        if len(ideas) >= 3:
+        pairs = [(t, w) for t, w in verdict_pairs if understood(t, w)]
+        topics = [(t, w) for t, w in pairs if w not in EFFECT_VERBS]
+        if len(pairs) >= 3:
+            # "does alcohol increase stroke risk" is about alcohol, stroke and risk: the verb is not a fourth idea
+            ideas = [{t, *(_stem(s) for s in DOMAIN_SYNONYMS.get(w, []))} & idf.keys()
+                     for t, w in (topics if len(topics) >= 2 else pairs)]
             need = -(-2 * len(ideas) // 3)
             together = sum(1 for d in index["docs"]
                            if sum(1 for g_ in ideas if any(t in d["terms"] for t in g_)) >= need)
@@ -668,7 +674,8 @@ def search(index: dict[str, Any], query: str, limit: int = 20,
             "trailing_prefix": best_prefix}
 
 
-SLICE_ABOVE_BYTES = 1_000_000     # a library index whose doc weights exceed this is written in slices
+SLICE_ABOVE_BYTES = 300_000       # a library index whose doc weights exceed this is written in slices (search covers
+                                  # every library at once, so each one's first piece must be small)
 SLICE_TARGET_BYTES = 120_000      # aim per slice file
 
 

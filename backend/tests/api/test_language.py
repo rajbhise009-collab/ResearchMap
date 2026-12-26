@@ -56,16 +56,19 @@ def test_authored_copy_avoids_our_internal_names(cards):
         cc = language.consumer_card(c)
         quoted = cc["headline_is_quoted"]
         authored = {k: v for k, v in cc.items()
-                    if k not in ("headline", "why", "headline_is_quoted")}
+                    if k not in ("headline", "why", "headline_is_quoted", "paper_words")}
         for s in _consumer_strings(authored):
             for hit in language.jargon_hits(s):
                 offenders.append((c["id"], hit, s[:90]))
         # Headlines and explanations quote papers, so only plumbing is
         # disqualifying there — covered by the test above.
-        for s in (cc["headline"], cc["why"]):
+        for s in (cc["headline"], cc["why"], cc.get("paper_words", "")):
             for hit in language.jargon_hits(s, quoted=True):
                 offenders.append((c["id"], hit, s[:90]))
         assert isinstance(quoted, bool)
+        # a title we wrote is our copy: held to the full ban, and never shown as a quotation
+        if cc.get("title_by"):
+            assert not quoted and not language.jargon_hits(cc["headline"]), cc["headline"]
     assert not offenders, f"internal vocabulary in authored copy: {offenders[:5]}"
 
 

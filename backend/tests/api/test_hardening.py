@@ -73,8 +73,13 @@ def test_open_questions_are_verbatim_quotes_with_their_paper():
             continue
         n += 1
         fw = [e["text"] for e in c["evidence_trail"] if e["kind"] == "future_work"]
-        core = c["consumer"]["headline"].rstrip("…").strip()
-        assert fw and core[1:] in " ".join(fw[0].split()), f.name
+        con = c["consumer"]
+        if con.get("title_by") == "ai":      # a question title, marked as AI's: the whole sentence stands beside it, word for word
+            assert con["headline"].endswith("?") and con["headline_is_quoted"] is False, f.name
+            assert fw and con["paper_words"] == " ".join(fw[0].split()), f.name
+        else:
+            core = con["headline"].rstrip("…").strip()
+            assert fw and core[1:] in " ".join(fw[0].split()), f.name
         assert c.get("supporting_papers"), f.name
     assert n > 0
 

@@ -41,3 +41,11 @@ def test_brief_costs_come_from_the_ledger_entries_tagged_brief(tmp_path, monkeyp
     assert [b["brief"] for b in got] == ["b1", "b2"]
     assert got[0]["papers_read"] == 2 and got[0]["actual_inr"] == 4.0 and got[0]["per_paper_inr"] == 2.0
     assert got[0]["projected_inr"] == 5.0 and got[1]["projected_inr"] is None and got[0]["mode"] == "batch"
+
+
+def test_the_library_sizes_in_the_limitations_come_from_the_data():
+    """The page once said "tens to about a hundred papers each" long after the libraries had grown past 500."""
+    sizes = [r["papers"] for r in A.coverage()["libraries"]]
+    first = A.build()["known_limitations"][0]
+    assert f"({min(sizes)} to {max(sizes)} papers each)" in first
+    assert not any("tens to about" in x for x in A.build()["known_limitations"])

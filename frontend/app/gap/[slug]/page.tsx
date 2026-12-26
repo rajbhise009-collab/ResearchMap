@@ -17,6 +17,8 @@ import StatusLine from "../../components/StatusLine";
 import FaceOff from "../../components/FaceOff";
 import EffectSizes from "../../components/EffectSizes";
 import { readEffects } from "../../../lib/effects";
+import PaperWords, { TitleBy } from "../../components/PaperWords";
+import { CheckLink } from "../../components/CheckLink";
 import EvidenceTrail from "../../components/EvidenceTrail";
 import { evidenceFor } from "../../../lib/evidence";
 import { paperInfo, gapTrace } from "../../../lib/survey";
@@ -27,10 +29,11 @@ export function generateStaticParams() {
 }
 
 interface GapRecord {
-  consumer: { headline: string; headline_full?: string; kind: string; paper_count?: number };
+  consumer: { headline: string; headline_full?: string; headline_is_quoted?: boolean; kind: string; kind_id?: string; paper_count?: number; title_by?: "ai"; paper_words?: string };
   supporting_papers?: unknown[];
   a_paper_id?: string; b_paper_id?: string; a_text?: string; b_text?: string;
   evidence_trail?: Array<{ kind: string; paper_id?: string | null; text?: string | null }>;
+  title_by?: "ai"; paper_words?: string;   // written by the title step when it has run; absent until then
   status_change?: StatusChangeRecord;
   retraction_flag?: ResultRetraction;
 }
@@ -82,10 +85,17 @@ export default function GapDetail({ params }: { params: { slug: string } }) {
   // The two claims face to face and the evidence trail per claim need the paper files, so they are made here, on the server.
   const effects = lib ? readEffects(lib, params.slug) : null;
   const face = lib && rec?.a_paper_id && rec.b_paper_id && rec.a_text && rec.b_text
-    ? <><FaceOff a={{ paper: paperInfo(lib, widOf(rec.a_paper_id)), text: plain(rec.a_text) }}
-               b={{ paper: paperInfo(lib, widOf(rec.b_paper_id)), text: plain(rec.b_text) }} />
-        {effects && <EffectSizes pair={effects} />}</> : null;
+    ? <FaceOff a={{ paper: paperInfo(lib, widOf(rec.a_paper_id)), text: plain(rec.a_text) }}
+               b={{ paper: paperInfo(lib, widOf(rec.b_paper_id)), text: plain(rec.b_text) }} /> : null;
   const items = lib && !face ? evidenceFor(lib, params.slug) : [];
+  // Everything that is not a disagreement: the paper's words and their source, straight under the title.
+  const titleBy = rec?.title_by ?? rec?.consumer.title_by, words = rec?.paper_words ?? rec?.consumer.paper_words;
+  const isOpen = rec?.consumer.kind_id === "unfollowed_future_work";
+  const said = [...new Map(items.map((e) => [e.wid, e])).values()];
+  const lead = lib && !face && said.length
+    ? <PaperWords words={words ? plain(words) : null} source={isOpen ? paperInfo(lib, said[0].wid) : null}
+                  items={isOpen || words ? [] : said.slice(0, 2).map((e) => ({ text: plain(e.text), paper: paperInfo(lib, e.wid) }))}
+                  more={isOpen || words ? 0 : Math.max(0, said.length - 2)} moreHref="#said" /> : null;
   const trace = lib ? gapTrace(lib, params.slug) : null;
   const trail = lib && items.length ? <EvidenceTrail lib={lib} items={items} /> : null;
   return (
@@ -96,6 +106,8 @@ export default function GapDetail({ params }: { params: { slug: string } }) {
                        owners={ownersOf("opportunity", params.slug)}
                        initial={lib ? { data: rec as unknown as OpportunityLike, library: lib } : null}
                        recordStatus={qrec ? <StatusLine status={statusOf(qrec, qrec.history)} /> : null}
+                       titleBy={<TitleBy by={titleBy} />} lead={lead} effects={effects ? <EffectSizes pair={effects} /> : null}
+                       checkLink={qrec ? <CheckLink id={qrec.qid} /> : null}
                        face={face} trace={trace ? <GapTrace t={trace} /> : null} trail={trail} trailCount={items.length} serverLib={lib?.slug}
                        recordLine={qrec ? <><Link prefetch={false} href={`/q/${qrec.qid}/`}>Question record {qrec.qid}</Link>: first seen {longDate(qrec.first_seen)},{" "}
                          {qrec.history.length} dated event{qrec.history.length === 1 ? "" : "s"} in its history.</> : null} />

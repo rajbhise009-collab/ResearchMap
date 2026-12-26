@@ -1,0 +1,236 @@
+{
+ "domain": "ego-depletion",
+ "date": "2026-12-24",
+ "not_expert_review": true,
+ "note": "Read by Claude (AI, in a build session) from passages code pulled out of the papers; not a person's and not an expert's review. Laid over contradiction_audit.json, which is never rewritten. Quotes were found word for word by code.",
+ "items": [
+  {
+   "a_paper_id": "openalex:W2108897328",
+   "b_paper_id": "openalex:W2152858830",
+   "a_text_starts": "Blood glucose is an important component of the energy resour",
+   "b_text_starts": "Self-control resource constraints are a function of resource",
+   "verdict": "artifact",
+   "reason": "The strength model names blood glucose as part of the energy behind self-control; the later paper argues the limit is how resources are allocated, not supply. It is a theory argument, not opposing data.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Blood glucose is an important component of the energy.",
+    "b": "the resource issue is one of allocation, not of limited supply"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "Both are theory papers; the second reasons from physiology and evolution, not from a new test."
+  },
+  {
+   "a_paper_id": "openalex:W2118108696",
+   "b_paper_id": "openalex:W3124686",
+   "a_text_starts": "People who view the capacity for self-control as not limited",
+   "b_text_starts": "Acts of self-control deplete the self's limited resource.",
+   "verdict": "genuine",
+   "reason": "One paper finds that only people who believe willpower is limited get depleted, so beliefs, not a used-up resource, may explain it; the other says self-control uses up a real limited resource.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "reduced self-control after a depleting task or during demanding periods may reflect people's beliefs about the availability of willpower rather than true resource depletion",
+    "b": "Acts of self-control and, more generally, of choice and volition deplete this resource, thereby impairing the self's ability to function."
+   },
+   "why_they_may_differ": "The 2010 paper measured and changed beliefs about willpower; the 2002 model did not consider them."
+  },
+  {
+   "a_paper_id": "openalex:W2118108696",
+   "b_paper_id": "openalex:W3119325546",
+   "a_text_starts": "Individual differences in lay theories about willpower moder",
+   "b_text_starts": "Trait self-control, willpower beliefs, and action orientatio",
+   "verdict": "genuine",
+   "reason": "The 2010 studies find that beliefs about willpower decide whether depletion happens; the much larger multisite test finds that these beliefs made no difference.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "individual differences in lay theories about willpower moderate ego-depletion effects",
+    "b": "the depletion effect was larger for participants who reported more fatigue but was not moderated by trait self-control, willpower beliefs, or action orientation"
+   },
+   "why_they_may_differ": "The multisite test found almost no overall depletion effect, which leaves little for beliefs to change."
+  },
+  {
+   "a_paper_id": "openalex:W2108897328",
+   "b_paper_id": "openalex:W2186516452",
+   "a_text_starts": "The exertion of self-control depends on a limited resource.",
+   "b_text_starts": "Empirical results challenge the model that self-control func",
+   "verdict": "genuine",
+   "reason": "The 2007 review says self-control runs on a limited resource that gets used up; the 2015 meta-analyses find very little evidence for the effect and strongly challenge that idea.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "acts of self-control cause short-term impairments (ego depletion) in subsequent self-control, even on unrelated tasks",
+    "b": "We find very little evidence that the depletion effect is a real phenomenon, at least when assessed with the methods most frequently used in the laboratory."
+   },
+   "why_they_may_differ": "The later analyses pick studies more strictly and correct for gaps in the published evidence."
+  },
+  {
+   "a_paper_id": "openalex:W2186516452",
+   "b_paper_id": "openalex:W3124686",
+   "a_text_starts": "Empirical results challenge the model that self-control func",
+   "b_text_starts": "Acts of self-control deplete the self's limited resource.",
+   "verdict": "genuine",
+   "reason": "The 2002 model says acts of self-control use up a limited resource; the 2015 meta-analyses find little evidence for the effect and strongly challenge the limited resource idea.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Our results strongly challenge the idea that self-control functions as if it relies on a limited psychological or physical resource.",
+    "b": "Acts of self-control and, more generally, of choice and volition deplete this resource"
+   },
+   "why_they_may_differ": "The model rests on early laboratory studies; the later analyses address limits in how that evidence was appraised."
+  },
+  {
+   "a_paper_id": "openalex:W2060763381",
+   "b_paper_id": "openalex:W2186516452",
+   "a_text_starts": "Minimal variation in the ego-depletion effect was found acro",
+   "b_text_starts": "There is very little empirical evidence that the ego depleti",
+   "verdict": "genuine",
+   "reason": "Two meta-analyses of the same effect disagree: the 2010 one finds a significant depletion effect that varies little; the 2015 one finds very little evidence that the effect is real.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Results revealed a significant effect of ego depletion on self-control task performance.",
+    "b": "We find very little evidence that the depletion effect is a real phenomenon, at least when assessed with the methods most frequently used in the laboratory."
+   },
+   "why_they_may_differ": "The 2015 tests set out to address limitations in how the earlier evidence was appraised."
+  },
+  {
+   "a_paper_id": "openalex:W2146569853",
+   "b_paper_id": "openalex:W2152858830",
+   "a_text_starts": "Self-control relies on glucose as a limited energy source.",
+   "b_text_starts": "The brain possesses sufficient physiological resources to su",
+   "verdict": "genuine",
+   "reason": "The 2007 experiments conclude that self-control runs down blood glucose as a limited fuel; the 2011 paper argues that the brain has enough and the limit is how it is allocated.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "A single act of self-control causes glucose to drop below optimal levels, thereby impairing subsequent attempts at self-control.",
+    "b": "the brain has both sufficient resources and resource delivery mechanisms with which to support self-control"
+   },
+   "why_they_may_differ": "One reports laboratory glucose measurements; the other argues from physiology and evolution without new data."
+  },
+  {
+   "a_paper_id": "openalex:W2113390049",
+   "b_paper_id": "openalex:W2116574052",
+   "a_text_starts": "Exerting self-control consumes self-control strength, reduci",
+   "b_text_starts": "The results were either null or contrary to predictions from",
+   "verdict": "artifact",
+   "reason": "The 2000 review concludes that self-control uses up a consumable strength; one 2013 experiment found none of the predicted loss, but it used two starting tasks and calls only for more caution.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "after such self-control efforts, subsequent attempts at self-control are more likely to fail",
+    "b": "claims that self-control failure is caused by the depletion of a resource (or that it functions as if it relies on a limited resource) merit greater circumspection"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "One experiment with two initial tasks and drinks between them, versus a broad review of earlier studies."
+  },
+  {
+   "a_paper_id": "openalex:W2000625275",
+   "b_paper_id": "openalex:W2018488045",
+   "a_text_starts": "In young adults, handgrip persistence changes from pre- to p",
+   "b_text_starts": "Participants in the self-regulatory strength depletion group",
+   "verdict": "artifact",
+   "reason": "One small study finds weaker handgrip endurance after a mental task; the other finds no difference. They used different depleting tasks, and each young adult sample had about 50 people.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "changes in hand grip persistence in this sample did not differ between the DEPLETION and CONTROL conditions",
+    "b": "Participants in the depletion group showed significant (p<.05) degradations in performance"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text of one paper",
+   "why_they_may_differ": "Crossing out letters versus a modified Stroop task as the depleting task, both in small samples."
+  },
+  {
+   "a_paper_id": "openalex:W2018488045",
+   "b_paper_id": "openalex:W3188469914",
+   "a_text_starts": "Participants in the self-regulatory strength depletion group",
+   "b_text_starts": "In the first study, the ego-depletion effect was not replica",
+   "verdict": "artifact",
+   "reason": "With the same type of tasks, one finds a loss of grip endurance and the other does not; but the later paper then finds the effect once a less boring control task is used.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Participants in the depletion group showed significant (p<.05) degradations in performance and exhibited higher EMG activation on the second endurance trial",
+    "b": "reading color words) and failed to replicate the ego-depletion effect"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "The later paper found that reading color words is itself boring and tiring, which can hide the effect."
+  },
+  {
+   "a_paper_id": "openalex:W2274591123",
+   "b_paper_id": "openalex:W3014898655",
+   "a_text_starts": "Participants in the depletion condition did not perform wors",
+   "b_text_starts": "After excluding participants who might have responded random",
+   "verdict": "artifact",
+   "reason": "The single study of 200 people finds no effect but could only detect d = 0.40 or larger; the 12-lab project finds a small effect (d = 0.10 to 0.16). Both can be right.",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "participants in the depletion condition did not perform worse than control participants on the subsequent self-control task, even after considering moderator variables",
+    "b": "After excluding participants who might have responded randomly during the outcome task, the effect size increased to d"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the full text",
+   "why_they_may_differ": "The single study was too small to pick up an effect as small as the one found across 12 labs."
+  },
+  {
+   "a_paper_id": "openalex:W2108897328",
+   "b_paper_id": "openalex:W2274591123",
+   "a_text_starts": "Acts of self-control cause short-term impairments (ego deple",
+   "b_text_starts": "Participants in the depletion condition did not perform wors",
+   "verdict": "genuine",
+   "reason": "The 2007 review states that self-control on one task weakens it on the next; the 2016 preregistered study with a widely used depletion task finds no such drop.",
+   "checked_against": "full text of one paper",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "acts of self-control cause short-term impairments (ego depletion) in subsequent self-control, even on unrelated tasks",
+    "b": "Contrary to the ego-depletion hypothesis, participants in the depletion condition did not perform worse than control participants on the subsequent self-control task"
+   },
+   "why_they_may_differ": "The review sums up earlier published studies; the later test fixed its plan in advance and used a larger sample."
+  },
+  {
+   "a_paper_id": "openalex:W2060763381",
+   "b_paper_id": "openalex:W3188469914",
+   "a_text_starts": "Minimal variation in the ego-depletion effect was found acro",
+   "b_text_starts": "The choice of an appropriate control task is crucial to obse",
+   "verdict": "artifact",
+   "reason": "The meta-analysis finds the effect varies little by type of control task; the later experiments say the control task is crucial. The later work compares two specific tasks in a small series.",
+   "checked_against": "abstracts",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "Moderator analyses indicated minimal variation in the effect across sphere of depleting and dependent task",
+    "b": "the choice of an appropriate control task is crucial to observe an ego-depletion effect"
+   },
+   "second_read": "less_sure",
+   "date": "2026-12-24",
+   "basis": "second check by Claude (AI) against the source abstracts",
+   "why_they_may_differ": "Broad categories of control tasks across 83 studies versus one direct comparison of two control tasks."
+  },
+  {
+   "a_paper_id": "openalex:W2007393966",
+   "b_paper_id": "openalex:W3014898655",
+   "a_text_starts": "PET estimates of the depletion effect remain indistinguishab",
+   "b_text_starts": "A preregistered multilab replication across 12 labs (N = 1,7",
+   "verdict": "genuine",
+   "reason": "After bias correction one paper finds the overall depletion effect (full sample) no different from zero, -0.10 (-0.23 to 0.02); a preregistered 12-lab test finds a small real one, 0.10 (0.01 to 0.19).",
+   "checked_against": "full text",
+   "rechecked": "2026-12-24",
+   "quotes": {
+    "a": "results from applying PET-PEESE clearly suggest that the true underlying effect for the overall sample and each of the subsamples is not distinguishable from zero",
+    "b": "Preregistered meta-analyses revealed small and significant ego depletion effects on both response accuracy and latency"
+   },
+   "why_they_may_differ": "Older studies corrected by a method whose variants differ (another gives 0.25) versus new data from one task in 12 labs."
+  }
+ ]
+}

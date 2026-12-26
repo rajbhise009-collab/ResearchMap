@@ -145,7 +145,7 @@ def page_types() -> list[tuple[str, str]]:
         if "gap" in s:
             out.append((s["lib"], f"/gap/{s['gap'][0]}/" + q))
     findings = json.loads((DATA / "findings.json").read_text())["items"]
-    out += [("-", p) for p in ("/about/", "/method/", "/privacy/", "/terms/", "/contact/",
+    out += [("-", p) for p in ("/about/", "/method/", "/privacy/", "/terms/", "/contact/", "/check/", "/updates/",
                                f"/findings/{findings[0]['slug']}/", "/no-such-page/")]
     return out
 
@@ -270,7 +270,7 @@ def axe(br) -> None:
     s = {x["lib"]: x for x in samples()}
     diet = s["diet-and-mortality"]
     pages = ["/", "/gaps/", f"/gap/{diet['gap'][0]}/", f"/paper/{diet['paper'][0]}/", "/about/",
-             "/method/", "/privacy/", "/terms/", "/contact/", "/no-such-page/"]
+             "/method/", "/privacy/", "/terms/", "/contact/", "/check/", "/updates/", "/no-such-page/"]
     for scheme in ("light", "dark"):
         for path in pages:
             c = new_ctx(br, color_scheme=scheme)

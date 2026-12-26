@@ -91,59 +91,57 @@
  "disagreement_audit": {
   "audited": 2020,
   "by_verdict": {
-   "genuine": 216,
-   "artifact": 1683,
+   "artifact": 1862,
+   "genuine": 37,
    "duplicate": 121
   },
   "by_library": {
    "diet-and-mortality": {
-    "genuine": 23,
-    "artifact": 36,
+    "artifact": 53,
+    "genuine": 6,
     "duplicate": 19
    },
    "nudge-effectiveness": {
-    "artifact": 24,
-    "genuine": 6,
+    "artifact": 30,
     "duplicate": 2
    },
    "social-media-teen-mental-health": {
-    "artifact": 333,
+    "artifact": 354,
     "duplicate": 17,
-    "genuine": 25
+    "genuine": 4
    },
    "ego-depletion": {
-    "genuine": 14,
-    "artifact": 42,
+    "artifact": 48,
+    "genuine": 8,
     "duplicate": 6
    },
    "growth-mindset": {
-    "artifact": 195,
-    "genuine": 20,
-    "duplicate": 3
+    "artifact": 213,
+    "duplicate": 3,
+    "genuine": 2
    },
    "stereotype-threat": {
-    "artifact": 185,
-    "genuine": 32,
+    "artifact": 209,
+    "genuine": 8,
     "duplicate": 11
    },
    "moderate-drinking-health": {
-    "artifact": 358,
-    "genuine": 32,
-    "duplicate": 32
+    "artifact": 383,
+    "duplicate": 32,
+    "genuine": 7
    },
    "ultra-processed-foods-health": {
-    "artifact": 242,
+    "artifact": 261,
     "duplicate": 18,
-    "genuine": 21
+    "genuine": 2
    },
    "remote-work-productivity": {
-    "artifact": 268,
-    "duplicate": 13,
-    "genuine": 43
+    "artifact": 311,
+    "duplicate": 13
    }
   },
-  "less_sure": 1084,
-  "genuine_share": 0.107,
+  "less_sure": 1236,
+  "genuine_share": 0.018,
   "basis": "builder's hand review against the source abstracts (venue, method, population, dose, outcome)",
   "not_expert_review": true
  },
@@ -306,7 +304,7 @@
   "The accuracy of briefs: none has been checked by an expert."
  ],
  "known_limitations": [
-  "Libraries are small (tens to about a hundred papers each), so a paper outside a library can answer a question the site still lists as open.",
+  "Libraries are small (113 to 737 papers each), so a paper outside a library can answer a question the site still lists as open.",
   "Many papers were read from the abstract only; abstracts state fewer limitations and open questions than full text.",
   "A language model reads the papers. It can misread, and its own confidence is never used to rank anything.",
   "Disagreements were audited by AI during the build (Claude, in a build session), not by a person or an expert in the field.",

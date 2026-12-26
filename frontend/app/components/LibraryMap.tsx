@@ -30,7 +30,7 @@ export default function LibraryMap({ slug }: { slug: string }) {
     { id: "limit", n: tile.limits, label: KINDS.limit.many, shape: "triangle" as const },
     { id: "bridge", n: tile.methods, label: KINDS.method.many, shape: "bridge" as const },
     { id: "unchecked", n: unchecked, label: STATUS.unchecked.word, shape: STATUS.unchecked.shape },
-    { id: "lesssure", n: lessSure, label: "Less sure", shape: STATUS["less-sure"].shape },
+    { id: "lesssure", n: lessSure, label: STATUS["less-sure"].word, shape: STATUS["less-sure"].shape },
     { id: "setaside", n: setAside, label: "Set aside", shape: STATUS["set-aside"].shape },
   ].filter((t) => t.n > 0);
   // The disagreement check ran and listed none: say so next to the counts, in the data's own words (this library only).
@@ -67,6 +67,7 @@ export default function LibraryMap({ slug }: { slug: string }) {
                   <label key={t.id} htmlFor={`tg-${t.id}`} className="tg-label"><Glyph shape={t.shape} /> {t.label} <span className="tnum">{t.n}</span><span className="tg-off" aria-hidden="true">Show</span></label>
                 ))}
               </div>
+              {lessSure + setAside > 0 && <p className="small muted">Less sure: the findings differ, but so does something else about the studies. Set aside: both findings can hold, or the pair repeats another one. An AI judged both; neither is counted.</p>}
               {zero}
               <MapExplorer list={<MarkList data={terrain} limit={60} />}>
                 <Terrain data={terrain} crop theme="chart" labels />
@@ -74,7 +75,7 @@ export default function LibraryMap({ slug }: { slug: string }) {
               <p className="lmap-caption">Each dot is one of {terrain.n} papers. {terrain.caption.replace(/^Each dot is one paper\.\s*/, "")}</p>
             </>
           ) : (
-            <><p className="muted">This library&rsquo;s map is drawn on the next weekly update. Until then its marks are listed below.</p>{zero}</>
+            <><p className="muted">This library&rsquo;s map is drawn with the next update. Until then its marks are listed below.</p>{zero}</>
           )}
         </div>
         <aside className="lmap-side">

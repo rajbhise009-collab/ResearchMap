@@ -1,11 +1,11 @@
 import "../components/pages.css";   // styles for every page except home (first paint)
 import { pageMeta } from "../../lib/meta";
-import { site } from "../../lib/site";
+import { site, UPDATES_FORM } from "../../lib/site";
 import DocLayout from "../components/DocLayout";
 
 export const metadata = pageMeta({
   title: "Privacy",
-  description: `Exactly what ${site.siteName} collects: anonymous page-view counts only. No cookies; searches run in your browser; downloads are made on your device.`,
+  description: `Exactly what ${site.siteName} collects: anonymous page-view counts, and your email address only if you ask for updates. No cookies; searches run in your browser; downloads are made on your device.`,
   path: "/privacy/",
 });
 
@@ -13,15 +13,23 @@ export default function Privacy() {
   return (
     <DocLayout><article className="trust">
       <h1>Privacy</h1>
-      <p className="lede">The short version: we count page views, anonymously. That is all.</p>
+      <p className="lede">The short version: we count page views, anonymously. We hold
+        your email address only if you give it to us.</p>
       <h2>What is collected</h2>
       <ul>
         <li><strong>Page views, through Vercel Web Analytics.</strong> When this site is served
           from its public host, Vercel records which pages were viewed, roughly which country
           the visit came from, and the browser and device type. It does not use cookies and does
           not identify or follow you across sites.</li>
-        <li>Nothing else. There are no accounts, no forms, no advertising and no other
-          trackers.</li>
+        <li><strong>Your email address, only if you ask for updates.</strong> It is used to send
+          them and for nothing else. {UPDATES_FORM
+            ? <>The form on <a href="/updates/">Email updates</a> sends it to {site.updatesProvider}, the
+                mailing service that keeps the list. That service may record whether an email is opened.
+                Every email has an unsubscribe link.</>
+            : <>You ask by writing to us from <a href="/updates/">Email updates</a>, and stop by replying
+                to any email.</>}{" "}To have your address deleted, write
+          to <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.</li>
+        <li>Nothing else. There are no accounts, no advertising and no other trackers.</li>
       </ul>
       <h2>What stays on your device</h2>
       <ul>

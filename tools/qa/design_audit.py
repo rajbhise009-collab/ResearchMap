@@ -31,7 +31,7 @@ VIEWPORTS = {"390": (390, 844), "1440": (1440, 900)}   # the default pair; --wid
 def pages() -> list[tuple[str, str]]:
     """(name, path) for one example of every template."""
     out = [("home", "/"), ("library", "/library/"), ("gaps", "/gaps/"), ("papers", "/papers/"),
-           ("about", "/about/"), ("method", "/method/"), ("contact", "/contact/"), ("privacy", "/privacy/"),
+           ("about", "/about/"), ("method", "/method/"), ("contact", "/contact/"), ("check", "/check/"), ("updates", "/updates/"), ("privacy", "/privacy/"),
            ("terms", "/terms/"), ("not-found", "/no-such-page/")]
     libs = json.loads((DATA / "libraries.json").read_text())["libraries"]
     grow = next(l for l in libs if l["snapshot_path"] != "/data")

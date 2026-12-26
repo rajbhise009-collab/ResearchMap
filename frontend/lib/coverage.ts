@@ -1,6 +1,6 @@
 // The evidence explorer's coverage map, computed at build time from the published library files only. Counting, never
 // judging: each cell is a count of records or papers, and an empty cell means "none in this corpus".
-import { getLibraries, getSiteFacts, readFromLibrary } from "./data";
+import { getLibraries, getSiteFacts, readFromLibrary, siteTotals } from "./data";
 import { libraryTiles } from "./survey";
 import { getRecords } from "./records";
 
@@ -36,7 +36,8 @@ export function getCoverage(topCategories = 8): Coverage {
   const categories = [...n.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, topCategories).map(([c]) => c);
   // keep only what the page shows, so the page stays small
   for (const l of libs) l.limits = Object.fromEntries(categories.filter((c) => l.limits[c]).map((c) => [c, l.limits[c]]));
+  const site = siteTotals();
   return { libraries: libs, categories,
-    totals: { papers: libs.reduce((s, l) => s + l.papers, 0), fullText: libs.reduce((s, l) => s + l.fullText, 0) } };
+    totals: { papers: site.papers, shared: site.shared, fullText: libs.reduce((s, l) => s + l.fullText, 0) } };
 }
 export { catLabel } from "./coverageTypes";

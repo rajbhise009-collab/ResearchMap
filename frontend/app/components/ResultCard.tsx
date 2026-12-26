@@ -13,7 +13,8 @@ import { DevKV } from "./DevMode";
 import { useRecordFor } from "../../lib/recordMap";
 import StatusLine from "./StatusLine";
 import { Glyph } from "./Glyph";
-import { statusForResult } from "../../lib/status";
+import { STATUS, statusForResult } from "../../lib/status";
+import TitleSource from "./TitleSource";
 import { LabelBadge } from "./LabelBadge";
 
 export function GapResult({ gap, readMore }: { gap: GapDoc; readMore: string }) {
@@ -41,11 +42,13 @@ export function GapResult({ gap, readMore }: { gap: GapDoc; readMore: string }) 
         </Link>
       </h3>
 
+      <TitleSource by={c.title_by} words={c.paper_words} />
+
       {/* Caveats first: directly under the quote, before anything that
           explains or vouches for the result. Same full-size panels. */}
       <Caveats items={c.caveats} />
 
-      {c.verdict_label && (
+      {c.verdict_label && c.verdict_label !== (status && STATUS[status].word) && (
         <p className="verdict-chip small sans"
            data-verdict={c.verdict || "unaudited"}>
           {c.verdict_label}

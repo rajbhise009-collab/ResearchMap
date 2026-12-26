@@ -18,6 +18,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
+from backend.app.api.contradiction_audit import RECHECK, layer_recheck
 from backend.app.config import REPO_ROOT
 
 PUB = REPO_ROOT / "frontend" / "public" / "data"
@@ -68,8 +69,9 @@ def lead_churn() -> dict | None:
 def disagreement_audit() -> dict:
     by_lib, total, meta, less_sure = {}, Counter(), None, 0
     for lib in _libs():
-        a = _j(DOMAINS / lib["slug"] / "reasoning" / "contradiction_audit.json")
-        if not a:
+        rd = DOMAINS / lib["slug"] / "reasoning"
+        a = layer_recheck(_j(rd / "contradiction_audit.json") or {}, _j(rd / RECHECK))
+        if not a.get("verdicts"):
             continue
         c = Counter(v.get("verdict") for v in a.get("verdicts") or [])
         by_lib[lib["slug"]] = dict(c)
@@ -161,9 +163,13 @@ def not_measured() -> list[str]:
 
 NOT_MEASURED = not_measured()
 
+def library_sizes() -> str:
+    """"113 to 737": the smallest and largest library today, from the data (a fixed phrase went out of date)."""
+    n = sorted(r["papers"] for r in coverage()["libraries"])
+    return f"{n[0]} to {n[-1]}" if n and n[0] != n[-1] else str(n[0] if n else 0)
+
+
 LIMITATIONS = [
-    "Libraries are small (tens to about a hundred papers each), so a paper outside a library can answer a "
-    "question the site still lists as open.",
     "Many papers were read from the abstract only; abstracts state fewer limitations and open questions than "
     "full text.",
     "A language model reads the papers. It can misread, and its own confidence is never used to rank anything.",
@@ -183,7 +189,9 @@ def build() -> dict:
             "measurements": (_j(QA / "measurements.json") or {}).get("measurements", []),
             "coverage": coverage(), "paper_flags": paper_flags(),
             "brief_costs": brief_costs(),
-            "not_yet_measured": not_measured(), "known_limitations": LIMITATIONS}
+            "not_yet_measured": not_measured(), "known_limitations": [
+                f"Libraries are small ({library_sizes()} papers each), so a paper outside a library can answer a "
+                "question the site still lists as open.", *LIMITATIONS]}
 
 
 def main() -> int:

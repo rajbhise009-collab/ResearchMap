@@ -49,6 +49,19 @@ def fresh(pg, url: str) -> None:
                 pass
 
 
+def status_here(pg) -> int:
+    """The status of the page the browser is on. A navigation that lands late destroys the script asking for it, so it is
+    asked once more after the page has loaded; a second failure is the caller's to report."""
+    pg.wait_for_timeout(300)
+    for last in (False, True):
+        try:
+            return pg.evaluate("fetch(location.href).then(r => r.status)")
+        except Exception:  # noqa: BLE001
+            if last:
+                raise
+            pg.wait_for_load_state("load", timeout=15000)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--port", default="8814")
@@ -130,8 +143,11 @@ def main() -> int:
                             el.click(timeout=3000)
                         st = nav.value.status if nav.value else 200
                     except Exception:  # same-page or hash navigation, or a client-side route
-                        pg.wait_for_timeout(300)
-                        st = pg.evaluate("fetch(location.href).then(r => r.status)")
+                        try:
+                            st = status_here(pg)
+                        except Exception as ex:  # noqa: BLE001  still no answer once the page has settled: a failure, not a crash
+                            fails.append({"page": name, "kind": "link", "what": h, "error": str(ex)[:160]})
+                            continue
                     st = 200 if st == 304 else st       # Not Modified: the browser already holds the current page
                     want = 404 if name == "not-found" and h == path else 200
                     if st != want and not (name == "not-found" and st == 404):

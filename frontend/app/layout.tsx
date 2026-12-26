@@ -27,6 +27,7 @@ import Crumbs from "./components/Crumbs";
 import NextSteps from "./components/NextSteps";
 import ClientNav from "./components/ClientNav";
 import ChunkGuard from "./components/ChunkGuard";
+import { splitSupport } from "../lib/support";
 import { THEME_BOOT } from "../lib/theme";
 import { newsreader, jetbrainsMono, inter } from "./fonts";
 
@@ -62,8 +63,8 @@ export const viewport: Viewport = {
 // The footer's links, in the sidebar's own order and words: the application, how it is checked, the project.
 const FOOT_LINKS: Array<[string, Array<[string, string]>]> = [
   ["ResearchMap", [["/overview/", "Product"], ["/gaps/", "What we found"], ["/papers/", "Papers"], ["/saved/", "Saved"]]],
-  ["How it is checked", [["/method/", "Methodology"], ["/accuracy/", "Accuracy"], ["/documentation/", "Documentation"]]],
-  ["About", [["/about/", "About"], ["/contact/", "Contact · report a problem"], ["/privacy/", "Privacy"], ["/terms/", "Terms"]]],
+  ["How it is checked", [["/method/", "Methodology"], ["/accuracy/", "Accuracy"], ["/check/", "Check a record"], ["/documentation/", "Documentation"]]],
+  ["About", [["/about/", "About"], ["/contact/", "Contact · report a problem"], ["/updates/", "Email updates"], ["/privacy/", "Privacy"], ["/terms/", "Terms"]]],
 ];
 // Next's metadata.icons doesn't apply basePath — it emits the raw URL as
 // given. For a subpath deploy that would 404. Compose the correct URL
@@ -78,18 +79,6 @@ const BASE = (
 
 // Runs before paint: stamps the saved theme (or ?theme=) on <html>. A static string (lib/theme.ts), never user input.
 const themeScript = THEME_BOOT;
-
-// A library note's support sentence ("If you or a young person you know is
-// struggling, talk to …") is shown on its own line with real weight. The text
-// is split at sentence boundaries only: every word stays as written.
-const SUPPORT_SENTENCE = /struggling|support service|helpline/i;
-function splitSupport(note: string): { rest: string; support: string } {
-  const sentences = note.split(/(?<=[.!?])\s+/);
-  return {
-    rest: sentences.filter((x) => !SUPPORT_SENTENCE.test(x)).join(" "),
-    support: sentences.filter((x) => SUPPORT_SENTENCE.test(x)).join(" "),
-  };
-}
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -176,7 +165,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <FooterLibs label={lang.libraries_note.label} intro={lang.libraries_note.intro} sources={lang.attribution.items.map(([name]) => name)}
                     items={lang.libraries_note.items.map((lib) => ({
                       slug: lib.slug, name: lib.name, n_papers: lib.n_papers,
-                      rest: splitSupport(lib.note).rest, support: splitSupport(lib.note).support,
+                      rest: splitSupport(lib.note).rest,
                     }))}>
                   <section className="foot-col foot-sources">
                     <h2 className="foot-h">{lang.attribution.label}</h2>

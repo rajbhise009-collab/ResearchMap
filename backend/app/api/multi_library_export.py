@@ -49,6 +49,11 @@ def _slug(text: str) -> str:
 # The one place that lists all three libraries. If a fourth is added, the
 # manifest grows here and the frontend selector picks it up automatically.
 
+# what a pair checked a second time was read against (contradiction_recheck.json), in the reader's words
+AGAINST = {"full text": "AI-checked against the full text of both papers", "abstracts": "AI-checked against the abstracts",
+           "full text of one paper": "AI-checked against the full text of one paper and the abstract of the other"}
+
+
 def _doubt_for(slug: str, a_pid: str | None, b_pid: str | None, verdict: str) -> str | None:
     p = REPO_ROOT / "data" / "domains" / slug / "reasoning" / "audit_doubts.json"
     if not p.exists():
@@ -62,7 +67,19 @@ def _doubt_for(slug: str, a_pid: str | None, b_pid: str | None, verdict: str) ->
 
 def _audit_doubts(slug: str) -> list[str]:
     p = REPO_ROOT / "data" / "domains" / slug / "reasoning" / "audit_doubts.json"
-    return [it["text"] for it in json.loads(p.read_text())["items"]] if p.exists() else []
+    if not p.exists():
+        return []
+    from backend.app.api.contradiction_audit import load_current
+    rows = load_current(slug).get("verdicts", [])
+    out = []
+    for it in json.loads(p.read_text())["items"]:
+        now = rows[it["audit_pair"] - 1] if it.get("audit_pair") else None
+        if now and now["verdict"] != it["verdict"]:      # a doubt that a later check settled says so
+            out.append(f"{it['text'].split(' The verdict is unchanged')[0]} It was read again on {now['rechecked']} and "
+                       f"set aside: {now['reason']}")
+        else:
+            out.append(it["text"])
+    return out
 
 
 def _prelabel_count(slug: str) -> int:
@@ -270,9 +287,11 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
         a_text = c.get("a_text", "")
         b_text = c.get("b_text", "")
         if verdict in ("artifact", "duplicate"):
-            base = make_set_aside_title(verdict, topic, a_text, b_text, c["audit"].get("less_sure", False))
+            # a pair that has its own written question keeps it, after the words that say how it was judged
+            base = ((f"Possible disagreement (less sure): {c['display_title']}" if c["audit"].get("less_sure") else f"Set aside: {c['display_title']}")
+                    if c.get("display_title") else make_set_aside_title(verdict, topic, a_text, b_text, c["audit"].get("less_sure", False)))
         else:
-            base = make_title(topic, a_text, b_text)
+            base = c.get("display_title") or make_title(topic, a_text, b_text)
         # The whole first sentence of the reason; dedupe_titles_both cuts it
         # at a word boundary for the short title and keeps it whole for
         # `title_full` (shown on hover and on the record page).
@@ -324,14 +343,15 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
             "consumer": {
                 "headline": headline,
                 **({"headline_full": headline_full} if headline_full != headline else {}),
+                **({"title_by": "ai"} if c.get("display_title") and headline.endswith(c["display_title"]) else {}),
                 "kind": "A disagreement between papers",
                 "kind_id": "disagreement",
                 "strength": _verdict_strength.get(verdict, "Unverified lead"),
                 "why": c.get("explanation", "")[:400],
                 "verdict": verdict,
                 "verdict_label": make_verdict_label(verdict, c["audit"].get("less_sure", False)),
-                "verdict_reason": c["audit"].get("reason", ""),
-                "verdict_basis": c["audit"].get("basis", ""),
+                "verdict_reason": c["audit"].get("recheck_reason") or c["audit"].get("reason", ""),
+                "verdict_basis": (AGAINST.get(c["audit"].get("checked_against")) or c["audit"].get("basis", "")),
                 "verdict_topic": c["audit"].get("topic", ""),
                 # Our own published doubt about this verdict, if any
                 # (reasoning/audit_doubts.json); the verdict is unchanged.

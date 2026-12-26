@@ -10,6 +10,7 @@ import { DevKV } from "../components/DevMode";
 import { LoadingCards, LoadError } from "../components/States";
 import PairList, { usePairNames } from "./PairList";
 import { Glyph } from "../components/Glyph";
+import { STATUS } from "../../lib/status";
 
 interface OpportunitiesFile {
   total: number;
@@ -86,7 +87,7 @@ export default function GapsPageClient({ lang, facts }: {
           )}
         </p>
         {res.state === "ready" && res.data.audit && (
-          <DevKV title="Raw counts (classifier flags vs audit)"
+          <DevKV title="Raw counts (classifier flags vs AI check)"
                  data={res.data.audit} />
         )}
       </div>
@@ -102,7 +103,7 @@ export default function GapsPageClient({ lang, facts }: {
 
           {unchecked.length > 0 && (
             <PairList title="Flagged by the system, not yet checked" items={unchecked} all={items} suffix={suffix}
-              lede="The classifier flagged these as possible disagreements, but nobody has checked them against the source papers yet. They are not counted in the headline.">
+              lede="The classifier flagged these as possible disagreements, but nothing has checked them against the source papers yet. They are not counted in the headline.">
               {() => (
                 <p className="verdict-chip small sans status" data-verdict="unaudited" style={{ margin: "var(--s-2) 0 0" }}>
                   <Glyph shape="circle-dash" /> Flagged by the system, not yet checked
@@ -113,14 +114,14 @@ export default function GapsPageClient({ lang, facts }: {
 
           {lessSure.length + notConflict.length > 0 && (
             <section className="block set-aside" id="less-sure">
-              <h2>Less sure ({lessSure.length + notConflict.length})</h2>
+              <h2>Flagged pairs that are not counted ({lessSure.length + notConflict.length})</h2>
               <p className="block-lede">
-                The system flagged these pairs of papers as disagreeing. An AI read them and did not find a
+                Code flagged these pairs of papers as disagreeing. An AI read them and did not find a
                 clear disagreement, and no person has checked them. They are not counted as results.
               </p>
               {lessSure.length > 0 && <>
-                <h3>May be a disagreement ({lessSure.length})</h3>
-                <p>The findings differ, but so does something else: who was studied, what was measured, or how.</p>
+                <h3>{STATUS["less-sure"].word} ({lessSure.length})</h3>
+                <p>Less sure means the findings differ, but so does something else: who was studied, what was measured, or how.</p>
                 <Capped total={lessSure.length} resetKey={librarySlug ?? ""} noun={["pair", "pairs"]}>
                   <div className="cap-list">
                     {lessSure.map((o) => <PairItem key={o.slug} o={o} name={names.get(o.slug)} suffix={suffix} why="Why less sure" />)}
@@ -129,11 +130,11 @@ export default function GapsPageClient({ lang, facts }: {
               </>}
               {notConflict.length > 0 && (
                 <details>
-                  <summary>Probably not a disagreement ({notConflict.length})</summary>
-                  <p>Both findings can hold at the same time.</p>
+                  <summary>{STATUS["set-aside"].word} ({notConflict.length})</summary>
+                  <p>Set aside means both findings can hold at the same time.</p>
                   <Capped total={notConflict.length} resetKey={librarySlug ?? ""} noun={["pair", "pairs"]}>
                     <div className="cap-list">
-                      {notConflict.map((o) => <PairItem key={o.slug} o={o} name={names.get(o.slug)} suffix={suffix} why="Why not" />)}
+                      {notConflict.map((o) => <PairItem key={o.slug} o={o} name={names.get(o.slug)} suffix={suffix} why="Why set aside" />)}
                     </div>
                   </Capped>
                 </details>
@@ -142,8 +143,8 @@ export default function GapsPageClient({ lang, facts }: {
           )}
 
           {setAside.length > 0 && (
-            <PairList title="Set aside after checking" items={setAside} all={items} suffix={suffix}
-              lede="Repeats of a disagreement already counted, and method-transfer leads that a language-model check turned down. They are not counted as results, and they stay visible so nothing is silently dropped.">
+            <PairList title="Also set aside" items={setAside} all={items} suffix={suffix}
+              lede="Set aside here means a pair that repeats another pair, or a method lead that an AI check turned down. They are not counted as results, and they stay visible so nothing is silently dropped.">
               {(o) => (
                 <p style={{ margin: "var(--s-2) 0 0" }}>
                   <strong>Why set aside:</strong>{" "}

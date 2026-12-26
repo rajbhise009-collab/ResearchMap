@@ -25,7 +25,8 @@ def full():
     return S.load(LIB)
 
 
-def test_small_index_stays_one_file(tmp_path, full):
+def test_small_index_stays_one_file(tmp_path):
+    full = S.load(REPO / "frontend" / "public" / "data" / "search-index.json")      # the smallest library
     assert S.write_index(tmp_path, full) == 0
     assert not (tmp_path / "search-index").exists() and json.loads((tmp_path / "search-index.json").read_text()) == full
 
@@ -39,7 +40,7 @@ def test_sliced_round_trip_and_same_search(tmp_path, full):
     assert back == full
     for q in QUERIES:
         assert S.search(back, q, 10) == S.search(full, q, 10)
-    S.write_index(tmp_path, full)                                     # shrinking back removes stale slices
+    S.write_index(tmp_path, full, slice_above=10**9)                  # shrinking back removes stale slices
     assert not list((tmp_path / "search-index").glob("*.json"))
 
 

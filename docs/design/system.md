@@ -30,8 +30,8 @@ triangle recurring limit, two dots and an arc method that might transfer). The w
 | Role | Face | Where |
 |---|---|---|
 | Headings | Newsreader (self-hosted, variable) | `--font-display`: h1, h2, record titles, section headings |
-| Body | system serif stack (Charter / Iowan / Georgia) | `--font-serif` |
-| Interface | system sans stack | `--font-sans` / `--font-ui`: nav, buttons, labels |
+| Body, 16 px and up | Newsreader (self-hosted, variable) | `--font-serif` |
+| Interface, and any text under 16 px | Inter (self-hosted, variable) | `--font-sans` / `--font-ui`: nav, buttons, labels |
 | IDs, DOIs, dates, counts | JetBrains Mono (self-hosted, variable) | `--font-mono`: `.mono`, `.qid`, `time`, `.tnum` |
 Scale: `--step--2` … `--step-6`, ratio 1.2. At most one font file is preloaded (Newsreader).
 

@@ -4,7 +4,7 @@ import { waitingPairs } from "./pairTitle";
 import fs from "fs";
 import path from "path";
 import { getLibraries, getSiteFacts, readFromLibrary } from "./data";
-import { getRecords, getRecord, plain, statusOf, type RecordSummary, type QuestionRecord } from "./records";
+import { getRecords, getRecord, plain, plainCheck, statusOf, type RecordSummary, type QuestionRecord } from "./records";
 import type { LibraryManifest } from "./types";
 
 const DATA = path.join(process.cwd(), "public", "data");
@@ -114,7 +114,7 @@ export function specimens(): Specimen[] {
 
 // ---- the weekly log ---------------------------------------------------------------------
 
-export interface WeekEvent { date: string; qid: string; title: string; status: "open" | "partly" | "addressed" | "limit" | "real" | "less-sure" | "set-aside" | "unchecked" | "gone";
+export interface WeekEvent { date: string; qid: string; title: string; status: "open" | "partly" | "addressed" | "limit" | "real" | "less-sure" | "set-aside" | "unchecked" | "study-note" | "gone";
                             label: string; line: string; library: string; titleFull?: string; more?: number }
 /** Events that change the record but not its status: named for what they are, drawn with the status the record has now. */
 const OTHER_EVENTS: Record<string, string> = { label: "Label updated", correction: "Correction noted", erratum: "Erratum noted",
@@ -125,13 +125,14 @@ export function latestEvents(n = 4, library?: string): WeekEvent[] {
   for (const r of getRecords()) {
     if (library && r.library !== library) continue;
     const rec = getRecord(r.qid);
+    if (!library && statusOf(rec, rec.history) === "study-note") continue;   // one study's own to-do: in its library's changes only
     for (const e of rec.history) {
       if (!e.date) continue;
       const d = e.detail.toLowerCase();
       let status: WeekEvent["status"] = "open", label = "Newly open";
       if (e.event === "status changed") {
-        status = d.startsWith("now addressed") ? "addressed" : d.startsWith("partly") ? "partly" : "gone";
-        label = status === "addressed" ? "Addressed" : status === "partly" ? "Partly addressed" : "No longer listed";
+        status = d.startsWith("now addressed") ? "addressed" : d.startsWith("partly") ? "partly" : d.startsWith("study-specific note") ? "study-note" : "gone";
+        label = status === "addressed" ? "Addressed" : status === "partly" ? "Partly addressed" : status === "study-note" ? "Study-specific note" : "No longer listed";
       } else if (e.event.includes("evidence")) { status = statusOf(rec, rec.history) as WeekEvent["status"]; label = e.event === "evidence changed" ? "Evidence changed" : "Evidence added"; }
       else if (e.event === "no longer listed") { status = "gone"; label = "No longer listed"; }
       else if (OTHER_EVENTS[e.event]) { status = statusOf(rec, rec.history) as WeekEvent["status"]; label = OTHER_EVENTS[e.event]; }
@@ -142,7 +143,7 @@ export function latestEvents(n = 4, library?: string): WeekEvent[] {
         status = st === "real" || st === "less-sure" || st === "set-aside" ? st : "unchecked";
         label = status === "unchecked" ? "Flagged, not yet checked" : e.event === "first listed" ? "Newly listed" : "Checked";
       }
-      evs.push({ date: e.date, qid: rec.qid, title: plain(rec.title), titleFull: rec.title_full ? plain(rec.title_full) : undefined, status, label, line: plain(e.detail), library: rec.library });
+      evs.push({ date: e.date, qid: rec.qid, title: plain(rec.title), titleFull: rec.title_full ? plain(rec.title_full) : undefined, status, label, line: plain(plainCheck(e.detail)), library: rec.library });
     }
   }
   // newest first; on one date, pairs set aside or not checked come last, and a change in the evidence comes before housekeeping (a new label, a place in a queue)

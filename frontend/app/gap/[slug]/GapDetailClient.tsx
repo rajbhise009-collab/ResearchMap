@@ -12,6 +12,7 @@ import { statusForResult } from "../../../lib/status";
 import { Strength, Caveats, Tag } from "../../components/plain";
 import { DevKV, DevJSON } from "../../components/DevMode";
 import GapSidebar from "./GapSidebar";
+import LibraryNote from "../../components/LibraryNote";
 import { useLibraryData, LibrarySwitchNotice, type InitialLibraryData } from "../../components/useLibraryData";
 import NotFoundBody from "../../components/NotFoundBody";
 import { GapExport } from "../../components/CiteExport";
@@ -90,13 +91,18 @@ interface OpportunityLike {
 }
 
 export type { OpportunityLike };
-export default function GapDetailClient({ slug, lang, owners, initial, face, trail, trace, trailCount, serverLib, recordStatus, recordLine }: {
+export default function GapDetailClient({ slug, lang, owners, initial, face, lead, titleBy, effects, checkLink, trail, trace, trailCount, serverLib, recordStatus, recordLine }: {
   slug: string;
   lang: LanguagePack;
   owners: string[];
   initial?: InitialLibraryData<OpportunityLike> | null;
   /** Built on the server (needs the paper files): the two claims face to face, and the evidence trail per claim. */
   face?: ReactNode;
+  /** The paper's words and their source, under the title of everything that is not a disagreement. */
+  lead?: ReactNode;
+  titleBy?: ReactNode;
+  effects?: ReactNode;
+  checkLink?: ReactNode;
   trail?: ReactNode;
   /** How an open question was found (GapTrace), made on the server. */
   trace?: ReactNode;
@@ -174,6 +180,39 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
           {res.autoSwitched && <LibrarySwitchNotice library={res.library} />}
         </div>
         <header className="detail-head">
+          <h1 className={c.headline_is_quoted ? "quoted" : undefined}>
+            {plain(c.headline)}
+          </h1>
+          {titleBy}
+        </header>
+        {contradictionPair ? (
+          <section id="disagreement" aria-label={showFace ? undefined : "The two claims"}>{/* FaceOff names itself */}
+            {showFace ? face : (
+              <>
+                <div className="evidence-item">
+                  <div className="src">
+                    <span>Paper A</span>
+                    {o.a_paper_id && (
+                      <Link prefetch={false} href={`/paper/${wid(o.a_paper_id)}/${librarySuffix}`}>see the paper</Link>
+                    )}
+                  </div>
+                  <blockquote data-from-paper="">{plain(o.a_text)}</blockquote>
+                </div>
+                <div className="evidence-item">
+                  <div className="src">
+                    <span>Paper B</span>
+                    {o.b_paper_id && (
+                      <Link prefetch={false} href={`/paper/${wid(o.b_paper_id)}/${librarySuffix}`}>see the paper</Link>
+                    )}
+                  </div>
+                  <blockquote data-from-paper="">{plain(o.b_text)}</blockquote>
+                </div>
+              </>
+            )}
+          </section>
+        ) : sameLib && lead}
+        <LibraryNote note={res.library.not_advice_note} />
+        <div className="detail-about">
           <div className="result-head">
             {recordStatus ?? (status ? <StatusLine status={status} />
               : c.kind_id === "method_transfer" ? <span className="status"><Glyph shape="bridge" /><span>Method that might transfer</span></span>
@@ -184,10 +223,6 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
             <span className="sep" aria-hidden>·</span>
             <span className="small muted">{res.library.name}</span>
           </div>
-          {c.headline_is_quoted && <p className="small muted as-extracted">As extracted from the paper</p>}
-          <h1 className={c.headline_is_quoted ? "quoted" : undefined}>
-            {plain(c.headline)}
-          </h1>
           {c.headline_full && <p className="small muted title-full">Full title: {plain(c.headline_full)}</p>}
           {c.kind_short && <p className="subtitle">{c.kind_short}.</p>}
           <div className="detail-actions small">
@@ -214,41 +249,10 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, tra
               )}
             </div>
           )}
-        </header>
-        {res.library.not_advice_note && (
-          <p className="not-advice" role="note">
-            <strong>Note:</strong> {res.library.not_advice_note}
-          </p>
-        )}
-
-        {contradictionPair && (
-          <section id="disagreement" className="block">
-            <h2>The two claims</h2>
-            <p className="block-lede">{o.explanation}</p>
-            {showFace ? face : (
-              <>
-                <div className="evidence-item">
-                  <div className="src">
-                    <span>Paper A</span>
-                    {o.a_paper_id && (
-                      <Link prefetch={false} href={`/paper/${wid(o.a_paper_id)}/${librarySuffix}`}>see the paper</Link>
-                    )}
-                  </div>
-                  <blockquote data-from-paper="">{plain(o.a_text)}</blockquote>
-                </div>
-                <div className="evidence-item">
-                  <div className="src">
-                    <span>Paper B</span>
-                    {o.b_paper_id && (
-                      <Link prefetch={false} href={`/paper/${wid(o.b_paper_id)}/${librarySuffix}`}>see the paper</Link>
-                    )}
-                  </div>
-                  <blockquote data-from-paper="">{plain(o.b_text)}</blockquote>
-                </div>
-              </>
-            )}
-          </section>
-        )}
+          {checkLink && <p>{checkLink}</p>}
+        </div>
+        {contradictionPair && o.explanation && <p className="block-lede">{o.explanation}</p>}
+        {showFace && effects}
 
         <section id="why" className="block">
           <h2>Why this came up</h2>

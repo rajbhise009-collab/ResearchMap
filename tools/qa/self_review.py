@@ -104,7 +104,7 @@ def main() -> int:
     acc = json.loads((DATA / "accuracy.json").read_text())
     at = our_text((OUT / "accuracy" / "index.html").read_text())
     au = acc["disagreement_audit"]
-    checks = [f"Of {au['audited']} disagreements", f"{au['by_verdict'].get('genuine', 0)} were real conflicts",
+    checks = [f"Of {au['audited']} disagreements", f"{au['by_verdict'].get('genuine', 0)} were likely disagreements",
               f"{acc['validation_v1']['n']} open questions were tested", acc["benchmark"]["registration_commit"][:12],
               f"{acc['coverage']['total']['papers']}"]
     rec(all(c in at for c in checks), "2 /accuracy figures equal accuracy.json", str([c for c in checks if c not in at]))

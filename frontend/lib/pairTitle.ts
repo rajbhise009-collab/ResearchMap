@@ -6,7 +6,7 @@ export interface PairPaper { title?: string | null; year?: number | null }
 
 /** A pair the AI audit was less sure about (verdict "artifact", second read "less_sure"): the data's title says so. */
 export const isLessSure = (verdict: string | null | undefined, title: string | null | undefined) =>
-  verdict === "artifact" && /^less sure:/i.test(title ?? "");
+  verdict === "artifact" && /^(less sure:|possible disagreement \(less sure\))/i.test(title ?? "");
 export const unnamedPair = (verdict: string | null | undefined, title: string | null | undefined) =>
   verdict === "unaudited" || ((verdict === "artifact" || verdict === "duplicate") && /two papers (disagree on the finding|may disagree)/i.test(title ?? ""));
 
@@ -22,7 +22,7 @@ function short(p: PairPaper): string {
 
 /** null when either paper is unknown: the caller keeps the data's own line. `title` is that line: it tells a less sure pair from one set aside. */
 export function pairTitle(a: PairPaper | null | undefined, b: PairPaper | null | undefined, verdict: string | null | undefined, title: string | null | undefined): string | null {
-  const word = verdict === "unaudited" ? "Possible disagreement" : isLessSure(verdict, title) ? "Less sure" : "Set aside";
+  const word = verdict === "unaudited" ? "Not yet checked" : isLessSure(verdict, title) ? "Possible disagreement (less sure)" : "Set aside";
   return a?.title && b?.title ? `${word}: ${short(a)} and ${short(b)}` : null;
 }
 

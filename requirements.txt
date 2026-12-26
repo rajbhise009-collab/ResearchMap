@@ -19,3 +19,4 @@ fonttools>=4.50   # lets pypdf parse embedded fonts (otherwise it warns once per
 scipy>=1.11            # terrain maps (tools/terrain): build-time only, never loaded by the site
 scikit-learn>=1.3      # terrain maps: TF-IDF, SVD, t-SNE, k-means
 scikit-image>=0.22     # terrain maps: contour lines
+pillow>=10             # share images: 256-colour PNGs (tools/og); scikit-image needs it too

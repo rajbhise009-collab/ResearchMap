@@ -14,6 +14,8 @@ JS chunks the page has not loaded yet (what an old tab sees after a deploy) and 
     python tools/qa/prod_clicks.py --profile phone --out out.json          # iPhone 13, 4x CPU, Fast 3G
     python tools/qa/prod_clicks.py --gate --out out.json                   # exit 1 if a target is missed
 
+On a local build, start the server as `RM_GZIP=1 python tools/qa/serve.py PORT`: the live site sends its files compressed.
+
 Never run against anything but a site you own. Search text is typed into the page only (it is never in a URL).
 """
 import argparse, json, re, statistics, sys, time
@@ -410,7 +412,7 @@ def run_pages(base, prof, cap, only, log):
                 inp.press("Enter")
                 try:
                     # a result list, or the honest "nothing matches in this library" answer: either is a response
-                    page.wait_for_function("() => !!document.querySelector('.res-grid') || /so nothing is guessed/.test(document.body.innerText)", timeout=30000)
+                    page.wait_for_function("() => !!document.querySelector('.res-grid, .res-main.fields') || /so nothing is guessed/.test(document.body.innerText)", timeout=30000)
                     rows.append({"page": "search", "kind": "click", "label": "search: Enter", "ready_ms": round((time.perf_counter() - t0py) * 1000), "first_visible_ms": None, "inp_ms": 0, "dead": False, "events": r.events[n_ev:]})
                 except PWError:
                     state = page.evaluate("({url: location.href, input: (document.querySelector('form input') || {}).value, grid: !!document.querySelector('.res-grid'), pal: !!document.querySelector('.cmdk-scrim'), nav: document.documentElement.dataset.nav || ''})")

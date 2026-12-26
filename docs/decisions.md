@@ -1,5 +1,28 @@
 # Decisions log
 
+## 2026-12-26 — email updates, without a script
+
+- **`/updates/` posts straight to Kit, the mailing service.** A plain HTML form: no Kit script, styles or images, so the site still loads nothing
+  from other companies beyond page-view counts, and never sees or stores an address. `/privacy/` names Kit. With no form address in
+  `frontend/site.config.json` the page shows an email link instead.
+
+## 2026-12-25 — launch: fewer disagreements, plainer pages
+
+- **216 to 37 disagreements.** The owner asked for every listed disagreement to be read again and for failures to get a dated status
+  change. The rule was strict: a pair stays only if the same question, a comparable group and a comparable measure give findings that cannot both hold.
+  Code pulled the passages and checked that every quote is in the paper; Claude (AI, in session, no API) judged. All results: `docs/launch/recheck-2026-12-24/`.
+  Remote work and nudges have none left. This is one AI reader checking an AI's earlier work: its error rate has not been measured.
+- **The audit file is never rewritten.** `contradiction_audit.json` is append-only. The re-check is its own file, `contradiction_recheck.json`,
+  laid over it by code (`contradiction_audit.layer_recheck`); the older verdict stays under `previous`. Deleting the new files restores the old state.
+- **AI-written titles** live in `data/titles/display_titles.json`, each tied to the text it was written from by a hash. If the text changes, the old
+  title drops out and code's title is used. The weekly run never writes the file.
+- **Two study-specific notes stay listed** in language-model reliability (Q63LQSDH, QEM6XERV): that library is frozen and its results are not retired.
+- **"Why they may differ" notes are not on the site.** When twelve were read again, one was wrong and one overstated; the other 25 have not been read again.
+- **Twelve flagship pairs** for launch, both papers free, eight from psychology: `docs/launch/flagship-12.md`. A person still has to check them.
+- **A verb is not an idea in search.** A long question counts as covered only if three documents hold most of its ideas. Words like "increase"
+  counted as one, so "does alcohol increase stroke risk" hung on three papers and would have tipped over as the library grew (found in the launch rehearsal).
+- **Study design for the 293 papers** needs the owner's paid run (`tools/launch/disagreement_papers.py`, cap $0.95). Until then those rows say "not extracted yet".
+
 ## 2026-12-23 — the site speaks for 5,000 papers, and says what is not checked
 
 The owner asked for the growth to 5,000 papers to be put forward and the site made uniform.

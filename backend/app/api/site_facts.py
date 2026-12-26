@@ -71,15 +71,19 @@ def _disagreement(slug: str) -> dict | None:
     rd = DATA / "domains" / slug / "reasoning"
     cov = _j(rd / "coverage.json")
     flagged = _j(rd / "contradictions.json")["n"]
-    audit = _j(rd / "contradiction_audit.json")["verdicts"] if (rd / "contradiction_audit.json").exists() else []
+    from backend.app.api.contradiction_audit import RECHECK, layer_recheck
+    audit = layer_recheck(_j(rd / "contradiction_audit.json"), _j(rd / RECHECK) if (rd / RECHECK).exists() else None)["verdicts"] \
+        if (rd / "contradiction_audit.json").exists() else []
     v = [a["verdict"] for a in audit]
     return {"shortlisted": cov["shortlist_pairs"], "classified": cov["classified_pairs"],
             "flagged": flagged, "hand_checked": len(v), "confirmed": v.count("genuine"),
             "set_aside": v.count("artifact") + v.count("duplicate"),
-            "checked_how": (("audited by AI during build (Claude, in a build session): the disagreements kept, against the "
+            "checked_how": ("checked by AI (Claude), the disagreements kept twice: the second time against passages from the "
+                            "papers' full text where a free copy could be read, otherwise against the abstracts; no person has "
+                            "reviewed them") if any(a.get("rechecked") for a in audit) else (("checked by AI (Claude) during the build: the disagreements kept, against the "
                              "two papers' abstracts; most pairs set aside, from the claims and titles; no person has reviewed them")
                             if any(str(a.get("basis") or "").startswith("claims") for a in audit) else
-                            ("audited by AI during build (Claude, in a build session), against the "
+                            ("checked by AI (Claude) during the build, against the "
                              "two papers' abstracts; no person has reviewed them")) if v else None}
 
 

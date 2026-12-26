@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 import { getBriefs } from "../../lib/briefs";
 import { pageMeta } from "../../lib/meta";
 import { site } from "../../lib/site";
-import RequestLink from "../components/RequestLink";
+import RequestLink, { requestMailto } from "../components/RequestLink";
 
 export const metadata: Metadata = pageMeta({
   title: "Briefs: a proposal check",
@@ -57,7 +57,7 @@ export default function BriefsPage() {
           <p><a className="cta" href={form}>Ask for a free brief</a></p>
         ) : (
           <p><strong>Free briefs are currently by invitation.</strong> To ask, write to{" "}
-            <a href="mailto:contact@research-map.com">contact@research-map.com</a> with your question and the subject it
+            <a href={requestMailto("briefs page")}>contact@research-map.com</a> with your question and the subject it
             belongs to.</p>
         )}
         <RequestLink context="briefs page" />

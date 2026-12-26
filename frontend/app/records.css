@@ -72,6 +72,21 @@
 .face-paper { margin: 14px 0 2px; font-size: 1rem; color: var(--ink-soft); }
 .face .fault { position: absolute; left: 50%; top: 0; width: 26px; height: 300px; transform: translateX(-50%); overflow: visible; }
 
+.face-n { display: none; font-family: var(--font-ui); font-size: 0.875rem; font-weight: 600; }
+.face-foot { margin: 16px 0 0; }
+.title-by { margin: -14px 0 16px; }
+.paper-words { margin: 0 0 24px; }
+.pw-k { margin: 0 0 8px; font: 600 0.875rem/1.4 var(--font-ui); color: var(--ink-soft); }
+.paper-words > .lit-md { margin: 0 0 8px; }
+.pw-item { padding: 0 0 0 16px; border-left: 2px solid var(--rule-strong); }
+.pw-item + .pw-item { margin-top: 16px; }
+.pw-item > .lit-md { margin: 0 0 4px; }
+.pw-src { margin: 0; }
+.paper-words > .small:last-child:not(.pw-src) { margin-top: 12px; }
+.rec-main > .not-advice { margin: 0 0 20px; }
+:is(.rec, .detail-about) .lp-link { padding: 0; font-size: 0.9375rem; }
+.cmp td.cmp-none { max-width: 14rem; }
+
 /* proofs */
 .proofs { margin-top: 48px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .proof h3 { margin: 20px 0 8px; font-size: 1.25rem; font-stretch: 106%; font-weight: 500; }
@@ -141,6 +156,15 @@ a.tile:hover { border-color: var(--ink-soft); text-decoration: none; }
   .face-side, .face-side + .face-side { padding: 0; }
   .face .fault { display: none; }
   .face-side + .face-side { border-top: 2px solid var(--fault); padding-top: 20px; }
+  /* a record: both claims first, then the two papers, so both claims are on the first screen */
+  .face-panel .face { gap: 0; }
+  .face-panel .face-side { display: contents; }
+  .face-panel .face-claim { order: 1; }
+  .face-panel .face-source { order: 2; margin-top: 14px; }
+  .face-panel .face-side + .face-side .face-claim { margin-top: 14px; padding-top: 14px; border-top: 2px solid var(--fault); }
+  .face-panel .face-side:first-child .face-source { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--rule); }
+  .face-panel .face-paper { margin: 0; }
+  .face-panel .face-n { display: inline; }
   .proofs, .tiles { grid-template-columns: minmax(0, 1fr); }
   .week-log { grid-template-columns: minmax(0, 1fr); }
   .week-log::before { display: none; }
@@ -165,7 +189,7 @@ html[data-searching] .hero-map { display: none; }
 .record-meta-line { margin: 12px 0 20px; }
 .rec-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 20px; }
 .rec .not-advice { background: var(--note-bg); color: var(--note-ink); border: 0; border-radius: var(--r-md); padding: 12px 16px; }
-.face-panel { margin: 32px 0 8px; padding: 32px; background: var(--raise-1); border: 1px solid var(--rule); border-radius: var(--r-xl); }
+.face-panel { margin: 0 0 24px; padding: 32px; background: var(--raise-1); border: 1px solid var(--rule); border-radius: var(--r-xl); }
 .chip-fid { background: transparent; border: 1px solid var(--rule-strong); }
 .followup, .rec .block { margin-top: 64px; }
 .followup .dots { margin: 12px 0 16px; }
@@ -205,10 +229,12 @@ html[data-searching] .hero-map { display: none; }
   .rec-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
   .rec-rail { position: static; max-height: none; overflow: visible; }
   .verdicts { grid-template-columns: minmax(0, 1fr); }
-  .face-panel { padding: 20px; }
+  .face-panel { padding: 16px 20px; }
   .rec-actions { position: sticky; bottom: 0; z-index: 20; margin: 0 calc(-1 * var(--gutter)) 20px; padding: 10px var(--gutter);
     background: color-mix(in oklab, var(--paper) 94%, transparent); border-top: 1px solid var(--rule); backdrop-filter: blur(8px); }
-  .rec-actions .btn { min-height: 44px; flex: 1 1 auto; padding: 0 12px; }
+  .rec-actions { gap: 8px; }
+  .rec-actions .btn { min-height: 44px; flex: 1 1 auto; padding: 0 8px; }
+  .rec-actions .act-long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .rec-actions > .small { flex-basis: 100%; }
 }
 @media print {
@@ -531,7 +557,7 @@ main section.block > h2 { font-family: var(--font-ui); font-size: 1.5rem; line-h
 .trail .small { margin: 0; }
 .trail a { text-underline-offset: 3px; }
 @media (max-width: 900px) { .trail { padding: 4px 18px; } }
-.rec-title-full { margin: -12px 0 20px; max-width: 62ch; }
+.rec-title-full { margin: 0 0 16px; max-width: 62ch; }
 .title-full { margin: 4px 0 12px; max-width: 70ch; }
 
 /* ---- mobile pass (tools/qa/mobile_checks.py) ---- */

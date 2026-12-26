@@ -127,6 +127,9 @@ def main(argv: list[str]) -> int:
             rec(pressed == "true", "watch: the question stays watched after a reload", str(pressed))
             pg.goto(base + "/")
             pg.wait_for_timeout(1500)
+            pg.get_by_text("What changed recently?").first.click()      # the watch list sits inside this section
+            pg.wait_for_selector(".watch-bar", timeout=15000)
+            pg.wait_for_timeout(500)
             rec("You watch 1 question" in pg.inner_text(".watch-bar") or "question you watch" in pg.inner_text(".watch-bar")
                 or "You watch 1" in pg.inner_text(".watch-bar"), "watch: the home page lists it", pg.inner_text(".watch-bar")[:80])
             ls = pg.evaluate("localStorage.getItem('rm.watch.v1')")

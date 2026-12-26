@@ -53,7 +53,7 @@ def main(argv: list[str]) -> int:
     items = json.loads((DATA / "questions" / "index.json").read_text())["items"]
     dis = [x for x in items if x["kind"] == "disagreement" and x["status"] == "listed"]
     unchecked = [x for x in dis if x["verdict"] == "unaudited"]
-    is_less = lambda x: x["verdict"] == "artifact" and x["title"].lower().startswith("less sure:")   # noqa: E731
+    is_less = lambda x: x["verdict"] == "artifact" and x["title"].lower().startswith(("less sure:", "possible disagreement (less sure):"))   # noqa: E731
     less, aside = [x for x in dis if is_less(x)], [x for x in dis if x["verdict"] in ("artifact", "duplicate") and not is_less(x)]
     rec(bool(less and aside), "the data has a listed less sure pair and one set aside to check")
     if not (less and aside):
@@ -72,22 +72,24 @@ def main(argv: list[str]) -> int:
                 pg = c.new_page()
                 tag = f"[{scheme}] "
                 # 0 a less sure pair and one set aside: record page, map, switch, list ----------------------------
-                for x, word, tid, cls in ((less[0], "less sure", "tg-lesssure", "mark-lesssure"),
-                                          (aside[0], "set aside", "tg-setaside", "mark-setaside")):
+                for x, word, tid, cls in ((less[0], "Possible disagreement (less sure)", "tg-lesssure", "mark-lesssure"),
+                                          (aside[0], "Set aside", "tg-setaside", "mark-setaside")):
+                    key = "less-sure" if is_less(x) else "set-aside"
+                    full = word if is_less(x) else "Set aside: same as another pair" if x["verdict"] == "duplicate" else "Set aside: not a disagreement"
                     n_of = sum(is_less(y) == is_less(x) for y in less + aside if y["library"] == x["library"])
                     pg.goto(f"{base}/q/{x['qid']}/")
                     st = pg.locator(".rec-status .status").first
-                    rec(shapes(st) == ["diamond-open"] and st.inner_text().strip() == f"Disagreement: {word}",
+                    rec(shapes(st) == ["diamond-open"] and st.inner_text().strip() == full,
                         tag + f"record page: '{word}' with the hollow diamond", f"{shapes(st)} {st.inner_text()!r}")
                     h1 = pg.locator("h1").first.inner_text()
-                    rec(h1.lower().startswith(f"{word}: “"), tag + f"record page: the heading says '{word}' and names the papers", h1)
+                    rec(h1.startswith(f"{word}: “"), tag + f"record page: the heading says '{word}' and names the papers", h1)
                     pg.goto(f"{base}/library/{x['library']}/")
                     pg.wait_for_timeout(600)
                     m = pg.locator(f"svg.terrain a.mark[data-mark='{x['qid']}']")
-                    rec(m.count() == 1 and h1.strip() in (m.get_attribute("aria-label") or "") and (m.get_attribute("aria-label") or "").startswith(f"Disagreement, {word}: ") and set(shapes(m)) == {"diamond-open"},
+                    rec(m.count() == 1 and h1.strip() in (m.get_attribute("aria-label") or "") and (m.get_attribute("aria-label") or "").startswith(f"{word}: ") and set(shapes(m)) == {"diamond-open"},
                         tag + f"map: the mark says '{word}', names the papers and is a hollow diamond", m.get_attribute("aria-label") if m.count() else "no mark")
                     sw = pg.locator(f"label[for='{tid}']")
-                    rec(sw.count() == 1 and word in sw.inner_text().lower() and f"{n_of}" in sw.inner_text(),
+                    rec(sw.count() == 1 and word in sw.inner_text() and f"{n_of}" in sw.inner_text(),
                         tag + f"map switch: '{word}' with its count", sw.inner_text() if sw.count() else "no switch")
                     marks = pg.locator(f"svg.terrain a.{cls}")
                     vis = pg.locator(f"svg.terrain a.{cls}:visible")
@@ -97,10 +99,10 @@ def main(argv: list[str]) -> int:
                     sw.click()
                     rec(marks.count() >= 1 and start == 0 and on == marks.count() and vis.count() == 0,
                         tag + f"map switch: '{word}' marks start hidden, and the switch shows and hides exactly them", f"{start} {on}/{marks.count()}")
-                    pg.goto(f"{base}/questions/?lib={x['library']}&status={word.replace(' ', '-')}")
+                    pg.goto(f"{base}/questions/?lib={x['library']}&status={key}")
                     pg.wait_for_timeout(500)
                     row = pg.locator(".record-list li", has=pg.locator(f"a[href='/q/{x['qid']}/']"))
-                    rec(row.count() == 1 and shapes(row) == ["diamond-open"] and word in row.inner_text().lower()
+                    rec(row.count() == 1 and shapes(row) == ["diamond-open"] and full in row.inner_text()
                         and pg.locator(".record-list li").count() == n_of,
                         tag + f"question list: the '{word}' filter lists exactly these pairs", f"{pg.locator('.record-list li').count()} vs {n_of}")
                 # 1 the record page ------------------------------------------------------------------------------
@@ -117,8 +119,8 @@ def main(argv: list[str]) -> int:
                 if u:
                     mark = pg.locator(f"svg.terrain a.mark[data-mark='{qid}']")
                     label = mark.get_attribute("aria-label") if mark.count() else ""
-                    rec(mark.count() == 1 and "not yet checked" in label.lower() and label.startswith("Disagreement, not yet checked: "),
-                        tag + "map: the mark's tooltip/aria-label says 'Disagreement, not yet checked: ...'", label)
+                    rec(mark.count() == 1 and "not yet checked" in label.lower() and label.startswith("Not yet checked: "),
+                        tag + "map: the mark's tooltip/aria-label says 'Not yet checked: ...'", label)
                     rec("not yet checked" in (mark.locator("title").text_content() or "").lower(), tag + "map: the <title> tooltip says it too")
                     got = shapes(mark)
                     rec(got.count("circle-dash") == 2 and not any(s in DIAMONDS for s in got),
@@ -209,7 +211,7 @@ def main(argv: list[str]) -> int:
                 pg.wait_for_timeout(1800)
                 n = pg.locator(".result").count()
                 rec(n > 0, tag + "search: results appear", str(n))
-                words = {"Real": ["diamond"], "Not yet checked": ["circle-dash"], "Set aside": ["diamond-open"]}
+                words = {"Likely disagreement (AI-checked)": ["diamond"], "Possible disagreement (less sure)": ["diamond-open"], "Set aside: not a disagreement": ["diamond-open"], "Set aside: same as another pair": ["diamond-open"], "Not yet checked": ["circle-dash"], "Set aside": ["diamond-open"]}
                 bad = []
                 for i in range(pg.locator(".res-status").count()):
                     s = pg.locator(".res-status").nth(i)
@@ -218,7 +220,7 @@ def main(argv: list[str]) -> int:
                         bad.append((t, shapes(s)))
                     if t == "Not yet checked" and shapes(s) != ["circle-dash"]:
                         bad.append((t, shapes(s)))
-                rec(not bad, tag + "search: every status word has its own glyph (Real = diamond, Set aside = hollow, Not yet checked = dashed circle)", str(bad))
+                rec(not bad, tag + "search: every status word has its own glyph (Likely disagreement = diamond, Set aside = hollow, Not yet checked = dashed circle)", str(bad))
                 hits = [x["qid"] for x in unchecked if pg.locator(f".result[data-mark='{x['qid']}']").count()]
                 rec(all(shapes(pg.locator(f".result[data-mark='{q}'] .res-status")) == ["circle-dash"] for q in hits),
                     tag + "search: an unaudited result, if one is ever listed, is a dashed circle "

@@ -2,6 +2,18 @@
 
 One entry per weekly growth run (newest first).
 
+## 2026-12-25
+
+- The 216 disagreements listed until now were read again by AI (Claude), not by a person, this time from passages of the papers' full text where a free copy could be read (142 of 293 papers) and from the abstracts otherwise. **37 stand.** 152 may be a disagreement but are not directly comparable, and are listed as less sure. 27 are not a disagreement. No page was removed: each keeps its address, its old verdict in its history, and the dated reason for the change.
+- Each of those records now says what it was checked against: full text, the full text of one paper, or the abstracts.
+- Open questions and disagreements now have a short title that is a question, written by AI and marked so. Under an open question the paper's own next step is shown as it was recorded.
+- Six next steps that were only the authors' plans for their own study or tool left the lists as "Study-specific note". Their pages stay.
+- "Disagreement: real" is now "Likely disagreement (AI-checked)" everywhere.
+- Records show the two claims first. Status, dates and the reason for the status come below.
+- Papers lists all 5,023 papers, with a library filter. Search looks in every library unless you pick one.
+- The home page opens with one disagreement, both papers side by side. New page: [Check a record](https://research-map.com/check/), how to check one in about ten minutes and tell us what you found.
+- When credit for reading new papers runs out, the weekly run stops only the paid part, says so, and still publishes the free checks. "Last updated" dates are the days something really changed.
+
 ## 2026-12-23
 
 - All 1,981 disagreements that were pending review now have a verdict, read by AI (Claude), not by a person: 202 real, 1,667 set aside, 112 duplicates. Every page is kept, with its verdict and reason.

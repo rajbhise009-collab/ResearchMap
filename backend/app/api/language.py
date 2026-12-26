@@ -29,6 +29,8 @@ from __future__ import annotations
 import re
 from typing import Any
 
+from backend.app.api import display_titles
+
 # --------------------------------------------------------------------------
 # What this tool is, and what it currently covers.
 # --------------------------------------------------------------------------
@@ -585,10 +587,14 @@ def consumer_card(card: dict[str, Any]) -> dict[str, Any]:
     s = strength_for(card)
     # An unfollowed question is shown in the researcher's own words, so its
     # headline is a quotation rather than copy we wrote.
+    # Where a plain question title was written for it (data/titles/, by AI), the
+    # title is the headline and the sentence stays beside it as `paper_words`.
     quoted = card.get("scorer") == "orphaned_future_work"
+    title = display_titles.for_open_question(card) if quoted else None
     return {
-        "headline_is_quoted": quoted,
-        "headline": headline(card),
+        "headline_is_quoted": quoted and not title,
+        "headline": title or headline(card),
+        **({"title_by": "ai", "paper_words": " ".join(display_titles.source_text(card).split())} if title else {}),
         "kind": k["name"],
         "kind_id": k["id"],
         "kind_short": k["short"],
@@ -783,10 +789,10 @@ ATTRIBUTION = {
         "them, not republished."
     ),
     "items": [
-        ("OpenAlex", "https://openalex.org/", "primary source of paper metadata, citations and abstracts (CC0)"),
+        ("OpenAlex", "https://openalex.org/", "primary source of paper metadata, citations and abstracts (free to reuse with no conditions, CC0)"),
         ("Semantic Scholar", "https://www.semanticscholar.org/", "metadata enrichment"),
         ("Unpaywall", "https://unpaywall.org/", "open-access PDFs for extraction"),
-        ("Europe PMC", "https://europepmc.org/", "open-access full-text (JATS) for extraction"),
+        ("Europe PMC", "https://europepmc.org/", "the article's web text (XML), open access, for extraction"),
         ("arXiv", "https://arxiv.org/", "preprint full-text for extraction"),
     ],
 }
@@ -827,7 +833,7 @@ UI = {
                    "more model spend than Google's billing console showed when "
                    "we last checked. We budget against the ledger, the higher "
                    "of the two.",
-    "audit_doubts_heading": "Our own verdicts we now doubt",
+    "audit_doubts_heading": "AI check results we now doubt",
     "findings_are_technical": "This is a working note written for the people "
                               "building this tool, so it uses technical "
                               "shorthand rather than the plain wording used "

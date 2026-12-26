@@ -1,0 +1,40 @@
+# Shared brief: launch-ready (ResearchMap). Launch 12 January 2027.
+Read /Users/rajbhise/Downloads/claudecode/ResearchMap/CLAUDE.md first; it stays in force. Then only what you need.
+
+## Working rules
+- Work ONLY in your own worktree and branch (given in your task). Never touch the main checkout, other worktrees, main, tags. No push, no PR, no merge, no rebase/amend/reset/stash/force, no branch deletion. Commit to your branch in small normal commits.
+- Commit trailers, last two lines of every commit message:
+  Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+  Claude-Session: https://claude.ai/code/session_01GqZAYh8pF7fyMWaYdXYgz7
+- Touch only the files you own (below). Need a change in someone else's file? Do not make it: list it under "Integration notes" in your report (file, exact old text -> new text).
+- NO paid calls of any kind (no Gemini, Anthropic, embeddings). No network writes. Never read, print or log .env or keys. Never put the owner's name, email or project in requests to outside services.
+- LLMs extract, code reasons: no scoring/ranking by you. Claim.confidence never in a score. Never fabricate; every fact traces to a paper id. Ledgers and data/questions/history.jsonl, data/provenance are append-only and written by the project's code only. Add, never remove: no URL, page, library, record or claim is removed; retire with a dated status change. Never weaken or delete a test, tools/claims/guard.py, config/application-claims.json or backend/tests/fixtures/sitemap-2026-12.txt. If your change makes an existing test's expected WORDING out of date, update that expectation to the new wording as strictly as before and say so in the report.
+- The library llm-calibration and its result files are frozen: its data/reasoning files are not changed; display wording may change.
+- No pricing, ads, company wording. The word "validated" may appear only in negated sentences (tests check it). Phase 6 validation is outstanding: never imply otherwise. AI work is called AI work; never "checked by a person" unless a record says a person did it.
+- Copy style: plain words, short, sentence case, no marketing, no em dashes in new visible copy. Frozen claim texts in config/application-claims.json must still appear word for word on their URLs.
+- 8 GB laptop shared by 3 agents: NO `next build`, NO full test suite, NO e2e, no Lighthouse. (A build takes 4 GB of disk; the lead does one at the end.) Use `npx next dev -p PORT` in your worktree/frontend for looking, `npm run typecheck`, and only the pytest files that cover what you changed. Stop your dev server when done. Keep any check script around a minute; run independent checks in parallel, at most 2 heavy processes at once.
+- frontend/public/data is generated. You may regenerate locally to look at your change but NEVER commit files under frontend/public/data (or frontend/public/og). Restore them with `git checkout -- frontend/public` in YOUR worktree before committing. The lead regenerates once after merging. If your change needs a new exporter step, wire it into the existing exporter chain (see `regenerate()` in tools/grow/run_weekly.py and docs/public-surface.md) and name the command in your report.
+- Playwright through .venv/bin/python is available and allowed for your own visual checks (chromium); save screenshots under your worktree's ignored scratch or $TMPDIR, look at them yourself at 390, 768, 1280, 1440 in light and dark. Do not commit them.
+- Python: .venv/bin/python (symlinked). Next 14, React 18: use only APIs already used in the repo, or check Context7.
+- CSS: this site had a layer/order bug on Vercel; new CSS goes in the existing files you own, or the one new file named in your task, imported the way existing component CSS is.
+- Do not wait in polling loops. Do not spawn further agents.
+- No JS budget growth beyond need: pages must stay under 160 KB JS, INP < 200 ms, CLS < 0.1.
+
+## Shared contracts (do not change)
+- Shown status words. Internal keys, URLs, query params and history stay the same; only words shown change:
+  real -> "Likely disagreement (AI-checked)"; less-sure -> "Possible disagreement (less sure)"; set-aside -> "Set aside: not a disagreement" (for duplicates: "Set aside: same as another pair"); unchecked -> "Not yet checked"; new key study-note -> "Study-specific note".
+  "less sure" and "set aside" are each explained in one short sentence where a list of them starts. "audit verdict" -> "AI check result". JATS -> "the article's web text (XML)" ; CC0 -> "free to reuse with no conditions (CC0)".
+- lib/status.ts, lib/pairTitle.ts, lib/pairNames.ts, lib/records.ts, lib/survey.ts and lib/types.ts belong to track B. Tracks A and D use their exports.
+- New optional fields track B adds to published questions/records and results (types in lib/types.ts and lib/records.ts): `title` becomes the plain display title; `title_by?: "ai"`; `paper_words?: string` (the original sentence, shown under the heading "In the paper's words"); track A renders them on /q/ and /gap/ pages with the small mark "Title written by AI", track B in lists. Code must cope with them absent.
+- Optional field later filled by the lead: `checked_against?: "full text" | "abstracts" | "full text of one paper"`; shown by track A in the "Why this status" part when present, as "AI-checked against full text" / "AI-checked against abstracts" / "AI-checked against the full text of one paper".
+- `<CheckLink id={recordId} />` exists in app/components/CheckLink.tsx (links to /check/?record=ID). Track A places it on every record (/q/ and /gap/ pages); track D builds /check/.
+- config/flagship.json lists flagship record ids for the home page (first still-listed disagreement wins). The lead edits it.
+
+## File ownership
+- A: app/layout.tsx, app/fonts.ts, app/globals.css, app/records.css, every existing app/components/*.css, AppFrame, SiteNav, navItems, Nav, MenuButton, ThemeSwitch, Crumbs, FooterLibs, FooterScope, NextSteps, Ask, SearchMemory, RunSearch, StatusLine, FaceOff, EvidenceTrail, RecordActions, EffectSizes, DocLayout, useLibraryData, app/q/**, app/gap/**, app/papers/**, app/paper/**, app/explore/**, app/overview/**, app/accuracy/**, app/library/[slug]/page.tsx (support lines only), lib/search*.ts, lib/slices.ts, lib/coverage*.ts, lib/data.ts, backend/app/api/data.py, export.py, multi_library_export.py, search_index.py, accuracy.py, new exporter modules for papers, their tests, new tools/qa/width_checks.py.
+- B: backend/app/api/contradiction_titles.py, contradiction_audit.py, questions.py, retirement.py, language.py, explainer.py, briefs.py, clues.py, highlights.py, site_facts.py, backend/app/provenance/**, new data/titles/** and its module + tests, lib/{status,pairTitle,pairNames,records,survey,types,terrain,terrainServer,kinds,labels,watch,evidence,exports}.ts, app/questions/**, app/gaps/**, app/library/LibraryPageClient.tsx, app/library/page.tsx, app/briefs/**, app/method/**, app/terms/**, app/documentation/**, components Terrain, LibraryMap, CiteExport, SearchResults, GapTrace, ResultCard, StatusChange, LabelBadge, Watch*, frontend/scripts/*.mjs, tools/qa/status_checks.py, tools/terrain/**.
+- D: app/page.tsx and components only it uses (HomeMapPills, HeroPills, LibraryCard, MiniRail, CtaButton, Odometer), one new CSS file app/components/launch-pages.css, new app/check/**, app/about/**, app/contact/**, app/not-found.tsx, NotFoundBody, RequestLink, CommandPalette, lib/contact.ts, lib/meta.ts, app/sitemap.ts, tools/og/**, tools/grow/**, backend/app/grow/**, .github/workflows/**, tools/claims (add only), docs/OPERATIONS.md, docs/weekly-refresh.md, their tests.
+- Lead (track C and integration): tools/launch/**, docs/launch/**, data/studydesign, data/review, spend ledgers, config/*, PROGRESS.md, docs/CHANGELOG.md, docs/decisions.md, docs/public-surface.md, app/components/CheckLink.tsx.
+
+## Report (final message, under 60 lines)
+What you did per item number, commits, tests/checks run with results (honest: say what was not checked), decisions made, commands the lead must run to regenerate, Integration notes.

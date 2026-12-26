@@ -18,6 +18,7 @@ import type {
 } from "../../lib/types";
 import { forgivingSearch } from "../../lib/spell";
 import { withSlices } from "../../lib/slices";
+import { fieldCards, searchFields, type FieldCards, type FieldLib, type FieldResult } from "../../lib/searchFields";
 import { asset } from "../../lib/basePath";
 import { storageGet, typingInField, LIBRARY_KEY } from "../../lib/storage";
 import { cleanQuery, MAX_QUERY } from "../../lib/query";
@@ -62,8 +63,15 @@ function CommandPalette({ lang, gaps, papers }: {
   const [activeSnapshot, setActiveSnapshot] = useState<string>("/data");
   const [activeSlug, setActiveSlug] = useState<string | null>(null);
   const [activeName, setActiveName] = useState<string | null>(null);
+  // Every library by default; one when the address names it (?lib=) or it is picked in the scope line. `libs`: the
+  // libraries being searched together, null while one library is searched.
+  const [scope, setScope] = useState<"all" | string | null>(null);
+  const [allLibs, setAllLibs] = useState<FieldLib[]>([]);
+  const [libs, setLibs] = useState<FieldLib[] | null>(null);
+  const [found, setFound] = useState<{ f: FieldResult; cards: FieldCards[] } | null>(null);
+  const pickScope = (s: string) => { setIndex(null); setLibs(null); setFound(null); setResult(null); setActiveSlug(null); setActiveName(null); setScope(s); inputRef.current?.focus(); };
   useEffect(() => {
-    if (!open || index) return;
+    if (!open || index || libs) return;
     let live = true;
     const loadIndex = async () => {
       let snapshotPath = "/data";
@@ -71,8 +79,10 @@ function CommandPalette({ lang, gaps, papers }: {
         const m = await getLibraries();
         if (m) {
           const requested = new URLSearchParams(window.location.search).get("lib");
-          const remembered = storageGet(LIBRARY_KEY);
-          const slug = requested || remembered || m.default_slug;
+          const all = (m.libraries || []) as FieldLib[];
+          if (live) setAllLibs(all);
+          const slug = scope ?? requested;
+          if (all.length > 1 && !all.some((l) => l.slug === slug)) { if (live) setLibs(all); return; }
           const lib = (m.libraries || []).find((l: any) => l.slug === slug)
                        || (m.libraries || [])[0];
           if (lib) {
@@ -94,7 +104,7 @@ function CommandPalette({ lang, gaps, papers }: {
     };
     loadIndex();
     return () => { live = false; };
-  }, [open, index]);
+  }, [open, index, libs, scope]);
 
   // Fetch per-library opportunities + papers once the palette opens so
   // the hit→card lookup matches the active library. Falls back to the
@@ -103,7 +113,7 @@ function CommandPalette({ lang, gaps, papers }: {
   const [liveGaps, setLiveGaps] = useState<GapDoc[] | null>(null);
   const [livePapers, setLivePapers] = useState<PaperDoc[] | null>(null);
   useEffect(() => {
-    if (!open) return;
+    if (!open || !activeSlug) return;
     let live = true;
     (async () => {
       try {
@@ -128,7 +138,7 @@ function CommandPalette({ lang, gaps, papers }: {
       } catch {}
     })();
     return () => { live = false; };
-  }, [open, activeSnapshot]);
+  }, [open, activeSlug, activeSnapshot]);
 
   // ⌘K / Ctrl-K / "/" opens; Esc closes. Shortcuts never fire while the
   // visitor is typing in another field; on a page with the main search box,
@@ -194,7 +204,7 @@ function CommandPalette({ lang, gaps, papers }: {
         w.__rmPaletteReady = true;
       });
     } else {
-      setQ(""); setResult(null); setSelected(0);
+      setQ(""); setResult(null); setFound(null); setSelected(0);
       const el = opener.current as HTMLElement | null;
       if (el && el !== document.body && document.contains(el)) requestAnimationFrame(() => el.focus());
       opener.current = null;
@@ -207,11 +217,25 @@ function CommandPalette({ lang, gaps, papers }: {
   // computed from COMPLETE tokens only inside search(), so a prefix
   // cannot make an OOD query look in_domain.
   useEffect(() => {
-    if (!index) return;
+    if (!index && !libs) return;
     const trimmed = q.trim();
     if (!trimmed || trimmed.length < 3) {
-      setResult(null); setSelected(0); return;
+      setResult(null); setFound(null); setSelected(0); return;
     }
+    if (libs) {
+      let live = true;
+      const t = setTimeout(() => {
+        searchFields(libs, q, { prefixLast: true }, () => live).then(async (f) => {
+          if (!f) return;
+          const cards = await Promise.all(f.groups.slice(0, 3).map((g) => fieldCards(g.lib)));
+          if (!live) return;
+          setFound({ f, cards }); setSelected(0);
+          const c = f.groups[0]?.corrected; setFixed(c ? c.words.map(([, b]) => b).join(", ") : null);
+        }).catch(() => { if (live) setFound(null); });
+      }, DEBOUNCE_MS);
+      return () => { live = false; clearTimeout(t); };
+    }
+    if (!index) return;
     let cancelSlices = () => {};
     const t = setTimeout(() => {
       cancelSlices = withSlices(index, () => forgivingSearch(index, q, 12, { prefixLast: true }), (f) => {   // close misspellings are forgiven, and said so
@@ -220,7 +244,7 @@ function CommandPalette({ lang, gaps, papers }: {
       });
     }, DEBOUNCE_MS);
     return () => { clearTimeout(t); cancelSlices(); };
-  }, [q, index]);
+  }, [q, index, libs]);
 
   const effectiveGaps = liveGaps ?? gaps;
   const effectivePapers = livePapers ?? papers;
@@ -234,6 +258,24 @@ function CommandPalette({ lang, gaps, papers }: {
 
   type Item = { href: string; title: string; full?: string; kind: string; strength?: string };
   const hitItems: Item[] = useMemo(() => {
+    if (libs) {
+      // a few from each of the best three libraries, each named by its library
+      const out: Item[] = [];
+      (found?.cards ?? []).forEach((c, i) => {
+        const g = found!.f.groups[i], at = `/?lib=${encodeURIComponent(g.lib.slug)}`;
+        const hits = (type: string) => g.result.hits.filter((h) => h.type === type).map((h) => h.ref);
+        for (const x of hits("opportunity").map((s) => c.gaps.get(s)).filter((x): x is GapDoc => !!x).slice(0, 3)) {
+          out.push({ href: `/gap/${x.slug}${at}`, title: x.consumer.headline, full: x.consumer.headline_full, strength: g.lib.name,
+                     kind: x.consumer.kind_id && KIND_OF_LANG[x.consumer.kind_id] ? KINDS[KIND_OF_LANG[x.consumer.kind_id]].one : x.consumer.kind });
+        }
+        for (const p of hits("paper").map((w) => c.papers.get(w)).filter((x): x is PaperDoc => !!x).slice(0, 2)) {
+          out.push({ href: `/paper/${p.wid}${at}`, title: p.title ?? p.wid, kind: "Paper", strength: g.lib.name });
+        }
+      });
+      const seen = new Set<string>();                    // a paper in two libraries is listed once
+      const once = out.filter((x) => { const k = x.href.split("?")[0]; return !seen.has(k) && !!seen.add(k); });
+      return [...once.filter((x) => x.kind !== "Paper"), ...once.filter((x) => x.kind === "Paper")];
+    }
     if (!result || result.verdict === "empty") return [];
     // "typing" verdict always shows hits — the trailing word is still
     // being spelled out. OOD with hits also shows them (short OOD-
@@ -270,7 +312,7 @@ function CommandPalette({ lang, gaps, papers }: {
     // group keeps the search's own order.
     const top = out.slice(0, 10);
     return [...top.filter((x) => x.kind !== "Paper"), ...top.filter((x) => x.kind === "Paper")];
-  }, [result, gapBySlug, paperByWid, suffix]);
+  }, [libs, found, result, gapBySlug, paperByWid, suffix]);
 
   // Actions: the theme switch, the libraries and the request link. Shown on an empty query and when what is typed matches.
   const actionItems: Item[] = useMemo(() => {
@@ -341,9 +383,11 @@ function CommandPalette({ lang, gaps, papers }: {
 
   if (!open) return null;
 
-  const isTyping = result?.verdict === "typing" || !!result?.typing;
-  const showOOD = result?.verdict === "out_of_domain";
-  const showBorderline = result?.verdict === "borderline" && !isTyping;
+  const verdict = libs ? found?.f.verdict : result?.verdict;
+  const isTyping = verdict === "typing" || (!libs && !!result?.typing);
+  const showOOD = verdict === "out_of_domain";
+  const showBorderline = verdict === "borderline" && !isTyping;
+  const last = allLibs.find((l) => l.slug === storageGet(LIBRARY_KEY));
 
   return (
     <div
@@ -377,17 +421,21 @@ function CommandPalette({ lang, gaps, papers }: {
             Close
           </button>
         </div>
-        {activeName && (
-          <p className="cmdk-scope">Searching the <strong>{activeName}</strong> library</p>
+        {libs ? (
+          <p className="cmdk-scope">Searching <strong>all {libs.length} libraries</strong>
+            {last && <> · <button type="button" className="text-btn" onClick={() => pickScope(last.slug)}>Only {last.name}</button></>}</p>
+        ) : activeName && (
+          <p className="cmdk-scope">Searching the <strong>{activeName}</strong> library
+            {allLibs.length > 1 && <> · <button type="button" className="text-btn" onClick={() => pickScope("all")}>Search all fields</button></>}</p>
         )}
         <div className="cmdk-list" id="cmdk-list" role="listbox" aria-label="Quick search results">
           {!q.trim() && (
             tryHintFor(activeSlug) && <div className="cmdk-empty" role="presentation">{tryHintFor(activeSlug)}</div>
           )}
-          {q.trim() && !index && (
+          {q.trim() && !index && !libs && (
             <div className="cmdk-empty" role="presentation">{lang.search.searching}</div>
           )}
-          {fixed && result && result.hits.length > 0 && (
+          {fixed && hitItems.length > 0 && (
             <div className="cmdk-empty cmdk-note" role="presentation">Showing results for <strong>{fixed}</strong></div>
           )}
           {[
@@ -433,7 +481,7 @@ function CommandPalette({ lang, gaps, papers }: {
               Press Enter to see the full honest-refusal panel.{" "}
               <a href={`/${suffix}`}
                  onClick={(e) => { e.preventDefault(); handOffQuery(q, { samePage: true }); go(`/${suffix}`); }}>
-                See what this library covers
+                {libs ? "See what the libraries cover" : "See what this library covers"}
               </a>
             </div>
           )}

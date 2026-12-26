@@ -389,11 +389,8 @@ def v2_counts() -> str:
 
 
 def audit_doubts() -> str:
-    lines = []
-    for slug in NEW_LIBS:
-        p = DATA / "domains" / slug / "reasoning" / "audit_doubts.json"
-        for it in (_j(p)["items"] if p.exists() else []):
-            lines.append(f"- **{LIB_NAMES[slug]}.** {it['text']}")
+    from backend.app.api.multi_library_export import _audit_doubts      # the same words the site shows
+    lines = [f"- **{LIB_NAMES[slug]}.** {text}" for slug in NEW_LIBS for text in _audit_doubts(slug)]
     return "\n".join(lines)
 
 

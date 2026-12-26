@@ -16,6 +16,10 @@ collapse the plain-language question into the verdict chip's job:
 
     genuine, genuinely, settled, resolved, confirmed
 
+A disagreement the audit kept has a hand-written question title in
+data/titles/display_titles.json (backend/app/api/display_titles.py); the
+exporter uses it first. What is below is the fallback for a pair without one.
+
 Collision rule: when two titles collide after derivation, we append the
 specific question clause from the audit `reason`, never a number.
 """
@@ -170,13 +174,13 @@ def make_verdict_label(verdict: str, less_sure: bool = False) -> str | None:
     """Plain-wording label chip for the per-pair verdict. Returns None
     for libraries with no audit data (so no label renders at all)."""
     if verdict == "genuine":
-        return "Audited by AI against the abstracts during the build: a real disagreement"
+        return "Likely disagreement (AI-checked)"
     if verdict == "artifact" and less_sure:
-        return "Less sure: the two papers may disagree, but they are not directly comparable"
+        return "Possible disagreement (less sure): the two papers are not directly comparable"
     if verdict == "artifact":
-        return "Set aside: the two papers measure different things"
+        return "Set aside: not a disagreement"
     if verdict == "duplicate":
-        return "Set aside: duplicate of another pair"
+        return "Set aside: same as another pair"
     if verdict == "unaudited":
         return "Flagged by the system, not yet checked"
     return None
