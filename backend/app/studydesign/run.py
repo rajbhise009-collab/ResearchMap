@@ -2,6 +2,8 @@
 
   python -m backend.app.studydesign.run --step diet-pairs --cap 15            # dry run (free)
   python -m backend.app.studydesign.run --step diet-pairs --cap 15 --pay      # paid, batch
+  python -m backend.app.studydesign.run --dry-run-all                         # free: every live library, priced,
+                                                                              # writes docs/runs/pico-dryrun.md
 
 Steps (the owner's order): diet-pairs (the papers in the diet library's
 disagreement pairs), library:<slug> (every paper in that library).
@@ -20,9 +22,11 @@ paper text, allowed values) and written to data/studydesign/<slug>/<wid>.json.
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import json
 import os
 import time
+from pathlib import Path
 
 from backend.app.config import REPO_ROOT, get_settings
 from backend.app.studydesign import extract as SD
@@ -127,12 +131,139 @@ def run(step: str, *, cap: float, pay: bool, client=None, wait_s: float = 6 * 36
     return res
 
 
+REPORT = REPO_ROOT / "docs" / "runs" / "pico-dryrun.md"
+FROZEN = "llm-calibration"      # the frozen library: its papers are not in data/domains, so no step covers it
+
+
+def plan_all(slugs: list[str] | None = None) -> list[dict]:
+    """Free: for every live library, how many papers already have study-design fields with this prompt, how many
+    have no text to read, and what the rest would cost as one batch per library."""
+    if slugs is None:
+        from backend.app.api import registry
+        slugs = [l["slug"] for l in registry.built()]
+    rows = []
+    for slug in slugs:
+        if slug == FROZEN:
+            rows.append({"library": slug, "covered": False})
+            continue
+        _, entries = papers_for(f"library:{slug}")
+        items = todo(slug, entries)
+        sent = {i["entry"]["wid"] for i in items}
+        done = sum(1 for e in entries if (OUT / slug / f"{e['wid']}.json").exists()
+                   and json.loads((OUT / slug / f"{e['wid']}.json").read_text()).get("prompt_hash") == SD.PROMPT_HASH)
+        from backend.app.extraction.rate_limiter import estimate_tokens
+        tin = sum(estimate_tokens(i["prompt"]) for i in items)
+        proj = projection(items)
+        rows.append({"library": slug, "covered": True, "papers": len(entries), "done": done,
+                     "no_text": len(entries) - done - len(sent), "to_extract": len(items),
+                     "fulltext": sum(1 for i in items if i["src"] == "fulltext"), "input_tokens": tin,
+                     "output_tokens": len(items) * SD.OUT_TOKENS, "projected_inr": round(proj, 2),
+                     "padded_inr": round(proj * MULT, 2)})
+    return rows
+
+
+def write_report(rows: list[dict], status: dict, path: Path | None = None, today: str | None = None) -> str:
+    import math
+    today = today or dt.date.today().isoformat()
+    cov = [r for r in rows if r["covered"]]
+    tot = {k: sum(r[k] for r in cov) for k in ("papers", "done", "no_text", "to_extract", "fulltext", "input_tokens",
+                                                 "output_tokens", "projected_inr", "padded_inr")}
+    avail = status["available_inr"]
+    lines = [
+        "# Population, exposure and outcomes for every live paper: free dry run",
+        "",
+        f"Run on {today}. Nothing was spent and no model was called: this counts what would be sent and prices it. "
+        "The extraction is the existing study-design pass (schema study-design-v1, prompt "
+        f"`{SD.PROMPT_HASH}`), the one already run on {tot['done']} live papers: population, design, sample size, "
+        "follow-up, exposure or intervention, outcome definition, measurement, datasets and more, each value with the "
+        "sentence it was copied from. Papers already extracted with this prompt are skipped, so only the rest are priced.",
+        "",
+        "## What would be extracted",
+        "",
+        "| Library | Live papers | Already extracted | No text to read | **To extract** | of which full text | "
+        "Projected | Padded x1.5 |",
+        "|---|---:|---:|---:|---:|---:|---:|---:|",
+    ]
+    for r in cov:
+        lines.append(f"| {r['library']} | {r['papers']} | {r['done']} | {r['no_text']} | **{r['to_extract']}** | "
+                     f"{r['fulltext']} | ₹{r['projected_inr']:.2f} | ₹{r['padded_inr']:.2f} |")
+    lines += [
+        f"| **All** | {tot['papers']} | {tot['done']} | {tot['no_text']} | **{tot['to_extract']}** | {tot['fulltext']} | "
+        f"**₹{tot['projected_inr']:.2f}** | **₹{tot['padded_inr']:.2f}** |",
+        "",
+    ]
+    for r in rows:
+        if not r["covered"]:
+            lines.append(f"- Not included: **{r['library']}**, the frozen library. Its papers are not in "
+                         "`data/domains`, so no step reads them, and its subject (language-model calibration) has no "
+                         "study populations or exposures to extract. Adding it would need a new step.")
+    lines += [
+        "",
+        "## Projected cost (Gemini batch, the same model and pricing as the earlier study-design runs)",
+        "",
+        f"- Input: about {tot['input_tokens']:,} tokens. Output: {tot['output_tokens']:,} tokens ({SD.OUT_TOKENS:,} per "
+        "paper, measured on the first study-design run: answer plus thinking tokens).",
+        f"- **Projected: ₹{tot['projected_inr']:.2f}. Padded x1.5 (what each cap is checked against): "
+        f"₹{tot['padded_inr']:.2f}.**",
+        f"- Money rule (config/money.json): remaining ₹{status['remaining_inr']:.2f}, minus batches already submitted "
+        f"and not yet billed (₹{status['pending_inr']:.2f}) = available ₹{avail:.2f}. "
+        + ("The padded total fits." if tot["padded_inr"] <= avail else
+           "**The padded total does NOT fit the available budget: dispatch only the libraries that fit.**"),
+        "",
+        "## Dispatch (owner only), one batch per library",
+        "",
+        "```",
+    ]
+    left = avail
+    for r in sorted(cov, key=lambda r: r["padded_inr"]):     # cheapest first, so the most libraries fit
+        if not r["to_extract"]:
+            continue
+        cmd = f"python -m backend.app.studydesign.run --step library:{r['library']} --cap {math.ceil(r['padded_inr']):g} --pay"
+        if r["padded_inr"] <= left:
+            lines.append(cmd)
+            left -= r["padded_inr"]
+        else:
+            lines.append(f"# does not fit what is left of the budget (padded ₹{r['padded_inr']:.2f} > ₹{left:.2f}): {cmd}")
+    lines += [
+        "python -m backend.app.api.multi_library_export      # publishes the new fields on paper pages",
+        "```",
+        "",
+        "Each command is refused by code if its padded projection exceeds `--cap`, and every paid call is refused past "
+        "the ledger total plus the cap. One batch per library, submitted once and billed once at collection; re-run the "
+        "same command to collect a pending batch. Papers already extracted are skipped for free.",
+        "",
+        "## What the extraction does and does not do",
+        "",
+        "- The model copies a value and the exact sentence it came from for each field; a value the paper does not give "
+        "is \"not reported\". Nothing is inferred.",
+        "- Code checks each quoted sentence against the text the model was given. A quote that is not found is not "
+        "accepted: the field becomes \"not reported\" with that reason, shown on the paper page.",
+        "- No scoring and no ranking use these fields; the disagreement explainer compares them by rule.",
+        "",
+    ]
+    text = "\n".join(lines)
+    path = path or REPORT
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text)
+    return text
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Study-design extraction, one batch per step")
-    ap.add_argument("--step", required=True)
-    ap.add_argument("--cap", type=float, required=True, help="₹, hard cap for this step")
+    ap.add_argument("--step")
+    ap.add_argument("--cap", type=float, help="₹, hard cap for this step")
     ap.add_argument("--pay", action="store_true")
+    ap.add_argument("--dry-run-all", action="store_true",
+                    help="free: every live library, writes docs/runs/pico-dryrun.md")
     a = ap.parse_args(argv)
+    if a.dry_run_all:
+        from backend.app.extraction import money
+        rows = plan_all()
+        write_report(rows, money.status())
+        print(json.dumps([{k: r.get(k) for k in ("library", "to_extract", "padded_inr")} for r in rows], indent=1))
+        return 0
+    if not a.step or a.cap is None:
+        ap.error("--step and --cap are needed (or --dry-run-all)")
     print(json.dumps(run(a.step, cap=a.cap, pay=a.pay), indent=1, default=str))
     return 0
 

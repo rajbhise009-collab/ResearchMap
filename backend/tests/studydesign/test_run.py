@@ -71,3 +71,21 @@ def test_one_batch_billed_once_and_validated_then_skipped_next_time(world, monke
     assert not (tmp / "sd" / "lib" / "_batch_state.json").exists()
     r2 = R.run("x", cap=100, pay=True, client=fb)
     assert r2["to_extract"] == 0 and len(fb.submitted) == 1 and billed == ["studydesign_lib"]
+
+
+def test_dry_run_all_prices_only_what_is_left_and_marks_what_does_not_fit(world, monkeypatch):
+    tmp, billed = world
+    done = R.OUT / "lib"
+    done.mkdir(parents=True)
+    (done / "W1.json").write_text(json.dumps({"prompt_hash": SD.PROMPT_HASH}))
+    rows = R.plan_all(["llm-calibration", "lib"])
+    assert rows[0] == {"library": "llm-calibration", "covered": False}
+    assert rows[1]["done"] == 1 and rows[1]["to_extract"] == 1 and rows[1]["no_text"] == 0
+    assert rows[1]["output_tokens"] == SD.OUT_TOKENS and rows[1]["padded_inr"] > 0
+    fits = R.write_report(rows, {"available_inr": 1000.0, "remaining_inr": 1000.0, "pending_inr": 0.0},
+                          path=tmp / "a.md", today="2026-12-18")
+    assert "--step library:lib --cap" in fits and "# does not fit" not in fits and "Not included: **llm-calibration**" in fits
+    tight = R.write_report(rows, {"available_inr": 0.0, "remaining_inr": 0.0, "pending_inr": 0.0},
+                           path=tmp / "b.md", today="2026-12-18")
+    assert "# does not fit" in tight and "does NOT fit" in tight
+    assert billed == []                       # nothing paid, nothing billed
