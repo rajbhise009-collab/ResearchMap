@@ -52,7 +52,8 @@ function readGap(lib: Parameters<typeof readFromLibrary>[0], slug: string): GapR
 }
 
 // Built from data at build time: the owning library's own record.
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
+export async function generateMetadata(props: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const params = await props.params;
   const lib = primaryOwner("opportunity", params.slug);
   if (!lib) return {};
   const o = readGap(lib, params.slug);
@@ -74,7 +75,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   });
 }
 
-export default function GapDetail({ params }: { params: { slug: string } }) {
+export default async function GapDetail(props: { params: Promise<{ slug: string }> }) {
+  const params = await props.params;
   const lib = primaryOwner("opportunity", params.slug);
   const rec = lib ? readGap(lib, params.slug) : undefined;
   const change = rec?.status_change;
