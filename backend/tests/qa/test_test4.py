@@ -181,8 +181,8 @@ def test_a_changed_prompt_is_refused(world):
 # ---------------------------------------------------------------- the run, with a fake client
 
 class Fake:
-    def __init__(self, raw, stop_after=None, reject=()):
-        self.raw, self.left, self.reject, self.asked = raw, stop_after, set(reject), []
+    def __init__(self, raw, stop_after=None, reject=(), silent=(), snapshot="s1"):
+        self.raw, self.left, self.reject, self.silent, self.snapshot, self.asked = raw, stop_after, set(reject), set(silent), snapshot, []
 
     def ask(self, prompt, *, key, max_tokens):
         if self.left is not None and len(self.asked) >= self.left:
@@ -190,7 +190,10 @@ class Fake:
         self.asked.append(key)
         if key in self.reject:
             raise TP.TokenPassRejected("HTTP 400: no")
-        return TP.Answer(text=self.raw[key], usage={"prompt_tokens": 1}, model=DS, finish_reason="stop")
+        if key in self.silent:
+            raise TP.TokenPassNoAnswer("no answer after 3 tries (ReadTimeout)")
+        return TP.Answer(text=self.raw[key], usage={"prompt_tokens": 1}, model=DS, finish_reason="stop",
+                         served={"provider": "token-pass", "model": DS, "snapshot": self.snapshot})
 
 
 @pytest.fixture
@@ -226,7 +229,52 @@ def test_one_rejected_request_is_an_invalid_answer_but_a_run_of_them_is_our_faul
     assert T.answered(m) == set()                            # nothing held against the model
 
 
-def test_go_is_refused_by_the_committed_config(monkeypatch, capsys):
+def test_no_answer_in_three_separate_sittings_counts_as_invalid(world, out):
+    keys = [r["key"] for r in T.requests(world["plan"])]
+    bad = keys[2]
+    for n, at in enumerate((0, 10, 4000, 9000)):             # the second is too soon after the first to count
+        left = T.run_model(world["plan"], DS, Fake(world["raw"], silent=[bad]), workers=1, now=lambda at=at: at)
+        assert (left is None) == (n == 3), (n, left)
+    assert T.answered(DS) == set(keys) and bad not in T.load(DS)
+    m = "zai/glm-5.4"                                        # an outage is not held against the model
+    assert "in a row" in T.run_model(world["plan"], m, Fake(world["raw"], silent=keys), workers=1) and T.rows(m) == []
+
+
+def test_a_name_that_moves_to_another_snapshot_mid_test_does_not_pass(world, out, monkeypatch):
+    monkeypatch.setattr(T.T3, "_load", lambda arm: (world["g"] if arm == "baseline" else world["h"], {}))
+    T.run_model(world["plan"], DS, Fake(world["raw"], stop_after=9), workers=1)
+    T.run_model(world["plan"], DS, Fake(world["raw"]), workers=1)
+    assert T.write_scores(world["plan"], world["repo"])["results"][DS]["verdict"] == "PASS"
+    T.res_path(DS).unlink()
+    T.run_model(world["plan"], DS, Fake(world["raw"], stop_after=9), workers=1)
+    T.run_model(world["plan"], DS, Fake(world["raw"], snapshot="s2"), workers=1)
+    r = T.write_scores(world["plan"], world["repo"])["results"][DS]
+    assert r["verdict"] == "MIXED" and not any(r["allowed"].values())
+
+
+def test_an_answer_in_the_prompts_own_shape_is_accepted_plain_or_fenced(world, out):
+    """The candidates get no enforced schema: what the production prompt literally asks for must parse, or all would fail on form."""
+    from backend.app.corpus.run_batch_corpus import V11
+    assert "Do NOT emit `extractor` or `extracted_at`" in V11.body                # so the answer below leaves them out
+    pid = "openalex:W1"
+    a = {"paper_id": pid,
+         "claims": [{"id": f"{pid}:c1", "paper_id": pid, "text": "Persistence fell 42 percent.", "type": "finding", "confidence": 0.9}],
+         "evidence": [{"id": f"{pid}:e1", "claim_id": f"{pid}:c1", "description": "d", "strength": 0.5}],
+         "methodologies": [{"id": f"{pid}:m1", "paper_id": pid, "name": "n", "description": "d", "datasets": [], "conditions": []}],
+         "limitations": [{"id": f"{pid}:l1", "paper_id": pid, "text": "t", "normalized_category": "sample-size", "source_scope": "this_work"}],
+         "future_work": [{"id": f"{pid}:f1", "paper_id": pid, "text": "t", "addressed_by": None}]}
+    fence = lambda t: f"```json\n{t}\n```"  # noqa: E731
+    rs = [r for r in world["plan"]["reqs3"] if r["set"] == "A" and r["paper_id"] == pid]
+    for t in (json.dumps(a), json.dumps(a, indent=2), fence(json.dumps(a, indent=2))):
+        assert T.S1.haiku_extraction(rs, {rs[0]["key"]: T.unfence(t)}), t
+    assert T.unfence("x ```json\n{}\n```") == "x ```json\n{}\n```"            # only a fence around the whole answer
+    T.run_model(world["plan"], DS, Fake({k: fence(v) for k, v in world["raw"].items()}))
+    r = _score(world, T.load(DS))
+    assert r["verdict"] == "PASS" and r["allowed"]["second_read"]
+
+
+def test_go_is_refused_without_the_owners_words(monkeypatch):
+    monkeypatch.setattr(TP, "config", lambda: {"go": {"test4": None}})
     monkeypatch.setattr(sys, "argv", ["test4.py", "--go"])
     monkeypatch.setattr(T, "build_plan", lambda: pytest.fail("the go comes first"))
     with pytest.raises(TP.TokenPassRefused, match="no owner go"):

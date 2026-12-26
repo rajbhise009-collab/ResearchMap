@@ -18,6 +18,16 @@ DS = "deepseek/deepseek-v4.1-flash"
 GO = {"date": "2026-01-01", "owner_words": "x"}
 
 
+COMMITTED = TP.config
+
+
+@pytest.fixture(autouse=True)
+def fixed_config(monkeypatch):
+    """No go and the $5 plan, whatever the committed file says by then: the owner's go must not break a test."""
+    cfg = {**COMMITTED(), "plan": "token-pass", "go": {"test4": None, "fulltext_reread": None, "second_read": None}}
+    monkeypatch.setattr(TP, "config", lambda: json.loads(json.dumps(cfg)))
+
+
 @pytest.fixture(autouse=True)
 def no_network(monkeypatch):
     def refuse(*a, **k):
@@ -90,8 +100,15 @@ def test_only_the_three_models():
 
 # ---------------------------------------------------------------- default is refuse
 
-def test_committed_config_gives_no_go_and_nothing_real_can_be_built(monkeypatch):
-    assert TP.config()["go"] == {"test4": None, "fulltext_reread": None, "second_read": None}
+def test_committed_config_is_well_formed_and_every_go_carries_the_owners_words():
+    cfg = COMMITTED()
+    assert set(cfg["go"]) == {"test4", "fulltext_reread", "second_read"} and cfg["plan"] in ("token-pass", "token-pass-plus")
+    for go in cfg["go"].values():
+        assert go is None or (go["date"] and go["owner_words"])
+    assert cfg["stop_at_window_share"] < 0.20 and cfg["stop_at_month_share"] < 1
+
+
+def test_without_a_go_nothing_real_can_be_built(monkeypatch):
     for purpose in ("test4", "fulltext_reread", "second_read", "anything"):
         with pytest.raises(TP.TokenPassRefused):
             TP.check_go(purpose, DS)
@@ -173,18 +190,25 @@ def test_provider_is_read_from_final_provider_only():
     assert TP.answering_provider(both) is None                               # the two places disagree
 
 
-def test_another_model_stops():
-    c, _ = client(answer(model="zai/glm-5.3-flash"))
-    with pytest.raises(TP.TokenPassStop, match="answered by"):
-        c.ask("x")
+def test_another_model_stops_but_a_dated_snapshot_of_the_same_one_does_not():
+    for m in ("zai/glm-5.3-flash", "deepseek/deepseek-v4.1", "deepseek/deepseek-v4.1-flash-pro", "deepseek-v4.1-flash-1"):
+        c, _ = client(answer(model=m))
+        with pytest.raises(TP.TokenPassStop, match="answered by"):
+            c.ask("x")
+    assert not TP.same_model("zai/glm-5.3", "zai/glm-5.3-flash")
+    for m in (DS, "deepseek-v4.1-flash", DS + "-1214", "deepseek-v4.1-flash-20261214"):
+        c, _ = client(answer(model=m, canonicalSlug=DS + "-1214"))
+        a = c.ask("x")
+        assert a.served["model"] == m and a.served["snapshot"] == DS + "-1214" and a.served["provider"] == "token-pass"
+    assert entries()[-1]["answered_by"] == "token-pass"
 
 
-def test_server_errors_are_retried_then_stop_and_a_lost_answer_counts_at_its_worst():
+def test_server_errors_are_retried_then_given_up_and_a_lost_answer_counts_at_its_worst():
     c, seen = client(httpx.Response(503), httpx.ReadTimeout("t"), answer())
     assert c.ask("x").text == '{"a": 1}' and len(seen) == 3
     assert [e["output_tokens"] for e in entries()] == [TP.MAX_TOKENS, 50] and "worst case" in entries()[0]["note"]
     c, seen = client(*[httpx.Response(500)] * 3)
-    with pytest.raises(TP.TokenPassStop, match="after 3 tries"):
+    with pytest.raises(TP.TokenPassNoAnswer, match="after 3 tries"):
         c.ask("x")
 
 
@@ -205,7 +229,6 @@ def test_share_uses_each_models_own_month():
     cfg = TP.config()
     assert TP.share("zai/glm-5.4", 1_000_000, 0, cfg) == pytest.approx(1.20 / 75)
     assert TP.share(DS, 0, 1_000_000, {**cfg, "plan": "token-pass-plus"}) == pytest.approx(0.60 / 100)
-    assert cfg["stop_at_window_share"] < 0.20 and cfg["stop_at_month_share"] < 1
 
 
 def test_stops_before_20_percent_in_any_5_hours_and_opens_again():

@@ -26,6 +26,7 @@ from __future__ import annotations
 import fcntl
 import json
 import os
+import re
 import threading
 import time
 from dataclasses import dataclass
@@ -58,12 +59,17 @@ class TokenPassRejected(RuntimeError):
     """This one request was refused as unusable (HTTP 400, 413 or 422): no answer, so it counts as an invalid output."""
 
 
+class TokenPassNoAnswer(RuntimeError):
+    """This one request got no answer after every try (time-outs or HTTP 5xx). The caller decides whether to go on."""
+
+
 @dataclass(frozen=True)
 class Answer:
     text: str
     usage: dict
-    model: str
+    model: str                               # what was asked for
     finish_reason: str | None
+    served: dict                             # what answered: provider, model, snapshot, generation id, as the gateway named them
 
 
 # ------------------------------------------------------------------ permission
@@ -154,10 +160,11 @@ class Allowance:
         with self._lock:
             self._held = max(0.0, self._held - held)
 
-    def record(self, *, stage: str, key: str, model: str, prompt_tokens: int, output_tokens: int, note: str | None = None) -> dict:
+    def record(self, *, stage: str, key: str, model: str, prompt_tokens: int, output_tokens: int, note: str | None = None,
+               answered_by: str | None = None) -> dict:
         """One line per request that may have been served. cost_inr is money: 0, the pass is prepaid."""
         from backend.app.extraction.ledger_rules import LedgerAppendOnlyError, append_only_violation
-        e = {"ts": self.now(), "stage": stage, "provider": PROVIDER, "model": cache_model_id(model), "key": key,
+        e = {"ts": self.now(), "stage": stage, "provider": PROVIDER, "answered_by": answered_by, "model": cache_model_id(model), "key": key,
              "prompt_tokens": int(prompt_tokens), "output_tokens": int(output_tokens),
              "list_usd": list_usd(model, prompt_tokens, output_tokens, self.cfg),
              "allowance_share": share(model, prompt_tokens, output_tokens, self.cfg), "plan": self.cfg["plan"],
@@ -200,6 +207,14 @@ def answering_provider(body: dict) -> str | None:
     found = {_dict(_dict(m.get("gateway")).get("routing")).get("finalProvider")
              for m in (msg.get("provider_metadata"), body.get("providerMetadata")) if isinstance(m, dict)}
     return found.pop() if len(found) == 1 else None
+
+
+def same_model(asked: str, answered) -> bool:
+    """The model asked for: its full name, the name without its maker, or either with a snapshot date. Never a sibling."""
+    if answered is None:
+        return True                          # Vercel's example shows the full name; a missing one is recorded, not guessed
+    names = "|".join(re.escape(n) for n in (asked, asked.split("/", 1)[1]))
+    return re.fullmatch(rf"(?:{names})(?:-\d{{4,8}})?", str(answered)) is not None
 
 
 class TokenPassClient(LLMClient):
@@ -248,7 +263,7 @@ class TokenPassClient(LLMClient):
                 self.allowance.release(held)
             if n < tries - 1:
                 self._sleep(5 * 3 ** n)
-        raise TokenPassStop(f"no answer after {tries} tries ({last})")
+        raise TokenPassNoAnswer(f"no answer after {tries} tries ({last})")
 
     def _read(self, r, key: str, prompt: str) -> Answer:
         try:
@@ -261,16 +276,20 @@ class TokenPassClient(LLMClient):
         if who != PROVIDER_SLUG:
             self._record(key, pt, ct, note=f"answered by {str(who)[:40]!r}, not {PROVIDER_SLUG}: answer thrown away, run stopped")
             raise TokenPassStop(f"the answer came from {who!r}, not {PROVIDER_SLUG!r}: not saved. Check the Vercel usage page for a charge")
-        if body.get("model") not in (None, self.model):
+        if not same_model(self.model, body.get("model")):
             self._record(key, pt, ct, note="another model answered: answer thrown away, run stopped")
             raise TokenPassStop(f"asked {self.model}, answered by {str(body.get('model'))[:60]!r}: not saved")
-        self._record(key, pt, ct, note=None if got else "no token counts in the answer: counted at its worst case")
+        self._record(key, pt, ct, answered_by=who, note=None if got else "no token counts in the answer: counted at its worst case")
         ch = _dict((body.get("choices") or [{}])[0])
-        return Answer(text=str(_dict(ch.get("message")).get("content") or ""), usage=u, model=self.model,
-                      finish_reason=ch.get("finish_reason"))
+        msg = _dict(ch.get("message"))
+        gw = _dict(_dict(msg.get("provider_metadata") or body.get("providerMetadata")).get("gateway"))
+        served = {"provider": who, "model": body.get("model"), "snapshot": _dict(gw.get("routing")).get("canonicalSlug"),
+                  "generation_id": gw.get("generationId") or body.get("id")}
+        return Answer(text=str(msg.get("content") or ""), usage=u, model=self.model, finish_reason=ch.get("finish_reason"), served=served)
 
-    def _record(self, key: str, pt: int, ct: int, note: str | None) -> None:
-        self.allowance.record(stage=self.stage, key=key, model=self.model, prompt_tokens=pt, output_tokens=ct, note=note)
+    def _record(self, key: str, pt: int, ct: int, note: str | None, answered_by: str | None = None) -> None:
+        self.allowance.record(stage=self.stage, key=key, model=self.model, prompt_tokens=pt, output_tokens=ct, note=note,
+                              answered_by=answered_by)
 
     @staticmethod
     def _why(r) -> str:
@@ -289,6 +308,6 @@ class TokenPassClient(LLMClient):
         return text
 
 
-__all__ = ["URL", "KEY_ENV", "PROVIDER", "PROVIDER_SLUG", "MODELS", "MAX_TOKENS", "TokenPassRefused", "TokenPassStop", "TokenPassRejected", "Answer",
+__all__ = ["URL", "KEY_ENV", "PROVIDER", "PROVIDER_SLUG", "MODELS", "MAX_TOKENS", "TokenPassRefused", "TokenPassStop", "TokenPassRejected", "TokenPassNoAnswer", "Answer",
            "Allowance", "TokenPassClient", "answering_provider", "cache_model_id", "check_go", "config", "ledger_path", "list_usd",
-           "request_body", "share", "tokens_upper"]
+           "request_body", "same_model", "share", "tokens_upper"]

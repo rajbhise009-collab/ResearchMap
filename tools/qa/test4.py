@@ -19,6 +19,7 @@ import re
 import string
 import sys
 import threading
+import time
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
@@ -50,7 +51,8 @@ OUT_TOKENS = {("A", "abstract"): 3300, ("A", "fulltext"): 4000, ("B", "abstract"
               ("C", None): 600, ("D", None): 1200}
 PAD = 1.5
 WORKERS = 4
-MAX_REJECTED = 3                               # requests refused in a row before the run stops: something is wrong with all of them
+MAX_FAILED = 3                                 # requests failing in a row before the run stops: something is wrong with all of them
+SITTINGS, APART_S = 3, 3600                    # no answer in 3 sittings, each an hour or more after the last: an invalid answer
 
 
 # ------------------------------------------------------------------ sample and plan (free, deterministic)
@@ -304,58 +306,88 @@ def res_path(model: str) -> Path:
     return OUT / f"results_{model.replace('/', '_')}.jsonl"
 
 
-def load(model: str) -> dict[str, str]:
+def rows(model: str) -> list[dict]:
     p = res_path(model)
-    rows = [json.loads(x) for x in p.read_text().splitlines()] if p.exists() else []
-    return {r["key"]: r["text"] for r in rows if r["text"] is not None}
+    return [json.loads(x) for x in p.read_text().splitlines()] if p.exists() else []
+
+
+def unfence(text: str) -> str:
+    """Removes one code fence around the whole answer, nothing else. Files keep the answer as it came."""
+    m = re.fullmatch(r"\s*```(?:json)?\s*\n(.*?)\n?\s*```\s*", text, re.S)
+    return m.group(1) if m else text
+
+
+def load(model: str) -> dict[str, str]:
+    return {r["key"]: unfence(r["text"]) for r in rows(model) if r.get("text") is not None}
 
 
 def answered(model: str) -> set[str]:
-    p = res_path(model)
-    return {json.loads(x)["key"] for x in p.read_text().splitlines()} if p.exists() else set()
+    """Keys that are settled: answered, rejected, or without an answer in SITTINGS separate sittings."""
+    done, tries = set(), {}
+    for r in rows(model):
+        if "no_answer" in r:
+            t = tries.setdefault(r["key"], [])
+            if not t or r["at"] - t[-1] >= APART_S:
+                t.append(r["at"])
+        else:
+            done.add(r["key"])
+    return done | {k for k, t in tries.items() if len(t) >= SITTINGS}
 
 
-def run_model(plan: dict, model: str, client, workers: int = WORKERS) -> str | None:
-    """Ask everything not answered yet. Each answer is written as it arrives. Returns why it stopped, or None when complete."""
+def served(model: str) -> dict[str, int]:
+    """Which model and snapshot answered, as the gateway named them, and how often."""
+    out: dict[str, int] = {}
+    for r in rows(model):
+        if r.get("served"):
+            k = f"{r['served'].get('model')} / {r['served'].get('snapshot')}"
+            out[k] = out.get(k, 0) + 1
+    return out
+
+
+def run_model(plan: dict, model: str, client, workers: int = WORKERS, now=time.time) -> str | None:
+    """Ask everything not settled yet. Each answer is written as it arrives. Returns why it stopped, or None when complete."""
     done = answered(model)
     todo = [r for r in requests(plan) if r["key"] not in done]
     OUT.mkdir(parents=True, exist_ok=True)
-    lock, stop, why, rejected = threading.Lock(), threading.Event(), [], []
+    lock, stop, why, failed, started = threading.Lock(), threading.Event(), [], [], now()
 
-    def save(rows: list[dict]) -> None:
+    def save(new: list[dict]) -> None:
         with res_path(model).open("a") as fh:
-            fh.writelines(json.dumps(x) + "\n" for x in rows)
+            fh.writelines(json.dumps(x) + "\n" for x in new)
 
     def one(r: dict) -> None:
         if stop.is_set():
             return
         try:
             a = client.ask(r["prompt"], key=r["key"], max_tokens=TP.MAX_TOKENS)
-            row = {"key": r["key"], "text": a.text, "usage": a.usage, "finish_reason": a.finish_reason}
+            row = {"key": r["key"], "text": a.text, "usage": a.usage, "finish_reason": a.finish_reason, "served": a.served}
         except TP.TokenPassRejected as e:
             row = {"key": r["key"], "text": None, "rejected": str(e)}
+        except TP.TokenPassNoAnswer as e:
+            row = {"key": r["key"], "text": None, "no_answer": str(e), "at": started}
         except Exception as e:  # noqa: BLE001  any other problem ends the run; what is answered is already on disk
             with lock:
                 why.append(f"{type(e).__name__}: {e}")
             stop.set()
             return
         with lock:
-            if row["text"] is None:                     # held until another request works: if none does, the fault is ours
-                rejected.append(row)
-                if len(rejected) >= MAX_REJECTED:
-                    why.append(f"{MAX_REJECTED} requests in a row were rejected ({row['rejected']})")
+            if row["text"] is None:                     # held until another request works: if none does, the fault is not the model's
+                failed.append(row)
+                if len(failed) >= MAX_FAILED:
+                    why.append(f"{MAX_FAILED} requests in a row failed ({row.get('rejected') or row.get('no_answer')})")
                     stop.set()
                 return
-            save([*rejected, row])
-            rejected.clear()
+            save([*failed, row])
+            failed.clear()
 
     if todo:
         one(todo[0])                                    # alone: proves the key, the provider and the format before the rest
         with cf.ThreadPoolExecutor(workers) as ex:
             list(ex.map(one, todo[1:]))
         if not why:
-            save(rejected)
-    return why[0] if why else None
+            save(failed)
+    left = len({r["key"] for r in todo} - answered(model))
+    return why[0] if why else f"{left} requests got no answer. Run again in an hour or more" if left else None
 
 
 def write_scores(plan: dict, repo: Path = REPO) -> dict:
@@ -367,7 +399,10 @@ def write_scores(plan: dict, repo: Path = REPO) -> dict:
         if n:                                            # never scored half way: a missing answer would count as an error
             left[m] = n
         else:
-            results[m] = score(plan, load(m), raw_gem, raw_hai, repo)
+            r = score(plan, load(m), raw_gem, raw_hai, repo) | {"served": served(m)}
+            if len(r["served"]) > 1:                     # the name moved to another snapshot mid-test: that is two models
+                r["verdict"], r["allowed"] = "MIXED", dict.fromkeys(r["allowed"], False)
+            results[m] = r
     w = None if left else winner(results)
     out = {"winner": w, "unfinished": left, "results": results}
     SCORES.parent.mkdir(parents=True, exist_ok=True)
@@ -389,6 +424,7 @@ def verdict_md(out: dict) -> str:
             L += [f"| {part}: {k} | {'met' if v else 'NOT met'} |" for k, v in r[part].items()]
         L += ["", f"May re-read full texts: {'yes' if r['allowed']['fulltext_reread'] else 'no'}. "
               f"May do the second read: {'yes' if r['allowed']['second_read'] else 'no'} ({r['pairs_with_text']['numbers']}).",
+              "", f"Answered by (model / snapshot, as the gateway named them): {r['served']}.",
               "", f"Numbers: `{json.dumps(r['numbers'], default=str)}`"]
     return "\n".join(L) + "\n\nNothing from these models reaches the site without the owner's approval, whatever this says.\n"
 

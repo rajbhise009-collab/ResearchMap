@@ -64,8 +64,16 @@ passes, nothing changes.
   false "genuine" (the better of 11 and 6), at most 1 missed (the worse of 0 and 1), and 95% usable answers. A usable answer quotes both papers word for
   word; code checks the quotes and repairs nothing.
 
-Missing or malformed answers count as errors. No model is scored until all its requests are answered. A request the gateway rejects as
-unusable (HTTP 400, 413, 422) counts as an invalid answer; three in a row stop the run instead, because then the fault is probably ours.
+**Answers that fail.** Missing or malformed answers count as errors. No model is scored until all its requests are settled.
+- A request the gateway rejects as unusable (HTTP 400, 413, 422) counts as an invalid answer.
+- A request that times out or gets HTTP 5xx on three tries is left for the next sitting. No answer in three sittings, each at least an hour
+  after the last, counts as an invalid answer.
+- Three failed requests in a row stop the run and are not held against the model: then the fault is probably ours or the gateway's.
+- One code fence around a whole answer is removed before scoring, for every candidate, and nothing else is repaired. Production does not do this
+  today, so real use would need the same step. The answer is saved as it came.
+- In set D a quote must be at least 15 characters. "Not in the text shown" is accepted only with the answer "none".
+- The model and snapshot the gateway names are saved with every answer. If more than one snapshot answered for a candidate, the result is
+  "MIXED", not a pass: the name moved during the test. If the gateway names no snapshot, a move cannot be seen.
 
 ## Allowance and stops
 
