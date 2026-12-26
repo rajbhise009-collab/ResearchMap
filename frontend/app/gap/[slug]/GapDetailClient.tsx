@@ -17,7 +17,7 @@ import { useLibraryData, LibrarySwitchNotice, type InitialLibraryData } from "..
 import NotFoundBody from "../../components/NotFoundBody";
 import { GapExport } from "../../components/CiteExport";
 import ContradictionTimeline from "../../components/ContradictionTimeline";
-import type { LanguagePack } from "../../../lib/types";
+import { useLang } from "../../../lib/lang";
 import { doiUrl } from "../../../lib/doi";
 import { LoadingCards, LoadError } from "../../components/States";
 import CopyLink from "../../components/CopyLink";
@@ -91,9 +91,8 @@ interface OpportunityLike {
 }
 
 export type { OpportunityLike };
-export default function GapDetailClient({ slug, lang, owners, initial, face, lead, titleBy, effects, checkLink, trail, trace, trailCount, serverLib, recordStatus, recordLine }: {
+export default function GapDetailClient({ slug, owners, initial, face, lead, titleBy, effects, checkLink, trail, trace, trailCount, serverLib, recordStatus, recordLine }: {
   slug: string;
-  lang: LanguagePack;
   owners: string[];
   initial?: InitialLibraryData<OpportunityLike> | null;
   /** Built on the server (needs the paper files): the two claims face to face, and the evidence trail per claim. */
@@ -112,6 +111,7 @@ export default function GapDetailClient({ slug, lang, owners, initial, face, lea
   recordStatus?: ReactNode;
   recordLine?: ReactNode;
 }) {
+  const lang = useLang();
   const res = useLibraryData<OpportunityLike>(`opportunity/${slug}.json`, owners, initial);
 
   // The page <title> is built per gap at build time (page.tsx
