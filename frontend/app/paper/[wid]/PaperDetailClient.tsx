@@ -7,7 +7,8 @@ import { cleanTitle } from "../../../lib/text";
 
 import Link from "next/link";
 import { Tag, Caveat } from "../../components/plain";
-import { LabelBadge } from "../../components/LabelBadge";
+import { LabelBadgeView } from "../../components/LabelBadge";
+import { FALLBACK as LABELS } from "../../../lib/labels";
 import { plain } from "../../../lib/plainIds";
 import { DevKV, DevJSON } from "../../components/DevMode";
 import GapSidebar from "../../gap/[slug]/GapSidebar";
@@ -16,7 +17,8 @@ import { useLibraryData, LibrarySwitchNotice, type InitialLibraryData } from "..
 import NotFoundBody from "../../components/NotFoundBody";
 import { site } from "../../../lib/site";
 import { PaperExport } from "../../components/CiteExport";
-import type { PaperDetail, LanguagePack } from "../../../lib/types";
+import { useLang } from "../../../lib/lang";
+import type { PaperDetail } from "../../../lib/types";
 import { bareDoi, doiUrl } from "../../../lib/doi";
 import { LoadingCards, LoadError } from "../../components/States";
 import ReportedPanel from "../../components/ReportedPanel";
@@ -26,12 +28,12 @@ import { authorLineLong, OA_NOTE } from "../../../lib/authors";
 
 const wid = (pid: string) => pid.split(":").pop() as string;
 
-export default function PaperDetailClient({ wid: routeWid, lang, owners, initial }: {
+export default function PaperDetailClient({ wid: routeWid, owners, initial }: {
   wid: string;
-  lang: LanguagePack;
   owners: string[];
   initial?: InitialLibraryData<PaperDetail> | null;
 }) {
+  const lang = useLang();
   const res = useLibraryData<PaperDetail>(`paper/${routeWid}.json`, owners, initial);
 
   if (res.state === "loading") {
@@ -136,7 +138,7 @@ export default function PaperDetailClient({ wid: routeWid, lang, owners, initial
 
         <section id="claims" className="block">
           <h2>{c.claims_label}</h2>
-          {p.claims.length > 0 && <p className="small"><LabelBadge slug="" /> <span className="muted">Every finding listed here was
+          {p.claims.length > 0 && <p className="small"><LabelBadgeView name={LABELS.names[0]} definition={LABELS.definitions[0]} /> <span className="muted">Every finding listed here was
             read from the paper by a language model; none has been checked against it by a person.</span></p>}
           {asExtracted}
           {p.claims.length ? (

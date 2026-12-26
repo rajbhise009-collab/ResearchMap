@@ -12,7 +12,9 @@ export interface LabelsIndex {
 }
 export interface LabelOf { index: number; name: string; since: string | null; pending: string | null }
 
-const FALLBACK: LabelsIndex = {
+/** The default label and its meaning, the same as in the file (test_export_size.py). Enough for text that is always
+ *  Machine-generated, without fetching the file. */
+export const FALLBACK: LabelsIndex = {
   names: ["Machine-generated", "Machine-checked", "Researcher-reviewed", "Independently validated"],
   definitions: ["Made by a language model reading the papers, or by code from what it read. No check of it is recorded.", "", "", ""],
   pending_note: "Queued for a person to audit; not yet read by a person.", items: {},

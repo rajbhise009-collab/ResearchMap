@@ -6,8 +6,7 @@ import "./components/controls.css";
 import "./components/motion.css";    // motion tokens and the few purposeful animations (docs/design/system.md)   // the one place controls are styled (after the rest, so nothing restyles a control)
 import "./components/system.css";   // the design system: semantic roles, type, and the shared components (docs/design/system.md)
 import type { Metadata, Viewport } from "next";
-import Link from "next/link";
-import { site, SITE_URL, IS_PRODUCTION, NON_AFFILIATION } from "../lib/site";
+import { site, SITE_URL, IS_PRODUCTION } from "../lib/site";
 import { ogImageFor } from "../lib/meta";
 import { getLanguage, siteTotals } from "../lib/data";
 import { DevModeProvider, DevBanner } from "./components/DevMode";
@@ -16,8 +15,8 @@ import SiteNav from "./components/SiteNav";
 import PaletteLoader from "./components/PaletteLoader";
 import { PaletteHint } from "./components/PaletteHint";
 import OptionalAnalytics from "./components/OptionalAnalytics";
-import FooterLibs from "./components/FooterLibs";
-import FooterScope from "./components/FooterScope";
+import LangProvider from "./components/LangProvider";
+import SiteFooter from "./components/SiteFooter";
 import MenuButton from "./components/MenuButton";
 import ThemeSwitch from "./components/ThemeSwitch";
 import RubberBand from "./components/RubberBand";
@@ -27,8 +26,8 @@ import Crumbs from "./components/Crumbs";
 import NextSteps from "./components/NextSteps";
 import ClientNav from "./components/ClientNav";
 import ChunkGuard from "./components/ChunkGuard";
-import { splitSupport } from "../lib/support";
 import { THEME_BOOT } from "../lib/theme";
+import { DATA_VERSION } from "../lib/basePath";
 import { newsreader, jetbrainsMono, inter } from "./fonts";
 
 const lang = getLanguage();
@@ -60,12 +59,6 @@ export const viewport: Viewport = {
   ],
 };
 
-// The footer's links, in the sidebar's own order and words: the application, how it is checked, the project.
-const FOOT_LINKS: Array<[string, Array<[string, string]>]> = [
-  ["ResearchMap", [["/overview/", "Product"], ["/gaps/", "What we found"], ["/papers/", "Papers"], ["/saved/", "Saved"]]],
-  ["How it is checked", [["/method/", "Methodology"], ["/accuracy/", "Accuracy"], ["/check/", "Check a record"], ["/documentation/", "Documentation"]]],
-  ["About", [["/about/", "About"], ["/contact/", "Contact · report a problem"], ["/updates/", "Email updates"], ["/privacy/", "Privacy"], ["/terms/", "Terms"]]],
-];
 // Next's metadata.icons doesn't apply basePath — it emits the raw URL as
 // given. For a subpath deploy that would 404. Compose the correct URL
 // once from the build-time env vars and emit the tags in <head> ourselves.
@@ -93,7 +86,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         {/* Starts the library manifest (and on the home page the search
             index) before the app's own code; see lib/prefetch.ts. */}
-        <script src={`${BASE}/prefetch.js`} async />
+        <script src={`${BASE}/prefetch.js${DATA_VERSION ? `?v=${DATA_VERSION}` : ""}`} async />
       </head>
       <body>
         <a href="#main" className="skip">Skip to content</a>
@@ -105,7 +98,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </div>
         </noscript>
         <div className="shell">
-          <DevModeProvider>
+          <LangProvider><DevModeProvider>
             {/* The command palette needs the whole library resident on the
                 page so ⌘K works from every route without a round trip. It
                 stays hidden until the user hits ⌘K or focuses the masthead
@@ -113,7 +106,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             {/* The palette fetches the active library's gaps and papers when
                 it opens; embedding every library's documents here would ship
                 them inside every page's HTML (measured ~1 MB per page). */}
-            <PaletteLoader lang={lang} gaps={[]} papers={[]} />
+            <PaletteLoader />
             <header className="masthead" role="banner">
               <div className="masthead-in">
                 <a className="wordmark" href="/">{site.siteName}</a>
@@ -136,71 +129,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <NextSteps />
             </AppFrame>
 
-            <footer className="foot" role="contentinfo">
-              <div className="foot-wrap">
-                <div className="foot-top">
-                  <div className="foot-id">
-                    <span className="foot-brand">{site.siteName}</span>
-                    <p className="foot-scope">
-                      <FooterScope
-                        prefix={lang.ui.footer_scope_prefix ?? "Currently shown"}
-                        suffix={lang.ui.footer_scope_suffix ?? "Not a comprehensive research tool."}
-                        libs={lang.libraries_note.items.map((l) => ({ slug: l.slug, name: l.name, n_papers: l.n_papers }))}
-                        total={siteTotals().papers}
-                      />
-                    </p>
-                    {site.contactEmail && <a className="foot-mail" href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>}
-                  </div>
-                  <nav className="foot-links" aria-label="About this site">
-                    {FOOT_LINKS.map(([group, links]) => (
-                      <div className="foot-group" key={group}>
-                        <h2 className="foot-h">{group}</h2>
-                        <ul>
-                          {links.map(([href, label]) => (
-                            <li key={href}><Link prefetch={false} href={href}>{label}</Link></li>
-                          ))}
-                        </ul>
-                      </div>
-                    ))}
-                  </nav>
-                </div>
-                <FooterLibs label={lang.libraries_note.label} intro={lang.libraries_note.intro} sources={lang.attribution.items.map(([name]) => name)}
-                    items={lang.libraries_note.items.map((lib) => ({
-                      slug: lib.slug, name: lib.name, n_papers: lib.n_papers,
-                      rest: splitSupport(lib.note).rest,
-                    }))}>
-                  <section className="foot-col foot-sources">
-                    <h2 className="foot-h">{lang.attribution.label}</h2>
-                    <p className="foot-sources-intro">{lang.attribution.intro}</p>
-                    <ul className="foot-sources-list foot-srcs">
-                      {lang.attribution.items.map(([name, url, note]) => (
-                        <li key={name}>
-                          <a href={url} target="_blank" rel="noopener noreferrer">{name}</a>
-                          <span className="foot-sources-note"> — {note}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </section>
-                  <section className="foot-col foot-sources">
-                    <h2 className="foot-h">{lang.privacy_note.label}</h2>
-                    <p className="foot-sources-intro">{lang.privacy_note.body}</p>
-                  </section>
-                </FooterLibs>
-                <p className="foot-legal">
-                  &copy; {site.copyrightYear} {site.copyrightOwner}. Code and original text: all rights
-                  reserved. Paper metadata and abstracts belong to their sources.{" "}
-                  <Link prefetch={false} href="/terms/">Terms</Link>
-                </p>
-                <p className="foot-disclaimer">{NON_AFFILIATION}</p>
-              </div>
-            </footer>
+            <SiteFooter totalPapers={siteTotals().papers} />
             <OptionalAnalytics />
             <Toaster />
             <ClientNav />
             <RubberBand />
             <MaskReveal />
             <ChunkGuard />
-          </DevModeProvider>
+          </DevModeProvider></LangProvider>
         </div>
       </body>
     </html>

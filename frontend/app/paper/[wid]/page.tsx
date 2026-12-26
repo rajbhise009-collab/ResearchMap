@@ -1,7 +1,7 @@
 import "../../components/pages.css";   // styles for every page except home (first paint)
 import type { Metadata } from "next";
 import {
-  allPaperWidsAcrossLibraries, getLanguage, ownersOf, primaryOwner, readFromLibrary,
+  allPaperWidsAcrossLibraries, ownersOf, primaryOwner, readFromLibrary,
 } from "../../../lib/data";
 import { pageMeta, clip } from "../../../lib/meta";
 import { cleanTitle } from "../../../lib/text";
@@ -73,7 +73,7 @@ export default function PaperDetail({ params }: { params: { wid: string } }) {
           the paper&rsquo;s text ({rec.not_verified.map((w) => w.field.replace(/_/g, " ")).join(", ")}).
         </p>
       )}
-      <PaperDetailClient wid={params.wid} lang={getLanguage()}
+      <PaperDetailClient wid={params.wid}
                          owners={ownersOf("paper", params.wid)}
                          initial={lib ? { data: rec as unknown as PaperDetailData, library: lib } : null} />
     </>

@@ -6,6 +6,7 @@
 import { useEffect, useRef } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import { hashSet } from "../../lib/urlstate";
+import { isWholePage, wholePageUrl } from "../../lib/wholePages";
 
 export default function ClientNav() {
   const router = useRouter();
@@ -44,6 +45,16 @@ export default function ClientNav() {
         else delete root.dataset.nav;
       }, 8000);
     };
+    // A paper, question or result page: a plain visit (lib/wholePages.ts). The bar shows until the browser has the page;
+    // there is no second attempt, the browser itself says so if the page can't be reached.
+    const visit = (u: URL) => {
+      root.dataset.nav = "pending";
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => { delete root.dataset.nav; }, 8000);
+      location.assign(wholePageUrl(u));
+    };
+    // Back to a page the browser kept whole: it must not still say "going somewhere".
+    const shown = (e: PageTransitionEvent) => { if (e.persisted) { window.clearTimeout(timer); delete root.dataset.nav; } };
     // Fetch a page's data a moment before the click: on hover (mouse) or on the first touch.
     const warmed = new Set<string>();
     const warm = (e: Event) => {
@@ -51,13 +62,15 @@ export default function ClientNav() {
       const raw = a?.getAttribute("href") || "";
       if (!a || !raw.startsWith("/") || raw.startsWith("//") || a.getAttribute("target") || warmed.has(raw)) return;
       const u = new URL(raw, location.href);
-      if (u.pathname === location.pathname) return;
+      // whole pages have no page data, and a browser asks again for a page it fetched early: two requests for one click
+      if (u.pathname === location.pathname || isWholePage(u.pathname)) return;
       warmed.add(raw);
       try { router.prefetch(u.pathname + u.search); } catch { /* prefetch is only a hint */ }
     };
     // The map lists call this to navigate; it only navigates (no transition).
     (window as Window & { __rmGo?: (h: string) => boolean }).__rmGo = (href: string) => {
       const u = new URL(href, location.href);
+      if (isWholePage(u.pathname)) { visit(u); return true; }
       pending(u.pathname + u.search + u.hash);
       router.push(u.pathname + u.search + u.hash);
       return true;
@@ -73,6 +86,7 @@ export default function ClientNav() {
       // a list row of a map: remember the selection in the address first, so Back finds it highlighted
       const mk = a.getAttribute("data-mark");
       if (mk && document.querySelector(".mapx")) { if (a.closest("svg")) return; hashSet("mark", mk); }
+      if (isWholePage(u.pathname)) { e.preventDefault(); visit(u); return; }                // before Next's <Link> sees it
       pending(u.pathname + u.search + u.hash);
     };
     // A plain <a> (the header badge, links written in server pages) would load the page from scratch: fonts, scripts and
@@ -91,6 +105,7 @@ export default function ClientNav() {
     };
     const pop = () => { (window as Window & { __rmPopAt?: number }).__rmPopAt = Date.now(); };
     window.addEventListener("popstate", pop, true);
+    window.addEventListener("pageshow", shown);
     document.addEventListener("click", onClick, true);
     document.addEventListener("click", onClickAfter, false);
     document.addEventListener("pointerover", warm, true);
@@ -103,6 +118,7 @@ export default function ClientNav() {
       document.removeEventListener("click", onClick, true);
       document.removeEventListener("click", onClickAfter, false);
       window.removeEventListener("popstate", pop, true);
+      window.removeEventListener("pageshow", shown);
     };
   }, [router]);
   return null;

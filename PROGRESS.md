@@ -12,6 +12,11 @@
   `robots.txt`; a description of its own for every question record; the site's other names in the home page's structured data; a 192 px PNG icon;
   the site's address on `/about/` and in the README. CI now also builds as the live site is built and fails if that build is noindex, blocks
   crawlers or loses a sitemap; the daily live check looks for the same.
+- Added 2026-12-26, a lighter site with the same pages: the export went from 2,004 MB to 928 MB. Paper, question and result pages open by a plain
+  visit, so their second copies (`.txt` page data) are left out, and the site's wording, footer and 404 page come from shared scripts
+  (`frontend/lib/wholePages.ts`, `frontend/lib/lang.ts`, `frontend/scripts/trim-export.mjs`). Scripts, styles, fonts and icons are kept by the
+  browser; data addresses carry the release, so a new release shows at once. A repeat visit asks for 1 file instead of 20 to 25. The host builds
+  `main` only. `backend/tests/api/test_export_size.py` fails over 1.2 GB. All 10,176 pages were compared with the build before: the HTML is the same.
 - Paid API calls made: none. Waiting for the owner: `tools/launch/disagreement_papers.py --pay --cap-usd 0.95` (study design, expected $0.27).
 - What changed and why: `docs/decisions.md` (2026-12-25). For launch posts: `docs/launch/flagship-12.md`.
 - Next: a person checks the twelve flagship pairs; then Phase 6.

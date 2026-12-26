@@ -6,8 +6,7 @@
 // .__rmPaletteBuf) and handed to the palette's input when it mounts, so no first letter is lost.
 import dynamic from "next/dynamic";
 import { useEffect, useState } from "react";
-import type { ComponentProps } from "react";
-import type CommandPaletteType from "./CommandPalette";
+import { useLang } from "../../lib/lang";
 
 const CommandPalette = dynamic(() => import("./CommandPalette"), { ssr: false });
 
@@ -16,7 +15,8 @@ function typingInField(): boolean {
   return !!el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.tagName === "SELECT" || el.isContentEditable);
 }
 
-export default function PaletteLoader(props: ComponentProps<typeof CommandPaletteType>) {
+export default function PaletteLoader() {
+  const lang = useLang();
   const [armed, setArmed] = useState(false);
   useEffect(() => {
     if (armed) return;
@@ -51,5 +51,5 @@ export default function PaletteLoader(props: ComponentProps<typeof CommandPalett
       window.removeEventListener("keydown", onKey); window.removeEventListener("researchmap:open-palette", arm);
     };
   }, [armed]);
-  return armed ? <CommandPalette {...props} /> : null;
+  return armed ? <CommandPalette lang={lang} gaps={[]} papers={[]} /> : null;
 }

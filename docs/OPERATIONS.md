@@ -10,7 +10,7 @@ so they cannot run up costs.
 |---|---|---|---|
 | **Weekly grow** (`.github/workflows/weekly-grow.yml`) | Mondays 05:23 UTC (10:53 IST), or **Actions → Weekly grow → Run workflow** | Adds papers to every growing library, builds a queued library when money allows, checks everything, publishes only if every check passes | Gemini, paced by the money rule (below) |
 | **Daily health** (`.github/workflows/daily-health.yml`) | Daily 06:41 UTC (12:11 IST), or by hand; a retry slot at 12:41 UTC runs only after an infrastructure failure that day | Checks the live site (headers, sitemap, share images, search smoke checks) | Free |
-| Vercel | On every push to `main` | Rebuilds and deploys the site | Free |
+| Vercel | On every push to `main`, and only there (`git.deploymentEnabled` in `frontend/vercel.json`; other branches get no preview) | Rebuilds and deploys the site | Free on Hobby; on Pro, build minutes count against the plan |
 
 ### Which libraries exist
 

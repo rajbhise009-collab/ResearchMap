@@ -19,6 +19,7 @@ import type {
 import { forgivingSearch } from "../../lib/spell";
 import { withSlices } from "../../lib/slices";
 import { fieldCards, searchFields, type FieldCards, type FieldLib, type FieldResult } from "../../lib/searchFields";
+import { isWholePage, wholePageUrl } from "../../lib/wholePages";
 import { asset } from "../../lib/basePath";
 import { storageGet, typingInField, LIBRARY_KEY } from "../../lib/storage";
 import { cleanQuery, MAX_QUERY } from "../../lib/query";
@@ -366,6 +367,8 @@ function CommandPalette({ lang, gaps, papers }: {
       return;
     }
     if (href.startsWith("mailto:")) { window.location.href = href; return; }
+    const u = new URL(href, window.location.href);
+    if (isWholePage(u.pathname)) { window.location.assign(wholePageUrl(u)); return; }
     router.push(href);
   }, [router]);
 

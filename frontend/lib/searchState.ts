@@ -8,8 +8,11 @@ type W = Window & { __rmPopAt?: number };
 export function saveForBack(q: string, lib: string | null): void {
   try { sessionStorage.setItem(KEY, JSON.stringify({ q, lib, y: window.scrollY, t: Date.now() })); } catch { /* blocked: Back opens an empty box */ }
 }
-/** True for a few seconds after a Back or Forward (ClientNav records popstate). */
+/** True for a few seconds after a Back or Forward: inside the page (ClientNav records popstate), or from a paper, question
+ *  or result page, which are visits of their own (lib/wholePages.ts), so this page has just been loaded again. */
 export function justTraversed(withinMs = 6000): boolean {
+  const visit = performance.getEntriesByType?.("navigation")[0] as PerformanceNavigationTiming | undefined;
+  if (visit?.type === "back_forward" && performance.now() < withinMs) return true;
   return Date.now() - ((window as W).__rmPopAt ?? 0) < withinMs;
 }
 export function peekForBack(): { q: string; lib: string | null; y: number } | null {

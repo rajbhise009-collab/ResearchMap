@@ -1,5 +1,4 @@
-import { getLibraries } from "../lib/data";
-import NotFoundBody from "./components/NotFoundBody";
+import NotFoundPage from "./components/NotFoundPage";
 import type { Metadata } from "next";
 import { site } from "../lib/site";
 
@@ -10,6 +9,5 @@ export const metadata: Metadata = {
 };
 
 export default function NotFound() {
-  const libs = getLibraries().libraries.map((l) => ({ slug: l.slug, name: l.name, n_papers: l.n_papers }));
-  return <NotFoundBody libraries={libs} />;
+  return <NotFoundPage />;
 }
