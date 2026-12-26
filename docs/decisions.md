@@ -6,6 +6,13 @@
   from other companies beyond page-view counts, and never sees or stores an address. `/privacy/` names Kit. With no form address in
   `frontend/site.config.json` the page shows an email link instead.
 
+## 2026-12-26 — a short sitemap for search engines
+
+- **`/sitemap-main.xml` lists the 520 pages to read first.** On 21 December Google had indexed 153 of 10,160 addresses. The short list holds home, the
+  main pages, libraries, briefs, findings and the 475 records counted on the site. Records set aside, less sure, duplicate, not yet checked or no
+  longer listed are left out of it; they stay live and in `/sitemap.xml`. Dates come from recorded events only; pages without one carry none.
+- **Tested on a production-mode build.** Every other build is noindex on purpose, so an ordinary build could not show that the live one is open.
+
 ## 2026-12-25 — launch: fewer disagreements, plainer pages
 
 - **216 to 37 disagreements.** The owner asked for every listed disagreement to be read again and for failures to get a dated status

@@ -7,8 +7,9 @@
 Checks (FAIL exits non-zero; WARN and SKIP do not):
   - https works (when the base URL is https)
   - the four security headers on / and on a gap page (taken from the sitemap)
-  - robots.txt and sitemap.xml are served; their hosts match the base URL;
-    production robots.txt does not block everything
+  - robots.txt, sitemap.xml and sitemap-main.xml are served; their hosts match
+    the base URL; robots.txt names both and does not block everything
+  - no noindex on / (header or tag): FAIL on the live site, WARN elsewhere
   - canonical and og:url hosts match the base URL (on / and the gap page)
   - every og:image URL returns 200
   - the Vercel analytics script (WARN only: it 404s until Web Analytics is
@@ -85,6 +86,12 @@ def host_of(url: str) -> str:
     return urllib.parse.urlparse(url).netloc.lower()
 
 
+def is_live(base: str, configured: str) -> bool:
+    """The configured site itself, which must be open to crawlers. A preview, or a local copy (the offline weekly test
+    configures its own local address), is closed to them on purpose."""
+    return host_of(base) == host_of(configured) and host_of(base).split(":")[0] not in ("127.0.0.1", "localhost")
+
+
 def resolves(host: str) -> bool:
     try:
         socket.getaddrinfo(host.split(":")[0], None)
@@ -153,8 +160,19 @@ def main(argv: list[str] | None = None) -> int:
     blocks = bool(re.search(r"(?im)^disallow:\s*/\s*$", rb))
     note("PASS" if rb_s == 200 and not rb_bad else "FAIL", "robots.txt served, sitemap host matches",
          f"status {rb_s}, sitemap lines {sm_lines}")
-    note("WARN" if blocks else "PASS", "robots.txt allows indexing",
+    live = is_live(base, default_base)
+    note(("FAIL" if live else "WARN") if blocks else "PASS", "robots.txt allows indexing",
          "Disallow: / (expected only on non-production builds)" if blocks else "")
+    mm_s, _, mm, _ = fetch(base + "/sitemap-main.xml")
+    main_locs = re.findall(r"<loc>([^<]+)</loc>", mm)
+    named = {urllib.parse.urlparse(l).path for l in sm_lines}
+    note("PASS" if mm_s == 200 and main_locs and not [l for l in main_locs if host_of(l) != host] else "FAIL",
+         "sitemap-main.xml served, hosts match", f"status {mm_s}, {len(main_locs)} URLs")
+    note("PASS" if blocks or {"/sitemap.xml", "/sitemap-main.xml"} <= named else "FAIL", "robots.txt names both sitemaps",
+         f"names {sorted(named)}")
+    s, h, body, _ = fetch(base + "/")
+    hidden = "noindex" in (str(h.get("X-Robots-Tag") or "") + " ".join(meta(body, "name", "robots"))).lower()
+    note(("FAIL" if live else "WARN") if hidden else "PASS", "home may be indexed", "noindex" if hidden else "")
 
     check_page(base, "/", "home")
     gap = next((urllib.parse.urlparse(l).path for l in locs if "/gap/" in l), None)

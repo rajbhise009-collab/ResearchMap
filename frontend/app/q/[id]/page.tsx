@@ -32,13 +32,18 @@ const KIND_LABEL: Record<string, string> = {
   limitation: "A recurring limit",
 };
 
+/** A record's search snippet: its own title first, then what it is and where; the id keeps it unique. */
+function describe(title: string, what: string): string {
+  const own = clip(title, 158 - what.length - 2);
+  return `${own}${/[.?!…]$/.test(own) ? "" : "."} ${what}`;
+}
+
 export function generateMetadata({ params }: { params: { id: string } }): Metadata {
   const r = getRecord(params.id);
   const lib = getLibraries().libraries.find((l) => l.slug === r.library);
   return pageMeta({
     title: `${clipTitle(plain(r.title), 56 - r.qid.length - 3)} (${r.qid})`,   // the whole title is at most 70 characters; the id keeps it unique
-    description: clip(`${KIND_LABEL[r.kind] ?? r.kind} in the ${lib?.name ?? r.library} library: status, dated history `
-      + "and the papers behind it. A starting point to check against the papers, not a verdict.", 158),
+    description: describe(plain(r.title), `${KIND_LABEL[r.kind] ?? r.kind} in the ${lib?.name ?? r.library} library (${r.qid}).`),
     path: `/q/${r.qid}/`, librarySlug: r.library,
     // a disagreement not found to be real shares its library's image, unless it already had its own (tools/og/make_record_images.py)
     ...(r.kind === "disagreement" && r.verdict !== "genuine" && !hasShareImage(r.qid) ? {} : { image: `/og/q/${r.qid}.jpg` }),

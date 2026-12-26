@@ -8,6 +8,10 @@
   listed, search across libraries, `/check/`, new home page, share images with the question, weekly run that survives an empty credit balance.
 - Added 2026-12-26: `/updates/`, a plain form that posts to Kit (no script, nothing stored here), named on `/privacy/`; `tools/updates/draft_email.py`
   drafts an email and sends nothing. The weekly end-to-end test now serves its site compressed, as the live site is.
+- Added 2026-12-26, for search engines: `/sitemap-main.xml` (520 pages to read first; `/sitemap.xml` still lists every page), both named in
+  `robots.txt`; a description of its own for every question record; the site's other names in the home page's structured data; a 192 px PNG icon;
+  the site's address on `/about/` and in the README. CI now also builds as the live site is built and fails if that build is noindex, blocks
+  crawlers or loses a sitemap; the daily live check looks for the same.
 - Paid API calls made: none. Waiting for the owner: `tools/launch/disagreement_papers.py --pay --cap-usd 0.95` (study design, expected $0.27).
 - What changed and why: `docs/decisions.md` (2026-12-25). For launch posts: `docs/launch/flagship-12.md`.
 - Next: a person checks the twelve flagship pairs; then Phase 6.

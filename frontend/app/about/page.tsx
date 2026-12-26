@@ -2,7 +2,7 @@ import "../components/pages.css";   // styles for every page except home (first 
 import Link from "next/link";
 import { getSiteFacts } from "../../lib/data";
 import { pageMeta } from "../../lib/meta";
-import { site, NON_AFFILIATION } from "../../lib/site";
+import { site, SITE_URL, NON_AFFILIATION } from "../../lib/site";
 import DocLayout from "../components/DocLayout";
 import { reportMailto } from "../components/RequestLink";
 import { shortDate } from "../components/StatusChange";
@@ -27,6 +27,7 @@ export default function About() {
         the collection took up, limits that keep coming back, and pairs of findings that
         appear to disagree. Each result links to the papers and sentences behind it.
       </p>
+      <p>You can find {site.siteName} at <a href={`${SITE_URL}/`}>research-map.com</a>.</p>
       <p className="trust-status">{NON_AFFILIATION}</p>
 
       <h2>Who made it, and why</h2>
