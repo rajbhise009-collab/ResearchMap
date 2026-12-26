@@ -38,7 +38,8 @@ function describe(title: string, what: string): string {
   return `${own}${/[.?!…]$/.test(own) ? "" : "."} ${what}`;
 }
 
-export function generateMetadata({ params }: { params: { id: string } }): Metadata {
+export async function generateMetadata(props: { params: Promise<{ id: string }> }): Promise<Metadata> {
+  const params = await props.params;
   const r = getRecord(params.id);
   const lib = getLibraries().libraries.find((l) => l.slug === r.library);
   return pageMeta({
@@ -75,7 +76,8 @@ const cellState = (v: unknown): Cell => (v === "not yet extracted" ? "none yet"
 const show = (v: unknown) => (cellState(v) === "not reported" && !Array.isArray(v) ? "not reported" : Array.isArray(v) ? (v.length ? v.join(", ") : "none named")
   : typeof v === "number" ? v.toLocaleString("en") : String(v));
 
-export default function QuestionRecordPage({ params }: { params: { id: string } }) {
+export default async function QuestionRecordPage(props: { params: Promise<{ id: string }> }) {
+  const params = await props.params;
   const r = getRecord(params.id) as QuestionRecord & Extra;
   const lib = getLibraries().libraries.find((l) => l.slug === r.library)!;
   const papers = readFromLibrary<{ items: PaperRow[] }>(lib, "papers.json").items;

@@ -16,7 +16,8 @@ export function generateStaticParams() {
   return getBriefs().map((b) => ({ slug: b.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
+export async function generateMetadata(props: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const params = await props.params;
   const b = getBrief(params.slug);
   return pageMeta({
     title: clip(b.question, 90),
@@ -34,7 +35,8 @@ const SECTIONS: Array<[string, string]> = [
   ["method_transfer", "Methods that might transfer: not yet verified"],
 ];
 
-export default function BriefPage({ params }: { params: { slug: string } }) {
+export default async function BriefPage(props: { params: Promise<{ slug: string }> }) {
+  const params = await props.params;
   const b = getBrief(params.slug);
   const lib = `?lib=${encodeURIComponent(b.library)}`;
   return (
