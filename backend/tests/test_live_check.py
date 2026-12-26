@@ -207,11 +207,17 @@ def test_losing_a_sitemap_fails(server, path, body, label):
 @pytest.mark.parametrize("live,want", [(True, "FAIL"), (False, "WARN")])
 def test_a_site_hidden_from_search_fails_when_it_is_the_live_one(server, monkeypatch, live, want):
     base, state = server
-    if live:
-        monkeypatch.setattr(live_check, "_site_defaults", lambda: (base, ""))
+    monkeypatch.setattr(live_check, "is_live", lambda *a: live)
     state["routes"], state["headers"] = _site(base)
     state["headers"]["X-Robots-Tag"] = "noindex"
     state["routes"]["/robots.txt"] = (200, f"User-Agent: *\nDisallow: /\n\nSitemap: {base}/sitemap.xml\nSitemap: {base}/sitemap-main.xml\n")
     assert live_check.main([base, "--vercel-host", ""]) == (1 if live else 0)
     got = {l: s for s, l, _ in live_check.results}
     assert got["robots.txt allows indexing"] == want and got["home may be indexed"] == want
+
+
+def test_which_site_is_the_live_one():
+    www = "https://www.research-map.com"
+    assert live_check.is_live(www, www)
+    assert not live_check.is_live("https://preview.vercel.app", www)
+    assert not live_check.is_live("http://127.0.0.1:8797", "http://127.0.0.1:8797")      # as the offline weekly test sets it
