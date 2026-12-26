@@ -1,7 +1,7 @@
 import "../../components/pages.css";   // styles for every page except home (first paint)
 import type { Metadata } from "next";
 import {
-  allPaperWidsAcrossLibraries, getLanguage, ownersOf, primaryOwner, readFromLibrary,
+  allPaperWidsAcrossLibraries, ownersOf, primaryOwner, readFromLibrary,
 } from "../../../lib/data";
 import { pageMeta, clip } from "../../../lib/meta";
 import { cleanTitle } from "../../../lib/text";
@@ -26,7 +26,8 @@ interface PaperRecord {
 }
 
 // Built from data at build time: the owning library's own record.
-export function generateMetadata({ params }: { params: { wid: string } }): Metadata {
+export async function generateMetadata(props: { params: Promise<{ wid: string }> }): Promise<Metadata> {
+  const params = await props.params;
   const lib = primaryOwner("paper", params.wid);
   if (!lib) return {};
   const p = readFromLibrary<PaperRecord>(lib, `paper/${params.wid}.json`);
@@ -46,7 +47,8 @@ export function generateMetadata({ params }: { params: { wid: string } }): Metad
   });
 }
 
-export default function PaperDetail({ params }: { params: { wid: string } }) {
+export default async function PaperDetail(props: { params: Promise<{ wid: string }> }) {
+  const params = await props.params;
   const lib = primaryOwner("paper", params.wid);
   const rec = lib ? readFromLibrary<PaperRecord>(lib, `paper/${params.wid}.json`) : undefined;
   const change = rec?.status_change;
@@ -73,7 +75,7 @@ export default function PaperDetail({ params }: { params: { wid: string } }) {
           the paper&rsquo;s text ({rec.not_verified.map((w) => w.field.replace(/_/g, " ")).join(", ")}).
         </p>
       )}
-      <PaperDetailClient wid={params.wid} lang={getLanguage()}
+      <PaperDetailClient wid={params.wid}
                          owners={ownersOf("paper", params.wid)}
                          initial={lib ? { data: rec as unknown as PaperDetailData, library: lib } : null} />
     </>

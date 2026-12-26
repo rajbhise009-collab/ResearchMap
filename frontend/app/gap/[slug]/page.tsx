@@ -3,7 +3,7 @@ import "../../components/pages.css";   // styles for every page except home (fir
 import "../../components/launch.css";
 import type { Metadata } from "next";
 import {
-  allOpportunitySlugsAcrossLibraries, clippedTitleCollisions, duplicateGapHeadlines, getLanguage, ownersOf,
+  allOpportunitySlugsAcrossLibraries, clippedTitleCollisions, duplicateGapHeadlines, ownersOf,
   primaryOwner, readFromLibrary,
 } from "../../../lib/data";
 import { createHash } from "node:crypto";
@@ -52,7 +52,8 @@ function readGap(lib: Parameters<typeof readFromLibrary>[0], slug: string): GapR
 }
 
 // Built from data at build time: the owning library's own record.
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
+export async function generateMetadata(props: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const params = await props.params;
   const lib = primaryOwner("opportunity", params.slug);
   if (!lib) return {};
   const o = readGap(lib, params.slug);
@@ -74,7 +75,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   });
 }
 
-export default function GapDetail({ params }: { params: { slug: string } }) {
+export default async function GapDetail(props: { params: Promise<{ slug: string }> }) {
+  const params = await props.params;
   const lib = primaryOwner("opportunity", params.slug);
   const rec = lib ? readGap(lib, params.slug) : undefined;
   const change = rec?.status_change;
@@ -102,7 +104,7 @@ export default function GapDetail({ params }: { params: { slug: string } }) {
     <>
       {retraction && <ResultRetractionFlag flag={retraction} />}
       {change && <StatusChange change={change} what="result" />}
-      <GapDetailClient slug={params.slug} lang={getLanguage()}
+      <GapDetailClient slug={params.slug}
                        owners={ownersOf("opportunity", params.slug)}
                        initial={lib ? { data: rec as unknown as OpportunityLike, library: lib } : null}
                        recordStatus={qrec ? <StatusLine status={statusOf(qrec, qrec.history)} /> : null}

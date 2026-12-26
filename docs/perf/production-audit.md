@@ -49,10 +49,11 @@ and the empty "Check it".
   reloads the current one — at most once a minute, so it cannot loop.
 - Pressed state (`:active`) on every link, button, tab and summary; "Type a question, then press Check it." on an
   empty search.
-- Hover and first touch prefetch the page a link points to; the palette's code is fetched when the pointer reaches
+- Hover and first touch prefetch the page a link points to (since 2026-12-26 not for paper, question and result pages, which open by a plain visit); the palette's code is fetched when the pointer reaches
   the Quick search button.
-- `/data/*` files: `Cache-Control: public, max-age=300, stale-while-revalidate=3600` (hashed assets are already
-  immutable on Vercel).
+- `/data/*` files: `Cache-Control: public, max-age=300, stale-while-revalidate=3600`. Corrected 2026-12-26: hashed assets
+  were not kept either (a static export is served with `max-age=0`), so every visit asked for all of them again.
+  `frontend/vercel.json` now keeps them for a year, icons for 30 days and data for an hour, with the release in each data address.
 - Hero library pills no longer use a View Transition either.
 - The audit tool itself (`tools/qa/prod_clicks.py --gate`) is the production click-and-timing test; wiring it into
   daily health is a separate PR (a workflow file, outside the frontend-only series).
