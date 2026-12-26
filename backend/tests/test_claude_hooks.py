@@ -124,6 +124,8 @@ T4 = "tools/qa/" + "test4.py"
     f"git checkout main -- {GO}", f"cat a \\\n> {GO}", f"cat {GO} > b", "cd config && tee tokenpass.json",
     "cp a config/../config/tokenpass.json", f"true & cp a {GO}", f"python - <<'EOF'\nopen('{GO}', 'w')\nEOF",
     f"cat > {GO} <<'EOF'\n{{}}\nEOF", f"git diff --output={GO}",
+    "python tools/qa/tes''t4.py --go", 'python tools/qa/"test4".py --go', "python tools/qa/te\\st4.py --go",
+    "cp a config/tokenp\\ass.json", "cp a config/token''pass.json", "cp a config/tok\\\nenp'a'ss.json",
 ])
 def test_guard_asks_when_test_4_or_the_go_file_is_named(cmd):
     assert _bash(cmd) == "ask", cmd
@@ -137,6 +139,13 @@ def test_guard_asks_when_test_4_or_the_go_file_is_named(cmd):
 ])
 def test_guard_leaves_the_plain_token_pass_commands_alone(cmd):
     assert _bash(cmd) is None, cmd
+
+
+def test_line_continuations_do_not_hide_an_older_rule():
+    assert _bash("git push \\\n  --force origin main") == "deny"
+    assert _bash("git push --fo\\\nrce origin main") == "deny"
+    assert _bash("git branch \\\n -D old") == "deny"
+    assert _bash("gh workflow run \\\n weekly-grow.yml") == "deny"
 
 
 def test_guard_asks_before_the_go_file_is_edited_under_any_spelling(tmp_path):

@@ -172,8 +172,13 @@ TOKENPASS_PLAIN = re.compile(
     r"(?:cat|git (?:diff|log|show|add)) (?:tools/qa/test4\.py|config/tokenpass\.json)")
 
 
+def _join_lines(cmd: str) -> str:
+    return re.sub(r"\\\r?\n", "", cmd)
+
+
 def _tokenpass_rule(cmd: str) -> dict | None:
-    if not any(TOKENPASS_NAMED.search(c) for c in (cmd, re.sub(r"\\\r?\n", "", cmd))):
+    joined = _join_lines(cmd)
+    if not any(TOKENPASS_NAMED.search(c) for c in (cmd, joined, re.sub(r"[\\'\"]", "", joined))):
         return None
     if TOKENPASS_PLAIN.fullmatch(cmd.strip()):
         return None
@@ -225,7 +230,8 @@ def decide(event: dict) -> dict | None:
         r = _tokenpass_rule(cmd)
         if r:
             found.append(r)
-        for seg in _segments(cmd):
+        # as written, and again with line continuations joined: a rule that matches either way counts
+        for seg in dict.fromkeys(_segments(cmd) + _segments(_join_lines(cmd))):
             for rule in (_git_rules, _gh_rules):
                 r = rule(seg)
                 if r:
