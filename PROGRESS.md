@@ -1,5 +1,19 @@
 # PROGRESS
 
+## Token Pass provider and Test 4, prepared and not run (2026-12-26)
+
+**No model was called. Nothing on the site changed. Phase 6 (validation) is still outstanding.**
+
+- Provider `tokenpass` (`backend/app/extraction/tokenpass_client.py`, settings `config/tokenpass.json`): Vercel AI Gateway, fixed address, three
+  models, only the `token-pass` provider, no fallback. Stops and saves on another provider or on HTTP 402, 403, 429, and before 19% of the month in
+  any 5 hours. Refuses every real call until the owner's go is recorded. `EXTRACTION_PROVIDER=tokenpass` is refused, so no production run can use it.
+- Its own ledger, `data/spend_ledger_tokenpass.json` (created by code at the first call), covered by `tools/ci/check_ledger.py`. That check still does
+  not cover the Anthropic ledger; it never did.
+- Test 4 pre-registered: `docs/test4-preregistration.md`, `tools/qa/test4.py`, 55 new held-out papers (16 full text) in `data/qa/test4/sample.json`.
+- Two jobs listed and estimated, with no run command yet: `tools/qa/tokenpass_jobs.py`, lists in `data/qa/tokenpass/`, estimate in
+  `docs/runs/tokenpass-dryrun.md`.
+- Next: the owner says "go test 4".
+
 ## Launch-ready (2026-12-24 to 2026-12-25)
 
 **Phase 6 (validation) is still outstanding.** Nothing below is validated; every check named here was made by AI, not a person.

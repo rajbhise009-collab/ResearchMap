@@ -1,0 +1,16 @@
+{
+ "note": "Token-pass extraction provider (backend/app/extraction/tokenpass_client.py). Nothing here is a key. 'go' holds the owner's permission per purpose: null means refuse; a go is {\"date\": \"YYYY-MM-DD\", \"owner_words\": \"...\"} and is added only when the owner has said it. fulltext_reread and second_read also need the model to have passed Test 4.",
+ "docs_read": "2026-12-26",
+ "sources": ["https://vercel.com/docs/ai-gateway/token-pass", "https://vercel.com/docs/ai-gateway/token-pass/models-and-routing"],
+ "plan": "token-pass",
+ "plan_note": "token-pass is the $5 plan; token-pass-plus is the $20 plan. The smaller one is assumed until the owner says which they have.",
+ "stop_at_window_share": 0.19,
+ "stop_at_month_share": 0.9,
+ "limits_note": "Vercel: a 5-hour window allows 20% of the month (token-pass only; plus has no window). We stop before 19%, and before 90% of the month, on every plan. Only this tool's own use is counted: other use of the same pass is not visible here.",
+ "models": {
+  "zai/glm-5.4": {"input_usd_per_mtok": 1.20, "output_usd_per_mtok": 4.00, "month_equivalent_usd": {"token-pass": 75, "token-pass-plus": 150}},
+  "zai/glm-5.3": {"input_usd_per_mtok": 1.40, "output_usd_per_mtok": 4.40, "month_equivalent_usd": {"token-pass": 100, "token-pass-plus": 200}},
+  "deepseek/deepseek-v4.1-flash": {"input_usd_per_mtok": 0.15, "output_usd_per_mtok": 0.60, "month_equivalent_usd": {"token-pass": 50, "token-pass-plus": 100}}
+ },
+ "go": {"test4": null, "fulltext_reread": null, "second_read": null}
+}

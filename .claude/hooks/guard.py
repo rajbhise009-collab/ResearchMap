@@ -25,7 +25,8 @@ import shlex
 import sys
 from pathlib import PurePosixPath
 
-LEDGER_FILES = ("data/spend_ledger.json", "data/spend_projections.jsonl", "data/spend_ledger_anthropic.json")
+LEDGER_FILES = ("data/spend_ledger.json", "data/spend_projections.jsonl", "data/spend_ledger_anthropic.json",
+                "data/spend_ledger_tokenpass.json")
 FROZEN_GLOBS = ("docs/review/diet-contradictions*/**", "docs/review/diet-contradictions*")
 POLICY_GLOBS = ("docs/*policy*.md", "docs/**/*policy*.md")
 
@@ -148,9 +149,10 @@ def _paid_rules(seg: str, whole: str) -> dict | None:
         if any(t in target for t in PAID_TARGETS) and not any(f in whole for f in FREE_MARKERS):
             return _out("ask", f"`{target}` can spend money or API credits when run for real. "
                                "Spend needs the owner's approval with a cost estimate first.")
-    if re.search(r"\b(?:GEMINI_API_KEY|OPENALEX_API_KEY|ANTHROPIC_API_KEY|RESEARCHMAP_ANTHROPIC_KEY|RM_ANTHROPIC_LEDGER_PATH)=\S", seg):
+    if re.search(r"\b(?:GEMINI_API_KEY|OPENALEX_API_KEY|ANTHROPIC_API_KEY|RESEARCHMAP_ANTHROPIC_KEY|RM_ANTHROPIC_LEDGER_PATH|RESEARCHMAP_TOKENPASS_KEY|RM_TOKENPASS_LEDGER_PATH)=\S", seg):
         return _out("ask", "This sets an API key inline: a live, possibly paid call. Confirm with a cost estimate.")
-    if re.search(r"(?:generativelanguage\.googleapis\.com|api\.anthropic\.com)", seg) or \
+    if re.search(r"(?:generativelanguage\.googleapis\.com|api\.anthropic\.com|ai-gateway\.vercel\.sh)", seg) or \
+            re.search(r"\btest4\.py\b.*\s--go\b", seg) or \
             re.search(r"api\.openalex\.org\S*api_key", seg):
         return _out("ask", "Direct call to a paid or credit-metered API. Confirm with a cost estimate.")
     return None
@@ -159,7 +161,8 @@ def _paid_rules(seg: str, whole: str) -> dict | None:
 def _path_rules_bash(seg: str, cwd: str) -> dict | None:
     if not WRITE_OPS.search(seg):
         return None
-    if any(f in seg for f in ("spend_ledger.json", "spend_projections.jsonl", "spend_ledger_anthropic.json")):
+    if any(f in seg for f in ("spend_ledger.json", "spend_projections.jsonl", "spend_ledger_anthropic.json",
+                               "spend_ledger_tokenpass.json")):
         return _out("deny", "The ledger and projection log are append-only and written only by code "
                             "(SpendLedger). Never edit, move, restore or delete them by hand.")
     for tok in re.findall(r"[\w./*-]*docs/review/diet-contradictions[\w./*-]*", seg):

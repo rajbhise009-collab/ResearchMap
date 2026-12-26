@@ -175,6 +175,8 @@ class Settings(BaseSettings):
     )
 
     anthropic_api_key: SecretStr | None = Field(default=None, alias="RESEARCHMAP_ANTHROPIC_KEY")
+    # Vercel Token Pass, local .env only (backend/app/extraction/tokenpass_client.py)
+    tokenpass_key: SecretStr | None = Field(default=None, alias="RESEARCHMAP_TOKENPASS_KEY")
 
     openalex_api_key: SecretStr | None = Field(default=None, alias="OPENALEX_API_KEY")
     semantic_scholar_api_key: SecretStr | None = Field(
