@@ -117,8 +117,10 @@ def test_without_a_go_nothing_real_can_be_built(monkeypatch):
     monkeypatch.delenv("PYTEST_CURRENT_TEST")
     monkeypatch.delenv("CI", raising=False)
     monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
-    with pytest.raises(TP.TokenPassRefused, match="no owner go"):
-        TP.TokenPassClient(DS, purpose="test4", stage="t")
+    with monkeypatch.context() as m:
+        m.setattr(TP, "_key", lambda: pytest.fail("read the key before the go"))
+        with pytest.raises(TP.TokenPassRefused, match="no owner go"):
+            TP.TokenPassClient(DS, purpose="test4", stage="t")
     monkeypatch.setattr(TP, "config", lambda: {"go": {"test4": GO}})
     with pytest.raises(TP.TokenPassRefused, match="is not set"):          # the go is there, the key is not
         TP.TokenPassClient(DS, purpose="test4", stage="t")

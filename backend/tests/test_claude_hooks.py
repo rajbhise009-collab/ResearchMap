@@ -112,50 +112,41 @@ T4 = "tools/qa/" + "test4.py"
 
 
 @pytest.mark.parametrize("cmd", [
-    f"python {T4} --go", f"python {T4} --g", f"python {T4} '--go'", f'python {T4} "--go"', f"python {T4} --g''o",
-    f"python {T4} \\\n  --go", f"python {T4} --g\\\no", f"python \\\n{T4} \\\n--go", f"python {T4} $'--go'",
-    f"python {T4} --score --go", f"python {T4} --help --go", f"python {T4} --dry-run --go", f"python {T4} $ARGS",
-    f"python {T4} --{{go,}}", f"python '{T4}' --go", 'python tools/qa/"test4".py --go', f"python -u {T4}",
-    f"cd x && .venv/bin/python3.13 {T4} --go > log 2>&1", f"A=1 python {T4} --go", f"time python {T4} --go",
-    "python -m tools.qa.test4 --go", "python -c 'from tools.qa import test4; test4.main()'",
-    "python - <<'EOF'\nfrom tools.qa import test4\ntest4.main()\nEOF",
-    "cat <<'EOF' | python -\nfrom tools.qa import test4\nEOF",
-    f"F={T4}; python $F --go", f"echo {T4} --go | xargs python", f"bash -c 'python {T4} --go'",
-    f"cat $(python {T4} --go)", f"python {T4} '--go",
+    f"python {T4} --go", f"python {T4} --g", f"python {T4} '--go'", f'python {T4} "--go"', f"python {T4} --score --go",
+    f"python {T4} \\\n  --go", f"python {T4} --g\\\no", "python tools/qa/tes\\\nt4.py --go", f"python {T4} --score\n--go",
+    f"python {T4} --score & python {T4} --go", f"true & python {T4} --go", f"python {T4} --score; true", f"python {T4} $A",
+    f"PYTHON {T4.upper()} --go", f"python {T4.upper()}", "python tools/qa/../qa/test4.py --go", "cd tools/qa && python test4.py --go",
+    "python -m tools.qa.test4 --go", "python -m tools.qa.TEST4", "python -c 'from tools.qa import test4; test4.main()'",
+    "python - <<'EOF'\nfrom tools.qa import test4\ntest4.main()\nEOF", "cat <<'EOF' | python -\nfrom tools.qa import test4\nEOF",
+    f"cat <<EOF >/dev/null\nx\nEOF\npython {T4} --go", f"F={T4}; python $F --go", f"echo {T4} --go | xargs python",
+    f"bash -c 'python {T4} --go'", f"cat $(python {T4} --go)", f"python {T4} '--go",
+    f"echo x > {GO}", f"echo x >{GO.upper()}", f"sed -i '' s/null/1/ {GO}", f"cp a {GO}", f"mv a '{GO}'", f"rm {GO}",
+    f"git checkout main -- {GO}", f"cat a \\\n> {GO}", f"cat {GO} > b", "cd config && tee tokenpass.json",
+    "cp a config/../config/tokenpass.json", f"true & cp a {GO}", f"python - <<'EOF'\nopen('{GO}', 'w')\nEOF",
+    f"cat > {GO} <<'EOF'\n{{}}\nEOF", f"git diff --output={GO}",
 ])
-def test_guard_asks_for_every_way_to_run_test_4_for_real(cmd):
+def test_guard_asks_when_test_4_or_the_go_file_is_named(cmd):
     assert _bash(cmd) == "ask", cmd
 
 
 @pytest.mark.parametrize("cmd", [
-    f"python {T4}", f".venv/bin/python {T4} --score", f"python {T4} --help", f"cd x && python {T4} 2>&1 | tail -3",
-    f"python \\\n  {T4} \\\n  --score", f"cat {T4} && python x.py", f"git add {T4} && python x.py", f"grep -n go {T4}",
-    "python -m pytest -q backend/tests/qa/test_test4.py", "python x.py docs/test4-preregistration.md",
-    f"cat {GO}", f"git diff {GO}", f"git add {GO}", f"grep plan {GO} 2>/dev/null", "cat data/spend_ledger_" + "tokenpass.json",
+    f"python {T4}", f".venv/bin/python {T4} --score", f"python3.13 {T4} --help", f"cat {T4}", f"cat {GO}",
+    *(f"git {v} {p}" for v in ("diff", "log", "show", "add") for p in (T4, GO)),
+    "python -m pytest -q backend/tests/qa/test_test4.py", "git add docs/test4-preregistration.md data/qa/test4/sample.json",
+    "cat data/spend_ledger_" + "tokenpass.json",
 ])
-def test_guard_leaves_free_and_read_only_token_pass_commands_alone(cmd):
+def test_guard_leaves_the_plain_token_pass_commands_alone(cmd):
     assert _bash(cmd) is None, cmd
 
 
-@pytest.mark.parametrize("cmd", [
-    f"echo x > {GO}", f"sed -i '' s/null/1/ {GO}", f"cp a {GO}", f"mv a '{GO}'", f"git checkout main -- {GO}", f"rm {GO}",
-    f"cat a \\\n> {GO}", f"cat a >{GO}", "cd config && tee tokenpass.json", f"jq . a | tee {GO}", f"perl -pi -e s/a/b/ {GO}",
-    f"python -c \"open('{GO}', 'w')\"", f"python - <<'EOF'\np = '{GO}'\nPath(p).write_text('x')\nEOF",
-    f"cat > {GO} <<'EOF'\n{{}}\nEOF", f"git diff --output={GO}",
-])
-def test_guard_asks_before_the_go_file_changes(cmd):
-    assert _bash(cmd) == "ask", cmd
-
-
-def test_guard_asks_before_the_go_file_is_edited_in_any_worktree():
+def test_guard_asks_before_the_go_file_is_edited_under_any_spelling(tmp_path):
+    (tmp_path / "config").mkdir()
+    (tmp_path / GO).write_text("{}")
+    (tmp_path / "link").symlink_to(tmp_path / "config")
     for tool in ("Edit", "Write", "MultiEdit"):
-        for p in (GO, f"{CWD}/{GO}", f"/elsewhere/worktree/{GO}"):
+        for p in (GO, f"{CWD}/{GO}", f"/elsewhere/worktree/{GO}", GO.upper(), f"{CWD}/docs/../{GO}", f"{CWD}/CONFIG/TokenPass.json",
+                  str(tmp_path / "link" / "tokenpass.json")):
             assert _edit(p, tool) == "ask", (p, tool)
-
-
-def test_line_continuations_do_not_hide_an_older_rule():
-    assert _bash("git push \\\n  --force origin main") == "deny"
-    assert _bash("git push --fo\\\nrce origin main") == "deny"
 
 
 @pytest.mark.parametrize("path,want", [

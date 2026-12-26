@@ -84,7 +84,7 @@ def cache_model_id(model: str) -> str:
 
 
 def check_go(purpose: str, model: str, cfg: dict | None = None) -> None:
-    """The owner's go for this purpose, in the committed config, with their words and the date. Default: refuse."""
+    """The owner's go for this purpose, in config/tokenpass.json on disk, with their words and the date. Default: refuse."""
     go = ((cfg or config()).get("go") or {}).get(purpose)
     if not (isinstance(go, dict) and go.get("date") and go.get("owner_words")):
         raise TokenPassRefused(f"no owner go for {purpose!r} in config/tokenpass.json; nothing sent")

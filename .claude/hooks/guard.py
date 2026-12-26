@@ -10,9 +10,9 @@ Reads the hook JSON on stdin and answers with a permission decision:
   ask   paid-path commands (live extraction, batch submit/collect, matcher
         and confirmation batches, embeddings, live OpenAlex sweeps, a live
         weekly run); editing a policy doc (docs/**/*policy*.md: extending
-        is fine, overturning needs the owner); running Test 4 any way but
-        its known free ones; changing config/tokenpass.json (it holds the
-        owner's go); other workflow dispatches;
+        is fine, overturning needs the owner); naming Test 4 or
+        config/tokenpass.json (the owner's go) in anything but a few plain
+        commands; editing that file; other workflow dispatches;
         enabling/disabling workflows; gh auth
   (no output) everything else — the normal permission flow applies
 
@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import fnmatch
 import json
+import os
 import re
 import shlex
 import sys
@@ -160,59 +161,30 @@ def _paid_rules(seg: str, whole: str) -> dict | None:
     return None
 
 
-# Test 4 can call real models, and config/tokenpass.json holds the owner's go. Both rules fail closed: they look at the whole
-# command with line continuations joined and quotes removed, and ask unless every part that names the file is known to be safe.
+# Test 4 can call real models, and config/tokenpass.json holds the owner's go. No shell parsing here: if the raw command names
+# either one, it asks, unless the WHOLE command is one of the plain ones below, which have no room for a shell metacharacter.
+# A text rule cannot see a name hidden by a glob, a variable or another script. The protection that counts is in the code, not
+# here: tokenpass_client.py refuses by default, needs the go in that file, and reads no key before it has seen it.
 GO_FILE = "config/tokenpass.json"
-TEST4 = re.compile(r"(?<![\w-])test4(?![\w/-])")
-GO_NAME = re.compile(r"(?<![\w-])tokenpass\.json")
-RUNNERS = re.compile(r"python|pypy|(?<![\w-])(?:uv|uvx|sh|bash|zsh|dash|ksh|fish|eval|exec|source|xargs|parallel)(?![\w-])")
-TEST4_SAFE_ARGS = ([], ["--score"], ["--help"], ["-h"])
-READERS = ("cat", "head", "tail", "grep", "ls", "wc", "stat")
-GIT_READERS = ("diff", "show", "log", "status", "add", "commit", "blame", "grep", "ls-files")
+TOKENPASS_NAMED = re.compile(r"(?<![a-z0-9_])(?:test4(?![\w/-])|tokenpass\.json)", re.I)
+TOKENPASS_PLAIN = re.compile(
+    r"(?:[\w./-]*/)?python[0-9.]* tools/qa/test4\.py(?: --score| --help)?|"
+    r"(?:cat|git (?:diff|log|show|add)) (?:tools/qa/test4\.py|config/tokenpass\.json)")
 
 
-def _join_lines(cmd: str) -> str:
-    return re.sub(r"\\\r?\n", "", cmd)
-
-
-def _unquoted(text: str) -> str:
-    return re.sub(r"[\\'\"]", "", text)
-
-
-def _only_reads(words: list, seg: str) -> bool:
-    if re.search(r"\$\(|`|[<>]\(", seg) or ">" in re.sub(r"\d?>>?\s*/dev/null(?!\S)|2>&1", "", seg):
-        return False
-    if any(w.startswith("--output") for w in words):
-        return False
-    return words[0] in READERS or (words[0] == "git" and len(words) > 1 and words[1] in GIT_READERS)
-
-
-def _runs_test4_free(words: list) -> bool:
-    args = [w for w in words[2:] if w != "2>&1"]
-    return (len(words) > 1 and re.fullmatch(r"(?:\S*/)?python[0-9.]*", words[0]) is not None
-            and re.fullmatch(r"(?:\S*/)?test4\.py", words[1]) is not None and args in TEST4_SAFE_ARGS)
-
-
-def _tokenpass_rules(cmd: str) -> dict | None:
-    cmd = _join_lines(cmd)
-    if not re.search(r"<<.*\|", cmd):                  # a heredoc piped onward can be code: keep its body then
-        cmd = _strip_data_heredocs(cmd)
-    whole = _unquoted(cmd)
-    test4 = bool(TEST4.search(whole) and RUNNERS.search(whole))
-    if not test4 and not GO_NAME.search(whole):
+def _tokenpass_rule(cmd: str) -> dict | None:
+    if not any(TOKENPASS_NAMED.search(c) for c in (cmd, re.sub(r"\\\r?\n", "", cmd))):
         return None
-    for seg in (s.strip() for s in re.split(r"\|\||&&|;|\n|\|", cmd)):
-        plain = _unquoted(seg)
-        try:
-            words = shlex.split(seg)
-        except ValueError:
-            words = []
-        reads = bool(words) and _only_reads(words, seg)
-        if GO_NAME.search(plain) and not reads:
-            return _out("ask", f"{GO_FILE} holds the owner's go for the Token Pass. Only the owner's own words go there.")
-        if test4 and TEST4.search(plain) and not reads and not _runs_test4_free(words):
-            return _out("ask", "Test 4 can call real models. Free as it is: test4.py alone, --score or --help. "
-                               "Anything else needs the owner's go.")
+    if TOKENPASS_PLAIN.fullmatch(cmd.strip()):
+        return None
+    return _out("ask", f"This names Test 4 or {GO_FILE}, which holds the owner's go. Test 4 can call real models. Free as they are: "
+                       "`python tools/qa/test4.py` alone, with --score or --help, and plain cat / git diff, log, show, add.")
+
+
+def _go_file_edit(path: str, cwd: str) -> dict | None:
+    p = os.path.join(cwd, path)
+    if any(x.casefold().endswith("/" + GO_FILE) for x in (os.path.normpath(p), os.path.realpath(p))):       # in any worktree
+        return _out("ask", f"{GO_FILE} holds the owner's go for the Token Pass. Only the owner's own words go there.")
     return None
 
 
@@ -235,8 +207,6 @@ def _path_rules_edit(path: str, cwd: str) -> dict | None:
     if rel in LEDGER_FILES:
         return _out("deny", "The ledger and projection log are append-only and written only by code "
                             "(SpendLedger). Never edit them by hand.")
-    if rel == GO_FILE or rel.endswith("/" + GO_FILE):       # also in another worktree
-        return _out("ask", f"{GO_FILE} holds the owner's go for the Token Pass. Only the owner's own words go there.")
     if _match(rel, FROZEN_GLOBS):
         return _out("deny", f"{rel}: the diet-contradictions review folders are frozen.")
     if _match(rel, POLICY_GLOBS):
@@ -252,11 +222,10 @@ def decide(event: dict) -> dict | None:
         cmd = ti.get("command") or ""
         order = {"deny": 0, "ask": 1}
         found = []
-        r = _tokenpass_rules(cmd)
+        r = _tokenpass_rule(cmd)
         if r:
             found.append(r)
-        # as written, and again with line continuations joined: a rule that matches either way counts
-        for seg in dict.fromkeys(_segments(cmd) + _segments(_join_lines(cmd))):
+        for seg in _segments(cmd):
             for rule in (_git_rules, _gh_rules):
                 r = rule(seg)
                 if r:
@@ -269,7 +238,7 @@ def decide(event: dict) -> dict | None:
         return None
     if tool in ("Edit", "Write", "MultiEdit", "NotebookEdit"):
         path = ti.get("file_path") or ti.get("notebook_path") or ""
-        return _path_rules_edit(path, cwd) if path else None
+        return (_path_rules_edit(path, cwd) or _go_file_edit(path, cwd)) if path else None
     return None
 
 

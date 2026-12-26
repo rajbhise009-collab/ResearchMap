@@ -283,6 +283,10 @@ def test_options_cannot_be_abbreviated(monkeypatch, arg):
 
 
 def test_go_is_refused_without_the_owners_words(monkeypatch):
+    """The code's own refusal: no hook involved, and outside pytest's and CI's own refusals. No key is read, nothing is planned."""
+    for k in ("PYTEST_CURRENT_TEST", "CI", "GITHUB_ACTIONS"):
+        monkeypatch.delenv(k, raising=False)
+    monkeypatch.setattr(TP, "_key", lambda: pytest.fail("read the key before the go"))
     monkeypatch.setattr(TP, "config", lambda: {"go": {"test4": None}})
     monkeypatch.setattr(sys, "argv", ["test4.py", "--go"])
     monkeypatch.setattr(T, "build_plan", lambda: pytest.fail("the go comes first"))
