@@ -33,7 +33,8 @@ def _site(base: str, *, drop_header=None, canon_host=None, og_status=200):
         "/": (200, page("/")),
         "/gap/x/": (200, page("/gap/x/")),
         "/sitemap.xml": (200, f"<urlset><url><loc>{base}/</loc></url><url><loc>{base}/gap/x/</loc></url></urlset>"),
-        "/robots.txt": (200, f"User-Agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\n"),
+        "/robots.txt": (200, f"User-Agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\nSitemap: {base}/sitemap-main.xml\n"),
+        "/sitemap-main.xml": (200, f"<urlset><url><loc>{base}/</loc></url></urlset>"),
         "/og/default.png": (og_status, "png"),
     }
     headers = {k: v for k, v in SEC.items() if k != drop_header}
@@ -189,3 +190,28 @@ def test_unpaywall_contact_is_the_site_contact_address(tmp_path, monkeypatch):
     for f in ("backend/app/corpus/multi_domain.py", "backend/app/corpus/recover_oa_fulltext.py"):
         src = (config.REPO_ROOT / f).read_text()
         assert "gmail.com" not in src and "site_contact_email()" in src, f
+
+
+@pytest.mark.parametrize("path,body,label", [
+    ("/sitemap-main.xml", None, "sitemap-main.xml served, hosts match"),
+    ("/robots.txt", "User-Agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\n", "robots.txt names both sitemaps"),
+])
+def test_losing_a_sitemap_fails(server, path, body, label):
+    base, state = server
+    state["routes"], state["headers"] = _site(base)
+    state["routes"][path] = (404, "") if body is None else (200, body.format(base=base))
+    assert live_check.main([base, "--vercel-host", ""]) == 1
+    assert "FAIL" in [s for s, l, _ in live_check.results if l == label]
+
+
+@pytest.mark.parametrize("live,want", [(True, "FAIL"), (False, "WARN")])
+def test_a_site_hidden_from_search_fails_when_it_is_the_live_one(server, monkeypatch, live, want):
+    base, state = server
+    if live:
+        monkeypatch.setattr(live_check, "_site_defaults", lambda: (base, ""))
+    state["routes"], state["headers"] = _site(base)
+    state["headers"]["X-Robots-Tag"] = "noindex"
+    state["routes"]["/robots.txt"] = (200, f"User-Agent: *\nDisallow: /\n\nSitemap: {base}/sitemap.xml\nSitemap: {base}/sitemap-main.xml\n")
+    assert live_check.main([base, "--vercel-host", ""]) == (1 if live else 0)
+    got = {l: s for s, l, _ in live_check.results}
+    assert got["robots.txt allows indexing"] == want and got["home may be indexed"] == want
