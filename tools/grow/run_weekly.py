@@ -97,7 +97,8 @@ LOG: list[str] = []
 
 def redact(text: str) -> str:
     text = str(text)
-    for k in ("OPENALEX_API_KEY", "GEMINI_API_KEY", "RESEARCHMAP_ANTHROPIC_KEY", "GH_TOKEN", "GITHUB_TOKEN"):
+    for k in ("OPENALEX_API_KEY", "GEMINI_API_KEY", "RESEARCHMAP_ANTHROPIC_KEY", "RESEARCHMAP_TOKENPASS_KEY",
+              "GH_TOKEN", "GITHUB_TOKEN"):
         v = os.environ.get(k)
         if v and len(v) > 4:
             text = text.replace(v, "***")
@@ -111,7 +112,7 @@ def say(msg: str) -> None:
 
 
 SECRET_ENV = ("GEMINI_API_KEY", "OPENALEX_API_KEY", "ANTHROPIC_API_KEY", "RESEARCHMAP_ANTHROPIC_KEY",
-              "SEMANTIC_SCHOLAR_API_KEY",
+              "RESEARCHMAP_TOKENPASS_KEY", "SEMANTIC_SCHOLAR_API_KEY",
               "GH_TOKEN", "GITHUB_TOKEN")
 
 

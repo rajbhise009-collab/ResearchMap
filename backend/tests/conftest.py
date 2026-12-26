@@ -33,6 +33,7 @@ def _isolated_env(monkeypatch):
         "OPENALEX_API_KEY",
         "GEMINI_API_KEY",
         "RESEARCHMAP_ANTHROPIC_KEY",
+        "RESEARCHMAP_TOKENPASS_KEY",
         "SEMANTIC_SCHOLAR_API_KEY",
         "DATABASE_URL",
     ):
@@ -47,7 +48,8 @@ def _isolated_env(monkeypatch):
 
 
 REAL_SPEND_FILES = (REPO_ROOT / "data" / "spend_ledger.json",
-                    REPO_ROOT / "data" / "spend_projections.jsonl")
+                    REPO_ROOT / "data" / "spend_projections.jsonl",
+                    REPO_ROOT / "data" / "spend_ledger_tokenpass.json")
 
 
 def _fingerprint(paths) -> dict:
@@ -76,6 +78,7 @@ def _isolated_ledger(tmp_path, monkeypatch):
     monkeypatch.setenv("SPEND_LEDGER_PATH", str(tmp_path / "ledger.json"))
     monkeypatch.setenv("SPEND_PROJECTIONS_PATH", str(tmp_path / "projections.jsonl"))
     monkeypatch.setenv("RM_ANTHROPIC_LEDGER_PATH", str(tmp_path / "ledger_anthropic.json"))   # Anthropic ledger too
+    monkeypatch.setenv("RM_TOKENPASS_LEDGER_PATH", str(tmp_path / "ledger_tokenpass.json"))
     monkeypatch.setattr(sl.SpendLedger, "_instance",
                         sl.SpendLedger(path=tmp_path / "ledger.json"))
     yield

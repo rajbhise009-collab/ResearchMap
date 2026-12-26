@@ -1,5 +1,19 @@
 # PROGRESS
 
+## Token Pass provider and Test 4, prepared and not run (2026-12-26)
+
+**No model was called. Nothing on the site changed. Phase 6 (validation) is still outstanding.**
+
+- Provider `tokenpass` (`backend/app/extraction/tokenpass_client.py`, settings `config/tokenpass.json`): Vercel AI Gateway, fixed address, three
+  models, only the `token-pass` provider, no fallback. Stops and saves on another provider or on HTTP 402, 403, 429, and before 19% of the month in
+  any 5 hours. Refuses every real call until the owner's go is recorded. `EXTRACTION_PROVIDER=tokenpass` is refused, so no production run can use it.
+- Its own ledger, `data/spend_ledger_tokenpass.json` (created by code at the first call), covered by `tools/ci/check_ledger.py`. That check still does
+  not cover the Anthropic ledger; it never did.
+- Test 4 pre-registered: `docs/test4-preregistration.md`, `tools/qa/test4.py`, 55 new held-out papers (16 full text) in `data/qa/test4/sample.json`.
+- Two jobs listed and estimated, with no run command yet: `tools/qa/tokenpass_jobs.py`, lists in `data/qa/tokenpass/`, estimate in
+  `docs/runs/tokenpass-dryrun.md`.
+- Next: the owner says "go test 4".
+
 ## Launch-ready (2026-12-24 to 2026-12-25)
 
 **Phase 6 (validation) is still outstanding.** Nothing below is validated; every check named here was made by AI, not a person.
@@ -12,6 +26,11 @@
   `robots.txt`; a description of its own for every question record; the site's other names in the home page's structured data; a 192 px PNG icon;
   the site's address on `/about/` and in the README. CI now also builds as the live site is built and fails if that build is noindex, blocks
   crawlers or loses a sitemap; the daily live check looks for the same.
+- Added 2026-12-26, a lighter site with the same pages: the export went from 2,004 MB to 928 MB. Paper, question and result pages open by a plain
+  visit, so their second copies (`.txt` page data) are left out, and the site's wording, footer and 404 page come from shared scripts
+  (`frontend/lib/wholePages.ts`, `frontend/lib/lang.ts`, `frontend/scripts/trim-export.mjs`). Scripts, styles, fonts and icons are kept by the
+  browser; data addresses carry the release, so a new release shows at once. A repeat visit asks for 1 file instead of 20 to 25. The host builds
+  `main` only. `backend/tests/api/test_export_size.py` fails over 1.2 GB. All 10,176 pages were compared with the build before: the HTML is the same.
 - Paid API calls made: none. Waiting for the owner: `tools/launch/disagreement_papers.py --pay --cap-usd 0.95` (study design, expected $0.27).
 - What changed and why: `docs/decisions.md` (2026-12-25). For launch posts: `docs/launch/flagship-12.md`.
 - Next: a person checks the twelve flagship pairs; then Phase 6.

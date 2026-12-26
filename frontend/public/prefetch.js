@@ -23,6 +23,7 @@
     }
     var me = d.currentScript && d.currentScript.src ? new URL(d.currentScript.src) : null;
     var B = me ? me.pathname.replace(/\/prefetch\.js$/, "") : "";
+    var V = me ? me.search : "";      // "?v=<release>": the same address lib/basePath.ts asset() builds
     d.addEventListener("submit", function (e) {
       var f = e.target;
       if (f && f.classList && f.classList.contains("ask")) {
@@ -31,7 +32,7 @@
       }
     }, true);
     if (!w.__rmLibs) {
-      w.__rmLibs = fetch(B + "/data/libraries.json")
+      w.__rmLibs = fetch(B + "/data/libraries.json" + V)
         .then(function (r) { return r.ok ? r.json() : null; })
         .catch(function () { return null; });
     }
@@ -48,7 +49,7 @@
           l = l || L[0];
           if (!l) return null;
           w.__rmIndexPath = l.snapshot_path;
-          return fetch(B + l.snapshot_path + "/search-index.json", { priority: "low" })
+          return fetch(B + l.snapshot_path + "/search-index.json" + V, { priority: "low" })
             .then(function (r) { return r.ok ? r.json() : null; });
         })
         .catch(function () { return null; });

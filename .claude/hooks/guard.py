@@ -10,7 +10,9 @@ Reads the hook JSON on stdin and answers with a permission decision:
   ask   paid-path commands (live extraction, batch submit/collect, matcher
         and confirmation batches, embeddings, live OpenAlex sweeps, a live
         weekly run); editing a policy doc (docs/**/*policy*.md: extending
-        is fine, overturning needs the owner); other workflow dispatches;
+        is fine, overturning needs the owner); naming Test 4 or
+        config/tokenpass.json (the owner's go) in anything but a few plain
+        commands; editing that file; other workflow dispatches;
         enabling/disabling workflows; gh auth
   (no output) everything else — the normal permission flow applies
 
@@ -20,12 +22,14 @@ from __future__ import annotations
 
 import fnmatch
 import json
+import os
 import re
 import shlex
 import sys
 from pathlib import PurePosixPath
 
-LEDGER_FILES = ("data/spend_ledger.json", "data/spend_projections.jsonl", "data/spend_ledger_anthropic.json")
+LEDGER_FILES = ("data/spend_ledger.json", "data/spend_projections.jsonl", "data/spend_ledger_anthropic.json",
+                "data/spend_ledger_tokenpass.json")
 FROZEN_GLOBS = ("docs/review/diet-contradictions*/**", "docs/review/diet-contradictions*")
 POLICY_GLOBS = ("docs/*policy*.md", "docs/**/*policy*.md")
 
@@ -148,18 +152,52 @@ def _paid_rules(seg: str, whole: str) -> dict | None:
         if any(t in target for t in PAID_TARGETS) and not any(f in whole for f in FREE_MARKERS):
             return _out("ask", f"`{target}` can spend money or API credits when run for real. "
                                "Spend needs the owner's approval with a cost estimate first.")
-    if re.search(r"\b(?:GEMINI_API_KEY|OPENALEX_API_KEY|ANTHROPIC_API_KEY|RESEARCHMAP_ANTHROPIC_KEY|RM_ANTHROPIC_LEDGER_PATH)=\S", seg):
+    if re.search(r"\b(?:GEMINI_API_KEY|OPENALEX_API_KEY|ANTHROPIC_API_KEY|RESEARCHMAP_ANTHROPIC_KEY|RM_ANTHROPIC_LEDGER_PATH|RESEARCHMAP_TOKENPASS_KEY|RM_TOKENPASS_LEDGER_PATH)=\S", seg):
         return _out("ask", "This sets an API key inline: a live, possibly paid call. Confirm with a cost estimate.")
-    if re.search(r"(?:generativelanguage\.googleapis\.com|api\.anthropic\.com)", seg) or \
+    if re.search(r"(?:generativelanguage\.googleapis\.com|api\.anthropic\.com|ai-gateway\.vercel\.sh)", seg) or \
+            re.search(r"\btest4\.py\b.*\s--go\b", seg) or \
             re.search(r"api\.openalex\.org\S*api_key", seg):
         return _out("ask", "Direct call to a paid or credit-metered API. Confirm with a cost estimate.")
+    return None
+
+
+# Test 4 can call real models, and config/tokenpass.json holds the owner's go. No shell parsing here: if the raw command names
+# either one, it asks, unless the WHOLE command is one of the plain ones below, which have no room for a shell metacharacter.
+# A text rule cannot see a name hidden by a glob, a variable or another script. The protection that counts is in the code, not
+# here: tokenpass_client.py refuses by default, needs the go in that file, and reads no key before it has seen it.
+GO_FILE = "config/tokenpass.json"
+TOKENPASS_NAMED = re.compile(r"(?<![a-z0-9_])(?:test4(?![\w/-])|tokenpass\.json)", re.I)
+TOKENPASS_PLAIN = re.compile(
+    r"(?:[\w./-]*/)?python[0-9.]* tools/qa/test4\.py(?: --score| --help)?|"
+    r"(?:cat|git (?:diff|log|show|add)) (?:tools/qa/test4\.py|config/tokenpass\.json)")
+
+
+def _join_lines(cmd: str) -> str:
+    return re.sub(r"\\\r?\n", "", cmd)
+
+
+def _tokenpass_rule(cmd: str) -> dict | None:
+    joined = _join_lines(cmd)
+    if not any(TOKENPASS_NAMED.search(c) for c in (cmd, joined, re.sub(r"[\\'\"]", "", joined))):
+        return None
+    if TOKENPASS_PLAIN.fullmatch(cmd.strip()):
+        return None
+    return _out("ask", f"This names Test 4 or {GO_FILE}, which holds the owner's go. Test 4 can call real models. Free as they are: "
+                       "`python tools/qa/test4.py` alone, with --score or --help, and plain cat / git diff, log, show, add.")
+
+
+def _go_file_edit(path: str, cwd: str) -> dict | None:
+    p = os.path.join(cwd, path)
+    if any(x.casefold().endswith("/" + GO_FILE) for x in (os.path.normpath(p), os.path.realpath(p))):       # in any worktree
+        return _out("ask", f"{GO_FILE} holds the owner's go for the Token Pass. Only the owner's own words go there.")
     return None
 
 
 def _path_rules_bash(seg: str, cwd: str) -> dict | None:
     if not WRITE_OPS.search(seg):
         return None
-    if any(f in seg for f in ("spend_ledger.json", "spend_projections.jsonl", "spend_ledger_anthropic.json")):
+    if any(f in seg for f in ("spend_ledger.json", "spend_projections.jsonl", "spend_ledger_anthropic.json",
+                               "spend_ledger_tokenpass.json")):
         return _out("deny", "The ledger and projection log are append-only and written only by code "
                             "(SpendLedger). Never edit, move, restore or delete them by hand.")
     for tok in re.findall(r"[\w./*-]*docs/review/diet-contradictions[\w./*-]*", seg):
@@ -189,7 +227,11 @@ def decide(event: dict) -> dict | None:
         cmd = ti.get("command") or ""
         order = {"deny": 0, "ask": 1}
         found = []
-        for seg in _segments(cmd):
+        r = _tokenpass_rule(cmd)
+        if r:
+            found.append(r)
+        # as written, and again with line continuations joined: a rule that matches either way counts
+        for seg in dict.fromkeys(_segments(cmd) + _segments(_join_lines(cmd))):
             for rule in (_git_rules, _gh_rules):
                 r = rule(seg)
                 if r:
@@ -202,7 +244,7 @@ def decide(event: dict) -> dict | None:
         return None
     if tool in ("Edit", "Write", "MultiEdit", "NotebookEdit"):
         path = ti.get("file_path") or ti.get("notebook_path") or ""
-        return _path_rules_edit(path, cwd) if path else None
+        return (_path_rules_edit(path, cwd) or _go_file_edit(path, cwd)) if path else None
     return None
 
 

@@ -78,6 +78,11 @@ LEDGER = "data/" + "spend_ledger.json"          # split so this file is not itse
     ("python -m backend.app.reasoning.run_library_scorers fwmatch --slug x --dry-run", None),
     ("python -m backend.app.validation.v1 --run", "ask"),
     ("GEMINI_API_KEY=abc python x.py", "ask"),
+    ("RESEARCHMAP_TOKENPASS_KEY=abc python x.py", "ask"),
+    ("curl https://ai-gateway.vercel.sh/v1/credits", "ask"),
+    (".venv/bin/python tools/qa/test4.py --go", "ask"),
+    (".venv/bin/python tools/qa/test4.py", None),
+    ("rm data/spend_ledger_tokenpass.json", "deny"),
     ("curl 'https://api.openalex.org/works?api_key=abc'", "ask"),
     (".venv/bin/python -m pytest backend/tests -q", None),
     (".venv/bin/python tools/grow/e2e_mock.py", None),
@@ -100,6 +105,57 @@ LEDGER = "data/" + "spend_ledger.json"          # split so this file is not itse
 ])
 def test_guard_bash(cmd, want):
     assert _bash(cmd) == want, cmd
+
+
+GO = "config/" + "tokenpass.json"
+T4 = "tools/qa/" + "test4.py"
+
+
+@pytest.mark.parametrize("cmd", [
+    f"python {T4} --go", f"python {T4} --g", f"python {T4} '--go'", f'python {T4} "--go"', f"python {T4} --score --go",
+    f"python {T4} \\\n  --go", f"python {T4} --g\\\no", "python tools/qa/tes\\\nt4.py --go", f"python {T4} --score\n--go",
+    f"python {T4} --score & python {T4} --go", f"true & python {T4} --go", f"python {T4} --score; true", f"python {T4} $A",
+    f"PYTHON {T4.upper()} --go", f"python {T4.upper()}", "python tools/qa/../qa/test4.py --go", "cd tools/qa && python test4.py --go",
+    "python -m tools.qa.test4 --go", "python -m tools.qa.TEST4", "python -c 'from tools.qa import test4; test4.main()'",
+    "python - <<'EOF'\nfrom tools.qa import test4\ntest4.main()\nEOF", "cat <<'EOF' | python -\nfrom tools.qa import test4\nEOF",
+    f"cat <<EOF >/dev/null\nx\nEOF\npython {T4} --go", f"F={T4}; python $F --go", f"echo {T4} --go | xargs python",
+    f"bash -c 'python {T4} --go'", f"cat $(python {T4} --go)", f"python {T4} '--go",
+    f"echo x > {GO}", f"echo x >{GO.upper()}", f"sed -i '' s/null/1/ {GO}", f"cp a {GO}", f"mv a '{GO}'", f"rm {GO}",
+    f"git checkout main -- {GO}", f"cat a \\\n> {GO}", f"cat {GO} > b", "cd config && tee tokenpass.json",
+    "cp a config/../config/tokenpass.json", f"true & cp a {GO}", f"python - <<'EOF'\nopen('{GO}', 'w')\nEOF",
+    f"cat > {GO} <<'EOF'\n{{}}\nEOF", f"git diff --output={GO}",
+    "python tools/qa/tes''t4.py --go", 'python tools/qa/"test4".py --go', "python tools/qa/te\\st4.py --go",
+    "cp a config/tokenp\\ass.json", "cp a config/token''pass.json", "cp a config/tok\\\nenp'a'ss.json",
+])
+def test_guard_asks_when_test_4_or_the_go_file_is_named(cmd):
+    assert _bash(cmd) == "ask", cmd
+
+
+@pytest.mark.parametrize("cmd", [
+    f"python {T4}", f".venv/bin/python {T4} --score", f"python3.13 {T4} --help", f"cat {T4}", f"cat {GO}",
+    *(f"git {v} {p}" for v in ("diff", "log", "show", "add") for p in (T4, GO)),
+    "python -m pytest -q backend/tests/qa/test_test4.py", "git add docs/test4-preregistration.md data/qa/test4/sample.json",
+    "cat data/spend_ledger_" + "tokenpass.json",
+])
+def test_guard_leaves_the_plain_token_pass_commands_alone(cmd):
+    assert _bash(cmd) is None, cmd
+
+
+def test_line_continuations_do_not_hide_an_older_rule():
+    assert _bash("git push \\\n  --force origin main") == "deny"
+    assert _bash("git push --fo\\\nrce origin main") == "deny"
+    assert _bash("git branch \\\n -D old") == "deny"
+    assert _bash("gh workflow run \\\n weekly-grow.yml") == "deny"
+
+
+def test_guard_asks_before_the_go_file_is_edited_under_any_spelling(tmp_path):
+    (tmp_path / "config").mkdir()
+    (tmp_path / GO).write_text("{}")
+    (tmp_path / "link").symlink_to(tmp_path / "config")
+    for tool in ("Edit", "Write", "MultiEdit"):
+        for p in (GO, f"{CWD}/{GO}", f"/elsewhere/worktree/{GO}", GO.upper(), f"{CWD}/docs/../{GO}", f"{CWD}/CONFIG/TokenPass.json",
+                  str(tmp_path / "link" / "tokenpass.json")):
+            assert _edit(p, tool) == "ask", (p, tool)
 
 
 @pytest.mark.parametrize("path,want", [
