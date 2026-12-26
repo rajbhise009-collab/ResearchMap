@@ -35,10 +35,14 @@ def test_the_notice_text_is_exact_in_one_place():
     assert f'export const NON_AFFILIATION =\n  "{NOTICE}";' in src
 
 
-@pytest.mark.parametrize("rel", ["app/layout.tsx", "app/about/page.tsx", "app/terms/page.tsx"])
+@pytest.mark.parametrize("rel", ["app/components/SiteFooter.tsx", "app/about/page.tsx", "app/terms/page.tsx"])
 def test_footer_about_and_terms_render_the_notice(rel):
     src = (FE / rel).read_text()
     assert "NON_AFFILIATION" in src.split("export default", 1)[-1], rel
+
+
+def test_every_page_has_the_footer():
+    assert "<SiteFooter " in (FE / "app/layout.tsx").read_text().split("export default", 1)[-1]
 
 
 def test_readme_carries_the_notice():

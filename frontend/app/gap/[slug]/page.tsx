@@ -3,7 +3,7 @@ import "../../components/pages.css";   // styles for every page except home (fir
 import "../../components/launch.css";
 import type { Metadata } from "next";
 import {
-  allOpportunitySlugsAcrossLibraries, clippedTitleCollisions, duplicateGapHeadlines, getLanguage, ownersOf,
+  allOpportunitySlugsAcrossLibraries, clippedTitleCollisions, duplicateGapHeadlines, ownersOf,
   primaryOwner, readFromLibrary,
 } from "../../../lib/data";
 import { createHash } from "node:crypto";
@@ -102,7 +102,7 @@ export default function GapDetail({ params }: { params: { slug: string } }) {
     <>
       {retraction && <ResultRetractionFlag flag={retraction} />}
       {change && <StatusChange change={change} what="result" />}
-      <GapDetailClient slug={params.slug} lang={getLanguage()}
+      <GapDetailClient slug={params.slug}
                        owners={ownersOf("opportunity", params.slug)}
                        initial={lib ? { data: rec as unknown as OpportunityLike, library: lib } : null}
                        recordStatus={qrec ? <StatusLine status={statusOf(qrec, qrec.history)} /> : null}

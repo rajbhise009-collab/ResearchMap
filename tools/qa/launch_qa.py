@@ -18,6 +18,7 @@ import re
 import sys
 import time
 from pathlib import Path
+from urllib.parse import urlparse
 
 from playwright.sync_api import sync_playwright
 
@@ -175,7 +176,9 @@ def failures(br) -> None:
             c = new_ctx(br)
             pg = c.new_page()
             snap = "/data" if s["lib"] == manifest()["default_slug"] else f"/data/library/{s['lib']}"
-            pg.route(f"**{snap}/{file}", lambda r: r.fulfill(status=404, body="not found"))
+            # by path: data addresses end in "?v=<release>" (frontend/lib/basePath.ts)
+            pg.route(lambda u, end=f"{snap}/{file}": urlparse(u).path.endswith(end),
+                     lambda r: r.fulfill(status=404, body="not found"))
             errors: list[str] = []
             pg.on("pageerror", lambda e: errors.append(str(e)))
             pg.goto(f"{BASE}{path}?lib={s['lib']}")
