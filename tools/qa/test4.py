@@ -430,7 +430,7 @@ def verdict_md(out: dict) -> str:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(allow_abbrev=False)      # --g must never mean --go
     g = ap.add_mutually_exclusive_group()
     g.add_argument("--go", action="store_true", help="the real run; needs the owner's go in config/tokenpass.json")
     g.add_argument("--score", action="store_true", help="score the answers on disk")

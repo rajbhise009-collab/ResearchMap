@@ -273,6 +273,15 @@ def test_an_answer_in_the_prompts_own_shape_is_accepted_plain_or_fenced(world, o
     assert r["verdict"] == "PASS" and r["allowed"]["second_read"]
 
 
+@pytest.mark.parametrize("arg", ["--g", "--s", "--sc"])
+def test_options_cannot_be_abbreviated(monkeypatch, arg):
+    monkeypatch.setattr(sys, "argv", ["test4.py", arg])
+    monkeypatch.setattr(T, "build_plan", lambda: pytest.fail("ran"))
+    with pytest.raises(SystemExit) as e:
+        T.main()
+    assert e.value.code == 2
+
+
 def test_go_is_refused_without_the_owners_words(monkeypatch):
     monkeypatch.setattr(TP, "config", lambda: {"go": {"test4": None}})
     monkeypatch.setattr(sys, "argv", ["test4.py", "--go"])
