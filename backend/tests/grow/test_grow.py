@@ -177,6 +177,7 @@ def test_manual_run_inputs_and_controls(monkeypatch):
     monkeypatch.delenv("GROW_RUN_BUDGET_INR", raising=False)
     monkeypatch.delenv("GROW_BUILD_QUEUED", raising=False)
     assert rw.run_controls() == (True, None, False)                  # manual defaults: the per-run cap
+    monkeypatch.setenv("EXTRACTION_PROVIDER", "gemini")               # sync needs gemini; the workflow's own value is anthropic
     assert rw.run_options() == ("sync", 3)
     for bad_mode, bad_target in (("fast", ""), ("", "-1"), ("", "x"), ("", "501")):
         monkeypatch.setenv("GROW_MODE", bad_mode)
