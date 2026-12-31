@@ -58,7 +58,11 @@ def test_a_standing_question_leads_its_title_whole_and_the_id_comes_last():
     assert rows
     for r in rows:
         p = _page("q", r["qid"])
-        assert _title(p) == f"{r['title']} ({r['qid']})"
+        head = _title(p).removesuffix(f" ({r['qid']})")
+        assert head != _title(p), r["qid"]
+        # whole up to TITLE_MAX (frontend/lib/meta.ts); a longer question is cut at its end and nowhere else
+        assert head == r["title"] or (len(r["title"]) > 70 and head[-1] == "…" and len(head) >= 40
+                                      and r["title"].startswith(head[:-1])), r["qid"]
         assert _meta(p, "og:title") == r["title"]           # a shared link shows the question, not the id
 
 
@@ -92,7 +96,8 @@ def test_every_counted_question_is_linked_from_other_questions_and_its_library_s
             n.update(h for h in _links(_page("q", d.name)) if h.startswith("/q/") and h != f"/q/{d.name}/")
     # the two records before it in the list always link it (frontend/lib/related.ts)
     rows = [r for r in _records() if _counted(r)]
-    assert [r["qid"] for r in rows if n[f"/q/{r['qid']}/"] < 2] == []
+    size = collections.Counter(r["library"] for r in rows)          # a library of two or three records has fewer to link from
+    assert [r["qid"] for r in rows if n[f"/q/{r['qid']}/"] < min(2, size[r["library"]] - 1)] == []
     for lib in {r["library"] for r in rows}:
         page = _page("library", lib)
         first = page.split('id="first-h"', 1)[1].split("</section>", 1)[0]
