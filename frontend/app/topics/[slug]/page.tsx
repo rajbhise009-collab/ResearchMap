@@ -26,7 +26,7 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
 export default async function TopicPage(props: { params: Promise<{ slug: string }> }) {
   const t = topic((await props.params).slug);
   const lib = getLibraries().libraries.find((l) => l.slug === t.library)!;
-  const records = t.records.map((q) => getRecord(q)).map((r) => ({ qid: r.qid, title: r.title, titleFull: r.title_full, status: statusOf(r, r.history), since: r.label?.since }));
+  const records = t.records.map((q) => getRecord(q)).map((r) => ({ qid: r.qid, title: r.title, titleFull: r.title_full, status: statusOf(r, r.history), since: [r.label?.since, ...r.history.filter((h) => h.event === "audited").map((h) => h.date)].filter(Boolean).sort().pop() }));
   const changed = records.filter((r) => r.status !== "real").length;
   const checked = records.map((r) => r.since).filter((d): d is string => !!d).sort().pop();
   return (
