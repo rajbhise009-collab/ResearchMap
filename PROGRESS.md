@@ -17,6 +17,10 @@
   (`frontend/lib/wholePages.ts`, `frontend/lib/lang.ts`, `frontend/scripts/trim-export.mjs`). Scripts, styles, fonts and icons are kept by the
   browser; data addresses carry the release, so a new release shows at once. A repeat visit asks for 1 file instead of 20 to 25. The host builds
   `main` only. `backend/tests/api/test_export_size.py` fails over 1.2 GB. All 10,176 pages were compared with the build before: the HTML is the same.
+- Added 2026-12-31, so that people find the right page: titles start with the question and end with the record id; every paper page links the
+  question records it is part of (none did), records link their closest neighbours, and library pages list the records to read first
+  (`frontend/lib/related.ts`); breadcrumbs as structured data from the same source as the visible ones; the day each record last changed in
+  `/sitemap.xml`; IndexNow after each deploy. Checked by `backend/tests/api/test_links_and_titles.py` and `backend/tests/test_indexnow.py`.
 - Paid API calls made: none. Waiting for the owner: `tools/launch/disagreement_papers.py --pay --cap-usd 0.95` (study design, expected $0.27).
 - What changed and why: `docs/decisions.md` (2026-12-25). For launch posts: `docs/launch/flagship-12.md`.
 - Next: a person checks the twelve flagship pairs; then Phase 6.

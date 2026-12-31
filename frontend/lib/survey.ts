@@ -32,6 +32,7 @@ interface Card {
   cites_both?: { query_date: string; total: number; top: Array<{ wid: string; title?: string | null; year?: number | null;
                  cited_by_count?: number; venue?: string | null; doi?: string | null }> } | null;
   evidence_trail?: Array<{ kind: string; text?: string | null; paper_id?: string | null }>;
+  consumer?: { verdict_reason?: string | null };
 }
 export function readCard(lib: LibraryManifest, slug: string): Card | null {
   try { return readFromLibrary<Card>(lib, `opportunity/${slug}.json`); } catch { return null; }

@@ -2,14 +2,26 @@
 
 **[www.research-map.com](https://www.research-map.com)**
 
-ResearchMap reads the research papers on one subject and lists questions those
-papers leave open: things a paper said should be studied next that no later
-paper in the collection took up, limits that keep coming back, and pairs of
-findings that appear to disagree. Every result links to the papers and
-sentences behind it.
+Before you commit to a research question, see what the papers already say about
+it. ResearchMap reads the research papers on one subject and shows:
 
-It is a working prototype and a research aid. It is not peer review and not
-advice of any kind.
+- **Where studies disagree**: two papers, side by side, on the same question.
+  For example: [Is ego depletion a real effect in laboratory tests?](https://www.research-map.com/q/QZ6XTO7L/)
+- **What is still open**: next steps a paper asked for that no later paper in
+  the collection was found to take up.
+- **Limits that keep coming back** across separate studies.
+
+Every result links to the papers and sentences behind it, and has a page with a
+fixed address and a dated history. It is free, with no account.
+
+**Start here:** [search a question](https://www.research-map.com/) ·
+[browse every question](https://www.research-map.com/questions/) ·
+[pick a library](https://www.research-map.com/library/) ·
+[check a record yourself in ten minutes](https://www.research-map.com/check/) ·
+[what has and has not been measured](https://www.research-map.com/accuracy/)
+
+It is a research preview: a working prototype and a research aid. It is not peer
+review and not advice of any kind.
 
 ## What it is not
 
@@ -19,8 +31,9 @@ advice of any kind.
   not been tested yet.
 - **Not a full reading of every paper.** Where no open-access copy exists, only
   the abstract is read, and each paper's page says which.
-- **Not independent review.** Disagreements were checked by hand by the
-  person who built the project, not by outside experts.
+- **Not independent review.** Disagreements were checked by AI (Claude) while
+  the site was built, not by a person or an outside expert. Each record says what
+  it was checked against.
 
 ## How it works
 
@@ -34,8 +47,8 @@ advice of any kind.
    is asked about one pair at a time whether they conflict.
 4. Code orders the results by fixed rules. The model's own confidence never
    feeds a score.
-5. Results are checked by hand where possible, and doubts about those checks
-   are published.
+5. Flagged disagreements are read again by AI against the papers. Those that do
+   not hold up are set aside with the reason, and stay readable.
 
 The governing rule is **LLMs extract, code reasons**. See `CLAUDE.md`.
 
@@ -43,15 +56,22 @@ The governing rule is **LLMs extract, code reasons**. See `CLAUDE.md`.
 
 | Library | Subject |
 |:--|:--|
-| Language-model reliability | How language models express confidence, when they should refuse to answer, how uncertainty is measured, and why they state false things as fact |
-| Diet and all-cause mortality | What the epidemiology and trial literature says about diet and mortality-related outcomes (not dietary or medical advice) |
-| Algorithmic fairness in machine learning | Fairness definitions and metrics, incompatibility results, bias-mitigation methods and audits |
-| Nudges and choice architecture | Whether defaults, reminders, social-norm messages and other changes to how choices are presented change what people do (not policy or professional advice) |
-| Social media and adolescent mental health | What studies find about young people's social-media and screen use and their depression, anxiety, loneliness and well-being (not medical or parenting advice) |
+| [Language-model reliability](https://www.research-map.com/library/llm-calibration/) | How language models express confidence, when they should refuse to answer, how uncertainty is measured, and why they state false things as fact |
+| [Diet and all-cause mortality](https://www.research-map.com/library/diet-and-mortality/) | What the epidemiology and trial literature says about diet and mortality-related outcomes (not dietary or medical advice) |
+| [Algorithmic fairness in machine learning](https://www.research-map.com/library/ml-fairness/) | Fairness definitions and metrics, incompatibility results, bias-mitigation methods and audits |
+| [Nudges and choice architecture](https://www.research-map.com/library/nudge-effectiveness/) | Whether defaults, reminders, social-norm messages and other changes to how choices are presented change what people do (not policy or professional advice) |
+| [Social media and adolescent mental health](https://www.research-map.com/library/social-media-teen-mental-health/) | What studies find about young people's social-media and screen use and their depression, anxiety, loneliness and well-being (not medical or parenting advice) |
+| [Ego depletion and self-control](https://www.research-map.com/library/ego-depletion/) | Whether using self-control uses up a limited resource, and why large replication attempts disagree with the original findings |
+| [Growth-mindset interventions](https://www.research-map.com/library/growth-mindset/) | Whether teaching students that ability can grow improves their learning and grades, for whom, and by how much (not advice) |
+| [Stereotype threat](https://www.research-map.com/library/stereotype-threat/) | Whether being reminded of a negative stereotype about your group lowers your performance, how large the effect is, and why large replications and meta-analyses disagree (not advice) |
+| [Moderate drinking and health](https://www.research-map.com/library/moderate-drinking-health/) | What studies find about light and moderate drinking and the heart, cancer, the brain and length of life, and why older cohort studies and newer genetic studies disagree (not advice) |
+| [Ultra-processed foods and health](https://www.research-map.com/library/ultra-processed-foods-health/) | What studies find about ultra-processed foods and weight, heart disease, diabetes, cancer and mortality, and whether processing itself or the nutrients explain it (not advice) |
+| [Remote work and productivity](https://www.research-map.com/library/remote-work-productivity/) | Whether working from home raises or lowers productivity and performance, for which jobs, and why studies reach different answers (not advice) |
 
-Current counts (papers, how many were read in full, what was checked by hand)
+Current counts (papers, how many were read in full, what was checked)
 are generated from the data and shown on the site's **Method** page. Libraries
-are built one subject at a time and do not update themselves.
+are built one subject at a time; a weekly run adds papers and checks everything
+before it publishes.
 
 ## Run it locally
 

@@ -5,6 +5,7 @@ import { pageMeta, clip } from "../../../lib/meta";
 import LibraryNote from "../../components/LibraryNote";
 import { OA_NOTE } from "../../../lib/authors";
 import PaperLine from "../PaperLine";
+import { SectionCrumbsLd } from "../../components/CrumbsLd";
 import type { PaperSummary } from "../../../lib/types";
 
 const libOf = (slug: string) => getLibraries().libraries.find((l) => l.slug === slug)!;
@@ -28,6 +29,7 @@ export default async function LibraryPapersPage(props: { params: Promise<{ slug:
   const abstractOnly = items.filter((p) => p.abstract_only).length;
   return (
     <>
+      <SectionCrumbsLd section="papers" heading={`Papers: ${lib.name}`} path={`/papers/${lib.slug}/`} />
       <div className="hero page-head">
         <h1>Papers: {lib.name}</h1>
         <p className="lede">All {items.length} papers in this library. For {abstractOnly} of them we only had the summary; those are marked.</p>

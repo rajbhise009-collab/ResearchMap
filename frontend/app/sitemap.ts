@@ -10,6 +10,7 @@ import {
 import { absUrl } from "../lib/site";
 import { getBriefs } from "../lib/briefs";
 import { getRecords } from "../lib/records";
+import { recordChanged } from "../lib/mainPages";
 import { librarySlugs } from "../lib/libraryBundle";
 
 export const dynamic = "force-static";
@@ -29,7 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absUrl("/briefs/") },
     { url: absUrl("/questions/") },
     { url: absUrl("/accuracy/") },
-    ...getRecords().map((r) => ({ url: absUrl(`/q/${r.qid}/`) })),
+    ...getRecords().map((r) => ({ url: absUrl(`/q/${r.qid}/`), lastModified: recordChanged(r.qid) })),
     { url: absUrl("/matrix/") },
     ...getBriefs().map((b) => ({ url: absUrl(`/briefs/${b.slug}/`) })),
     ...getFindings().map((f) => ({ url: absUrl(`/findings/${f.slug}/`) })),

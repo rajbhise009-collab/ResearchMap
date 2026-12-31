@@ -230,18 +230,40 @@ export function duplicateGapHeadlines(): Set<string> {
   return _dupHeadlines;
 }
 
-/** Gap headlines whose 90-character page title collides with another's once
+/** Gap headlines whose page title collides with another's once
  *  clipped (two long headlines that differ only near the end). Their titles
  *  get the same distinguishing suffix as identical headlines. */
+/** As long as a title of 70 characters leaves room for once the tag is added (see app/gap/[slug]/page.tsx). */
+export const GAP_HEAD = 61;
 let _clipDup: Set<string> | null = null;
 export function clippedTitleCollisions(clipFn: (s: string, n: number) => string): Set<string> {
   if (_clipDup) return _clipDup;
   const byClip = new Map<string, Set<string>>();
   for (const h of builtGapHeadlines()) {
-    const c = clipFn(h, 47);   // as long as a title leaves room for once the tag is added (see app/gap/[slug]/page.tsx)
+    const c = clipFn(h, GAP_HEAD);
     if (!byClip.has(c)) byClip.set(c, new Set());
     byClip.get(c)!.add(h);
   }
   _clipDup = new Set([...byClip.values()].filter((hs) => hs.size > 1).flatMap((hs) => [...hs]));
   return _clipDup;
+}
+
+/** Every paper page's title. Papers whose clipped titles would read the same get their year, and then their id, at the end. */
+let _paperTitles: Map<string, string> | null = null;
+export function paperPageTitles(clipFn: (s: string, n: number) => string, max: number): Map<string, string> {
+  if (_paperTitles) return _paperTitles;
+  const rows = allPaperWidsAcrossLibraries().map((wid) => {
+    const p = readFromLibrary<{ title?: string | null; year?: number | string | null }>(primaryOwner("paper", wid)!, `paper/${wid}.json`);
+    return { wid, title: p.title || wid, year: p.year };
+  });
+  const tagged = (r: (typeof rows)[number], tag: string) => `${clipFn(r.title, max - tag.length - 3)} (${tag})`;
+  const repeats = (of: (r: (typeof rows)[number]) => string) => {
+    const n = new Map<string, number>();
+    for (const r of rows) n.set(of(r), (n.get(of(r)) ?? 0) + 1);
+    return (r: (typeof rows)[number]) => n.get(of(r))! > 1;
+  };
+  const same = repeats((r) => clipFn(r.title, max).toLowerCase());
+  const dated = (r: (typeof rows)[number]) => (r.year ? tagged(r, String(r.year)) : clipFn(r.title, max));
+  const sameYear = repeats((r) => dated(r).toLowerCase());
+  return _paperTitles = new Map(rows.map((r) => [r.wid, !same(r) ? r.title : sameYear(r) ? tagged(r, r.wid) : dated(r)]));
 }

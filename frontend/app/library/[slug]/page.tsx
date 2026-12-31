@@ -5,6 +5,9 @@ import LibraryPageClient from "../LibraryPageClient";
 import { pageMeta, clip } from "../../../lib/meta";
 import DocLayout from "../../components/DocLayout";
 import LibraryMap from "../../components/LibraryMap";
+import RecordLinks from "../../components/RecordLinks";
+import { SectionCrumbsLd } from "../../components/CrumbsLd";
+import { firstRecords } from "../../../lib/related";
 import { libraryBundle, libraryBySlug, librarySlugs } from "../../../lib/libraryBundle";
 
 export function generateStaticParams() {
@@ -17,9 +20,9 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
   if (!lib) return {};
   const tail = lib.not_advice_note ? " Research-literature analysis, not dietary or medical advice." : "";
   return pageMeta({
-    title: `${lib.name}: the library`,
-    description: clip(`What is in the ${lib.name} library (${lib.n_papers} papers), how much of each paper was read, `
-      + "and what the tool found.", 158 - tail.length) + tail,
+    title: `${lib.name}: what ${lib.n_papers} papers leave open`, ownWords: true,
+    description: clip(`Open questions, disagreements and recurring limits in ${lib.n_papers} papers, each linked to its sources. `
+      + "How much of each paper was read.", 158 - tail.length) + tail,
     path: `/library/${lib.slug}/`,
     librarySlug: lib.slug,
   });
@@ -29,9 +32,20 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
 export default async function OneLibraryPage(props: { params: Promise<{ slug: string }> }) {
   const params = await props.params;
   const lib = libraryBySlug(params.slug)!;
+  const first = firstRecords(lib.slug);
   return (
     <>
-      <div className="lib-wide"><LibraryMap slug={lib.slug} /></div>
+      <SectionCrumbsLd section="library" heading={lib.name} path={`/library/${lib.slug}/`} />
+      <div className="lib-wide">
+        <LibraryMap slug={lib.slug} />
+        {first.length > 0 && (
+          <section className="block" aria-labelledby="first-h">
+            <h2 id="first-h">Records to read first</h2>
+            <p className="small muted">Disagreements that stand come first, then open questions and recurring limits.</p>
+            <RecordLinks items={first} />
+          </section>
+        )}
+      </div>
       <DocLayout>
         <LibraryPageClient lang={getLanguage()} facts={getSiteFacts().libraries}
                            initial={libraryBundle(lib)} fixed heroless />
