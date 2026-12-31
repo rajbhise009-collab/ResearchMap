@@ -6,7 +6,8 @@ Standard library only. Uses no secret: the key is a public file on the site, fro
   python tools/indexnow/submit.py --full [--dry-run]      # every address in the live sitemap (once, by hand)
 
 What changed is read from git: the site is built only from the files under frontend/, so a changed data file means a changed
-page. A change to a page's template or styles is not counted, since the content is the same. Only addresses that are in the
+page. The topic pages' text is in frontend/lib/topics.ts: a changed topic means its own page and /topics/. A change to a
+page's template or styles is not counted, since the content is the same. Only addresses that are in the
 live sitemap, on the www address, are ever sent.
 """
 from __future__ import annotations
@@ -29,6 +30,7 @@ from site_url import site_url  # noqa: E402
 ENDPOINT = "https://api.indexnow.org/indexnow"
 BATCH = 10_000                       # the protocol's limit for one request
 DATA = "frontend/public/data/"
+TOPICS = "frontend/lib/topics.ts"
 UA = {"User-Agent": "ResearchMap-indexnow/1.0"}
 
 
@@ -70,6 +72,22 @@ def pages_for(paths: list[str], default_library: str, record_of: dict[str, str])
     return out
 
 
+def topic_blocks(text: str) -> dict[str, str]:
+    """slug -> that topic's own text in topics.ts."""
+    body = text.partition("export const TOPICS")[2].partition("\n];")[0]
+    parts = re.split(r'\n  \{\s*slug: "([a-z0-9-]+)"', body)
+    return dict(zip(parts[1::2], parts[2::2]))
+
+
+def topic_pages(before: str, now: str) -> set[str]:
+    """The topic pages whose text differs between two versions of topics.ts, and /topics/, which lists them all."""
+    old, new = topic_blocks(before), topic_blocks(now)
+    if not new:
+        raise SystemExit(f"indexnow: no topics found in {TOPICS}")
+    changed = {slug for slug in old.keys() | new.keys() if old.get(slug) != new.get(slug)}
+    return {f"/topics/{slug}/" for slug in changed & new.keys()} | ({"/topics/"} if changed else set())
+
+
 def _get(url: str, headers: dict | None = None) -> bytes:
     with urllib.request.urlopen(urllib.request.Request(url, headers={**UA, **(headers or {})}), timeout=60) as r:
         return r.read()
@@ -97,6 +115,12 @@ def last_two_deploys(repo: str, token: str) -> tuple[str, str] | None:
 def changed_files(before: str, now: str) -> list[str]:
     return subprocess.run(["git", "diff", "--name-only", "--no-renames", before, now, "--", "frontend"], cwd=REPO,
                           capture_output=True, text=True, check=True).stdout.split()
+
+
+def file_at(sha: str, path: str) -> str:
+    """The file at that commit; empty when it was not there yet."""
+    got = subprocess.run(["git", "show", f"{sha}:{path}"], cwd=REPO, capture_output=True, text=True)
+    return got.stdout if got.returncode == 0 else ""
 
 
 def wait_for_key(base: str, k: str, tries: int = 10, pause: float = 15) -> bool:
@@ -144,8 +168,11 @@ def main() -> int:
             return 0
         data = REPO / DATA
         libs = json.loads((data / "libraries.json").read_text())["libraries"]
-        want = pages_for(changed_files(*pair), next(l["slug"] for l in libs if l["is_default"]),
+        files = changed_files(*pair)
+        want = pages_for(files, next(l["slug"] for l in libs if l["is_default"]),
                          json.loads((data / "questions" / "by-result.json").read_text()))
+        if TOPICS in files:
+            want |= topic_pages(*(file_at(sha, TOPICS) for sha in pair))
         urls = [u for u in urls if u[len(base):] in want]
         print(f"indexnow: {pair[0][:9]} -> {pair[1][:9]}")
     print(f"indexnow: {len(urls)} addresses")
