@@ -8,7 +8,8 @@ export interface Topic {
   slug: string; library: string; question: string;
   /** the short answer, also the page's search snippet */
   answer: string;
-  sides: [TopicSide, TopicSide];
+  /** at least two; a third where papers accept the effect and dispute how it works */
+  sides: TopicSide[];
   differ: string[]; unknown: string[];
   /** the question records behind the page */
   records: string[];
@@ -209,25 +210,23 @@ export const TOPICS: Topic[] = [
     question: "Does screen time cause anxiety in teens?",
     answer: "Studies disagree, and none here shows cause. In 17,174 Canadian students, more screen time went with more anxiety a year later. In 4,058 Australian teenagers it did not. Studies of well-being are split in the same way.",
     sides: [
-      { says: "More screen time goes with more symptoms or lower well-being", papers: [
+      { says: "More screen time goes with more anxiety or lower well-being", papers: [
         { wid: "W4367180642", quote: "Higher screen time was longitudinally associated with higher anxiety and depression symptoms at one-year follow-up in adolescents." },
-        { wid: "W2896921383", quote: "After 1 h/day of use, more hours of daily screen time were associated with lower psychological well-being" },
-        { wid: "W2611804237", quote: "daily reports of both time spent using digital technologies and the number of text messages sent were associated with increased same-day attention deficit hyperactivity disorder (ADHD) and conduct disorder (CD) symptoms" }] },
+        { wid: "W2896921383", quote: "After 1 h/day of use, more hours of daily screen time were associated with lower psychological well-being" }] },
       { says: "Little or no link", papers: [
         { wid: "W4409709971", quote: "Each additional hour of screen time corresponded with only a .15 increase in depression at 12 months and showed no association with anxiety at 12 months." },
-        { wid: "W2934563845", quote: "We found little evidence for substantial negative associations between digital-screen engagement" },
-        { wid: "W2969848594", quote: "Adolescents' reported mental health was also not worse on days when they reported spending more versus less time on technology." }] },
+        { wid: "W2934563845", quote: "We found little evidence for substantial negative associations between digital-screen engagement" }] },
     ],
     differ: [
       "Same moment or a year later. In the Australian study, screen time and anxiety went together when measured at the same time, and not a year later.",
       "How screen time was measured. The study of three countries used time diaries, and its authors say the usual self-reports are inaccurate. The Canadian study used self-reports.",
-      "Who took part. The study that found more symptoms on heavier days followed 151 teenagers already at risk.",
+      "Different things measured. Two of these studies ask about anxiety and depression, and two about well-being more widely.",
     ],
     unknown: [
       "Which comes before the other. The Australian authors suggest it may run both ways, and ask for experiments.",
       "Whether the kind of screen use matters. In the Canadian study the strength of the link varied with it.",
     ],
-    records: ["QJDK52SA", "QQLCY23K", "QWGJ45NT"],
+    records: ["QJDK52SA", "QQLCY23K"],
   },
   {
     slug: "is-stereotype-threat-real", library: "stereotype-threat",
@@ -238,9 +237,10 @@ export const TOPICS: Topic[] = [
         { wid: "W1979858110", quote: "It also provided initial evidence for a decrement in 10-year-old girls' mathematics performance when stereotype threat was made salient" },
         { wid: "W1979594809", quote: "a reduction in working memory capacity mediates the effect of stereotype threat on women's math performance" },
         { wid: "W2157313958", quote: "In the low and control power conditions, women showed reduced working memory capacity in response to stereotype threat, accounting for threat's effect on performance." }] },
-      { says: "No effect found, or a different explanation", papers: [
+      { says: "No effect found", papers: [
         { wid: "W2113118428", quote: "Across studies, we found no evidence that the mathematics performance of school-age girls was impacted by stereotype threat." },
-        { wid: "W2889641004", quote: "stereotype threat did not significantly impair women's inhibitory control (Experiments 1 and 2) or mathematical performance (Experiment 2)" },
+        { wid: "W2889641004", quote: "stereotype threat did not significantly impair women's inhibitory control (Experiments 1 and 2) or mathematical performance (Experiment 2)" }] },
+      { says: "An effect, but explained differently", papers: [
         { wid: "W2095838314", quote: "Results from 4 experiments support the mere effort but not the working memory interference account." }] },
     ],
     differ: [
