@@ -15,6 +15,7 @@ build).
 | `_next/static/…` | the compiled site (JavaScript and CSS); no source maps are built or shipped |
 | `og/*.png`, icons, `manifest.webmanifest` | share images, browser icons |
 | `robots.txt`, `sitemap.xml`, `sitemap-main.xml` | search-engine indexing of the pages: every page, and the pages to read first (`frontend/lib/mainPages.ts`) |
+| `<32 characters>.txt` | the public IndexNow key: it only proves that whoever announces a changed page runs the site (`tools/indexnow/submit.py`) |
 | `prefetch.js` | warms the library list before the page script runs |
 | `data/home.json` | which disagreement the home page opens with, and the dates of what really happened last (papers added, corrections checked) |
 | `data/libraries.json`, `data/site-facts.json`, `data/language.json` | library list, the facts and wording every page shows |

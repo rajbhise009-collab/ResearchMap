@@ -1,7 +1,7 @@
 # Operations runbook
 
-Two GitHub Actions workflows keep the site growing and watched. Nothing else
-runs on its own. The website is static: visitors never trigger an API call,
+Two GitHub Actions workflows keep the site growing and watched, and a third
+tells search engines what changed. Nothing else runs on its own. The website is static: visitors never trigger an API call,
 so they cannot run up costs.
 
 ## What runs when
@@ -11,6 +11,7 @@ so they cannot run up costs.
 | **Weekly grow** (`.github/workflows/weekly-grow.yml`) | Mondays 05:23 UTC (10:53 IST), or **Actions → Weekly grow → Run workflow** | Adds papers to every growing library, builds a queued library when money allows, checks everything, publishes only if every check passes | Gemini, paced by the money rule (below) |
 | **Daily health** (`.github/workflows/daily-health.yml`) | Daily 06:41 UTC (12:11 IST), or by hand; a retry slot at 12:41 UTC runs only after an infrastructure failure that day | Checks the live site (headers, sitemap, share images, search smoke checks) | Free |
 | Vercel | On every push to `main`, and only there (`git.deploymentEnabled` in `frontend/vercel.json`; other branches get no preview) | Rebuilds and deploys the site | Free on Hobby; on Pro, build minutes count against the plan |
+| **IndexNow** (`.github/workflows/indexnow.yml`) | After each production deploy that succeeded, or by hand | Sends the addresses of new and changed pages to IndexNow (Bing and others, not Google): `tools/indexnow/submit.py`. The key is a public file, `frontend/public/<key>.txt`; no secrets. By hand with `full`: every address in the sitemap, meant to be used once | Free |
 
 ### Which libraries exist
 
@@ -599,8 +600,9 @@ done at the same time as the switch:
   (`<id>+<login>@users.noreply.github.com`, shown under GitHub Settings ->
   Emails). Commits you merge through pull requests are already yours.
 - **Contact page.** `/contact` links to GitHub Issues only while
-  `repoIsPublic` is true in `frontend/site.config.json`. It is now `false`
-  and `contactEmail` is the site's public address, which is also the
+  `repoIsPublic` is true in `frontend/site.config.json`, and `/terms` links
+  the licence only then. It is `true` since 2026-12-31, as the repository is
+  public; set it to `false` with the switch. `contactEmail` is the site's public address, which is also the
   contact given to Unpaywall (`backend.app.config.site_contact_email`).
   That address must be able to receive mail (the domain needs MX records or
   a forwarding service).
