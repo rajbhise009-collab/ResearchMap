@@ -11,7 +11,8 @@ const libOf = (slug: string) => getLibraries().libraries.find((l) => l.slug === 
 
 export function generateStaticParams() { return getLibraries().libraries.map((l) => ({ slug: l.slug })); }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
+export async function generateMetadata(props: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const params = await props.params;
   const lib = libOf(params.slug);
   return pageMeta({
     title: `Papers: ${lib.name}`, path: `/papers/${lib.slug}/`, librarySlug: lib.slug,
@@ -20,7 +21,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 }
 
 // One library's papers, all of them, as plain links: complete without JavaScript.
-export default function LibraryPapersPage({ params }: { params: { slug: string } }) {
+export default async function LibraryPapersPage(props: { params: Promise<{ slug: string }> }) {
+  const params = await props.params;
   const lib = libOf(params.slug);
   const items = readFromLibrary<{ items: PaperSummary[] }>(lib, "papers.json").items;
   const abstractOnly = items.filter((p) => p.abstract_only).length;

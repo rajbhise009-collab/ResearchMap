@@ -33,7 +33,8 @@ export function generateStaticParams() {
   return getFindings().map((f) => ({ slug: f.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
+export async function generateMetadata(props: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const params = await props.params;
   const f = getFinding(params.slug);
   return pageMeta({
     title: clip(f.title, 90),
@@ -42,7 +43,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   });
 }
 
-export default function FindingPage({ params }: { params: { slug: string } }) {
+export default async function FindingPage(props: { params: Promise<{ slug: string }> }) {
+  const params = await props.params;
   const f = getFinding(params.slug);
   const lang = getLanguage();
   return (

@@ -11,7 +11,8 @@ export function generateStaticParams() {
   return librarySlugs().map((slug) => ({ slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
+export async function generateMetadata(props: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const params = await props.params;
   const lib = libraryBySlug(params.slug);
   if (!lib) return {};
   const tail = lib.not_advice_note ? " Research-literature analysis, not dietary or medical advice." : "";
@@ -25,7 +26,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 }
 
 // One library, rendered in full at build time (readable without JavaScript).
-export default function OneLibraryPage({ params }: { params: { slug: string } }) {
+export default async function OneLibraryPage(props: { params: Promise<{ slug: string }> }) {
+  const params = await props.params;
   const lib = libraryBySlug(params.slug)!;
   return (
     <>
