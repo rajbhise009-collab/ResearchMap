@@ -69,9 +69,10 @@ export function clipTitle(s: string, n: number): string {
   return plain.slice(0, n - 1).trimEnd() + "…";
 }
 
-/** Words that would read as a verdict: never in a title or description we write (backend/tests/api/test_launch_meta.py).
- *  Text that comes from the data is used in a description only when it has none of them. */
-const VERDICT = /\b(genuine|genuinely|settled|resolved|confirmed)\b/i;
+/** Words that would read as a verdict, or as a claim about this site ("validated", backend/tests/validation/test_validation_v1.py):
+ *  never in a title or description we write (backend/tests/api/test_launch_meta.py). Text that comes from the data is used
+ *  in a description only when it has none of them. */
+const VERDICT = /\b(genuine|genuinely|settled|resolved|confirmed|validated)\b/i;
 export const usable = (s: string | null | undefined): s is string => Boolean(s && s.trim() && !VERDICT.test(s));
 
 /** `body` clipped so that `tail`, which is never cut, still fits a search snippet. */
