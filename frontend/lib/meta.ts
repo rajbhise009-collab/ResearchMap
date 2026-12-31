@@ -9,8 +9,13 @@ export function ogImageFor(librarySlug?: string | null): string {
   return absUrl(`/og/${librarySlug || "default"}.png`);
 }
 
-export function pageMeta({ title, description, path, librarySlug, fullTitle = false, image: imagePath }: {
+/** The page's own words in a title are at most this long: about what a search result shows. */
+export const TITLE_MAX = 70;
+
+export function pageMeta({ title, description, path, librarySlug, fullTitle = false, ownWords = false, whole = false, shareTitle, image: imagePath }: {
   title: string;
+  /** what a shared link shows, where the page's title carries a record id people need not read */
+  shareTitle?: string;
   /** a page's own share image (site path), e.g. a question record's */
   image?: string;
   description: string;
@@ -18,11 +23,18 @@ export function pageMeta({ title, description, path, librarySlug, fullTitle = fa
   librarySlug?: string | null;
   /** true when `title` already contains the site name */
   fullTitle?: boolean;
+  /** true: the page's own words may use the whole title; the site name is added only where it still fits */
+  ownWords?: boolean;
+  /** true: `title` is used as it is; the page has already clipped it */
+  whole?: boolean;
 }): Metadata {
-  // A search-result title is about 70 characters wide: clip the page's own words so the whole title fits.
+  // Clip the page's own words so the whole title fits.
   title = cleanTitle(title);
   description = cleanTitle(description);
-  const t = fullTitle ? clipTitle(title, 70) : `${clipTitle(title, 70 - site.siteName.length - 3)} — ${site.siteName}`;
+  const brand = ` — ${site.siteName}`;
+  const alone = fullTitle || (ownWords && title.length + brand.length > TITLE_MAX);
+  const t = whole ? title : alone ? clipTitle(title, TITLE_MAX) : `${clipTitle(title, TITLE_MAX - brand.length)}${brand}`;
+  const shared = shareTitle ? cleanTitle(shareTitle) : t;
   const url = absUrl(path);
   const image = imagePath ? absUrl(imagePath) : ogImageFor(librarySlug);
   return {
@@ -30,10 +42,10 @@ export function pageMeta({ title, description, path, librarySlug, fullTitle = fa
     description,
     alternates: { canonical: url },
     openGraph: {
-      title: t, description, url, siteName: site.siteName, type: "website",
-      images: [{ url: image, width: 1200, height: 630, alt: t }],
+      title: shared, description, url, siteName: site.siteName, type: "website",
+      images: [{ url: image, width: 1200, height: 630, alt: shared }],
     },
-    twitter: { card: "summary_large_image", title: t, description, images: [image] },
+    twitter: { card: "summary_large_image", title: shared, description, images: [image] },
   };
 }
 
@@ -55,4 +67,16 @@ export function clipTitle(s: string, n: number): string {
   const plain = s.replace(/\s+/g, " ").trim();
   if (t.replace(/…\)*$/, "").length >= Math.min(40, plain.length)) return t;
   return plain.slice(0, n - 1).trimEnd() + "…";
+}
+
+/** Words that would read as a verdict, or as a claim about this site ("validated", backend/tests/validation/test_validation_v1.py):
+ *  never in a title or description we write (backend/tests/api/test_launch_meta.py). Text that comes from the data is used
+ *  in a description only when it has none of them. */
+const VERDICT = /\b(genuine|genuinely|settled|resolved|confirmed|validated)\b/i;
+export const usable = (s: string | null | undefined): s is string => Boolean(s && s.trim() && !VERDICT.test(s));
+
+/** `body` clipped so that `tail`, which is never cut, still fits a search snippet. */
+export function withTail(body: string, tail: string, n = 158): string {
+  const own = clip(body, n - tail.length - 2);
+  return `${own}${/[.?!…]$/.test(own) ? "" : "."} ${tail}`;
 }

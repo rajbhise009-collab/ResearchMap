@@ -6,7 +6,10 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getLibraries, readFromLibrary } from "../../../lib/data";
 import { getRecord, getRecords, hasShareImage, longDate, plain, statusOf, statusWord, plainCheck, STATUS, type QuestionRecord } from "../../../lib/records";
-import { pageMeta, clip, clipTitle } from "../../../lib/meta";
+import { pageMeta, clipTitle, usable, withTail, TITLE_MAX } from "../../../lib/meta";
+import { closestRecords } from "../../../lib/related";
+import RecordLinks from "../../components/RecordLinks";
+import CrumbsLd from "../../components/CrumbsLd";
 import { absUrl } from "../../../lib/site";
 import StatusLine from "../../components/StatusLine";
 import { BibtexButtons } from "../../components/CiteExport";
@@ -32,19 +35,23 @@ const KIND_LABEL: Record<string, string> = {
   limitation: "A recurring limit",
 };
 
-/** A record's search snippet: its own title first, then what it is and where; the id keeps it unique. */
-function describe(title: string, what: string): string {
-  const own = clip(title, 158 - what.length - 2);
-  return `${own}${/[.?!…]$/.test(own) ? "" : "."} ${what}`;
+/** A record's search snippet. A disagreement that stands: how the two papers differ, as the AI check recorded it. An open
+ *  question: the next step as recorded from its paper. Anything else: its own title. The id keeps every snippet unique. */
+function describe(r: QuestionRecord & Extra, library: string, why: string | null | undefined): string {
+  if (r.verdict === "genuine" && usable(why)) return withTail(plain(why), `AI-checked, not advice (${r.qid}).`);
+  if (r.kind === "open question" && usable(r.paper_words)) return withTail(`Next step from a paper: ${plain(r.paper_words)}`, `Open question, ${library} library (${r.qid}).`);
+  return withTail(plain(r.title), `${KIND_LABEL[r.kind] ?? r.kind} in the ${library} library (${r.qid}).`);
 }
 
 export async function generateMetadata(props: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const params = await props.params;
-  const r = getRecord(params.id);
+  const r = getRecord(params.id) as QuestionRecord & Extra;
   const lib = getLibraries().libraries.find((l) => l.slug === r.library);
+  const why = lib && r.verdict === "genuine" && r.result_slug ? readCard(lib, r.result_slug)?.consumer?.verdict_reason : null;
   return pageMeta({
-    title: `${clipTitle(plain(r.title), 56 - r.qid.length - 3)} (${r.qid})`,   // the whole title is at most 70 characters; the id keeps it unique
-    description: describe(plain(r.title), `${KIND_LABEL[r.kind] ?? r.kind} in the ${lib?.name ?? r.library} library (${r.qid}).`),
+    // the question first and whole; the id comes last, keeps the title unique, and is all a search result may cut
+    title: `${clipTitle(plain(r.title), TITLE_MAX)} (${r.qid})`, whole: true, shareTitle: plain(r.title),
+    description: describe(r, lib?.name ?? r.library, why),
     path: `/q/${r.qid}/`, librarySlug: r.library,
     // a disagreement not found to be real shares its library's image, unless it already had its own (tools/og/make_record_images.py)
     ...(r.kind === "disagreement" && r.verdict !== "genuine" && !hasShareImage(r.qid) ? {} : { image: `/og/q/${r.qid}.jpg` }),
@@ -114,8 +121,7 @@ export default async function QuestionRecordPage(props: { params: Promise<{ id: 
   // the day of the check itself, not the day the site was next rebuilt
   const checkedOn = r.checked_against && r.label?.name === "Machine-checked" ? r.label.since ?? checked?.date : checked?.date;
   const bibPapers = rows.map((p) => ({ wid: p.wid, paper_id: `openalex:${p.wid}`, title: p.title, year: p.year, doi: p.doi, venue: p.venue ?? null }));
-  const moreFromLib = getRecords().filter((x) => x.library === r.library && x.kind === r.kind && x.status === "listed" && x.qid !== r.qid)
-    .sort((a, b) => Number(b.verdict === "genuine") - Number(a.verdict === "genuine") || b.events - a.events || a.qid.localeCompare(b.qid)).slice(0, 3);
+  const closest = closestRecords(r, 6, related.map((p) => p.qid));
   // the papers' words first: the original sentence where the title is a plain one, else (a limit) what each paper said
   const said = isDis || isOpen ? [] : [...new Map(evidence.map((e) => [e.wid, e])).values()];
   const rowsOf = explainer?.rows ?? [];
@@ -126,6 +132,7 @@ export default async function QuestionRecordPage(props: { params: Promise<{ id: 
   const kindWord = isDis ? "Disagreements" : isOpen ? "Open questions" : "Recurring limits";
   return (
     <article className="rec">
+      <CrumbsLd items={[["Home", "/"], [lib.name, `/library/${lib.slug}/`], [kindWord, "/questions/"], [r.qid, `/q/${r.qid}/`]]} />
       <nav className="crumbs crumbs-global rec-crumbs" aria-label="Breadcrumb">
         <Link prefetch={false} href="/">Home</Link><span aria-hidden="true">›</span>
         <Link prefetch={false} className="rec-crumb-lib" href={`/library/${lib.slug}/`}>{lib.name}</Link><span aria-hidden="true">›</span>
@@ -363,10 +370,7 @@ export default async function QuestionRecordPage(props: { params: Promise<{ id: 
           <Link prefetch={false} className="keep-card" href={`/?lib=${lib.slug}`}><strong>Search this library</strong><span>Check your own question against {lib.n_papers} papers.</span></Link>
           <Link prefetch={false} className="keep-card" href={`/questions/?lib=${lib.slug}`}><strong>Every question in this library</strong><span>With its status and dated history.</span></Link>
         </div>
-        {moreFromLib.length > 0 && (
-          <ul className="more-from">{moreFromLib.map((x) => (
-            <li key={x.qid}><StatusLine status={statusOf(x)} /><br /><Link prefetch={false} className="lit" href={`/q/${x.qid}/`} title={x.title_full}>{plain(x.title)}</Link></li>))}</ul>
-        )}
+        {closest.length > 0 && <RecordLinks items={closest} />}
       </section>
     </article>
   );

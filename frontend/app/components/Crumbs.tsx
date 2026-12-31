@@ -3,18 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-
-const SECTIONS: Record<string, [string, string]> = {
-  library: ["Libraries", "/library/"], gaps: ["Libraries", "/library/"], matrix: ["Explore evidence", "/explore/"],
-  explore: ["Explore evidence", "/explore/"], overview: ["Overview", "/overview/"], documentation: ["Documentation", "/documentation/"], saved: ["Saved", "/saved/"],
-  questions: ["Questions", "/questions/"], gap: ["Questions", "/questions/"],
-  papers: ["Papers", "/papers/"], paper: ["Papers", "/papers/"],
-  briefs: ["Proposal check", "/briefs/"], accuracy: ["Accuracy", "/accuracy/"], findings: ["Accuracy", "/accuracy/"],
-  method: ["Methodology", "/method/"], about: ["About", "/about/"], privacy: ["Privacy", "/privacy/"],
-  terms: ["Terms", "/terms/"], contact: ["Contact", "/contact/"], check: ["Check a record", "/check/"],
-  updates: ["Email updates", "/updates/"],
-};
-const LEAF: Record<string, string> = { gaps: "Everything we found", matrix: "Evidence matrix", gap: "Result", paper: "Paper", findings: "Finding" };
+import { SECTIONS, LEAF, crumbLeaf } from "../../lib/crumbs";
 
 export default function Crumbs() {
   const path = usePathname() || "/";
@@ -24,7 +13,7 @@ export default function Crumbs() {
   const seg = path.split("/").filter(Boolean);
   useEffect(() => {
     const h = document.querySelector("main h1");
-    setTitle(h ? (h.textContent || "").trim().slice(0, 70) : "");
+    setTitle(h ? crumbLeaf(h.textContent || "") : "");
   }, [path]);
   // The slot is the same on the server and in the browser (so hydration always agrees, even on a 404 whose address the
   // server never saw); it keeps its height so filling it in never moves the page. CSS hides it on the home page, the

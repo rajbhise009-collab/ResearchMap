@@ -3,15 +3,16 @@ import "../../components/pages.css";   // styles for every page except home (fir
 import "../../components/launch.css";
 import type { Metadata } from "next";
 import {
-  allOpportunitySlugsAcrossLibraries, clippedTitleCollisions, duplicateGapHeadlines, ownersOf,
+  allOpportunitySlugsAcrossLibraries, clippedTitleCollisions, duplicateGapHeadlines, GAP_HEAD, ownersOf,
   primaryOwner, readFromLibrary,
 } from "../../../lib/data";
 import { createHash } from "node:crypto";
-import { pageMeta, clip, clipTitle } from "../../../lib/meta";
+import { pageMeta, clipTitle, withTail } from "../../../lib/meta";
+import { SectionCrumbsLd } from "../../components/CrumbsLd";
 import GapDetailClient, { type OpportunityLike } from "./GapDetailClient";
 import StatusChange, { type StatusChangeRecord } from "../../components/StatusChange";
 import { ResultRetractionFlag, type ResultRetraction } from "../../components/RetractionFlag";
-import { recordForResult, getRecord, longDate, plain, statusOf } from "../../../lib/records";
+import { recordForResult, getRecord, hasShareImage, longDate, plain, statusOf } from "../../../lib/records";
 import Link from "next/link";
 import StatusLine from "../../components/StatusLine";
 import FaceOff from "../../components/FaceOff";
@@ -57,21 +58,22 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
   const lib = primaryOwner("opportunity", params.slug);
   if (!lib) return {};
   const o = readGap(lib, params.slug);
+  const qid = recordForResult(params.slug);
   const n = o.consumer.paper_count ?? o.supporting_papers?.length ?? (o.a_paper_id ? 2 : 0);
   const tail = lib.not_advice_note
     ? "Research-literature analysis, not dietary or medical advice."
     : "A starting point to check against the papers, not a verdict.";
-  // The whole title is kept within 70 characters: " — ResearchMap" is 14, so the page's own words get 56. Cards that
-  // would read the same get a short tag at the end.
+  // The whole title is kept within 70 characters. Cards that would read the same get a short tag at the end.
   const head = duplicateGapHeadlines().has(o.consumer.headline) || clippedTitleCollisions(clipTitle).has(o.consumer.headline)
-    ? `${clipTitle(o.consumer.headline, 47)} ${distinguisher(params.slug)}`
+    ? `${clipTitle(o.consumer.headline, GAP_HEAD)} ${distinguisher(params.slug)}`
     : o.consumer.headline;
   return pageMeta({
-    title: head,
+    title: head, ownWords: true, shareTitle: o.consumer.headline,
     // The advice/verdict tail is never clipped; only the body is.
-    description: `${clip(`${o.consumer.kind} in the ${lib.name} library, drawn from ${n} paper${n === 1 ? "" : "s"}.`, 158 - tail.length - 1)} ${tail}`,
+    description: withTail(o.consumer.headline, `From ${n} paper${n === 1 ? "" : "s"} (${distinguisher(params.slug)}). ${tail}`),
     path: `/gap/${params.slug}/`,
     librarySlug: lib.slug,
+    ...(qid && hasShareImage(qid) ? { image: `/og/q/${qid}.jpg` } : {}),
   });
 }
 
@@ -102,6 +104,7 @@ export default async function GapDetail(props: { params: Promise<{ slug: string 
   const trail = lib && items.length ? <EvidenceTrail lib={lib} items={items} /> : null;
   return (
     <>
+      {rec && <SectionCrumbsLd section="gap" heading={plain(rec.consumer.headline)} path={`/gap/${params.slug}/`} />}
       {retraction && <ResultRetractionFlag flag={retraction} />}
       {change && <StatusChange change={change} what="result" />}
       <GapDetailClient slug={params.slug}

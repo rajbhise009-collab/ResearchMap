@@ -10,13 +10,18 @@ import { getRecord, getRecords, statusOf } from "./records";
 export const MAIN_PATHS = ["/", "/gaps/", "/papers/", "/library/", "/about/", "/method/", "/privacy/", "/terms/", "/contact/",
   "/updates/", "/overview/", "/explore/", "/documentation/", "/check/", "/briefs/", "/questions/", "/accuracy/", "/matrix/"];
 
+/** The day a question record last changed: the latest date in its own history. */
+export function recordChanged(qid: string): string | undefined {
+  return latest(getRecord(qid).history.map((e) => e.date));
+}
+const latest = (dates: Array<string | null | undefined>) => dates.filter((d): d is string => /^\d{4}-\d{2}-\d{2}/.test(d ?? "")).map((d) => d.slice(0, 10)).sort().pop();
+
 export interface MainPage { path: string; /** YYYY-MM-DD, only where the data records a real date */ changed?: string }
 
 export function mainPages(): MainPage[] {
-  const latest = (dates: Array<string | null | undefined>) => dates.filter((d): d is string => /^\d{4}-\d{2}-\d{2}/.test(d ?? "")).map((d) => d.slice(0, 10)).sort().pop();
   const changed = new Map<string, string | undefined>(getSiteFacts().libraries.map((l) => [l.slug, latest([l.built])]));
   const records = getRecords().filter((r) => ["open", "limit", "real"].includes(statusOf(r))).map((r) => {
-    const day = latest(getRecord(r.qid).history.map((e) => e.date));
+    const day = recordChanged(r.qid);
     changed.set(r.library, latest([changed.get(r.library), day]));        // its library's page lists it
     return { path: `/q/${r.qid}/`, changed: day };
   });

@@ -5,6 +5,7 @@ import { cleanTitle } from "../../../lib/text";
 // missing, shows a NotInLibrary fallback naming which other libraries
 // may contain this wid.
 
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { Tag, Caveat } from "../../components/plain";
 import { LabelBadgeView } from "../../components/LabelBadge";
@@ -28,10 +29,12 @@ import { authorLineLong, OA_NOTE } from "../../../lib/authors";
 
 const wid = (pid: string) => pid.split(":").pop() as string;
 
-export default function PaperDetailClient({ wid: routeWid, owners, initial }: {
+export default function PaperDetailClient({ wid: routeWid, owners, initial, questions = null }: {
   wid: string;
   owners: string[];
   initial?: InitialLibraryData<PaperDetail> | null;
+  /** the question records this paper is part of, made on the server */
+  questions?: ReactNode;
 }) {
   const lang = useLang();
   const res = useLibraryData<PaperDetail>(`paper/${routeWid}.json`, owners, initial);
@@ -61,6 +64,7 @@ export default function PaperDetailClient({ wid: routeWid, owners, initial }: {
   );
 
   const sections: [string, string][] = [
+    ...(questions ? [["questions", "Questions"] as [string, string]] : []),
     ["reported", "What this paper reports"],
     ...(p.abstract ? [["summary", "Summary"] as [string, string]] : []),
     ["claims", c.claims_label],
@@ -125,6 +129,8 @@ export default function PaperDetailClient({ wid: routeWid, owners, initial }: {
         {p.abstract_only && (
           <Caveat label={c.fidelity.label}>{c.fidelity.text}</Caveat>
         )}
+
+        {questions}
 
         <ReportedPanel p={p} />
 
