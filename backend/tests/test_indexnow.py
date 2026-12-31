@@ -38,6 +38,30 @@ def test_a_default_library_file_belongs_to_the_default_library():
     assert sub.pages_for(["frontend/public/data/stats.json"], "llm-calibration", {}) == {"/library/llm-calibration/", "/papers/llm-calibration/"}
 
 
+def _topics(**answers):
+    rows = "".join(f'  {{\n    slug: "{s.replace("_", "-")}", library: "l",\n    answer: "{a}",\n  }},\n' for s, a in answers.items())
+    return f"// note\nexport const TOPICS: Topic[] = [\n{rows}];\n\nexport const other = 1;\n"
+
+
+def test_a_changed_topic_becomes_its_own_page_and_the_topics_list():
+    old = _topics(a_one="x", b_two="y", c_three="z")
+    assert sub.topic_pages(old, _topics(a_one="x", b_two="new", c_three="z")) == {"/topics/b-two/", "/topics/"}
+    assert sub.topic_pages(old, _topics(a_one="x", b_two="y", c_three="new")) == {"/topics/c-three/", "/topics/"}
+    assert sub.topic_pages(old, _topics(a_one="x", b_two="y")) == {"/topics/"}                       # one taken away
+    assert sub.topic_pages("", old) == {"/topics/a-one/", "/topics/b-two/", "/topics/c-three/", "/topics/"}    # a new file
+    assert sub.topic_pages(old, old.replace("// note", "// other").replace("other = 1", "other = 2")) == set()
+    with pytest.raises(SystemExit, match="no topics"):
+        sub.topic_pages(old, "export const TOPICS = [];")
+
+
+def test_every_topic_in_the_real_file_is_found():
+    text = (REPO / sub.TOPICS).read_text()
+    slugs = re.findall(r'^    slug: "([^"]+)"', text, re.M)
+    blocks = sub.topic_blocks(text)
+    assert len(slugs) >= 10 and list(blocks) == slugs
+    assert all("answer:" in b and "records:" in b for b in blocks.values())
+
+
 class _Answer:
     def __init__(self, body=b"", status=200):
         self.body, self.status = body, status
@@ -80,6 +104,15 @@ def test_only_changed_addresses_in_the_live_sitemap_are_sent(monkeypatch):
     assert sub.main() == 0
     assert [s["urlList"] for s in sent] == [[f"{BASE}/paper/W1/"]]
     assert sent[0]["host"] == "www.example.org" and sent[0]["keyLocation"] == f"{BASE}/{sub.key()}.txt"
+
+
+def test_a_topic_change_is_sent_with_the_topics_list(monkeypatch):
+    urls = [f"{BASE}/topics/", f"{BASE}/topics/a-one/", f"{BASE}/topics/b-two/", f"{BASE}/paper/W1/"]
+    versions = {"a" * 40: _topics(a_one="x", b_two="y"), "b" * 40: _topics(a_one="x", b_two="new")}
+    sent = _run(monkeypatch, ["--changed"], urls, changed=[sub.TOPICS])
+    monkeypatch.setattr(sub, "file_at", lambda sha, path: versions[sha] if path == sub.TOPICS else "")
+    assert sub.main() == 0
+    assert [s["urlList"] for s in sent] == [[f"{BASE}/topics/", f"{BASE}/topics/b-two/"]]
 
 
 def test_the_full_sitemap_goes_in_parts_of_ten_thousand(monkeypatch):
