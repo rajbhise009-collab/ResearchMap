@@ -1,0 +1,12 @@
+/* Topic pages (/topics/): one readable column, the two sides next to each other where there is room. */
+.topic { max-width: 62rem; }
+.topic > section > p, .topic > section > ul { max-width: 44rem; }
+.topic section > ul:not(.more-from) li + li { margin-top: 0.5rem; }
+.topic section > .more-from { margin-bottom: 1.25rem; }
+.topic-answer { font-size: 1.15rem; line-height: 1.55; }
+.topic-sides { display: grid; gap: 1rem 2rem; margin-top: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
+.topic-quote { margin: 1rem 0 1.5rem; }
+.topic-quote blockquote { margin: 0 0 0.4rem; }
+.topic-list { list-style: none; padding: 0; }
+.topic-list li { margin: 0 0 1.25rem; max-width: 44rem; }
+.topic-list li p { margin: 0.25rem 0 0; }

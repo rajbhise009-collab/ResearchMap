@@ -11,6 +11,7 @@ import { absUrl } from "../lib/site";
 import { getBriefs } from "../lib/briefs";
 import { getRecords } from "../lib/records";
 import { recordChanged } from "../lib/mainPages";
+import { TOPICS } from "../lib/topics";
 import { librarySlugs } from "../lib/libraryBundle";
 
 export const dynamic = "force-static";
@@ -32,6 +33,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absUrl("/accuracy/") },
     ...getRecords().map((r) => ({ url: absUrl(`/q/${r.qid}/`), lastModified: recordChanged(r.qid) })),
     { url: absUrl("/matrix/") },
+    { url: absUrl("/topics/") },
+    ...TOPICS.map((t) => ({ url: absUrl(`/topics/${t.slug}/`) })),
     ...getBriefs().map((b) => ({ url: absUrl(`/briefs/${b.slug}/`) })),
     ...getFindings().map((f) => ({ url: absUrl(`/findings/${f.slug}/`) })),
     ...allOpportunitySlugsAcrossLibraries().map((s) => ({

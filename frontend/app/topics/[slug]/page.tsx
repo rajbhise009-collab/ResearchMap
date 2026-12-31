@@ -1,0 +1,89 @@
+import "../../components/pages.css";
+import "../../components/launch.css";
+import "../topics.css";
+import Link from "next/link";
+import type { Metadata } from "next";
+import { getLibraries } from "../../../lib/data";
+import { paperInfo } from "../../../lib/survey";
+import { getRecord, longDate, statusOf } from "../../../lib/records";
+import { pageMeta } from "../../../lib/meta";
+import { TOPICS } from "../../../lib/topics";
+import { SectionCrumbsLd } from "../../components/CrumbsLd";
+import LibraryNote from "../../components/LibraryNote";
+import RecordLinks from "../../components/RecordLinks";
+
+export function generateStaticParams() {
+  return TOPICS.map((t) => ({ slug: t.slug }));
+}
+
+const topic = (slug: string) => TOPICS.find((t) => t.slug === slug)!;
+
+export async function generateMetadata(props: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const t = topic((await props.params).slug);
+  return pageMeta({ title: t.question, whole: true, shareTitle: t.question, description: t.answer, path: `/topics/${t.slug}/`, librarySlug: t.library });
+}
+
+export default async function TopicPage(props: { params: Promise<{ slug: string }> }) {
+  const t = topic((await props.params).slug);
+  const lib = getLibraries().libraries.find((l) => l.slug === t.library)!;
+  const records = t.records.map((q) => getRecord(q)).map((r) => ({ qid: r.qid, title: r.title, titleFull: r.title_full, status: statusOf(r, r.history), since: r.label?.since }));
+  const changed = records.filter((r) => r.status !== "real").length;
+  const checked = records.map((r) => r.since).filter((d): d is string => !!d).sort().pop();
+  return (
+    <article className="rec topic">
+      <SectionCrumbsLd section="topics" heading={t.question} path={`/topics/${t.slug}/`} />
+      <h1 className="rec-title">{t.question}</h1>
+      <section className="block" aria-labelledby="short">
+        <h2 id="short">The short answer</h2>
+        <p className="small muted">Our summary</p>
+        <p className="topic-answer">{t.answer}</p>
+        <LibraryNote note={lib.not_advice_note} />
+      </section>
+
+      <section className="block" aria-labelledby="sides">
+        <h2 id="sides">What each side found</h2>
+        <p className="small muted">The quotes are the papers’ own words, taken from their abstracts.</p>
+        <div className="topic-sides">
+          {t.sides.map((s) => (
+            <div key={s.says}>
+              <h3>{s.says}</h3>
+              {s.papers.map((p) => {
+                const info = paperInfo(lib, p.wid);
+                return (
+                  <figure key={p.wid} className="topic-quote">
+                    <blockquote data-from-paper="">“{p.quote}”</blockquote>
+                    <figcaption className="small"><Link prefetch={false} className="lit" href={`/paper/${p.wid}/`}>{info.title}</Link>
+                      <span className="muted">{info.year ? ` (${info.year})` : ""}</span></figcaption>
+                  </figure>
+                );
+              })}
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="block" aria-labelledby="differ">
+        <h2 id="differ">Why they may differ</h2>
+        <p className="small muted">Our summary</p>
+        <ul>{t.differ.map((x) => <li key={x}>{x}</li>)}</ul>
+      </section>
+
+      <section className="block" aria-labelledby="unknown">
+        <h2 id="unknown">What is still unknown</h2>
+        <p className="small muted">Our summary</p>
+        <ul>{t.unknown.map((x) => <li key={x}>{x}</li>)}</ul>
+      </section>
+
+      <section className="block" aria-labelledby="records">
+        <h2 id="records">The records behind this page</h2>
+        {changed > 0 && <p className="note-card small"><strong>Something has changed.</strong> {changed} of these {records.length} records
+          no longer stands as a disagreement. The status beside each one is current; the summary above may be older.</p>}
+        <p className="small">Each record compares two papers and keeps its own history. The disagreements were checked by AI{checked ? `, most recently on ${longDate(checked)}` : ""}, not by a person.</p>
+        <RecordLinks items={records} />
+        <p className="small">These papers come from the <Link prefetch={false} href={`/library/${lib.slug}/`}>{lib.name} library</Link> ({lib.n_papers} papers).
+          It does not hold every study on the question. This page was written with AI from the papers named here. It is a research preview.
+          Found a mistake? <Link prefetch={false} href="/contact/">Tell us</Link>.</p>
+      </section>
+    </article>
+  );
+}
