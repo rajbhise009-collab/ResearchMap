@@ -19,7 +19,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "ultra-processed-food-heart-disease", library: "ultra-processed-foods-health",
     question: "Is ultra-processed food linked to heart disease deaths?",
-    answer: "Many studies link them, but not all do. A 2021 review put heart disease deaths 66% higher, and all cardiovascular deaths 50% higher, in people who eat the most. Both figures lean heavily on one US study. For cardiovascular deaths, a UK study of 126,842 people also found a link, and a study of 114,064 US health workers did not. All of them only observed people, so they cannot show cause.",
+    answer: "Many studies link them, but not all do. A 2021 review put heart disease deaths 66% higher, and all cardiovascular deaths 50% higher, in people who eat the most. Both figures seem to lean heavily on one US study. For cardiovascular deaths, a UK study of 126,842 people also found a link, and a study of 114,064 US health workers did not. All of them only observed people, so they cannot show cause.",
     sides: [
       { says: "High intake goes with more cardiovascular deaths or disease", papers: [
         { wid: "W4392600894", quote: "convincing evidence (class I) supported direct associations between greater ultra-processed food exposure and higher risks of incident cardiovascular disease related mortality (risk ratio 1.50, 95% confidence interval 1.37 to 1.63; GRADE=very low)" },
@@ -34,7 +34,10 @@ export const TOPICS: Topic[] = [
         { wid: "W2917808568", quote: "No association with CVD mortality was observed (P-trend=0·86)." }] },
     ],
     differ: [
-      "These are not all separate findings. The study of 91,891 US adults (2021) is one of the four studies behind the 2021 review’s figure for cardiovascular deaths, and the review’s range (1.37 to 1.63) is almost the same as that study’s own (1.36 to 1.64), so it seems to drive the result. For heart disease deaths the review pooled just two studies, and this one had found a 68% higher risk (range 50% to 87%). The 2019 US study, which found no link, is also one of the four behind the cardiovascular figure, and so is an earlier paper from the Italian study. The 2024 umbrella review in the BMJ takes its figure for heart disease deaths from that same 2021 review. Its 50% figure for cardiovascular deaths comes from another review, and we could not check which studies are in that one.",
+      "These are not all separate findings. The study of 91,891 US adults (2021) is one of the four studies behind the 2021 review’s figure for cardiovascular deaths. The review’s range (1.37 to 1.63) is almost the same as that study’s own (1.36 to 1.64), so that one study seems to drive the result.",
+      "Heart disease deaths alone. The 2021 review pooled just two studies for this figure. The study of 91,891 US adults is one of them, and had found a 68% higher risk (range 50% to 87%).",
+      "Overlap with single studies. The 2019 US study, which found no link, is one of the four studies behind the 2021 review’s figure for cardiovascular deaths, and so is an earlier paper from the Italian study.",
+      "Two reviews, partly one source. The 2024 umbrella review in the BMJ takes its figure for heart disease deaths from the 2021 review quoted above. Its 50% figure for cardiovascular deaths comes from another review, and we could not check which studies are in that one.",
       "The quality ratings differ. One 2024 umbrella review rates the evidence on cardiovascular deaths as very low quality. The other finds moderate certainty for a different measure: about 5% more risk for each 50 g eaten a day.",
       "Dying of a disease is not the same as getting it. In the health workers, the quarter who ate the most had 1.05 times the rate of cardiovascular deaths (range 0.99 to 1.11), which could be chance. A study of overlapping groups of US health workers did find 11% more cardiovascular disease in those who ate the most.",
       "Diet as a whole. Among health workers with similar diet quality, ultra-processed food showed no consistent link with deaths. The Italian study found the opposite: the link with deaths was not explained by the poor quality of the food.",
@@ -99,7 +102,8 @@ export const TOPICS: Topic[] = [
     ],
     differ: [
       "The differences are small either way. The review of 139 studies found a 4% higher risk with light drinking. The 23-million study found a 12% higher risk with mild to moderate drinking. That rise was seen in men (18%) and not in women. The analysis of 16 studies found 8% lower odds at up to two drinks a day.",
-      "What drinkers were compared with. The 23-million study used non-drinkers. The analysis of 16 studies used people who drank nothing or very little (up to 1 g a day). The Greek study used people who drank less than 12 g a day, and the study of Koreans under 50 used light drinkers. As general background, non-drinkers can include people who gave up because of illness, which can make light drinking look safer than it is.",
+      "What drinkers were compared with. The 23-million study used non-drinkers. The analysis of 16 studies used people who drank nothing or very little (up to 1 g a day). The Greek study used people who drank less than 12 g a day, and the study of Koreans under 50 used light drinkers.",
+      "Who the non-drinkers are. As general background, non-drinkers can include people who gave up because of illness, which can make light drinking look safer than it is.",
       "How the studies were done. The 23-million study recorded what people drank and then followed them. The Greek study asked 250 people who already had cancer, and 250 who did not, about the past year, and its authors warn that memory may have affected the answers. Its patients were also older: 63 on average, against 55.",
       "Size. The Greek study is small and its ranges are wide, so it counts for much less here than the analysis of 16 studies, which covers 14,276 people with the cancer.",
       "Colon or rectum. For the 1.28 million UK women, the abstract reports a rise in rectal cancer and does not mention colon cancer.",
@@ -130,11 +134,13 @@ export const TOPICS: Topic[] = [
         { wid: "W3036732773", quote: "Most recent meta-analyses of randomized trials and observational studies found no beneficial effects of reducing SFA intake on cardiovascular disease (CVD) and total mortality, and instead found protective effects against stroke." }] },
     ],
     differ: [
-      "What was counted. The Cochrane review’s 17% is for all cardiovascular events together. For deaths from heart disease and for non-fatal heart attacks it found little or no effect, and for heart disease events overall it called the evidence unclear. A 2010 review of eight trials found 19% fewer heart disease events when polyunsaturated fat replaced saturated fat, and 20% fewer deaths from heart disease. The 2016 re-analysis, with a different set of trials, looked at deaths from heart disease and found no clear drop.",
-      "Which trials count. The 2016 re-analysis pooled five trials with 10,808 people, including one in Minnesota whose unpublished data were partly recovered decades later. The American Heart Association left Minnesota out of the four trials behind its 30%. The Cochrane review left it out too, because people were followed for about a year on average. The 2010 review included it. Some trials appear in more than one of these reviews, so they are not separate evidence. The 2006 trial of 48,835 women, which found no significant drop, is the largest trial inside the Cochrane review.",
+      "What was counted. The Cochrane review’s 17% is for all cardiovascular events together. For deaths from heart disease and for non-fatal heart attacks it found little or no effect, and for heart disease events overall it called the evidence unclear.",
+      "Heart disease alone. A 2010 review of eight trials found 19% fewer heart disease events when polyunsaturated fat replaced saturated fat, and 20% fewer deaths from heart disease. The 2016 re-analysis, with a different set of trials, looked at deaths from heart disease and found no clear drop.",
+      "Which trials count. The 2016 re-analysis pooled five trials with 10,808 people, including one in Minnesota whose unpublished data were partly recovered decades later. The American Heart Association left Minnesota out of the four trials behind its 30%. The Cochrane review left it out too, because people were followed for about a year on average. The 2010 review included it.",
+      "Trials in more than one review. Some trials appear in more than one of the reviews quoted here, so the reviews are not separate evidence. The 2006 trial of 48,835 women, which found no significant drop, is the largest trial inside the Cochrane review.",
       "What people eat instead. The American Heart Association paper says that swapping saturated fat for refined carbohydrates and sugars did not lower cardiovascular disease, while swapping it for polyunsaturated oil did. The Cochrane review found no significant difference between swapping it for polyunsaturated fat and swapping it for carbohydrate.",
       "How much the diet changed. In the 2006 trial of 48,835 women, saturated fat fell by only 2.9% of energy. The Cochrane review found that bigger cuts went with bigger benefits.",
-      "What the 2020 review says about stroke. Its “protective effects against stroke” means that people who ate more saturated fat had fewer strokes, not that cutting it helped. The 2015 review found no link with ischaemic stroke, the kind caused by a blocked blood vessel, and the Cochrane review called the effect of cutting saturated fat on stroke unclear.",
+      "What the 2020 review says about stroke. Its “protective effects against stroke” appears to be about saturated fat itself, not about cutting it. The 2015 review found no link with ischaemic stroke, the kind caused by a blocked blood vessel, and the Cochrane review called the effect of cutting saturated fat on stroke unclear.",
       "Studies that only watch what people eat are weaker evidence than trials, and they disagree less than it seems. One review’s estimate for heart disease (1.06, range 0.95 to 1.17) overlaps with the estimate from two US groups (1.18, range 1.09 to 1.28). The two may share some of the same people.",
     ],
     unknown: [
@@ -147,7 +153,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "is-ego-depletion-real", library: "ego-depletion",
     question: "Is ego depletion real?",
-    answer: "With the short tasks most studies use, the effect looks tiny or absent. Three projects run in many labs to test it, with 2,141, 1,775 and 3,531 people, found effects of 0.04, 0.10 and 0.06 (0.2 is usually called small), and just the 0.10 was statistically significant. A 2025 project used a harder task of 30 to 40 minutes with 2,078 people and found 0.31 to 0.35. We found no separate repeat of that in our library.",
+    answer: "With the short tasks most studies use, the effect looks tiny or absent. Three projects run in many labs to test it, with 2,141, 1,775 and 3,531 people, found effects of 0.04, 0.10 and 0.06, and just the 0.10 was statistically significant. A 2025 project used a harder task of 30 to 40 minutes with 2,078 people and found 0.31 to 0.35. We found no separate repeat of that in our library.",
     sides: [
       { says: "Little or no effect", papers: [
         { wid: "W3119325546", quote: "Confirmatory tests found a nonsignificant result ( d = 0.06)." },
@@ -168,7 +174,7 @@ export const TOPICS: Topic[] = [
       "How hard and how long the tiring task is. In the 23-lab project of 2016 it took seven and a half minutes. In the 2025 project a demanding task took 30 to 40 minutes, and its authors argue that a more intense task is needed to see the effect.",
       "Unpublished results. Studies that find nothing are published less often. The 2014 paper re-analysed the data of the 2010 review, which had an average effect of 0.62. After correcting for this, it could not tell the effect from zero. That is why the 2010 review counts for less here.",
       "How the older studies are read. The 2015 set of meta-analyses found very little evidence. Two supporters of the theory replied in 2016 that it left out many of the best studies and that its own numbers show an effect. One of them, Roy Baumeister, is a leading author of the theory.",
-      "Plans fixed in advance. The projects of 2016, 2020 and 2021 set out their methods before collecting data, which leaves less room for chance findings. The abstract of the 2025 project does not say whether it did.",
+      "Plans fixed in advance. The projects of 2016, 2020 and 2021 registered their plans before analysing the data, which leaves less room for chance findings. The abstract of the 2025 project does not say whether it did.",
       "Who did the work. The 2020 and 2025 projects, which found an effect, have the same lead author. The 2014 and 2015 papers, which found little or none, share two authors. Neither pair is fully independent.",
       "Different tasks. The projects used different ways of tiring people’s self-control and of measuring it afterwards.",
     ],
@@ -238,12 +244,14 @@ export const TOPICS: Topic[] = [
       "Who is counted. The US national trial set out in advance to look at lower-achieving students. An average over all students can hide a gain in one group.",
       "The quality of the studies. In the 2022 review, the six highest-quality studies together showed no significant effect. In the 2025 review of 24 randomised trials, the strongest ones found effects between −0.01 and +0.065.",
       "Who ran them. The 2022 review found larger effects in studies by authors with a financial interest in good results.",
-      "The setting and the programme. The US national trial was a short online lesson, and grades changed where classmates’ norms fitted its message. In the 2022 US trial teachers gave the lessons. The 2023 trial (319 teachers, 11,560 students) did not teach the students at all: it encouraged teachers to support growth-mindset ideas in class. In Argentina, students read, wrote a letter to a classmate and posted it in class. The programme in Indonesia also taught students to manage their feelings and behaviour.",
+      "What the trials did. The US national trial was a short online lesson, and grades changed where classmates’ norms fitted its message. In the 2022 US trial teachers gave the lessons. The 2023 trial (319 teachers, 11,560 students) did not teach the students at all: it encouraged teachers to support growth-mindset ideas in class.",
+      "The programmes in Argentina and Indonesia. In Argentina, students read, wrote a letter to a classmate and posted it in class. The programme in Indonesia also taught students to manage their feelings and behaviour.",
       "Who is speaking. The 2020 paper that defends the research is by David Yeager and Carol Dweck, who are also authors of the US national trial. Yeager is an author of the 2023 trial too. The paper argues that effects differ between people and settings. On the other side, the 2018 meta-analyses and the critical 2022 review share two authors.",
       "Kinds of evidence. The 2024 paper is a qualitative review of documents, not a trial or a pooled analysis, so it counts for little here.",
     ],
     unknown: [
-      "Who gains, and how reliably. The US trials of 2019 and 2022 found gains in lower-achieving or struggling students, the 2023 trial found them in disadvantaged classes, and the 2018 meta-analyses point the same way. The 2022 review found that no factor suggested by the theory made a significant difference, and the trial in Argentina saw little sign that any group did better. In Indonesia the effects on study habits and social skills were stronger for disadvantaged students, though exam scores overall did not rise.",
+      "Who gains, and how reliably. The US trials of 2019 and 2022 found gains in lower-achieving or struggling students, the 2023 trial found them in disadvantaged classes, and the 2018 meta-analyses point the same way.",
+      "Whether some students gain more than others. The 2022 review found that no factor suggested by the theory made a significant difference, and the trial in Argentina saw little sign that any group did better. In Indonesia the effects on study habits and social skills were stronger for disadvantaged students, though exam scores overall did not rise.",
       "Which settings help. The US results suggest that the setting matters, but not in a simple way. In the 2022 trial, gains were largest for students whose teachers had believed, before the lessons, that ability is fixed.",
       "Whether other things change. In Indonesia, some study habits and social skills shifted, but that was measured only weeks after the programme ended.",
     ],
@@ -274,10 +282,13 @@ export const TOPICS: Topic[] = [
         { wid: "W4409639536", quote: "We argue that this conclusion is invalid due to a fundamental conceptual flaw: the review blends together methods, durations, and outcomes in ways that render the resulting findings uninterpretable while also omitting key results." }] },
     ],
     differ: [
-      "How the studies were done. The 2026 review of 37 studies kept studies that followed young people over time, plus one experiment. Its figures come from 12 studies of depression and five of anxiety, and are about 0.08 to 0.09 on a scale where 1 is a perfect match. In the 2024 review of 143 studies, the figure of 0.08 is for young people with mental health conditions, and the review says the general population looks much the same. The 2026 review of 12 studies found 0.308. Its studies vary a great deal, and its abstract does not say that they followed young people over time, so we give it less weight.",
+      "How the studies were done. The 2026 review of 37 studies kept studies that followed young people over time, plus one experiment. Its figures come from 12 studies of depression and five of anxiety, and are about 0.08 to 0.09 on a scale where 1 is a perfect match.",
+      "Who was studied. In the 2024 review of 143 studies, the link of 0.08 (1 would be a perfect match) is for young people with mental health conditions, and the review says the general population looks much the same.",
+      "Why one review counts for less. The 2026 review of 12 studies found a link of 0.308, where 1 would be a perfect match. Its studies vary a great deal, and its abstract does not say that they followed young people over time, so we give it less weight.",
       "Even large studies that followed children over time disagree. One of 11,876 US children found that a rise in a child’s own use came before slightly more depressive symptoms. One of 25,629 pupils in Greater Manchester found no such pattern.",
       "What is counted as use. The 2022 paper re-analysed data from which others had reported a tiny link. Looking at social media alone, and at girls alone, it found a larger one.",
-      "Who took part in the experiments. The one that found lower depression and anxiety tested 220 people aged 17 to 25 who were already distressed. In the 2018 study of 143 undergraduates, depression fell more in the group that cut use, but anxiety fell in both groups. The Danish study of 1,095 people measured well-being after one week without Facebook, not illness. The 2026 paper, with four studies of young adults, found no benefit. Many people did not keep to the limits: in its last study, close to 95% did not.",
+      "Who took part in the experiments. The one that found lower depression and anxiety tested 220 people aged 17 to 25 who were already distressed. In the 2018 study of 143 undergraduates, depression fell more in the group that cut use, but anxiety fell in both groups. The Danish study of 1,095 people measured well-being after one week without Facebook, not illness.",
+      "Whether people kept to the limits. The 2026 paper, with four studies of young adults, found no benefit from limiting social media. Many people did not keep to the limits: in its last study, close to 95% did not.",
       "How experiments are pooled. The commentary quoted here disputes a 2024 review by Christopher Ferguson, which concluded that experiments undermine the claim that cutting social media time would improve mental health. That review is not in our library. Ferguson also led the review of 46 studies quoted above, which is a different paper. Jonathan Haidt, one of the two authors of the commentary, also co-wrote the 2022 re-analysis quoted above.",
     ],
     unknown: [
@@ -317,7 +328,8 @@ export const TOPICS: Topic[] = [
     ],
     unknown: [
       "Which comes before the other. The Australian authors suggest it may run both ways, and ask for experiments.",
-      "What cutting screen time would do for teenagers’ anxiety. The trials here tested older people. One in distressed 17 to 25-year-olds found less anxiety after limiting social media. One in undergraduates found that anxiety fell in both groups. A third, in students aged about 23, cut phone time and saw better mood and less stress; its abstract does not report anxiety. A 2026 paper with four studies of young adults found that limiting social media did not improve well-being, and many people did not keep to the limits; its abstract does not report anxiety either.",
+      "What cutting screen time would do for teenagers’ anxiety. The trials here tested older people. One in distressed 17 to 25-year-olds found less anxiety after limiting social media. One in undergraduates found that anxiety fell in both groups.",
+      "What trials without an anxiety result leave open. A 2025 trial in students aged about 23 cut phone time and saw better mood and less stress. A 2026 paper with four studies of young adults found that limiting social media did not improve well-being, and many people did not keep to the limits. Neither abstract reports anxiety.",
       "Which kinds of screen use matter. The strength of the link varied by type in both the Canadian study and the 2026 review.",
     ],
     records: ["QJDK52SA", "QQLCY23K"],
@@ -329,7 +341,7 @@ export const TOPICS: Topic[] = [
     sides: [
       { says: "Stereotype threat lowers performance", papers: [
         { wid: "W2170594921", quote: "Women experienced smaller performance decrements than did minorities when tests were difficult: mean ds = |.36| and |.43|, respectively." },
-        { wid: "W2161923363", quote: "Blacks underperformed in relation to Whites in the ability-diagnostic condition but not in the nondiagnostic condition (with Scholastic Aptitude Tests controlled)." },
+        { wid: "W2161923363", quote: "mere salience of the stereotype could impair Blacks' performance even when the test was not ability diagnostic" },
         { wid: "W1985701917", quote: "Both meta-analyses found that, under conditions that reduce psychological threat, stereotyped students performed better than nonstereotyped students at the same level of past performance." },
         { wid: "W2054322260", quote: "Although African American participants underperformed Whites under both standard and high threat instructions, they performed just as well as Whites did under low threat instructions." },
         { wid: "W1970566412", quote: "presenting a reading test as diagnostic of abilities hindered the performance of African American children aware of racial stereotypes but not of those unaware of such stereotypes" },
@@ -351,11 +363,13 @@ export const TOPICS: Topic[] = [
     ],
     differ: [
       "Laboratory or real test. The main analysis in the 2019 review kept only conditions likely in real testing, and found an average effect of −0.14. That is smaller than the 0.26 of the 2008 review. It also found signs of publication bias, meaning that studies that find nothing go unpublished.",
-      "Which group and which test. The 1995 experiments tested Black students on a difficult verbal test. Many of the others here tested girls or women in maths, and a few tested Black students on reading or reasoning. A result for one group may not hold for another. The studies of Black students quoted here date from 1995 to 2014. Our library holds several more, most of them from before 2010, but none is a large study with a plan fixed in advance.",
+      "Which group and which test. The 1995 experiments tested Black students on a difficult verbal test. Many of the others here tested girls or women in maths, and a few tested Black students on reading or reasoning. A result for one group may not hold for another.",
+      "How much we have on Black students. The studies of Black students quoted here date from 1995 to 2014. Our library holds several more, but none that we found is a large study with a plan fixed in advance.",
       "Two ways of asking. The 2009 paper pooled data from 18,976 students and looked at what happens when threat is reduced. It found that students from groups with a negative stereotype then did better than others with the same past results. That supports an effect, but does not show how large it is in an ordinary exam.",
       "How older experiments were analysed. The 2012 review of women in maths found that the effect appeared just in studies that adjusted scores for earlier maths results.",
       "Plans fixed in advance. The Dutch study was a registered report: its plan was set before the results were known. That, and its size, is why it counts for more here than the small early experiments.",
-      "How the stereotype was brought to mind. The study of 931 school students tried three ways, from subtle to direct, and found no effect with any of them. The 2004 study asked about ethnicity and gender in real exams and saw no meaningful effect. A 2008 re-analysis of its numbers disagrees, and says women did better when the questions came after the test. The original authors replied that the re-analysis was flawed and stood by their result.",
+      "How the stereotype was brought to mind. The study of 931 school students tried three ways, from subtle to direct, and found no effect with any of them.",
+      "A dispute about real exams. The 2004 study asked about ethnicity and gender in real exams and saw no meaningful effect. A 2008 re-analysis of its numbers disagrees, and says women did better when the questions came after the test. The original authors replied that the re-analysis was flawed and stood by their result.",
     ],
     unknown: [
       "Whether the effect on Black students would show up in a large study with a plan fixed in advance.",
