@@ -41,8 +41,8 @@ export default async function TopicPage(props: { params: Promise<{ slug: string 
       </section>
 
       <section className="block" aria-labelledby="sides">
-        <h2 id="sides">What each side found</h2>
-        <p className="small muted">The quotes are the papers’ own words, taken from their abstracts.</p>
+        <h2 id="sides">What the studies found</h2>
+        <p className="small muted">The quotes are the papers’ own words, taken from their abstracts. In our summary, large trials and reviews count for more than small or weak studies.</p>
         <div className="topic-sides">
           {t.sides.map((s) => (
             <div key={s.says}>
@@ -78,10 +78,10 @@ export default async function TopicPage(props: { params: Promise<{ slug: string 
         <h2 id="records">The records behind this page</h2>
         {changed > 0 && <p className="note-card small"><strong>Something has changed.</strong> {changed} of these {records.length} records
           no longer stands as a disagreement. The status beside each one is current; the summary above may be older.</p>}
-        <p className="small">Each record compares two papers and keeps its own history. The disagreements were checked by AI{checked ? `, most recently on ${longDate(checked)}` : ""}, not by a person.</p>
+        <p className="small">Each record compares two papers and keeps its own history. Some of the papers quoted above come from the wider library, not from these records. The disagreements were checked by AI{checked ? `, most recently on ${longDate(checked)}` : ""}, not by a person.</p>
         <RecordLinks items={records} />
         <p className="small">These papers come from the <Link prefetch={false} href={`/library/${lib.slug}/`}>{lib.name} library</Link> ({lib.n_papers} papers).
-          It does not hold every study on the question. This page was written with AI from the papers named here. It is a research preview.
+          It does not hold every study on the question. This page was written with AI from the papers named here, mostly from their abstracts. It is a research preview.
           Found a mistake? <Link prefetch={false} href="/contact/">Tell us</Link>.</p>
       </section>
     </article>

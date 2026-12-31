@@ -1,6 +1,6 @@
 """Topic pages (frontend/lib/topics.ts, /topics/<slug>/): every quote is word for word in the paper's stored abstract, every
-paper belongs to a record the page links, our own words are marked as ours, and the page says the check was made by AI.
-Reads frontend/out (skips without a build)."""
+quoted paper is in the page's own library and links to its paper page, at least two belong to a record the page links, our own
+words are marked as ours, and the page says the check was made by AI. Reads frontend/out (skips without a build)."""
 from __future__ import annotations
 
 import functools
@@ -53,11 +53,16 @@ def test_every_quote_is_in_the_papers_abstract(slug):
 
 
 @pytest.mark.parametrize("slug", SLUGS)
-def test_every_quoted_paper_belongs_to_a_linked_record(slug):
+def test_every_quoted_paper_is_in_the_pages_library_and_two_belong_to_a_linked_record(slug):
+    quoted = {w for w, _ in _quotes(slug)}
+    library = re.search(r'These papers come from the .*?href="/library/([\w-]+)/"', _page(slug), re.S).group(1)
+    for w in quoted:
+        assert (DATA / "library" / library / "paper" / f"{w}.json").exists(), (w, library)
+        assert (OUT / "paper" / w / "index.html").exists(), w
     qids = set(re.findall(r'href="/q/(Q\w+)/"', _page(slug)))
     assert qids
     papers = {w.upper() for q in qids for w in json.loads((DATA / "questions" / f"{q}.json").read_text())["paper_ids"]}
-    assert {w for w, _ in _quotes(slug)} <= papers
+    assert len(quoted & papers) >= 2
 
 
 @pytest.mark.parametrize("slug", SLUGS)
