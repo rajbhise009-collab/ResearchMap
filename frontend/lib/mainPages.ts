@@ -4,11 +4,12 @@
 import { getBriefs } from "./briefs";
 import { getFindings, getSiteFacts } from "./data";
 import { librarySlugs } from "./libraryBundle";
+import { TOPICS } from "./topics";
 import { getRecord, getRecords, statusOf } from "./records";
 
 /** The site's main pages, in sitemap.xml too. */
 export const MAIN_PATHS = ["/", "/gaps/", "/papers/", "/library/", "/about/", "/method/", "/privacy/", "/terms/", "/contact/",
-  "/updates/", "/overview/", "/explore/", "/documentation/", "/check/", "/briefs/", "/questions/", "/accuracy/", "/matrix/"];
+  "/updates/", "/overview/", "/explore/", "/documentation/", "/check/", "/briefs/", "/questions/", "/accuracy/", "/matrix/", "/topics/"];
 
 /** The day a question record last changed: the latest date in its own history. */
 export function recordChanged(qid: string): string | undefined {
@@ -30,6 +31,7 @@ export function mainPages(): MainPage[] {
     ...librarySlugs().map((s) => ({ path: `/library/${s}/`, changed: changed.get(s) })),
     ...getBriefs().map((b) => ({ path: `/briefs/${b.slug}/` })),
     ...getFindings().map((f) => ({ path: `/findings/${f.slug}/` })),
+    ...TOPICS.map((t) => ({ path: `/topics/${t.slug}/` })),
     ...records,
   ];
 }

@@ -11,7 +11,7 @@ build).
 
 | served | why |
 |:--|:--|
-| HTML pages (`/`, `/gaps/`, `/gap/<id>/`, `/paper/<id>/`, `/papers/`, `/findings/…`, `/method/`, `/about/`, `/check/`, `/papers/<library>/`, `/contact/`, `/updates/`, `/privacy/`, `/terms/`, `404`) and their `index.txt` (Next's page payload) | the pages themselves |
+| HTML pages (`/`, `/gaps/`, `/gap/<id>/`, `/paper/<id>/`, `/papers/`, `/findings/…`, `/method/`, `/about/`, `/check/`, `/papers/<library>/`, `/contact/`, `/updates/`, `/privacy/`, `/terms/`, `/topics/`, `/topics/<topic>/`, `404`) and their `index.txt` (Next's page payload) | the pages themselves |
 | `_next/static/…` | the compiled site (JavaScript and CSS); no source maps are built or shipped |
 | `og/*.png`, icons, `manifest.webmanifest` | share images, browser icons |
 | `robots.txt`, `sitemap.xml`, `sitemap-main.xml` | search-engine indexing of the pages: every page, and the pages to read first (`frontend/lib/mainPages.ts`) |
