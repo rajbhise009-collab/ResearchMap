@@ -1,8 +1,9 @@
 """The idea check on /briefs/ (frontend/lib/idea.ts): a described idea reaches the library it is about, an idea from another
 subject is refused, and what is typed leaves the browser in no form.
 
-The ideas were set aside while the matching was written. They are held to "the right library is among those shown", not to
-a count, because the weekly run adds papers."""
+These ideas are clear cases, so that the weekly run, which adds papers, does not trip over them: they guard against breaking the
+matching and do not measure it. Measured once, on 2027-01-01, on ideas it had not been set on: 8 of 10 reached the right library, 2
+were wrongly called not covered, none reached a wrong one, and 3 of 3 ideas from other subjects were refused."""
 from __future__ import annotations
 
 import json

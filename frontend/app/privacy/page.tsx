@@ -40,7 +40,8 @@ export default function Privacy() {
           site itself never puts your search text in the address bar.</li>
         <li><strong>Research ideas.</strong> What you type in the <a href="/briefs/">idea check</a> is matched in your browser, in
           the same way. It is not sent anywhere, not stored on your device, and never put in an address or a file name. Your browser
-          does fetch the files of the libraries that match, whole, so a request can show which subjects matched but not your words.</li>
+          does fetch the files of the libraries that match, whole, and if you copy or export the results, those of the papers listed. So a
+          request can show which subjects or papers matched, but never your words.</li>
         <li><strong>Saved questions, papers and searches; recent searches if you turn them on.</strong> Kept in your
           browser&apos;s local storage so you can come back to them. A search is kept only when you save it or switch on
           recent searches on the Saved page (off by default). They never leave your device; the <a href="/saved/">Saved</a> page lists them and
