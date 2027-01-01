@@ -6,7 +6,7 @@
 
 A DOI is broken when doi.org says it does not exist (it is never opened at the publisher). A link is broken when its host
 answers 404 or 410, or the host does not exist. Anything else that is not a page (403, 429, 5xx, a timeout) says nothing
-about the link: many publishers refuse programs. Those are counted as "could not tell", never as broken.
+about the link: many publishers refuse programs. Nor does a 404 from a host that answers every program so (ROBOT_CHECK). Those are counted as "could not tell", never as broken.
 At most PER_SECOND lookups a second at doi.org, and one request a second to any other host. It changes nothing.
 """
 from __future__ import annotations
@@ -27,6 +27,7 @@ from pathlib import Path
 DATA = Path(__file__).resolve().parents[2] / "frontend" / "public" / "data"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; link-check/1.0)", "Accept": "*/*"}
 PER_SECOND, WORKERS = 8, 8
+ROBOT_CHECK = {"pmc.ncbi.nlm.nih.gov"}     # shows a person a robot check, and a program a 404 (seen 2027-01-01)
 OK, BROKEN, UNKNOWN = "ok", "broken", "could not tell"
 
 
@@ -107,7 +108,7 @@ def check_links(rows: dict[str, dict]) -> dict[str, tuple[str, str]]:
         for w in wids:
             pace.wait(name)
             s, _ = get(urllib.parse.quote(rows[w]["url"], safe="/:;()?&=%#+,@~!$'*[]"))
-            out.append((w, ((BROKEN if online else UNKNOWN) if s == -1 else link_state(s), rows[w]["url"])))
+            out.append((w, (UNKNOWN if name in ROBOT_CHECK else (BROKEN if online else UNKNOWN) if s == -1 else link_state(s), rows[w]["url"])))
         return out
     with ThreadPoolExecutor(WORKERS * 2) as ex:
         return dict(x for xs in ex.map(host, sorted(hosts.items(), key=lambda kv: -len(kv[1]))) for x in xs)

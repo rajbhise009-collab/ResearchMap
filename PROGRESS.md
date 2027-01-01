@@ -1,5 +1,14 @@
 # PROGRESS
 
+## What is counted (2027-01-01)
+
+**Phase 6 (validation) is still outstanding.**
+
+- Nine actions (search, idea check, next step, library, question, source paper, export, share, updates form) are counted by name, kind of page and
+  library, never by address. On since the hosting plan was checked again: the team is on Vercel Pro, which takes custom events. The switch is
+  `actionEvents` in `frontend/site.config.json`; the sentence on the privacy page follows it. On Hobby it must be off (docs/OPERATIONS.md).
+- `backend/tests/api/test_action_events.py` uses every action in a browser and reads everything that would be sent.
+
 ## Pages people land on, and the idea check (2027-01-01)
 
 **Phase 6 (validation) is still outstanding.**

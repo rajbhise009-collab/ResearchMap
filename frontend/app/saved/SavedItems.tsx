@@ -97,8 +97,8 @@ export function SavedExport() {
   ];
   return (
     <p className="export-row">
-      <button type="button" className="btn" onClick={() => download("researchmap-saved.json", JSON.stringify(all(), null, 2), "application/json")}>Export JSON</button>
-      <button type="button" className="btn" onClick={() => { const r = rows(); if (!r.length) { toast("Nothing saved to export", "info"); return; } download("researchmap-saved.csv", toCSV(r), "text/csv"); }}>Export CSV</button>
+      <button type="button" className="btn" data-act="exported" onClick={() => download("researchmap-saved.json", JSON.stringify(all(), null, 2), "application/json")}>Export JSON</button>
+      <button type="button" className="btn" data-act="exported" onClick={() => { const r = rows(); if (!r.length) { toast("Nothing saved to export", "info"); return; } download("researchmap-saved.csv", toCSV(r), "text/csv"); }}>Export CSV</button>
       <span className="small muted">Files are made in your browser; nothing is uploaded.</span>
     </p>
   );

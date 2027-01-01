@@ -1,5 +1,11 @@
 # Decisions log
 
+## 2027-01-01 — counting nine actions
+
+- **Custom events are on** (`actionEvents`, `frontend/lib/action-events.ts`). The 2026-12-16 entry left them out because of the Hobby plan; the team is
+  now on Vercel Pro. Name, kind of page and, for a library, its name: two facts at most, never what was typed or which paper or question. Off again
+  before any move to Hobby (docs/OPERATIONS.md).
+
 ## 2026-12-26 — email updates, without a script
 
 - **`/updates/` posts straight to Kit, the mailing service.** A plain HTML form: no Kit script, styles or images, so the site still loads nothing

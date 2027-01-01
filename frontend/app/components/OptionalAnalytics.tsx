@@ -3,16 +3,16 @@
 // build is not the developer build (ENABLE_DEV=1 baked in as
 // NEXT_PUBLIC_ENABLE_DEV="1"). Also skipped when ?dev=1 is on the URL.
 //
-// Vercel Hobby plan does NOT support custom events; this file loads
-// nothing beyond page views. No search-query logging is wired up, and
-// every address is cut to its path and library first (lib/page-address.ts).
-// If a future upgrade to Pro is decided, the refused-query scrubber
-// in lib/analytics-scrub.ts is ready — but it will remain unwired
-// until that decision is documented.
+// Every address is cut to its path and library before it is sent
+// (lib/page-address.ts). Counting actions needs a plan that takes custom
+// events (Pro; Hobby does not): ActionEvents loads only when
+// site.config.json "actionEvents" is true. No search query is ever
+// logged; the scrubber in lib/analytics-scrub.ts stays unwired.
 
 import { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
 import { countable } from "../../lib/page-address";
+import { site } from "../../lib/site";
 
 const DEV_ENABLED = process.env.NEXT_PUBLIC_ENABLE_DEV === "1";
 
@@ -24,6 +24,8 @@ const Analytics = dynamic(
   { ssr: false }
 );
 
+const ActionEvents = site.actionEvents ? dynamic(() => import("./ActionEvents"), { ssr: false }) : null;
+
 export default function OptionalAnalytics() {
   const [enabled, setEnabled] = useState(false);
   useEffect(() => {
@@ -33,5 +35,5 @@ export default function OptionalAnalytics() {
     setEnabled(true);
   }, []);
   if (!enabled) return null;
-  return <Analytics beforeSend={countable} />;
+  return <><Analytics beforeSend={countable} />{ActionEvents && <ActionEvents />}</>;
 }
