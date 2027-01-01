@@ -5,12 +5,15 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getLibraries } from "../../../lib/data";
 import { paperInfo } from "../../../lib/survey";
-import { getRecord, longDate, statusOf } from "../../../lib/records";
+import { getRecord, longDate, plain, statusOf } from "../../../lib/records";
 import { pageMeta } from "../../../lib/meta";
 import { TOPICS } from "../../../lib/topics";
 import { SectionCrumbsLd } from "../../components/CrumbsLd";
 import LibraryNote from "../../components/LibraryNote";
 import RecordLinks from "../../components/RecordLinks";
+import FirstStep from "../../components/FirstStep";
+import NextThree, { IDEA_STEP } from "../../components/NextThree";
+import UpdatesLine from "../../components/UpdatesLine";
 
 export function generateStaticParams() {
   return TOPICS.map((t) => ({ slug: t.slug }));
@@ -29,10 +32,16 @@ export default async function TopicPage(props: { params: Promise<{ slug: string 
   const records = t.records.map((q) => getRecord(q)).map((r) => ({ qid: r.qid, title: r.title, titleFull: r.title_full, status: statusOf(r, r.history), since: [r.label?.since, ...r.history.filter((h) => h.event === "audited").map((h) => h.date)].filter(Boolean).sort().pop() }));
   const changed = records.filter((r) => r.status !== "real").length;
   const checked = records.map((r) => r.since).filter((d): d is string => !!d).sort().pop();
+  const lead = records.find((r) => r.status === "real") ?? records.find((r) => r.status === "open") ?? records[0];
+  const at = TOPICS.indexOf(t), others = [...TOPICS.slice(at + 1), ...TOPICS.slice(0, at)];
+  const next = others.find((x) => x.library === t.library) ?? others[0];
   return (
     <article className="rec topic">
       <SectionCrumbsLd section="topics" heading={t.question} path={`/topics/${t.slug}/`} />
       <h1 className="rec-title">{t.question}</h1>
+      {lead && <FirstStep says="ResearchMap sets out what studies found on a question, where they disagree and what is unknown."
+                          kind={lead.status === "real" ? "A disagreement behind this page" : "A record behind this page"} title={plain(lead.title)}
+                          go={lead.status === "real" ? "See both sides" : "See the record"} href={`/q/${lead.qid}/`} />}
       <section className="block" aria-labelledby="short">
         <h2 id="short">The short answer</h2>
         <p className="small muted">Our summary</p>
@@ -84,6 +93,12 @@ export default async function TopicPage(props: { params: Promise<{ slug: string 
           It does not hold every study on the question. This page was written with AI from the papers named here, mostly from their abstracts. It is a research preview.
           Found a mistake? <Link prefetch={false} href="/contact/">Tell us</Link>.</p>
       </section>
+      <UpdatesLine />
+      <NextThree steps={[
+        ...(next ? [{ href: `/topics/${next.slug}/`, title: next.question, note: "Another question, with both sides quoted." }] : []),
+        { href: `/library/${lib.slug}/`, title: `The ${lib.name} library`, note: `A map of ${lib.n_papers} papers and what they leave open.` },
+        IDEA_STEP,
+      ]} />
     </article>
   );
 }

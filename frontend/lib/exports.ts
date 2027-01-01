@@ -19,7 +19,12 @@ export interface PaperLike {
   venue?: string | null;
   authors?: string[] | null;
   first_author_family?: string | null;
+  /** how many authors the paper has, when `authors` holds only the first of them */
+  n_authors?: number | null;
 }
+
+/** True when `authors` is the start of a longer list: an export must not pass it off as the whole. */
+const cutShort = (p: PaperLike, held: string[]) => held.length > 0 && (p.n_authors ?? 0) > held.length;
 
 // ---- BibTeX ------------------------------------------------------------
 
@@ -112,7 +117,7 @@ export function paperToBibtex(p: PaperLike, key: string): string {
     (a) => a && a !== "undefined" && a !== "null"
   );
   const authorField = authors.length
-    ? bibField("author", authors.join(" and "))
+    ? bibField("author", [...authors, ...(cutShort(p, authors) ? ["others"] : [])].join(" and "))
     : null;
   const fields = [
     bibField("title", cleanTitle(p.title) || null),
@@ -151,6 +156,7 @@ export function paperToRis(p: PaperLike): string {
     `TY  - ${p.venue ? "JOUR" : "GEN"}`,
     risLine("TI", cleanTitle(p.title) || null),
     ...authors.map((a) => risLine("AU", a)),
+    cutShort(p, authors) ? risLine("N1", `First ${authors.length} of ${p.n_authors} authors`) : null,
     risLine("PY", Number.isFinite(p.year as number) ? String(p.year) : null),
     risLine("JO", p.venue || null),
     risLine("DO", doi),

@@ -39,7 +39,7 @@ export default function Docs() {
           <div><dt><Link prefetch={false} href="/matrix/">Evidence matrix</Link></dt><dd>Papers by findings for one library: which papers a finding rests on and where they disagree. Sort, filter, search; a card list on a phone.</dd></div>
           <div><dt><Link prefetch={false} href="/questions/">Questions</Link></dt><dd>Every question record across all libraries, filterable by library, kind and status. Filters stay in the address; what you type does not.</dd></div>
           <div><dt><Link prefetch={false} href="/papers/">Papers</Link></dt><dd>Every paper in a library, and for each what was extracted, what was not, and the nearest source sentence for each claim.</dd></div>
-          <div><dt><Link prefetch={false} href="/briefs/">Proposal check</Link></dt><dd>Describe a research idea; see what in the library is still open, disputed or keeps going wrong near it.</dd></div>
+          <div><dt><Link prefetch={false} href="/briefs/">Idea check</Link></dt><dd>Describe a research idea; see what in the library is still open, disputed or keeps going wrong near it.</dd></div>
         </dl>
       </section>
       <section className="pg-sec" aria-labelledby="d-kinds"><h2 id="d-kinds">Kinds of result</h2>

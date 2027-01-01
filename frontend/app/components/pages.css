@@ -213,3 +213,17 @@ section.block p { color: var(--ink-soft); }
 @media (max-width: 480px) { .matrix tbody th { min-width: 9rem; max-width: 11rem; } }
 
 }
+
+/* Under the title of a page people land on from a search engine, and the email form at the end of a page. */
+.first-step { margin: 0 0 var(--s-5); max-width: 44rem; }
+.first-step > p { margin: 0 0 10px; color: var(--muted); }
+.first-step-go { display: grid; gap: 2px; padding: 12px 16px; background: var(--raise-1); border: 1px solid var(--rule-strong); border-radius: var(--r-lg);
+  color: var(--ink-strong); text-decoration: none; }
+.first-step-go:hover { border-color: var(--ink-soft); box-shadow: var(--shadow-1); }
+.first-step-go > .small { color: var(--muted); }
+.first-step-go strong { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; line-height: 1.35; }
+.first-step-act { color: var(--accent); font: 600 0.9375rem/1.5 var(--font-sans); }
+.updates-line { margin: var(--s-7) 0 0; padding-top: var(--s-5); border-top: 1px solid var(--rule); max-width: 44rem; }
+.updates-line h2 { font: 600 1.0625rem/1.4 var(--font-sans); margin: 0 0 4px; }
+.updates-line p { margin: 0 0 12px; }
+.first-line { margin: 0 0 var(--s-4); max-width: 44rem; }

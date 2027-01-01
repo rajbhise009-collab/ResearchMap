@@ -1,5 +1,19 @@
 # PROGRESS
 
+## Pages people land on, and the idea check (2027-01-01)
+
+**Phase 6 (validation) is still outstanding.**
+
+- Paper and topic pages say in one line what this site shows and offer one thing to open, right under the title: the disagreement or open question the
+  paper is part of, else its library's questions. Question pages do the same in one line. Each page ends with up to three related places to go.
+- `/briefs/` is now "Check a research idea" (menu: "Idea check"). You describe an idea; `frontend/lib/idea.ts` matches its words, in the browser, with the
+  search files and lists open questions, disagreements, recurring limits and papers, or says plainly that the subject is not covered. It does not judge the
+  idea. `tools/qa/query_privacy.py idea_check()` uses every button and looks for the words in every request, address, title, history entry, store, console
+  message and file; a library that matches is read whole, so a request shows at most which subjects matched. The samples and the email request stay.
+- Zotero can save the source papers from paper and question pages (COinS). BibTeX and RIS from question pages now carry authors, and a list we hold only
+  part of says so ("and others").
+- The email form also stands near the end of topic pages, question pages and idea-check results; the privacy page says so.
+
 ## Launch-ready (2026-12-24 to 2026-12-25)
 
 **Phase 6 (validation) is still outstanding.** Nothing below is validated; every check named here was made by AI, not a person.

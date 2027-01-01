@@ -358,7 +358,7 @@ export default function Landing() {
             ["/questions/", "Read question records", "Status, why it has that status, the papers behind it and a dated history."],
             ["/papers/", "Check a paper", "What was extracted, what was not, and the closest source sentence for each claim."],
             ["/check/", "Check us in ten minutes", "How to test any record against its papers, and how to report what you find."],
-            ["/briefs/", "Check a proposal", "Describe a research idea; see what is still open, disputed or stuck near it."],
+            ["/briefs/", "Check a research idea", "Describe it in your own words; see matching questions, disagreements, limits and papers. It runs in your browser."],
             ["/saved/", "Save and export", "Keep questions, papers and searches on this device; export CSV or JSON."]].map(([href, t, d]) => (
             <li key={href}><Link prefetch={false} href={href}>{t}</Link><span>{d}</span></li>
           ))}

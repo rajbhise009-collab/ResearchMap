@@ -336,6 +336,83 @@ def share_link_scenarios(br, base: str) -> list[dict]:
     return out
 
 
+# --- the idea check (/briefs/) ----------------------------------------------
+
+# Words that are in no address of ours, so finding one anywhere means the text got out. Two different ideas: where both read
+# a library they must ask for the same files of it, or the requests themselves would say something about the words.
+IDEA = "Does a zzqbreak restore self-control after a demanding task among Kowalczyk office workers with ego depletion"
+IDEA_WORDS = ("zzqbreak", "kowalczyk", "demanding task", "office workers")
+IDEA_TWIN = "Ego depletion and self-control: does glucose or willpower training help people resist temptation"
+
+
+def idea_check(base: str, axe: str | None = None) -> dict:
+    """Use every part of the idea check and report where any of its words turned up outside the page."""
+    from playwright.sync_api import sync_playwright
+
+    base, leaks, seen_by, out = base.rstrip("/"), [], {}, {}
+    with sync_playwright() as p:
+        br = p.chromium.launch()
+        for name, idea in (("idea", IDEA), ("twin", IDEA_TWIN)):
+            ctx = br.new_context(viewport={"width": 390, "height": 844}, accept_downloads=True)
+            ctx.add_init_script(SPY + "window.print = () => { window.__rmPrinted = true; };")
+            seen, console = _watch(ctx, base)
+            pg = ctx.new_page()
+            pg.goto(f"{base}/briefs/", wait_until="networkidle")
+            box = pg.locator("#idea-text")
+            box.wait_for(timeout=8000)
+            out["box"] = pg.evaluate("""() => { const t = document.querySelector('#idea-text');
+                return { name: t.getAttribute('name'), inForm: !!t.closest('form'), spellcheck: t.spellcheck, autocomplete: t.autocomplete }; }""")
+            before = len(seen)
+            box.press_sequentially(idea, delay=4)
+            pg.wait_for_timeout(300)
+            typed = [r for r in seen[before:]]
+            pg.get_by_role("button", name="Check this idea").click()
+            pg.locator("[data-idea]").wait_for(timeout=30000)
+            pg.wait_for_timeout(300)
+            seen_by[name] = sorted({r["url"] for r in seen[before:] if "/paper/" not in r["url"]})
+            if name == "idea":
+                out["requests_while_typing"] = [r["url"] for r in typed]
+                out["verdict"] = pg.locator("[data-idea]").get_attribute("data-idea")
+                out["groups"] = {g.get_attribute("data-idea-group"): g.locator("li").count() for g in pg.locator("[data-idea-group]").all()}
+                out["dead_links"] = [h for h in pg.eval_on_selector_all(".idea-list a", "as => as.map(a => a.getAttribute('href'))")
+                                     if ctx.request.get(base + h).status != 200]
+                pg.get_by_role("button", name="Copy the results").click()
+                pg.wait_for_timeout(900)
+                files = {}
+                for label in ("BibTeX", "RIS"):
+                    with pg.expect_download(timeout=15000) as d:
+                        pg.locator(".idea-export").get_by_role("button", name=label).click()
+                    files[d.value.suggested_filename] = Path(d.value.path()).read_text()
+                pg.get_by_role("button", name="Print").click()
+                out["files"], out["printed"] = files, pg.evaluate("!!window.__rmPrinted")
+                out["width"] = pg.evaluate("[document.documentElement.scrollWidth, window.innerWidth]")
+                if axe:
+                    pg.add_script_tag(path=axe)
+                    out["axe"] = pg.evaluate("axe.run('.idea-check', { runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'] }).then(r => r.violations.map(v => v.id))")
+                out["copied"] = pg.evaluate("window.__rmCopied")
+                pg.locator(".idea-list a").first.click()          # and on the page after it
+                pg.wait_for_timeout(1200)
+            st = pg.evaluate(PAGE_STATE)
+            for w in (IDEA_WORDS if name == "idea" else ("resist temptation",)):
+                leaks += _request_leaks(seen, console, w) + _state_leaks(st, w, allow_session=False)
+                leaks += [f"{k} holds {w!r}" for k, v in [*out.get("files", {}).items(), ("copied text", " ".join(out.get("copied") or []))] if _contains(k, w)]
+            leaks += [f"off-site request {r['url'][:80]}" for r in seen[before:] if r["offsite"]]
+            leaks += [f"a request with a body: {r['url'][:80]}" for r in seen[before:] if r["body"]]
+            ctx.close()
+        br.close()
+    out["leaks"] = sorted(set(leaks))
+    def by_library(urls):
+        got: dict[str, set[str]] = {}
+        for u in urls:
+            if "/search-index/" in u:
+                got.setdefault(u.split("/search-index/")[0], set()).add(u)
+        return got
+    one, two = by_library(seen_by["idea"]), by_library(seen_by["twin"])
+    out["read_by_both"] = sorted(one.keys() & two.keys())
+    out["part_read"] = sorted(u for k in out["read_by_both"] for u in one[k] ^ two[k])
+    return out
+
+
 def run(base: str) -> list[dict]:
     from playwright.sync_api import sync_playwright
 
