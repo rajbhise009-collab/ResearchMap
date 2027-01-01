@@ -6,9 +6,12 @@ import type { Metadata } from "next";
 import { getLibraries } from "../../../lib/data";
 import { paperInfo } from "../../../lib/survey";
 import { getRecord, longDate, plain, statusOf } from "../../../lib/records";
-import { pageMeta, TITLE_MAX } from "../../../lib/meta";
+import { openingSentences, pageMeta, TITLE_MAX } from "../../../lib/meta";
+import { absUrl, site, SITE_URL } from "../../../lib/site";
 import { TOPICS } from "../../../lib/topics";
+import { HowToCite } from "../../components/CiteExport";
 import { SectionCrumbsLd } from "../../components/CrumbsLd";
+import JsonLd from "../../components/JsonLd";
 import LibraryNote from "../../components/LibraryNote";
 import RecordLinks from "../../components/RecordLinks";
 import FirstStep from "../../components/FirstStep";
@@ -24,7 +27,7 @@ const topic = (slug: string) => TOPICS.find((t) => t.slug === slug)!;
 export async function generateMetadata(props: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const t = topic((await props.params).slug);
   const what = " What studies found";
-  return pageMeta({ title: t.question + (t.question.length + what.length <= TITLE_MAX ? what : ""), whole: true, shareTitle: t.question, description: t.answer, path: `/topics/${t.slug}/`, librarySlug: t.library });
+  return pageMeta({ title: t.question + (t.question.length + what.length <= TITLE_MAX ? what : ""), whole: true, shareTitle: t.question, description: openingSentences(t.answer), path: `/topics/${t.slug}/`, librarySlug: t.library });
 }
 
 export default async function TopicPage(props: { params: Promise<{ slug: string }> }) {
@@ -39,16 +42,31 @@ export default async function TopicPage(props: { params: Promise<{ slug: string 
   return (
     <article className="rec topic">
       <SectionCrumbsLd section="topics" heading={t.question} path={`/topics/${t.slug}/`} />
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "Article", headline: t.question, description: t.answer, url: absUrl(`/topics/${t.slug}/`),
+        datePublished: t.published, dateModified: t.updated, inLanguage: "en", publisher: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: site.siteName } }} />
       <h1 className="rec-title">{t.question}</h1>
       <section className="block" aria-labelledby="short">
         <h2 id="short">The short answer</h2>
         <p className="small muted">Our summary</p>
         <p className="topic-answer">{t.answer}</p>
+        <p className="small muted">Updated <time dateTime={t.updated}>{longDate(t.updated)}</time>. Published <time dateTime={t.published}>{longDate(t.published)}</time>.</p>
         <LibraryNote note={lib.not_advice_note} />
       </section>
       {lead && <FirstStep says="ResearchMap sets out what studies found on a question, where they disagree and what is unknown."
                           kind={lead.status === "real" ? "A disagreement behind this page" : "A record behind this page"} title={plain(lead.title)}
                           go={lead.status === "real" ? "See both sides" : "See the record"} href={`/q/${lead.qid}/`} />}
+
+      <section className="block" aria-labelledby="numbers">
+        <h2 id="numbers">Key numbers</h2>
+        <p className="small muted">Each figure is copied from the paper’s abstract. The words beside it are ours.</p>
+        <ul className="topic-numbers">{t.numbers.map((n) => {
+          const info = paperInfo(lib, n.wid);
+          return (
+            <li key={n.wid + n.value}><strong data-number={n.wid}>{n.value}</strong>
+              <p>{n.what} <span className="small muted">Source: <Link prefetch={false} className="lit" href={`/paper/${n.wid}/`}>{info.title}</Link>{info.year ? ` (${info.year})` : ""}</span></p></li>
+          );
+        })}</ul>
+      </section>
 
       <section className="block" aria-labelledby="sides">
         <h2 id="sides">What the studies found</h2>
@@ -84,6 +102,12 @@ export default async function TopicPage(props: { params: Promise<{ slug: string 
         <ul>{t.unknown.map((x) => <li key={x}>{x}</li>)}</ul>
       </section>
 
+      <section className="block" aria-labelledby="asked">
+        <h2 id="asked">Related questions</h2>
+        <p className="small muted">Answered by us, from the papers on this page.</p>
+        {t.asked.map((x) => <div key={x.q} className="topic-asked"><h3>{x.q}</h3><p>{x.a}</p></div>)}
+      </section>
+
       <section className="block" aria-labelledby="records">
         <h2 id="records">The records behind this page</h2>
         {changed > 0 && <p className="note-card small"><strong>Something has changed.</strong> {changed} of these {records.length} records
@@ -93,6 +117,10 @@ export default async function TopicPage(props: { params: Promise<{ slug: string 
         <p className="small">These papers come from the <Link prefetch={false} href={`/library/${lib.slug}/`}>{lib.name} library</Link> ({lib.n_papers} papers).
           It does not hold every study on the question. This page was written with AI from the papers named here, mostly from their abstracts. It is a research preview.
           Found a mistake? <Link prefetch={false} href="/contact/">Tell us</Link>.</p>
+      </section>
+      <section className="block" aria-labelledby="cite">
+        <h2 id="cite">Cite this page</h2>
+        <HowToCite open pageName={t.question} note={`Updated ${longDate(t.updated)}. To support a finding, cite the papers, not this page.`} />
       </section>
       <UpdatesLine />
       <NextThree steps={[

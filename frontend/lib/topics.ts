@@ -4,10 +4,17 @@
 // one). Titles, years, links and each record's status are read from the data when the site is built, never typed here.
 export interface TopicPaper { wid: string; quote: string }
 export interface TopicSide { says: string; papers: TopicPaper[] }
+/** A figure with its source beside it. `value` is copied from the paper's stored abstract, character for character. */
+export interface TopicNumber { wid: string; value: string; what: string }
 export interface Topic {
   slug: string; library: string; question: string;
-  /** the short answer, also the page's search snippet */
+  /** 40 to 60 words that make sense on their own; its opening sentences are the page's search snippet */
   answer: string;
+  numbers: TopicNumber[];
+  /** up to three related questions, answered from the evidence on the page and nothing else */
+  asked: Array<{ q: string; a: string }>;
+  /** YYYY-MM-DD: when the page came out, and when its words last changed. Typed by hand, never the build date. */
+  published: string; updated: string;
   /** at least two groups of papers; the quoted papers may come from anywhere in the page's library */
   sides: TopicSide[];
   differ: string[]; unknown: string[];
@@ -19,7 +26,19 @@ export const TOPICS: Topic[] = [
   {
     slug: "ultra-processed-food-heart-disease", library: "ultra-processed-foods-health",
     question: "Is ultra-processed food linked to heart disease deaths?",
-    answer: "Many studies link them, but not all do. A 2021 review put heart disease deaths 66% higher, and all cardiovascular deaths 50% higher, in people who eat the most. Both figures seem to lean heavily on one US study. For cardiovascular deaths, a UK study of 126,842 people also found a link, and a study of 114,064 US health workers did not. All of them only observed people, so they cannot show cause.",
+    answer: "Many studies link ultra-processed food to more deaths from heart and blood-vessel disease, but not all do. A 2021 review put such deaths 50% higher in people who eat the most. A study of 114,064 US health workers found no link. All of these studies just observed people, so they cannot show that the food is the cause.",
+    published: "2026-12-31", updated: "2027-01-01",
+    numbers: [
+      { wid: "W4206793787", value: "HR = 1.50", what: "Cardiovascular deaths in people who eat the most, against those who eat the least: 50% higher. One US study seems to drive this figure." },
+      { wid: "W4206793787", value: "HR = 1.66", what: "Deaths from heart disease alone: 66% higher, from just two studies." },
+      { wid: "W4399654140", value: "126,842", what: "People in a UK study, followed for about nine years, that linked ultra-processed food to higher cardiovascular risk and deaths." },
+      { wid: "W4396779463", value: "74 563 women and 39 501 men", what: "US health workers followed for about three decades. No link with cardiovascular deaths was found." },
+    ],
+    asked: [
+      { q: "Is ultra-processed food proven to cause heart disease?", a: "No. Every study quoted on this page watched what people ate and what happened to them later. People who eat a lot of this food may differ in other ways, such as the quality of their whole diet. None of the papers here is a trial that changed people’s diets for years." },
+      { q: "Which ultra-processed foods show the strongest link?", a: "In the study of US health workers, ready-to-eat products made from meat, poultry and seafood, such as processed meat, showed the strongest links with deaths. That is one study, of one group of people." },
+      { q: "Is there a safe amount?", a: "The papers here do not give a limit. One 2024 review found about 5% more risk of cardiovascular death for each extra 50 g eaten a day. That is a link, not a limit." },
+    ],
     sides: [
       { says: "High intake goes with more cardiovascular deaths or disease", papers: [
         { wid: "W4392600894", quote: "convincing evidence (class I) supported direct associations between greater ultra-processed food exposure and higher risks of incident cardiovascular disease related mortality (risk ratio 1.50, 95% confidence interval 1.37 to 1.63; GRADE=very low)" },
@@ -52,7 +71,19 @@ export const TOPICS: Topic[] = [
   {
     slug: "moderate-drinking-live-longer", library: "moderate-drinking-health",
     question: "Do moderate drinkers live longer?",
-    answer: "Heavier drinking is linked to a higher risk of death. For light and moderate drinking, studies disagree. Many, including one of 918,529 US adults, saw lower death rates than in people who do not drink. A large review that corrected for unfair comparisons found no significant benefit, and genetic evidence from men in China found no protection.",
+    answer: "Studies disagree on whether moderate drinkers live longer. Many find lower death rates than in people who do not drink. But a 2023 review of 107 studies, which corrected for unfair comparisons, found no significant benefit, and genetic evidence from men in China found no protection. Heavier drinking is linked to more deaths.",
+    published: "2026-12-31", updated: "2027-01-01",
+    numbers: [
+      { wid: "W4379742257", value: "918,529", what: "US adults followed for about 12.7 years. Light and moderate drinkers died less often than people who had never drunk." },
+      { wid: "W2311763102", value: "RR = 0.86", what: "Risk of death in low-volume drinkers before correcting for unfair comparisons: 14% lower." },
+      { wid: "W2311763102", value: "RR = 0.97", what: "The same risk after correcting for who counts as a non-drinker and for study quality: no longer a significant difference." },
+      { wid: "W4362475462", value: "4 838 825", what: "People in the 107 studies of the 2023 review. Low or moderate daily drinking was not significantly linked to the risk of death." },
+    ],
+    asked: [
+      { q: "Why do drinkers look healthier than non-drinkers in some studies?", a: "Partly because of who counts as a non-drinker. Some people stop drinking because they are ill, and counting them as non-drinkers makes drinkers look healthier than they are. In the 2016 review, the apparent benefit was no longer significant after correcting for this and for study quality." },
+      { q: "Is there a safe amount of alcohol?", a: "A 2018 worldwide study, which weighed illness and injury as well as deaths, put the amount that minimises health loss at zero. Studies of deaths alone are more mixed. None of the papers quoted here is a trial, so where harm begins is not known exactly." },
+      { q: "Is the risk the same for men and women?", a: "Not in the 2023 review: it found that risk rose at lower amounts for women than for men. The genetic evidence from China comes from men, because few women in that study drank." },
+    ],
     sides: [
       { says: "Lower death rates in drinkers, mostly light or moderate ones", papers: [
         { wid: "W4379742257", quote: "Compared with lifetime abstainers, current infrequent, light, or moderate drinkers were at a lower risk of mortality from all causes" },
@@ -87,7 +118,19 @@ export const TOPICS: Topic[] = [
   {
     slug: "moderate-drinking-colorectal-cancer", library: "moderate-drinking-health",
     question: "Does moderate drinking raise the risk of colorectal cancer?",
-    answer: "Heavy drinking is linked to more colorectal cancer. For light and moderate drinking, large studies disagree, and the differences are small. A study of 23 million Koreans and a review of 139 studies of alcohol and cancer link even light drinking to a higher risk, though in the Korean study the rise was in men, not women. An analysis pooling 16 studies found slightly lower odds at up to two drinks a day. None of these studies can prove cause.",
+    answer: "Heavy drinking is linked to more colorectal cancer. For light and moderate drinking, large studies disagree and the differences are small. A study of 23 million Koreans found a slightly higher risk, while an analysis pooling 16 studies found slightly lower odds at up to two drinks a day. None of these studies can prove cause.",
+    published: "2026-12-31", updated: "2027-01-01",
+    numbers: [
+      { wid: "W2764196955", value: "23,323,730", what: "Korean adults followed for a median of 5.4 years. Even light drinking was linked to a higher risk of colorectal cancer." },
+      { wid: "W2943631130", value: "0.92", what: "Odds ratio at up to two drinks a day, against people who drank very little or nothing: 8% lower odds." },
+      { wid: "W2943631130", value: "1.25", what: "Odds ratio at more than three drinks a day: 25% higher odds." },
+      { wid: "W4387972962", value: "139 cohort studies", what: "Studies in the 2023 review, which linked light drinking to a higher risk of this cancer." },
+    ],
+    asked: [
+      { q: "Does one drink a day raise the risk of bowel cancer?", a: "The large studies here do not agree. The Korean study links even one drink a day to a slightly higher risk, with the rise seen in men and not in women. The analysis of 16 studies found slightly lower odds at up to two drinks a day. Both differences are small." },
+      { q: "How much does heavy drinking raise it?", a: "In the analysis of 16 studies, more than three drinks a day went with 25% higher odds of colorectal cancer. Two to three drinks a day showed no clear difference." },
+      { q: "Does the type of drink matter?", a: "It is not known. In one small Greek study, red wine went with lower odds, clearly in men but not in women. It asked 250 people who already had cancer about the past year, so memory may have affected the answers." },
+    ],
     sides: [
       { says: "Higher risk, even with light drinking", papers: [
         { wid: "W4387972962", quote: "Light alcohol consumption was significantly associated with higher risks of esophageal, colorectal, and breast cancers." },
@@ -120,7 +163,18 @@ export const TOPICS: Topic[] = [
   {
     slug: "saturated-fat-heart-disease", library: "diet-and-mortality",
     question: "Does saturated fat cause heart disease?",
-    answer: "Cutting it seems to lower the combined risk of heart and blood-vessel events, but the effect on heart disease alone is less clear. A Cochrane review found 17% fewer cardiovascular events with less saturated fat (12 trials, 53,758 people), and little or no effect on deaths. Reviews of trials disagree about heart disease itself, and what people eat instead may matter.",
+    answer: "Eating less saturated fat seems to lower the combined risk of heart and blood-vessel events: a Cochrane review of trials found 17% fewer. The effect on heart disease alone is less clear, because reviews of trials disagree, and the Cochrane review found little or no effect on deaths. What people eat instead may matter too.",
+    published: "2026-12-31", updated: "2027-01-01",
+    numbers: [
+      { wid: "W1600958960", value: "17%", what: "Fewer cardiovascular events of all kinds with less saturated fat, in 12 trials with 53,758 people." },
+      { wid: "W2097226936", value: "19%", what: "Fewer heart disease events when polyunsaturated fat replaced saturated fat, in eight trials with 13,614 people." },
+      { wid: "W2340016801", value: "1.13", what: "Risk ratio for deaths from heart disease in the 2016 re-analysis, with a range from 0.83 to 1.54: no sign of a benefit." },
+    ],
+    asked: [
+      { q: "Does cutting saturated fat help people live longer?", a: "The Cochrane review of trials found little or no effect on deaths. It did find fewer cardiovascular events of all kinds taken together." },
+      { q: "Does it matter what replaces it?", a: "Papers disagree. The American Heart Association paper says that swapping it for polyunsaturated oil lowered cardiovascular disease, and that swapping it for refined carbohydrates and sugars did not. The Cochrane review found no significant difference between polyunsaturated fat and carbohydrate." },
+      { q: "Why do reviews of trials disagree?", a: "They count different trials and different things. A trial in Minnesota is in the 2010 review and the 2016 re-analysis, and was left out by the Cochrane review and the American Heart Association. Some count all cardiovascular events, others heart disease alone." },
+    ],
     sides: [
       { says: "Less saturated fat, or replacing it, goes with less disease", papers: [
         { wid: "W1600958960", quote: "reducing dietary saturated fat reduced the risk of combined cardiovascular events by 17% (risk ratio (RR) 0.83; 95% confidence interval (CI) 0.70 to 0.98, 12 trials, 53,758 participants of whom 8% had a cardiovascular event, I² = 67%, GRADE moderate-quality evidence)" },
@@ -153,7 +207,19 @@ export const TOPICS: Topic[] = [
   {
     slug: "is-ego-depletion-real", library: "ego-depletion",
     question: "Is ego depletion real?",
-    answer: "With the short tasks most studies use, the effect looks tiny or absent. Three projects run in many labs to test it, with 2,141, 1,775 and 3,531 people, found effects of 0.04, 0.10 and 0.06, and just the 0.10 was statistically significant. A 2025 project used a harder task of 30 to 40 minutes with 2,078 people and found 0.31 to 0.35. We found no separate repeat of that in our library.",
+    answer: "Ego depletion, the idea that self-control weakens after use, looks tiny or absent with the short tasks most studies use. Three projects run in many labs found effects of 0.04, 0.10 and 0.06. A 2025 project with a harder task of 30 to 40 minutes found 0.31 to 0.35, and our library holds no separate repeat.",
+    published: "2026-12-31", updated: "2027-01-01",
+    numbers: [
+      { wid: "W2499154041", value: "d = 0.04", what: "Effect in the 2016 project: 23 labs, 2,141 people. The range included zero." },
+      { wid: "W3014898655", value: "d = 0.10", what: "Effect in the 2020 project: 12 labs, 1,775 people. Small, and statistically significant." },
+      { wid: "W3119325546", value: "d = 0.06", what: "Effect in the 2021 project: 36 labs, 3,531 people. Not significant." },
+      { wid: "W4415250348", value: "d = 0.31 to 0.35", what: "Effect in the 2025 project: 2,078 people and a demanding task of 30 to 40 minutes." },
+    ],
+    asked: [
+      { q: "What is ego depletion?", a: "The idea that self-control gets weaker after you use it, so that one hard task leaves less for the next. Most studies test it with a tiring task followed by a second task that needs self-control." },
+      { q: "Why did older studies find a larger effect?", a: "Studies that find nothing are published less often. A 2010 review found an average effect of 0.62. A 2014 re-analysis of its data corrected for this and could not tell the effect from zero." },
+      { q: "Does a longer task make a difference?", a: "Perhaps. The 2025 project used 30 to 40 minutes and found a clear effect. But a 2023 study of 180 people found weaker grip endurance after a 10-minute task and not after 5 or 20 minutes, so longer does not simply mean more." },
+    ],
     sides: [
       { says: "Little or no effect", papers: [
         { wid: "W3119325546", quote: "Confirmatory tests found a nonsignificant result ( d = 0.06)." },
@@ -187,7 +253,19 @@ export const TOPICS: Topic[] = [
   {
     slug: "is-willpower-a-limited-resource", library: "ego-depletion",
     question: "Is willpower a limited resource?",
-    answer: "The evidence for a supply that runs out is weak and disputed. Early papers proposed one, perhaps blood glucose. A 2015 set of meta-analyses challenged the idea, though supporters reject that analysis. Three large projects run in many labs found little or no drop in self-control after a short tiring task. A 2025 project found a drop after a long one, but tiring is not proof that a supply ran out.",
+    answer: "The evidence that willpower is a supply that runs out is weak and disputed. Early papers proposed one, but three large projects run in many labs found little or no drop in self-control after a short tiring task. A 2025 project found a drop after a long one, but tiring is not proof that a supply ran out.",
+    published: "2026-12-31", updated: "2027-01-01",
+    numbers: [
+      { wid: "W2499154041", value: "d = 0.04", what: "Drop in self-control after a short tiring task in the 2016 project: 23 labs, 2,141 people. The range included zero." },
+      { wid: "W3014898655", value: "d = 0.10", what: "The same kind of test in 2020: 12 labs, 1,775 people. Small, and statistically significant." },
+      { wid: "W3119325546", value: "d = 0.06", what: "The same kind of test in 2021: 36 labs, 3,531 people. Not significant." },
+      { wid: "W4415250348", value: "d = 0.31 to 0.35", what: "The 2025 project: 2,078 people and a demanding task of 30 to 40 minutes." },
+    ],
+    asked: [
+      { q: "Does sugar restore willpower?", a: "The evidence here is thin and disputed. A 2007 paper reported that self-control uses up blood glucose. In a 2014 experiment with 70 people, a sugary drink did not undo the effect of a tiring task." },
+      { q: "Does it matter whether you believe willpower is limited?", a: "Studies disagree. Experiments published in 2010 found that people who saw self-control as not limited showed no drop after a tiring task. A 2023 repeat of one of them with 187 people did not find this, and nor did the project in 36 labs." },
+      { q: "If it is not a supply, why does self-control slip?", a: "One proposal, from a 2011 paper, is that the brain has enough resources and spends them on what matters most to the person. That is an argument with predictions to test, not a finished answer." },
+    ],
     sides: [
       { says: "Self-control uses up a limited supply", papers: [
         { wid: "W3124686", quote: "A program of laboratory studies suggests that self-control depends on a limited resource, akin to energy or strength." },
@@ -223,7 +301,19 @@ export const TOPICS: Topic[] = [
   {
     slug: "does-growth-mindset-work", library: "growth-mindset",
     question: "Does growth mindset work?",
-    answer: "For school grades, very little on average. A 2022 review of 63 studies (97,672 students) found a tiny effect that was no longer significant after correcting for possible unpublished results. Some large US trials do find gains for lower-achieving students: about 0.1 of a grade point in a national trial, and 2.8 percentage points where teachers gave the lessons. Large trials in Argentina and Indonesia found no gain in achievement or exam scores.",
+    answer: "Growth mindset lessons raise school grades very little on average. A 2022 review of 63 studies found a tiny effect that was no longer significant after correcting for possible unpublished results. Some large US trials do find gains for lower-achieving students, while large trials in Argentina and Indonesia found no gain in achievement or exam scores.",
+    published: "2026-12-31", updated: "2027-01-01",
+    numbers: [
+      { wid: "W4308060187", value: "0.05", what: "Average effect on achievement across 63 studies with 97,672 students. Not significant after correcting for possible unpublished results." },
+      { wid: "W4308060187", value: "0.02", what: "The same effect in the six highest-quality studies: not significant." },
+      { wid: "W4282843755", value: "2.81 grade percentage points", what: "Gain for struggling students in a US trial where teachers gave the lessons: 1,996 students, 50 teachers." },
+      { wid: "W4410037146", value: "−0.01 to +0.065", what: "Range of effects in the strongest of 24 randomised trials: none to very small." },
+    ],
+    asked: [
+      { q: "Who gains from growth mindset lessons?", a: "Lower-achieving students, in some US trials. A national trial found a gain of about 0.1 of a grade point for them, and a 2022 trial found 2.8 percentage points for struggling students. The 2022 review, though, found that no factor suggested by the theory made a significant difference." },
+      { q: "Why do studies of growth mindset disagree?", a: "Quality and authorship may explain part of it. In the 2022 review, the six highest-quality studies together showed no significant effect, and authors with a financial interest in good results reported larger effects. Defenders of the theory reply that effects differ between people and settings." },
+      { q: "Has it worked outside the United States?", a: "Not for test results in the two large trials quoted here. Programmes in Argentina and Indonesia did not raise achievement or exam scores. In Indonesia some study habits and social skills shifted, measured weeks after the programme ended." },
+    ],
     sides: [
       { says: "Little or no effect on achievement", papers: [
         { wid: "W4308060187", quote: "We conclude that apparent effects of growth mindset interventions on academic achievement are likely attributable to inadequate study design, reporting flaws, and bias." },
@@ -260,7 +350,19 @@ export const TOPICS: Topic[] = [
   {
     slug: "social-media-teen-mental-health", library: "social-media-teen-mental-health",
     question: "Does social media cause mental health problems in teens?",
-    answer: "It has not been shown here. Large reviews mostly find a very small link between time on social media and symptoms such as anxiety and depression. Others range from a clearer link, above all in girls, to no support for harm, and a link does not show which causes which. Experiments that cut use disagree, and most of those here tested undergraduates or young adults, not younger teens.",
+    answer: "Social media has not been shown to cause mental health problems in teens. Large reviews mostly find a very small link with symptoms such as anxiety and depression, though some find a clearer one, above all in girls. A link does not show which causes which, and experiments that cut use disagree.",
+    published: "2026-12-31", updated: "2027-01-01",
+    numbers: [
+      { wid: "W7221031988", value: "r = .08", what: "Link between social media use and depression in 12 studies, where 1 would be a perfect match. For anxiety it was 0.093, in five studies." },
+      { wid: "W4399969066", value: "1 094 890 adolescents", what: "Young people in the 143 studies of a 2024 review. Among those with mental health conditions, the link with time spent was 0.08." },
+      { wid: "W4224326984", value: "OR = 1.72", what: "Odds of depression symptoms in girls with more time on social media: 72% higher. In boys the figure was 1.20, or 20% higher." },
+      { wid: "W7238754392", value: "close to 95%", what: "Young adults who did not keep to their social media limits in the last study of a 2026 paper, which found no benefit from limits." },
+    ],
+    asked: [
+      { q: "Does cutting down on social media improve mental health?", a: "Experiments disagree. Two that set daily limits saw depression fall more in the group that cut use over three weeks. A 2026 paper with four studies of young adults found no benefit, and many people did not keep to the limits. Most of these tested undergraduates or young adults, not younger teens." },
+      { q: "Are girls more affected than boys?", a: "Some papers suggest so. One 2022 review found a stronger link with depression symptoms in girls than in boys, and a 2022 re-analysis points the same way. A study of 25,629 pupils in Greater Manchester found no link over time in either." },
+      { q: "Which comes first, the use or feeling worse?", a: "It is not known. A study of 11,876 US children found that a rise in a child’s own use came before slightly more depressive symptoms. The Greater Manchester study found no such pattern. Young people who feel worse may also use it more." },
+    ],
     sides: [
       { says: "A link with worse mental health, from very small to moderate", papers: [
         { wid: "W7221031988", quote: "Twelve studies examined depression outcomes (pooled r = .08, 95% CIs [0.04, 0.11]), and five studies examined anxiety (pooled r = 0.093, 95% CIs [0.059, 0.126]), showing very small linear effects." },
@@ -301,7 +403,18 @@ export const TOPICS: Topic[] = [
   {
     slug: "screen-time-anxiety-teens", library: "social-media-teen-mental-health",
     question: "Does screen time cause anxiety in teens?",
-    answer: "It has not been shown. Young people with more screen time do report more anxiety: a 2026 review pooling 17 studies of ages 6 to 19 found 40% higher odds. But most of that evidence measures both at the same moment. Studies that follow young people over time find a small link or none, and a 2021 review of 35 of them found a small link with later depression but not enough evidence of one with anxiety.",
+    answer: "Screen time has not been shown to cause anxiety in teens. Young people with more screen time do report more anxiety, but most of that evidence measures both at the same moment. Studies that follow young people over time find a small link or none, and the trials we quote tested older people.",
+    published: "2026-12-31", updated: "2027-01-01",
+    numbers: [
+      { wid: "W7214684264", value: "OR 1.40", what: "Odds of anxiety with more screen time, pooled from 17 studies of ages 6 to 19: 40% higher. Mostly measured at one moment." },
+      { wid: "W3139313496", value: "Thirty-five studies", what: "Studies over time in a 2021 review. It found a small link with later depression, and not enough evidence of one with anxiety." },
+      { wid: "W4409709971", value: "4058 adolescents", what: "Australian teenagers. Screen time and anxiety went together when measured at the same time, and not a year later." },
+    ],
+    asked: [
+      { q: "How many hours of screen time are too many?", a: "The papers here do not give a limit. The 2026 review saw the odds of anxiety rise gradually with more screen time, with no clear cut-off, and its authors say this does not show that screens cause anxiety." },
+      { q: "Could anxiety lead to more screen time?", a: "It could. The authors of the Australian study suggest the link may run both ways. In a Norwegian study of 23,790 teenagers, a large part of the link between screens and mental health seemed to come from shared genetic risk." },
+      { q: "Would cutting screen time lower anxiety?", a: "For teenagers this is not known. In distressed people aged 17 to 25, limiting social media lowered anxiety more than in a comparison group. In undergraduates, anxiety fell in both groups." },
+    ],
     sides: [
       { says: "More screen time goes with more anxiety", papers: [
         { wid: "W7214684264", quote: "Greater screen exposure was associated with higher odds of anxiety, supporting a graded pattern without a discrete threshold." },
@@ -337,7 +450,19 @@ export const TOPICS: Topic[] = [
   {
     slug: "is-stereotype-threat-real", library: "stereotype-threat",
     question: "Is stereotype threat real?",
-    answer: "If it is, it looks small in real tests. Early experiments found that reminders of a stereotype lowered scores for Black students on a verbal test and for girls and women in maths, and pooled analyses from 2008 and 2009 support an effect. A registered study of 2,064 Dutch students found no effect on girls, and a 2019 review puts the effect in real testing between negligible and small. This page is mainly about those groups, not older people or immigrants.",
+    answer: "If stereotype threat is real, it looks small in real tests. Early experiments found that reminders of a stereotype lowered scores for Black students and for girls and women in maths. But a registered study of 2,064 Dutch students found no effect on girls, and a 2019 review puts the effect in real testing between negligible and small.",
+    published: "2026-12-31", updated: "2027-01-01",
+    numbers: [
+      { wid: "W2170594921", value: "|.26|", what: "Average effect across experiments in the 2008 review." },
+      { wid: "W2946059574", value: "d = -.14", what: "Average effect in the 2019 review, in conditions likely in real testing." },
+      { wid: "W2914817272", value: "N = 2064", what: "Dutch students in a registered study, which found no effect on girls’ maths." },
+      { wid: "W2113118428", value: "931 students", what: "School students in three studies that found no effect on girls’ maths." },
+    ],
+    asked: [
+      { q: "What is stereotype threat?", a: "The idea that being at risk of confirming a negative stereotype about your group can lower how well you do, for example on a test." },
+      { q: "Does it lower girls’ and women’s maths scores?", a: "Pooled experiments from 2008 found an effect in women. Two later sets of studies with school students, 931 and 2,064 of them, found none in girls." },
+      { q: "Does this page cover older people or immigrants?", a: "No. It is mainly about Black students, girls and women. A result for one group may not hold for another." },
+    ],
     sides: [
       { says: "Stereotype threat lowers performance", papers: [
         { wid: "W2170594921", quote: "Women experienced smaller performance decrements than did minorities when tests were difficult: mean ds = |.36| and |.43|, respectively." },

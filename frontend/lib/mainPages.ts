@@ -31,7 +31,7 @@ export function mainPages(): MainPage[] {
     ...librarySlugs().map((s) => ({ path: `/library/${s}/`, changed: changed.get(s) })),
     ...getBriefs().map((b) => ({ path: `/briefs/${b.slug}/` })),
     ...getFindings().map((f) => ({ path: `/findings/${f.slug}/` })),
-    ...TOPICS.map((t) => ({ path: `/topics/${t.slug}/` })),
+    ...TOPICS.map((t) => ({ path: `/topics/${t.slug}/`, changed: t.updated })),
     ...records,
   ];
 }

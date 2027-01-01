@@ -8,7 +8,7 @@ import CrumbsLd from "../components/CrumbsLd";
 
 export const metadata: Metadata = pageMeta({
   title: "Short answers where studies disagree", path: "/topics/",
-  description: "Ten questions people often ask about food, alcohol, screens and psychology, and what the papers in our library found, in their own words, with links.",
+  description: "Questions people often ask about food, alcohol, screens and psychology, and what the papers in our library found, in their own words, with links.",
 });
 
 export default function TopicsPage() {

@@ -75,6 +75,16 @@ export function clipTitle(s: string, n: number): string {
 const VERDICT = /\b(genuine|genuinely|settled|resolved|confirmed|validated)\b/i;
 export const usable = (s: string | null | undefined): s is string => Boolean(s && s.trim() && !VERDICT.test(s));
 
+/** The opening sentences of `s` that fit a search snippet whole. When they fill less than about half of it, the text is clipped instead. */
+export function openingSentences(s: string, n = 158): string {
+  let out = "";
+  for (const one of s.match(/[^.?!]+(?:[.?!](?!\s|$)[^.?!]*)*[.?!]/g) ?? [s]) {
+    if ((out + one).trim().length > n) break;
+    out += one;
+  }
+  return out.trim().length >= 90 ? out.trim() : clip(s, n);
+}
+
 /** `body` clipped so that `tail`, which is never cut, still fits a search snippet. */
 export function withTail(body: string, tail: string, n = 158): string {
   const own = clip(body, n - tail.length - 2);

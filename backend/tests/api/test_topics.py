@@ -70,3 +70,33 @@ def test_our_words_are_marked_and_the_check_is_named(slug):
     body = _text(re.sub(r"<script.*?</script>", "", _page(slug), flags=re.S))
     assert body.count("Our summary") == 3
     assert "checked by AI" in body and "not by a person" in body and "research preview" in body
+
+
+@pytest.mark.parametrize("slug", SLUGS)
+def test_the_answer_stands_on_its_own_and_related_questions_are_few(slug):
+    page = _page(slug)
+    answer = _text(re.search(r'<p class="topic-answer">(.*?)</p>', page, re.S).group(1))
+    assert 40 <= len(answer.split()) <= 60, len(answer.split())
+    assert not re.search(r"\b(this page|here|quoted above)\b", answer, re.I), answer
+    asked = re.findall(r'<div class="topic-asked"><h3>(.*?)</h3><p>(.*?)</p></div>', page, re.S)
+    assert 1 <= len(asked) <= 3 and all(q.endswith("?") and a for q, a in asked)
+
+
+@pytest.mark.parametrize("slug", SLUGS)
+def test_every_key_number_is_in_its_papers_abstract_and_links_to_it(slug):
+    page = _page(slug)
+    items = re.findall(r'<li><strong data-number="(W\d+)">(.*?)</strong>(.*?)</li>', page, re.S)
+    assert items
+    for wid, value, rest in items:
+        assert any(_text(value) in a for a in _abstracts(wid)), (wid, _text(value))
+        assert f'href="/paper/{wid}/"' in rest, wid
+
+
+@pytest.mark.parametrize("slug", SLUGS)
+def test_the_page_says_when_it_was_updated_and_how_to_cite_it(slug):
+    page = _page(slug)
+    article = next(d for d in (json.loads(m) for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S)) if d["@type"] == "Article")
+    assert article["datePublished"] <= article["dateModified"]
+    shown = re.search(r'Updated (?:<!-- -->)?<time dateTime="([\d-]+)"', page).group(1)
+    assert shown == article["dateModified"]
+    assert "Cite this page" in page

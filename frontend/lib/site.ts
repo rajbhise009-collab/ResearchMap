@@ -14,6 +14,8 @@ export interface SiteConfig {
   affiliation: string;
   repoUrl: string;
   repoIsPublic: boolean;
+  /** The site's own accounts elsewhere, for search engines. Only accounts we run. */
+  profiles?: string[];
   siteUrl: string;
   vercelHost: string;
   /** A form for asking for a free brief; empty = briefs are by invitation. */

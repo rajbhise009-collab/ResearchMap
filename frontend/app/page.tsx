@@ -99,7 +99,9 @@ export default function Landing() {
   return (
     <div className="home lp">
       <JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: site.siteName, alternateName: ["Research Map", "research-map.com"], url: `${SITE_URL}/`,
-        description: "Find research questions nobody has answered yet: open questions, apparent disagreements and recurring limits across the papers of one subject, each traced to its source." }} />
+        description: "Find research questions nobody has answered yet: open questions, apparent disagreements and recurring limits across the papers of one subject, each traced to its source.", publisher: { "@id": `${SITE_URL}/#organization` } }} />
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: site.siteName, url: `${SITE_URL}/`, logo: `${SITE_URL}/icon-512.png`,
+        email: site.contactEmail, sameAs: [...(site.repoIsPublic ? [site.repoUrl] : []), ...(site.profiles ?? [])] }} />
 
       {/* ---- 1. hero: the lead message, one action, and one real disagreement under it ---- */}
       <section className="lp-hero" aria-labelledby="home-h1">
