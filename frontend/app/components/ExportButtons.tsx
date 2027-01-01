@@ -14,8 +14,8 @@ export default function ExportButtons({ name, rows }: { name: string; rows: () =
   };
   return (
     <span className="export-btns" role="group" aria-label="Export what is shown">
-      <button type="button" className="btn btn-quiet" onClick={() => go("csv")}>Export CSV</button>
-      <button type="button" className="btn btn-quiet" onClick={() => go("json")}>JSON</button>
+      <button type="button" className="btn btn-quiet" data-act="exported" onClick={() => go("csv")}>Export CSV</button>
+      <button type="button" className="btn btn-quiet" data-act="exported" onClick={() => go("json")}>JSON</button>
     </span>
   );
 }

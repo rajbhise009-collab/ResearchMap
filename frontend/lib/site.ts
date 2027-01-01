@@ -24,6 +24,8 @@ export interface SiteConfig {
   updatesFormField?: string;
   /** The service's name, shown beside the form and on /privacy. */
   updatesProvider?: string;
+  /** Count a few actions (lib/action-events.ts). Needs a hosting plan that takes custom events; the privacy page follows this switch. */
+  actionEvents?: boolean;
 }
 
 export const site: SiteConfig = config as SiteConfig;

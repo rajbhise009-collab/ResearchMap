@@ -160,7 +160,7 @@ export default function SearchResults({ gaps, libSlug, libName, query, readMore 
               {lx.names.map((n) => <option key={n} value={labelKey(n)}>{n}</option>)}
             </Select>
           </label>
-          <span className="res-share"><button type="button" className="cite-btn" onClick={copySearchLink}>Copy link to this search</button></span>
+          <span className="res-share"><button type="button" className="cite-btn" data-act="shared" onClick={copySearchLink}>Copy link to this search</button></span>
         </div>
         {GROUPS.map((grp) => {
           const items = shown.filter((r) => r.group === grp.id);

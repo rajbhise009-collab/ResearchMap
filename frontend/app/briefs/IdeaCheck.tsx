@@ -65,8 +65,8 @@ export default function IdeaCheck() {
           onKeyDown={(e) => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) { e.preventDefault(); void run(text); } }} />
         <p id="idea-private" className="idea-private"><strong>This runs in your browser. Your text is not sent to ResearchMap or to any AI service.</strong></p>
         <p className="idea-actions">
-          <button type="button" className="btn btn-primary" disabled={state === "busy"} onClick={() => void run(text)}>{state === "busy" ? "Checking…" : "Check this idea"}</button>
-          <button type="button" className="btn btn-quiet" onClick={() => { setText(EXAMPLE); void run(EXAMPLE); }}>Try an example</button>
+          <button type="button" className="btn btn-primary" data-act="idea_check_used" disabled={state === "busy"} onClick={() => void run(text)}>{state === "busy" ? "Checking…" : "Check this idea"}</button>
+          <button type="button" className="btn btn-quiet" data-act="idea_check_used" onClick={() => { setText(EXAMPLE); void run(EXAMPLE); }}>Try an example</button>
         </p>
       </>)}
       <p id="idea-how" className="small muted">It matches your words with the words in our papers. It does not judge the idea. Use the terms papers use, such as
@@ -167,10 +167,10 @@ function Actions({ found, href }: { found: Found; href: (r: ResultRow) => string
   };
   return (
     <p className="idea-actions idea-export">
-      <button type="button" className="cite-btn" onClick={() => void copy()}>Copy the results</button>
-      <button type="button" className="cite-btn" disabled={!found.papers.length} onClick={() => void save("bib")}>BibTeX</button>
-      <button type="button" className="cite-btn" disabled={!found.papers.length} onClick={() => void save("ris")}>RIS</button>
-      <button type="button" className="cite-btn" onClick={() => window.print()}>Print</button>
+      <button type="button" className="cite-btn" data-act="exported" onClick={() => void copy()}>Copy the results</button>
+      <button type="button" className="cite-btn" data-act="exported" disabled={!found.papers.length} onClick={() => void save("bib")}>BibTeX</button>
+      <button type="button" className="cite-btn" data-act="exported" disabled={!found.papers.length} onClick={() => void save("ris")}>RIS</button>
+      <button type="button" className="cite-btn" data-act="exported" onClick={() => window.print()}>Print</button>
     </p>
   );
 }

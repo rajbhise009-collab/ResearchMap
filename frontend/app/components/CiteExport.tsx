@@ -50,7 +50,7 @@ export function BibtexButtons({ papers, filename, heading }: {
     <div className="cite-actions">
       <button
         type="button"
-        className="cite-btn"
+        className="cite-btn" data-act="exported"
         onClick={async () => {
           toast("Copied BibTeX");
           const ok = await copy(bib);
@@ -62,14 +62,14 @@ export function BibtexButtons({ papers, filename, heading }: {
       </button>
       <button
         type="button"
-        className="cite-btn"
+        className="cite-btn" data-act="exported"
         onClick={() => { toast("Downloading the .bib file"); downloadText(filename, "application/x-bibtex", bib); }}
       >
         Download .bib
       </button>
       <button
         type="button"
-        className="cite-btn"
+        className="cite-btn" data-act="exported"
         onClick={() => downloadText(filename.replace(/\.bib$/, "") + ".ris",
                                     "application/x-research-info-systems", papersToRis(papers))}
       >
@@ -77,7 +77,7 @@ export function BibtexButtons({ papers, filename, heading }: {
       </button>
       <button
         type="button"
-        className="cite-btn"
+        className="cite-btn" data-act="exported"
         onClick={async () => {
           toast("Copied as Markdown");
           const ok = await copy(papersToMarkdown(papers, heading, canonicalPageUrl() || undefined));
@@ -102,7 +102,7 @@ export function CsvDownload({ headers, rows, filename }: {
   return (
     <button
       type="button"
-      className="cite-btn"
+      className="cite-btn" data-act="exported"
       onClick={() => downloadText(filename, "text/csv", toCsv(headers, rows))}
     >
       Download .csv
@@ -148,14 +148,14 @@ export function HowToCite({ pageName, note }: {
         {note && <p className="small muted">{note}</p>}
         <button
           type="button"
-          className="cite-btn"
+          className="cite-btn" data-act="exported"
           onClick={async () => { flash((await copy(cite)) ? "Citation copied." : BLOCKED); }}
         >
           Cite
         </button>{" "}
         <button
           type="button"
-          className="cite-btn"
+          className="cite-btn" data-act="exported"
           onClick={async () => { flash((await copy(canonicalPageUrl())) ? "Link copied." : BLOCKED); }}
         >
           Share

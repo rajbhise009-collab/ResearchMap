@@ -19,8 +19,12 @@ export default function Privacy() {
       <ul>
         <li><strong>Page views, through Vercel Web Analytics.</strong> When this site is served
           from its public host, Vercel records which pages were viewed, roughly which country
-          the visit came from, and the browser and device type. It does not use cookies and does
-          not identify or follow you across sites.</li>
+          the visit came from, the site that linked here, and the browser and device type. It does not use cookies and does
+          not identify or follow you across sites. Anything after the page&rsquo;s own address, such as the words of an old
+          search link, is cut off first; only the library&rsquo;s name is kept.</li>
+        {site.actionEvents && <li><strong>A few actions, through the same service.</strong> We count how often people use search or the idea check,
+          open a library, a question, a source paper or a suggested next page, export, share, or send the updates form. We record the name of
+          the action, the kind of page and, for a library, its name. Never what you type, your email address, or which paper or question it was.</li>}
         <li><strong>Your email address, only if you ask for updates.</strong> It is used to send
           them and for nothing else. {UPDATES_FORM
             ? <>The form on <a href="/updates/">Email updates</a>, which also stands near the end of topic pages, question pages

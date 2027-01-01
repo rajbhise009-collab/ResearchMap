@@ -16,6 +16,7 @@ export default function CopyLink({ path, label = "Share" }: { path: string; labe
       <a
         href={path}
         className="cite-btn copy-link"
+        data-act="shared"
         onClick={async (e) => {
           e.preventDefault();
           toast("Link copied");
