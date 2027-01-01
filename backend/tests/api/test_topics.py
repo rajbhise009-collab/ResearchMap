@@ -100,3 +100,21 @@ def test_the_page_says_when_it_was_updated_and_how_to_cite_it(slug):
     shown = re.search(r'Updated (?:<!-- -->)?<time dateTime="([\d-]+)"', page).group(1)
     assert shown == article["dateModified"]
     assert "Cite this page" in page
+
+
+@functools.cache
+def _held_dois() -> frozenset[str]:
+    files = [*DATA.glob("library/*/paper/W*.json"), *DATA.glob("paper/W*.json")]
+    return frozenset(re.sub(r"^https?://doi\.org/", "", (json.loads(f.read_text()).get("doi") or "").lower()) for f in files) - {""}
+
+
+@pytest.mark.parametrize("slug", SLUGS)
+def test_a_study_we_mention_but_do_not_quote_has_its_link(slug):
+    page = _page(slug)
+    assert not re.search(r"\]\((?:W\d|http)", re.sub(r"<script.*?</script>", "", page, flags=re.S)), "a link left as text"
+    block = re.search(r'aria-labelledby="also">(.*?)</section>', page, re.S)
+    for item in re.findall(r"<li>(.*?)</li>", block.group(1), re.S) if block else []:
+        [href] = re.findall(r'href="([^"]+)"', item)
+        outside = "Not in our library." in _text(item)
+        assert href.startswith("https://doi.org/10.") if outside else (OUT / href.strip("/") / "index.html").exists(), href
+        assert not outside or href.removeprefix("https://doi.org/").lower() not in _held_dois(), f"{href} is in our library"
