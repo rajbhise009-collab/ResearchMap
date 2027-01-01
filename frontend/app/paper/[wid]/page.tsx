@@ -1,7 +1,7 @@
 import "../../components/pages.css";   // styles for every page except home (first paint)
 import type { Metadata } from "next";
 import {
-  allPaperWidsAcrossLibraries, ownersOf, paperPageTitles, primaryOwner, readFromLibrary,
+  allPaperWidsAcrossLibraries, namesakePapers, ownersOf, paperPageTitles, primaryOwner, readFromLibrary,
 } from "../../../lib/data";
 import { pageMeta, clipTitle, usable, withTail, TITLE_MAX } from "../../../lib/meta";
 import { recordsOfPaper, isCountedStatus, firstRecords, type LinkedRecord } from "../../../lib/related";
@@ -59,7 +59,7 @@ export async function generateMetadata(props: { params: Promise<{ wid: string }>
   const title = p.title || params.wid;
   const tail = lib.not_advice_note
     ? "Research-literature analysis, not dietary or medical advice." : "";
-  const claim = p.claims?.map((c) => c.text).find(usable);
+  const claim = namesakePapers().has(params.wid) ? undefined : p.claims?.map((c) => c.text).find(usable);
   // who and when come first: two papers with almost the same title or finding still get a snippet of their own
   const who = p.authors?.[0], n = Math.max(p.n_authors ?? 0, p.authors?.length ?? 0), when = p.year ? ` (${p.year})` : "";
   const by = who ? `${who}${n > 1 ? " and others" : ""}${when}` : `This ${p.year ? `${p.year} ` : ""}paper`;

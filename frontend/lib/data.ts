@@ -267,3 +267,17 @@ export function paperPageTitles(clipFn: (s: string, n: number) => string, max: n
   const sameYear = repeats((r) => dated(r).toLowerCase());
   return _paperTitles = new Map(rows.map((r) => [r.wid, !same(r) ? r.title : sameYear(r) ? tagged(r, r.wid) : dated(r)]));
 }
+
+let _namesakes: Set<string> | undefined;
+/** Papers that share a first author, a year and the opening words of their first finding with another paper: their search
+ *  snippet gives the title instead, so that the two differ. */
+export function namesakePapers(): Set<string> {
+  if (_namesakes) return _namesakes;
+  const by = new Map<string, string[]>();
+  for (const wid of allPaperWidsAcrossLibraries()) {
+    const p = readFromLibrary<{ authors?: string[] | null; year?: number | string | null; claims?: Array<{ text: string }> }>(primaryOwner("paper", wid)!, `paper/${wid}.json`);
+    const k = `${p.authors?.[0]}|${p.year}|${p.claims?.[0]?.text.slice(0, 20) ?? wid}`;
+    by.set(k, [...(by.get(k) ?? []), wid]);
+  }
+  return _namesakes = new Set([...by.values()].filter((w) => w.length > 1).flat());
+}
