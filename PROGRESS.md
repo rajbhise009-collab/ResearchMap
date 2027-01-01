@@ -1,5 +1,13 @@
 # PROGRESS
 
+## Six more topic pages (2027-01-01)
+
+**Phase 6 (validation) is still outstanding.**
+
+- Six new questions in `frontend/lib/topics.ts`, written from stored abstracts. A separate AI check read every sentence and number against them; its fixes are in.
+- A topic page now counts only disagreements as "no longer stands", because these pages also link open questions and limits.
+- Four more (working from home, alcohol and dementia, red meat, a break from social media) wait in a draft for more evidence.
+
 ## Phone check of every page type (2027-01-01)
 
 **Phase 6 (validation) is still outstanding.**
@@ -42,16 +50,13 @@
   the same. Seventeen results that no page linked are listed on their library's page. Every page is now at most three clicks from home, and a test holds it.
 - The address of a paper merged into another (W4289438483) leads to the paper that was kept.
 
-## To fix after launch: a test that writes to the real data (2027-01-01)
+## Fixed: a test that wrote to the real data (2027-01-01)
 
 **Phase 6 (validation) is still outstanding.**
 
-- `backend/tests/api/test_disagreement_caveats.py` rewrites `data/domains/<library>/reasoning/retired.json` (seen in ml-fairness,
-  social-media-teen-mental-health and ultra-processed-foods-health). Two tests do it: `test_no_disagreement_card_with_a_summary_only_paper_lacks_a_caveat`
-  and `test_every_repeated_problem_card_carries_the_count_caveat`. They export to a temporary folder, but `write_multi_domain_snapshot()`
-  (`backend/app/api/multi_library_export.py`) still saves the registry of retired results in the repository.
-- Until it is fixed: after a test run, do not commit those files. Fix: let the export take the folder the registry is saved in, and have the tests pass
-  their own. Not fixed now, on purpose.
+- Two tests in `backend/tests/api/test_disagreement_caveats.py` rewrote `data/domains/<library>/reasoning/retired.json`. The export now takes the folder the
+  registry is saved in, and the tests pass their own. `backend/tests/conftest.py` fails the run if any test changes one of those files.
+- The About page and the README say that OpenAlex lists ResearchMap among the tools built on it, with the link. It is a listing, not an endorsement.
 
 ## What is counted (2027-01-01)
 

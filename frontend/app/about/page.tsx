@@ -28,6 +28,8 @@ export default function About() {
         appear to disagree. Each result links to the papers and sentences behind it.
       </p>
       <p>You can find {site.siteName} at <a href={`${SITE_URL}/`}>research-map.com</a>.</p>
+      <p>Listed on OpenAlex&apos;s <a href="https://help.openalex.org/how-to/tools-built-on-openalex/#research-data-and-evidence">Tools built on
+        OpenAlex page</a>. That is a listing, not an endorsement or a partnership.</p>
       <p className="trust-status">{NON_AFFILIATION}</p>
 
       <h2>Who made it, and why</h2>
