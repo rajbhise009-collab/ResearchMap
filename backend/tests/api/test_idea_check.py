@@ -51,7 +51,7 @@ const [pub, ideas] = process.argv.slice(2);
 let fetched = [];
 global.fetch = async (url) => { const f = path.join(pub, String(url).split("?")[0]); fetched.push(String(url));
   return { ok: fs.existsSync(f), status: 200, json: async () => JSON.parse(fs.readFileSync(f, "utf8")) }; };
-const { checkIdea, pickLibraries, FIT } = require("./idea.js");
+const { checkIdea, pickLibraries } = require("./idea.js");
 (async () => {
   const libs = JSON.parse(fs.readFileSync(path.join(pub, "data/libraries.json"), "utf8")).libraries;
   const out = {};
@@ -62,7 +62,7 @@ const { checkIdea, pickLibraries, FIT } = require("./idea.js");
       papers: (r.papers || []).map((x) => ({ wid: x.paper.wid, words: x.words })) };
   }
   const rule = (fit) => { const r = pickLibraries(["a", "b"].map((lib, i) => ({ lib, about: fit - i * 0.01, together: 1, matches: [] }))); return { edge: r.edge, picked: r.picked.map((p) => p.lib) }; };
-  out["edge rule"] = rule((FIT.edge + FIT.covers) / 2); out["covers rule"] = rule(FIT.covers * 1.5);
+  out["edge rule"] = rule(0.95); out["covers rule"] = rule(1.8);
   process.stdout.write(JSON.stringify(out));
 })();
 """
