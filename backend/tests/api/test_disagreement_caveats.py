@@ -48,7 +48,7 @@ def test_no_disagreement_card_with_a_summary_only_paper_lacks_a_caveat(slug, tmp
     """Regression: export the library for real (into a temporary folder) and
     check every disagreement card. One resting on a summary-only paper must
     carry a caveat panel, and that panel must say so."""
-    write_multi_domain_snapshot(slug, tmp_path)
+    write_multi_domain_snapshot(slug, tmp_path, registry_root=tmp_path)
     lib = tmp_path / "library" / slug
     entries = {f"openalex:{e['wid']}": e
                for e in json.loads((REPO / "data" / "domains" / slug / "prelabelled.json").read_text())["entries"]}
@@ -123,7 +123,7 @@ def test_every_repeated_problem_card_carries_the_count_caveat(slug, tmp_path):
     """Regression: export the library for real (into a temporary folder);
     every 'A problem several teams hit' card must carry the approved
     corpus-relative count caveat, with this library's own size."""
-    write_multi_domain_snapshot(slug, tmp_path)
+    write_multi_domain_snapshot(slug, tmp_path, registry_root=tmp_path)
     lib = tmp_path / "library" / slug
     n = len(json.loads((REPO / "data" / "domains" / slug / "prelabelled.json").read_text())["entries"])
     cards = [json.loads(f.read_text()) for f in sorted((lib / "opportunity").glob("*.json"))]

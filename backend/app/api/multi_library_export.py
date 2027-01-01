@@ -145,7 +145,7 @@ def _disagreement_caveats(paper_ids: list, entries: list[dict], opp_id: str) -> 
             for cv in _caveats("unresolved_contradictions", opp, supporting, None, len(entries))]
 
 
-def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
+def write_multi_domain_snapshot(slug: str, out_root: Path, registry_root: Path | None = None) -> dict:
     """Write a domain's snapshot under out_root/library/<slug>/. Reads
     from data/domains/<slug>/ prelabel + extractions + reasoning.
 
@@ -497,7 +497,7 @@ def write_multi_domain_snapshot(slug: str, out_root: Path) -> dict:
     _reg = retirement.load(slug)
     retirement.retire_dir(slug, paper_dir, _keep, "paper", reg=_reg)
     retirement.retire_dir(slug, opp_dir, _keep_opp, "result", reg=_reg, library_papers=len(entries))
-    retirement.save(slug, _reg)
+    retirement.save(slug, _reg, registry_root)   # a test passes its own folder, so the repository's record is left alone
     (lib_dir / "changes.json").write_text(json.dumps(retirement.changes(slug, _reg)))
     # Retraction flags (data/retractions.json, OpenAlex is_retracted): on the
     # flagged papers and every result built on them; nothing on the others.

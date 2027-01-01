@@ -138,3 +138,6 @@ Use the site's **Contact** page, or open an issue in this repository.
 [Semantic Scholar](https://www.semanticscholar.org),
 [Unpaywall](https://unpaywall.org), [Europe PMC](https://europepmc.org) and
 [arXiv](https://arxiv.org) for enrichment and open-access full text.
+
+Listed on OpenAlex's [Tools built on OpenAlex page](https://help.openalex.org/how-to/tools-built-on-openalex/#research-data-and-evidence).
+That is a listing, not an endorsement or a partnership.

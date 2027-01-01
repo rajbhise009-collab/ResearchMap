@@ -68,6 +68,18 @@ def _real_ledger_guard():
     assert before == after, f"a test modified a real spend file: {before} -> {after}"
 
 
+@pytest.fixture(autouse=True, scope="session")
+def _real_registry_guard():
+    """Fail the session if any test changed a library's record of retired results: an export into a temporary
+    folder once rewrote three of them (data/domains/<slug>/reasoning/retired.json)."""
+    files = sorted((REPO_ROOT / "data" / "domains").glob("*/reasoning/retired.json"))
+    before = _fingerprint(files)
+    yield
+    after = _fingerprint(files)
+    changed = [p for p in before if before[p] != after[p]]
+    assert not changed, f"a test rewrote the record of retired results: {changed}"
+
+
 @pytest.fixture(autouse=True)
 def _isolated_ledger(tmp_path, monkeypatch):
     """Never let a test write to the real data/spend_ledger.json or
