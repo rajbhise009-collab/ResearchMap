@@ -9,7 +9,7 @@ import { sourceYear } from "../../lib/survey";
 import QuestionsClient from "./QuestionsClient";
 
 export const metadata: Metadata = pageMeta({
-  title: "Questions",
+  title: "Open research questions and disagreements",
   description: "Every open question, disagreement and limitation ResearchMap tracks, each with a stable record, "
     + "a status in words and a dated history.",
   path: "/questions/",

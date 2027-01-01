@@ -8,7 +8,7 @@ import { defaultLibrary, libraryBundle, librarySlugs } from "../../lib/libraryBu
 import FollowChoice from "./FollowChoice";
 
 export const metadata = pageMeta({
-  title: "The library",
+  title: "The library: subjects and their papers",
   description: "What is in each library, how much of each paper was read, and how we checked our own work.",
   path: "/library/",
 });

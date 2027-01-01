@@ -10,7 +10,7 @@ import { shortDate } from "../components/StatusChange";
 // The meta description (search snippet) carries the non-affiliation notice;
 // the Open Graph and Twitter descriptions are left as they were.
 const aboutMeta = pageMeta({
-  title: "About",
+  title: "About: what this site is, and is not",
   description: `Who made ${site.siteName} and why, what it is and is not, how it works, and how to report an error.`,
   path: "/about/",
 });

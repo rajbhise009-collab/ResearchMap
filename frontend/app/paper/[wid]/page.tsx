@@ -60,11 +60,14 @@ export async function generateMetadata(props: { params: Promise<{ wid: string }>
   const tail = lib.not_advice_note
     ? "Research-literature analysis, not dietary or medical advice." : "";
   const claim = p.claims?.map((c) => c.text).find(usable);
+  // who and when come first: two papers with almost the same title or finding still get a snippet of their own
+  const who = p.authors?.[0], n = Math.max(p.n_authors ?? 0, p.authors?.length ?? 0), when = p.year ? ` (${p.year})` : "";
+  const by = who ? `${who}${n > 1 ? " and others" : ""}${when}` : `This ${p.year ? `${p.year} ` : ""}paper`;
   return { ...(hiddenPaper(params.wid) ? { robots: { index: false, follow: true } } : {}), ...pageMeta({
     title: paperPageTitles((s, n) => clipTitle(cleanTitle(s), n), TITLE_MAX).get(params.wid) ?? title, ownWords: true,
     // The title already names the paper, so the snippet says what it reports. The not-advice tail is never clipped.
-    description: withTail(claim ? `This ${p.year ? `${p.year} ` : ""}paper reports, as extracted: ${plain(claim)}`
-      : `Claims, stated limits and suggested next steps read from the ${p.abstract_only ? "abstract" : "full text"} of ${cleanTitle(title)}`,
+    description: withTail(claim ? `${by} ${who && n > 1 ? "report" : "reports"}, as extracted: ${plain(claim)}`
+      : `${by}: ${cleanTitle(title)}`,
       tail || `In the ${lib.name} library.`),
     path: `/paper/${params.wid}/`,
     librarySlug: lib.slug,

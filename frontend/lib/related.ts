@@ -1,5 +1,5 @@
 // Links between pages, worked out by code at build time from the question records: a paper's questions, a question's
-// closest neighbours, and the records a library page points to first. Nothing here is published as data or feeds a score.
+// closest neighbours, the records a library page points to first, and the results no record covers. Nothing here is published as data or feeds a score.
 import { getLibraries, readFromLibrary } from "./data";
 import { getRecord, getRecords, statusOf, type QuestionRecord, type RecordSummary, type StatusKey } from "./records";
 
@@ -77,4 +77,13 @@ export function firstRecords(slug: string, n = 9): LinkedRecord[] {
   const of = (s: StatusKey) => rows.filter((r) => statusOf(r) === s);
   const limits = of("limit").slice(0, 2), real = of("real").slice(0, n - limits.length);
   return [...real, ...of("open").slice(0, n - limits.length - real.length), ...limits].map(linked);
+}
+
+/** A library's results that no question record covers and that did not leave it: mostly method leads the AI check set aside. Their
+ *  pages stay open, so the library page lists them; they are not counted as results. */
+export function leadsWithoutRecord(slug: string): Array<{ slug: string; title: string }> {
+  const lib = getLibraries().libraries.find((l) => l.slug === slug)!;
+  const has = new Set(getRecords().map((r) => r.result_path?.split("/")[2]));
+  return readFromLibrary<{ items: Array<{ slug: string; consumer: { headline: string } }> }>(lib, "opportunities.json").items
+    .filter((o) => !has.has(o.slug)).map((o) => ({ slug: o.slug, title: o.consumer.headline }));
 }

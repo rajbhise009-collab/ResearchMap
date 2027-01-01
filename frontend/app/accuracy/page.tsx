@@ -8,7 +8,7 @@ import { pageMeta } from "../../lib/meta";
 import { getLibraries, siteTotals } from "../../lib/data";
 
 export const metadata: Metadata = pageMeta({
-  title: "Accuracy",
+  title: "Accuracy: what is measured, and what is not",
   description: "Every figure ResearchMap has measured about itself, read from its data: validation, audits, "
     + "lead stability, coverage, and what is not yet measured. Not yet validated.",
   path: "/accuracy/",

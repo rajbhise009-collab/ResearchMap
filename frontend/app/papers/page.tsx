@@ -6,7 +6,7 @@ import { FIRST_ROWS, mergePapers, pickPapers } from "../../lib/papersList";
 import type { PaperSummary } from "../../lib/types";
 
 export const metadata = pageMeta({
-  title: "Papers",
+  title: "All papers, and how much of each was read",
   description: "Every paper in every library, newest first, with what was read of each one. Filter by library, by what was read, or by words in the title.",
   path: "/papers/",
 });

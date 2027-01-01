@@ -72,7 +72,7 @@ def test_every_title_in_the_build_is_its_own():
 
 
 def test_result_and_record_descriptions_are_their_own():
-    for kind in ("q", "gap"):
+    for kind in ("q", "gap", "paper"):
         seen = collections.Counter(_meta(_page(kind, d.name), "description") for d in (OUT / kind).iterdir() if d.is_dir())
         assert [t for t, n in seen.items() if n > 1] == [], kind
 
@@ -144,3 +144,15 @@ def test_question_dates_in_the_sitemap_are_the_records_own():
     for r in _records():
         dates = [e["date"][:10] for e in json.loads((DATA / "questions" / f"{r['qid']}.json").read_text())["history"] if e["date"]]
         assert got.get(r["qid"], "")[:10] == (max(dates) if dates else ""), r["qid"]
+
+
+def test_every_page_is_at_most_three_clicks_from_home():
+    pages = {"/" + "".join(f"{p}/" for p in f.parent.relative_to(OUT).parts): f for f in OUT.rglob("index.html") if "404" not in f.parts}
+    depth, queue = {"/": 0}, collections.deque(["/"])
+    while queue:
+        at = queue.popleft()
+        for to in _links(pages[at].read_text()):
+            if to in pages and to not in depth:
+                depth[to] = depth[at] + 1
+                queue.append(to)
+    assert [p for p in pages if depth.get(p, 99) > 3] == []

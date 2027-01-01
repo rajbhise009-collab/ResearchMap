@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import re
 import time
 from pathlib import Path
 
@@ -50,3 +51,21 @@ def test_a_host_that_shows_programs_a_robot_check_is_never_called_broken(monkeyp
     monkeypatch.setattr(L, "get", lambda url, timeout=15: (200, "") if "doi.org" in url else (404, ""))
     got = L.check_links({"W1": {"doi": None, "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1/pdf/a.pdf"}, "W2": {"doi": None, "url": "https://x.test/a"}})
     assert got["W1"][0] == L.UNKNOWN and got["W2"][0] == L.BROKEN
+
+
+def test_the_dead_links_that_were_found_are_not_published():
+    fixes = json.loads((REPO / "data" / "link_fixes.json").read_text())
+    papers = L.papers()
+    for wid, fix in fixes["links"].items():
+        assert papers[wid]["url"] != fix["was"], wid            # the paper itself is still there
+    code = (REPO / "frontend" / "lib" / "doi.ts").read_text()
+    listed = set(re.findall(r'"(10\.[^"]+)"', code.split("UNREGISTERED_DOIS = new Set([")[1].split("]")[0]))
+    assert listed == set(fixes["unregistered_dois"].values())
+
+
+def test_a_replacement_link_is_used_only_while_openalex_gives_the_dead_one(monkeypatch):
+    from backend.app.corpus import paper_meta as M
+    monkeypatch.setattr(M, "_link_fixes", lambda: {"W1": {"was": "dead", "now": "alive"}, "W2": {"was": "dead", "now": None}})
+    oa = lambda url: {"open_access": {"is_oa": True, "oa_status": "gold", "oa_url": url}}
+    got = lambda w, url: M.for_paper(w, store={w: oa(url)})["oa_url"]
+    assert [got("W1", "dead"), got("W1", "new"), got("W2", "dead"), got("W3", "dead")] == ["alive", "new", None, "dead"]
