@@ -724,7 +724,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "ultra-processed-food-weight-gain", library: "ultra-processed-foods-health",
     question: "Does ultra-processed food make you gain weight?",
-    answer: "Small trials suggest that it can, but the rest of the diet matters. In one trial, nine men gained 1.1 kg more in a week on ultra-processed meals. In another, built on healthy eating guidelines, adults lost weight on both diets, but less on the ultra-processed one. Larger studies that follow people link this food to obesity.",
+    answer: "Small trials suggest that ultra-processed food can cause weight gain, but the rest of the diet matters. In one trial, nine men gained 1.1 kg more in a week on ultra-processed meals. In another, built on healthy eating guidelines, adults lost weight on both diets, but less on the ultra-processed one. Larger studies over time link this food to obesity.",
     published: "2027-01-01", updated: "2027-01-01",
     numbers: [
       { wid: "W4402529368", value: "1.1 kg more weight", what: "Extra weight gained in one week on ultra-processed meals. Nine Japanese men with overweight or obesity." },
@@ -856,7 +856,7 @@ export const TOPICS: Topic[] = [
     ],
     differ: [
       "Which studies are counted. The US nudge teams’ paper includes every trial they ran, good or bad. Reviews of published papers miss studies that found nothing and were never published. The 2021 review itself reports a moderate tilt towards positive results.",
-      "The dispute. A 2022 reply to the 2021 review, in the same journal, is titled “No evidence for nudging after adjusting for publication bias”. The journal also published a correction to the review that year. Our library holds neither, so the review’s average, d = 0.45, should be read with care.",
+      "The dispute. A 2022 reply to the 2021 review, in the same journal, is titled “No evidence for nudging after adjusting for publication bias”. The journal also published a correction to the review that year. This puts the review’s average, d = 0.45, in dispute. Our library holds neither paper, so their details are not given here.",
       "What the nudge is. Setting a default changes what happens if you do nothing. An email or a postcard only asks. The largest average quoted here, d = 0.68, is for defaults alone.",
       "Size. The trials in the US teams’ paper and the bank study have millions of people, so they can measure very small effects well.",
       "Percentages can mislead. In the Italian vaccine trial, 13.1% took a vaccine when an appointment was already made, against 9.9% when they had to book. That is 3.2 points, or a 32% rise. Both are right.",
@@ -911,7 +911,7 @@ export const TOPICS: Topic[] = [
       "Some days or every day. The large hybrid trial tested two days a week. The Indian and Japanese studies looked at the pandemic, when many people were at home all the time.",
       "Kind of work. As general background, call centre staff work mostly alone and their output is easy to count. The Indian staff were skilled professionals, and lost time to meetings and coordination.",
       "How productivity was measured. The hybrid trial and the Indian study used company records. The study of four Japanese firms used surveys, and so did the one from Bangladesh, with only 100 people found through social media.",
-      "Not all separate. The two Chinese trials, in 2014 and 2024 papers, share two authors, Nicholas Bloom and James Liang, so they are not fully independent of each other.",
+      "Not all separate. The two Chinese trials, in 2014 and 2024 papers, share two authors, Nicholas Bloom and James Liang, so they may not be fully independent of each other.",
       "Learning. In Japan, productivity at home rose by more than 10 percentage points in a year, partly because people got better at it and partly because those it suited kept doing it.",
     ],
     unknown: [
@@ -924,7 +924,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "social-media-break-mental-health", library: "social-media-teen-mental-health",
     question: "Does taking a break from social media help your mental health?",
-    answer: "A break from social media sometimes helps, in the short term. In several trials, mostly with students and young adults, one to three weeks with less of it led to fewer symptoms of depression or better well-being. But a 2026 paper with four studies could not repeat a well-known result, and none of these studies focused on young teenagers.",
+    answer: "A break from social media sometimes helps, in the short term. In several trials, mostly with young adults, one to three weeks with less of it eased symptoms of depression or improved well-being. But a 2026 paper with four studies could not repeat a well-known result, and many people broke the limits. None of these studies focused on young teenagers.",
     published: "2027-01-01", updated: "2027-01-01",
     numbers: [
       { wid: "W2899535553", value: "143 undergraduates", what: "US students told to limit three apps to 10 minutes each a day, or not, for three weeks. The limited group felt less lonely and less depressed. Anxiety and fear of missing out fell in both groups." },
@@ -972,7 +972,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "ageing-stereotypes-memory", library: "stereotype-threat",
     question: "Do negative stereotypes about ageing make memory worse?",
-    answer: "Reminders of negative stereotypes about ageing can lower memory scores in experiments. Older people who are told that memory fails with age do somewhat worse, on average, on some memory tests given soon afterwards, a 2017 review found. The effect is small to medium. Studies disagree on why it happens, and none shows lasting memory loss.",
+    answer: "Reminders of negative stereotypes about ageing can lower memory scores in experiments. Older people who are reminded that memory fails with age do somewhat worse, on average, on some memory tests given soon afterwards, a 2017 review found. The effect is small to medium. Studies disagree on why it happens, and none shows that stereotypes cause lasting memory loss.",
     published: "2027-01-01", updated: "2027-01-01",
     numbers: [
       { wid: "W2736458983", value: "d = 0.373", what: "Average drop in memory for events and word lists, pooled from 23 groups of older people." },
@@ -1027,7 +1027,7 @@ export const TOPICS: Topic[] = [
     answer: "AI chatbots do not reliably know when they are wrong. Tests of the language models behind them find that they are often too sure. In one test, ranges meant to hold the right answer 99% of the time held it 65% of the time. Larger models do better in some tests, and researchers have methods that catch some errors.",
     published: "2027-01-01", updated: "2027-01-01",
     numbers: [
-      { wid: "W4400047099", value: "at least 58% of the time", what: "How often ChatGPT 4 and other public models gave made-up answers to legal questions, in a 2024 study." },
+      { wid: "W4400047099", value: "at least 58% of the time", what: "How often ChatGPT 4 and other public models gave answers that did not match the legal facts, in a 2024 study." },
       { wid: "W7166176728", value: "worst: 0.127", what: "Average gap between how sure the worst of six models said it was and how often it was right, on medical questions. For the best it was 0.06. Zero would be perfect." },
       { wid: "W4406603696", value: "57 subjects and seven LLMs", what: "Models grew more sure when they reasoned first, and more so when their answer was wrong." },
       { wid: "W4389518784", value: "19.5% user queries", what: "Share of questions where ChatGPT made up something that could not be checked, in a 2023 test on chosen topics." },
