@@ -1284,6 +1284,7 @@ export const TOPICS: Topic[] = [
         { wid: "W2066004477", quote: "there were no differences in risk in the lower-intake categories" }] },
     ],
     also: [
+      { title: "Carcinogenicity of alcoholic beverages", year: 2007, url: "https://doi.org/10.1016/S1470-2045(07)70099-2", says: "The report of the WHO’s cancer agency, the IARC. Its working group counted breast cancer in women among the cancers that alcohol causes." },
       { title: "Review of Evidence on Alcohol and Health", year: 2025, url: "https://doi.org/10.17226/28582", says: "A report by the US National Academies. It concluded, with moderate certainty, that moderate drinking goes with more breast cancer than never drinking." },
       { title: "Alcoholic beverage consumption and female breast cancer risk: A systematic review and meta-analysis of prospective cohort studies", year: 2024, url: "https://doi.org/10.1111/acer.15493", says: "Breast cancer was 5% more common with half a standard drink a day, 10% with one, 18% with two and 22% with three, compared with not drinking." },
       { title: "Alcohol, tobacco and breast cancer: collaborative reanalysis of individual data from 53 epidemiological studies, including 58,515 women with breast cancer and 95,067 women without the disease", year: 2002, url: "https://doi.org/10.1038/sj.bjc.6600596", says: "The risk rose by 7.1% for each extra 10 g of alcohol a day, about one drink." },
@@ -1507,6 +1508,7 @@ export const TOPICS: Topic[] = [
     also: [
       { title: "Reducing Ultraprocessed Foods From the Diets of Patients With Depression", year: 2026, url: "https://doi.org/10.1001/jamapsychiatry.2026.2320", says: "A pilot trial with 20 adults with depression. Scores were lower in the four weeks with less ultra-processed food. It was small, and nobody was blind to the diet." },
       { title: "The association of ultra-processed food consumption with adult mental health disorders: a systematic review and dose-response meta-analysis of 260,385 participants", year: 2023, url: "https://doi.org/10.1080/1028415X.2022.2110188", says: "A review that found 11% more depression for each extra 10% of daily energy from ultra-processed food." },
+      { wid: "W4386887189", says: "More than 31,000 US nurses, followed for years. Those who ate the most had 34% more depression later, or 49% more when it was defined strictly." },
       { wid: "W4392600894", says: "A 2024 review of reviews graded the evidence for depression “highly suggestive”, its second-highest class, and the quality of that evidence as low." },
       { wid: "W4317508547", says: "Among 596 young Italian adults, those who ate the most had higher odds of depressive symptoms, even after the quality of the rest of the diet was taken into account. It asked them once." },
       { wid: "W4311728822", says: "A survey of 94,767 Brazilian pupils linked more kinds of ultra-processed food in a day with more frequent symptoms of poor mental health. It asked them once." },
@@ -1591,7 +1593,7 @@ export const TOPICS: Topic[] = [
       { wid: "W2546836975", value: "34,794 federal offenders", what: "People in a US study of one risk tool. A given score meant the same chance of re-arrest for Black and White people." },
       { wid: "W2546836975", value: "66 percent", what: "Share of the gap in average scores between Black and White people that came from criminal history, in the same study." },
       { wid: "W2599025709", value: "six kinds of fairness", what: "At least that many are found in a 2018 review. Some cannot be had together." },
-      { wid: "W2785011159", value: "137 features", what: "Used by COMPAS, a tool sold to US courts, according to this study. Its maker says six. A simple formula with two did about as well." },
+      { wid: "W2785011159", value: "137 features", what: "Used by COMPAS, a tool sold to US courts, according to this study. A simple formula with two did about as well." },
     ],
     asked: [
       { q: "What is COMPAS?", a: "A commercial tool that scores how likely a defendant is to commit another crime. In 2016 the news site ProPublica reported that it was biased against Black defendants. A [2017 paper](W2543774860) using the same kind of data found that 45% of Black defendants who did not reoffend were wrongly marked high risk, against 23% of White ones. Three researchers replied that the analysis was faulty. Much of the argument is about which measure of fairness to use." },
