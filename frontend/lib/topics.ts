@@ -1199,7 +1199,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "does-sugar-boost-willpower", library: "ego-depletion",
     question: "Does sugar boost willpower?",
-    answer: "Probably not as fuel. A well-known 2007 paper reported that self-control uses up blood sugar and that a sugary drink restores it. A 2014 test with 70 people found no effect of sugar, and two 2016 reviews found the evidence weak or against the idea. Rinsing the mouth with a sugary drink has helped in some experiments.",
+    answer: "Probably not as fuel. A well-known 2007 paper reported that self-control uses up blood sugar and that a sugary drink restores it. A 2014 test with 70 people found no effect of sugar, and two 2016 reviews found the evidence weak or against the idea. Rinsing the mouth with a sugary drink helped in some experiments but not others.",
     published: "2027-01-02", updated: "2027-01-02",
     numbers: [
       { wid: "W2134461388", value: "70 participants", what: "People in a 2014 experiment who drank sugar or an artificial sweetener between two self-control tasks. Sugar made no difference." },
@@ -1207,9 +1207,9 @@ export const TOPICS: Topic[] = [
       { wid: "W2000625275", value: "four studies", what: "In a 2014 paper that looked for the tiring effect itself, without sugar, and found no evidence of it." },
     ],
     asked: [
-      { q: "Does the brain run out of sugar when you use self-control?", a: "There is little sign of it. A 2007 paper reported that blood sugar fell after self-control tasks. A [2012 study](https://doi.org/10.1177/0956797612439069) with more precise measurements found that self-control did not use up more sugar. A 2011 paper argues that the brain has enough, and shares it out by what matters to the person." },
-      { q: "Why would a mouth rinse work if nobody swallows it?", a: "The authors of the 2012 mouth-rinse paper think the taste acts on the brain directly, as a signal and not as fuel. A [2016 review](https://doi.org/10.1016/j.appet.2016.07.021) found an effect of rinsing too, but with what it calls alarming signs that studies without an effect are missing." },
-      { q: "Should I eat something sweet before a hard task?", a: "The studies here do not show that it helps. They tested small groups for a few minutes in a laboratory, not work, study or diets." },
+      { q: "Does the brain run out of sugar when you use self-control?", a: "There is little sign of it. A 2007 paper reported that blood sugar fell after self-control tasks. A [2012 study](https://doi.org/10.1177/0956797612439069) with highly precise measurements found that self-control did not use up more sugar. A 2011 paper argues that the brain has enough, and shares it out by what matters to the person." },
+      { q: "Why would a mouth rinse work if nobody swallows it?", a: "The authors of the 2012 mouth-rinse paper think sugar in the mouth acts on the brain directly, as a signal and not as fuel. A [2016 review](https://doi.org/10.1016/j.appet.2016.07.021) found an effect of rinsing too, but with what it calls alarming signs that studies without an effect are missing." },
+      { q: "Should I eat something sweet before a hard task?", a: "The studies here do not settle it. They are laboratory tests, not tests of work, study or diets." },
     ],
     discuss: [
       "The 2007 paper measured blood sugar and behaviour. What else could explain why people did better after a sugary drink?",
@@ -1234,12 +1234,14 @@ export const TOPICS: Topic[] = [
       { title: "Beliefs about willpower determine the impact of glucose on self-control", year: 2013, url: "https://doi.org/10.1073/pnas.1313475110", says: "Sugar helped people who believe willpower is limited. It did nothing for people who believe it is not." },
       { title: "Motivational Versus Metabolic Effects of Carbohydrates on Self-Control", year: 2012, url: "https://doi.org/10.1177/0956797612439069", says: "Self-control did not use up more sugar. Rinsing the mouth with a sugary drink helped at once, without raising blood sugar." },
       { wid: "W2000625275", says: "Four experiments in 2014 tested whether one self-control task weakens the next, and found no evidence that it does." },
+      { title: "Sweet delusion. Glucose drinks fail to counteract ego depletion", year: 2014, url: "https://doi.org/10.1016/j.appet.2013.12.020", says: "Two experiments, with 70 and 115 people. Neither a sugary drink nor a sugary rinse helped." },
+      { title: "No effects of ingesting or rinsing sucrose on depleted self-control performance", year: 2016, url: "https://doi.org/10.1016/j.physbeh.2015.11.019", says: "40 adults aged 50 to 65. Neither swallowing nor rinsing sugar had a clear effect." },
     ],
     differ: [
       "What they tested. Some papers measured blood sugar, some gave people a drink, and some only had them rinse their mouths. A rinse that works speaks against sugar as fuel, because nothing is swallowed.",
       "Experiments against arguments. The 2011 and 2016 papers quoted here mostly reason from other people’s results. They are not new experiments.",
       "Size. The 2014 test had 70 people. That is enough to see a large effect and too few to rule out a small one.",
-      "Missing results. Both 2016 reviews saw signs that studies without an effect were not published, which makes the older results look stronger than they are.",
+      "Missing results. Both 2016 reviews warn that studies without an effect may be missing, one of them for mouth rinses. That would make the older results look stronger than they are.",
     ],
     unknown: [
       "Whether willpower gets tired at all in short tasks. Large projects found effects close to zero, and if there is little to restore, sugar has little to do.",
@@ -1250,17 +1252,17 @@ export const TOPICS: Topic[] = [
   {
     slug: "alcohol-breast-cancer", library: "moderate-drinking-health",
     question: "Does moderate drinking raise the risk of breast cancer?",
-    answer: "Most large studies say yes, by a small amount. Among 105,986 US nurses, women who had three to six drinks a week had 15% more breast cancer than those who drank none. A few small or older studies found no rise at low levels, and genetic studies have not confirmed the link. The studies only observe people.",
+    answer: "Most large studies say yes, by a small amount, and the WHO’s cancer agency lists alcohol as a cause. Among 105,986 US nurses, those who had three to six drinks a week had 15% more breast cancer than those who drank none. Genetic studies have not confirmed the link. Two older studies saw no rise at low levels.",
     published: "2027-01-02", updated: "2027-01-02",
     numbers: [
       { wid: "W2062112003", value: "relative risk, 1.15", what: "Breast cancer in US nurses who had 5 to 9.9 g of alcohol a day, about 3 to 6 drinks a week: 15% more than in those who drank none." },
-      { wid: "W1840074598", value: "1.23 (95% CI: 1.06-1.42)", what: "The same amount, 5 to 9.9 g a day, among 85,089 women of five ethnic groups in Hawaii and California: 23% more than in non-drinkers." },
+      { wid: "W1840074598", value: "1.23 (95% CI: 1.06-1.42)", what: "Breast cancer after the menopause. The same amount, 5 to 9.9 g a day, among 85,089 women of five ethnic groups in Hawaii and California: 23% more than in non-drinkers." },
       { wid: "W1852691788", value: "relative risk 1.13", what: "Cancers known to be related to alcohol in US women who had 5 to 14.9 g a day. Breast cancer drove the figure." },
       { wid: "W2170684582", value: "120 incident breast cancer cases", what: "The size of a Dutch study from 1989 that saw no rise with moderate drinking. The US studies above counted thousands." },
     ],
     asked: [
       { q: "Is one drink a day enough to raise the risk?", a: "Several large studies suggest a small rise. A [2024 review](https://doi.org/10.1111/acer.15493) of studies that followed women over time put it at about 10% for one standard drink of 10 g a day, and about 5% for half a drink. Such figures compare groups of women. They do not say what will happen to one person." },
-      { q: "Does it matter whether it is wine, beer or spirits?", a: "The papers here give no clear answer. A 2004 study of pre-menopausal women found the same pattern for every type. In women over 70 it linked more than six drinks a week of spirits with more breast cancer." },
+      { q: "Does it matter whether it is wine, beer or spirits?", a: "The papers here give no clear answer. A 2004 study found the same pattern for every type in pre-menopausal women. In women over 70 it linked more than six drinks a week of spirits with more breast cancer." },
       { q: "Do genetic studies agree?", a: "Not so far. Studies from [2020](https://doi.org/10.1016/j.cancergen.2020.06.001) and [2022](https://doi.org/10.1007/s10654-022-00886-1) used genes that go with drinking more and found no clear link with breast cancer. Their ranges were wide enough to hide a small effect. The 2022 study did find a link with problem drinking." },
     ],
     discuss: [
@@ -1287,17 +1289,18 @@ export const TOPICS: Topic[] = [
       { title: "Alcohol, tobacco and breast cancer: collaborative reanalysis of individual data from 53 epidemiological studies, including 58,515 women with breast cancer and 95,067 women without the disease", year: 2002, url: "https://doi.org/10.1038/sj.bjc.6600596", says: "The risk rose by 7.1% for each extra 10 g of alcohol a day, about one drink." },
       { title: "Alcohol consumption and risk of breast and ovarian cancer: A Mendelian randomization study", year: 2020, url: "https://doi.org/10.1016/j.cancergen.2020.06.001", says: "A genetic study with 122,977 breast cancer cases. It found no evidence that drinking causes breast cancer." },
       { title: "Alcohol consumption, blood DNA methylation and breast cancer: a Mendelian randomisation study", year: 2022, url: "https://doi.org/10.1007/s10654-022-00886-1", says: "Its review of earlier studies found 4% more risk for each 10 g a day. Its genetic test found no clear link with drinks per week, but one with problem drinking." },
-      { wid: "W2139046295", says: "A 2005 study found the strongest link in women whose genes make them break down alcohol fast." },
+      { wid: "W2139046295", says: "A 2005 study found the strongest link in women whose genes make them break down alcohol fast. The groups’ ranges overlap, so this could be chance." },
+      { title: "Alcohol consumption and risk of cancer: a Mendelian randomization analysis of four biobanks and consortium data", year: 2025, url: "https://doi.org/10.1186/s12916-025-04543-8", says: "A newer genetic study. It found no clear link with breast cancer, and its authors say genetic studies have limits of their own." },
     ],
     differ: [
       "Size. The Dutch study of 1989 had 120 women with breast cancer. The US nurses’ study had 7,690. A rise of 15% is too small to see in a study of a few hundred people.",
-      "What counts as moderate. The 2004 study saw a higher risk in pre-menopausal women only above 27 drinks a week. The nurses’ study saw one from about 3 to 6 drinks a week.",
+      "What counts as moderate. The 2004 study saw a higher risk in pre-menopausal women only above 27 drinks a week, but it compared them with light drinkers and had just 76 cases. The nurses’ study saw one from about 3 to 6 drinks a week.",
       "How the question was asked. The nurses reported their drinking up to nine times over 28 years. The 1989 study asked women who already had breast cancer to look back, which depends on memory.",
       "Overlap. Two of the papers that find a rise use some of the same US nurses, so they are not fully separate findings.",
       "Genes against questionnaires. Studies that ask people about drinking find a small rise. Genetic studies find no clear one, but their ranges include rises of about 20%.",
     ],
     unknown: [
-      "Whether light drinking is the cause. Women were not told how much to drink in any study quoted here.",
+      "How much light drinking adds. The WHO’s cancer agency counts alcohol as a cause, but women were not told how much to drink in any study quoted here.",
       "Whether the pattern matters. The nurses’ study linked binge drinking with more risk, whatever the total amount. The 2015 paper found no extra risk from it for cancer overall.",
     ],
     records: ["QQUT4YOR", "QKYX5FWT"],
@@ -1305,16 +1308,16 @@ export const TOPICS: Topic[] = [
   {
     slug: "alcohol-stroke-risk", library: "moderate-drinking-health",
     question: "Does moderate drinking prevent strokes?",
-    answer: "Probably not. Many studies that ask people about drinking find fewer strokes in light drinkers. A 2003 review found 17% fewer. But a study in China that also used genes found that stroke risk rises steadily with alcohol, and called the apparent protection largely non-causal. Studies agree that heavy drinking goes with more strokes.",
+    answer: "Probably not, but it is disputed. Many studies that ask people about drinking find fewer strokes in light drinkers: 17% fewer in a 2003 review. But a study in China that also used genes found that men’s stroke risk rises steadily with alcohol, and called the apparent protection largely non-causal. Most studies link heavy drinking with more strokes.",
     published: "2027-01-02", updated: "2027-01-02",
     numbers: [
       { wid: "W2045642258", value: "0.83 (95%, CI, 0.75-0.91)", what: "All strokes in people who had under 12 g of alcohol a day, about one drink, in a 2003 review: 17% fewer than in people who did not drink." },
       { wid: "W2045642258", value: "1.64 (95% confidence interval [CI], 1.39-1.93)", what: "All strokes with more than 60 g a day, in the same review: 64% more." },
-      { wid: "W2928401928", value: "512 715 adults", what: "People in the Chinese study. Light drinkers had fewer strokes by their own reports. By their genes, they did not." },
+      { wid: "W2928401928", value: "512 715 adults", what: "People in the Chinese study; 161,498 had their genes tested. Men who drank lightly had fewer strokes by their own reports, but not by their genes." },
       { wid: "W2928401928", value: "1·27, 1·13-1·43", what: "Ischaemic stroke, caused by a blocked vessel, for each extra 280 g a week predicted from men’s genes: 27% more." },
     ],
     asked: [
-      { q: "Why might light drinkers only look healthier?", a: "People who do not drink may have stopped because they were ill, and light drinkers may be better off in other ways. A 2022 Korean study that found 12% fewer ischaemic strokes in steady light drinkers says the link may not be causal for this reason." },
+      { q: "Why might light drinkers only look healthier?", a: "People who do not drink may have stopped because they were ill, and light drinkers may be better off in other ways. A 2022 Korean study that found 12% fewer ischaemic strokes in steady light drinkers says the link may not be causal, because sick people may avoid alcohol." },
       { q: "Are all kinds of stroke affected in the same way?", a: "No. Most strokes come from a blocked vessel, and some from a bleed. In the 2003 review, light drinking went with fewer strokes from blocked vessels, while bleeds rose steadily with alcohol. In the Chinese genetic results, both rose with alcohol, and bleeds rose more." },
       { q: "Does cutting down help heavy drinkers?", a: "It may. In the Korean study, people who went from heavy to light drinking had 17% fewer ischaemic strokes. They chose to cut down themselves, so other changes may have played a part." },
     ],
@@ -1338,19 +1341,20 @@ export const TOPICS: Topic[] = [
     ],
     also: [
       { wid: "W2787107952", says: "A 2018 analysis of 599,912 current drinkers found 14% more strokes for each extra 100 g of alcohol a week, with no clear safe level." },
-      { title: "Alcohol Intake as a Risk Factor for Acute Stroke: The INTERSTROKE Study", year: 2023, url: "https://doi.org/10.1212/WNL.0000000000201388", says: "12,913 people who had a stroke were compared with 12,935 who had not. Current drinking went with 14% higher odds of a stroke, and with 50% higher odds of a bleed in the brain." },
+      { title: "Alcohol Intake as a Risk Factor for Acute Stroke: The INTERSTROKE Study", year: 2023, url: "https://doi.org/10.1212/WNL.0000000000201388", says: "12,913 people who had a stroke were compared with 12,935 who had not. Current drinking went with 14% higher odds of a stroke, and with 50% higher odds of a bleed in the brain. Low intake had no clear link overall, and results differed by region." },
       { title: "Alcohol Consumption and Cardiovascular Disease", year: 2020, url: "https://doi.org/10.1161/CIRCGEN.119.002814", says: "A genetic study. People whose genes go with drinking more had more strokes." },
       { title: "Differing association of alcohol consumption with different stroke types: a systematic review and meta-analysis", year: 2016, url: "https://doi.org/10.1186/s12916-016-0721-4", says: "A review of 27 studies. Up to two drinks a day went with 8% to 10% fewer ischaemic strokes, and more than four a day with 14% more." },
       { wid: "W2080524419", says: "In a 2010 study of 390 patients, the risk of a stroke was 2.3 times as high in the hour after a drink." },
+      { wid: "W4411157681", says: "A 2025 statement from the American Heart Association. It says one or two drinks a day carry no risk of stroke or possibly a lower one, and three or more a day go with worse outcomes." },
     ],
     differ: [
       "How drinking was measured. Most studies asked people. The Chinese study also used two gene variants that make drinking unpleasant for some people. Genes are set before birth, so illness later in life cannot change them.",
       "Who counts as a non-drinker. Some studies mix people who never drank with people who stopped. If some stopped because they were ill, drinkers look healthier by comparison. The Northern Manhattan study found much the same when it compared drinkers with people who never drank.",
       "Which stroke. A study of men in Honolulu found no link with strokes from blocked vessels and a strong one with bleeds. A single figure for all strokes can hide that.",
-      "Who was studied. The Chinese genetic result is for men, because few women there drink. The 2012 US study followed 83,578 women, and did ask about drinking.",
+      "Who was studied. The Chinese genetic result is for men, because few women there drink. The 2012 US study followed 83,578 women, but it relied on what they said they drank.",
     ],
     unknown: [
-      "Whether the genetic result holds outside east Asia. The two gene variants it relies on are common there and rare elsewhere. A genetic study from 2020, mostly of other data, also linked more drinking with more strokes.",
+      "Whether the genetic result holds outside east Asia. The two gene variants it relies on are far more common there. A genetic study from 2020, mostly in people of European descent, also linked more drinking with more strokes.",
       "Whether women differ. In one large US study, strokes did not rise even at 30 to 45 g a day, but few women drank that much.",
     ],
     records: ["QHYGUGF5", "QCQAE2OB"],
@@ -1358,16 +1362,16 @@ export const TOPICS: Topic[] = [
   {
     slug: "salt-heart-disease", library: "diet-and-mortality",
     question: "Does eating less salt protect the heart?",
-    answer: "Eating less salt lowers blood pressure, and most reviews link high intake with more strokes and heart deaths. Whether very low intake is better for everyone is disputed: some studies see more deaths at both ends. In a large Chinese trial, swapping salt for a substitute with less sodium cut strokes by 14%.",
+    answer: "Eating less salt lowers blood pressure, and a 2013 review linked high intake with more strokes and deaths from heart disease. Whether very low intake is better is disputed: some studies see more deaths at both ends. In a large Chinese trial in people at high risk, a salt substitute with less sodium cut strokes by 14%.",
     published: "2027-01-02", updated: "2027-01-02",
     numbers: [
       { wid: "W2167945952", value: "risk ratio 1.24", what: "Strokes in adults who ate more sodium, against those who ate less, in a 2013 review: 24% more." },
-      { wid: "W2167945952", value: "1.32, 1.13 to 1.53", what: "Deaths from coronary heart disease, in the same review: 32% more with more sodium." },
+      { wid: "W2167945952", value: "1.32, 1.13 to 1.53", what: "Deaths from coronary heart disease, in the same review: 32% more with more sodium. The review found no clear link with deaths from any cause." },
       { wid: "W2125436925", value: "1.65 million", what: "Deaths from heart and blood-vessel disease in 2010 put down to sodium above 2.0 g a day, worldwide. This is a model, not a count." },
       { wid: "W2067949126", value: "217 deaths", what: "In a Finnish study of 2,807 adults with type 1 diabetes. Survival was worst in people with the highest and the lowest sodium." },
     ],
     asked: [
-      { q: "Has a trial shown that less salt prevents heart disease?", a: "For salt substitutes, yes, in one setting. A [2021 trial](https://doi.org/10.1056/NEJMoa2105675) in 600 Chinese villages gave half of them salt with a quarter of the sodium chloride replaced by potassium chloride. Strokes, major heart events and deaths were all lower. For advice to eat less salt, a [2014 review](https://doi.org/10.1002/14651858.CD009217.pub3) of eight trials found no clear effect on deaths." },
+      { q: "Has a trial shown that less salt prevents heart disease?", a: "For salt substitutes, yes, in China. A [2021 trial](https://doi.org/10.1056/NEJMoa2105675) in 600 Chinese villages gave half of them salt with a quarter of the sodium chloride replaced by potassium chloride. Strokes, major heart events and deaths were all lower. An earlier [2014 review](https://doi.org/10.1002/14651858.CD009217.pub3) of eight trials of salt advice or substitutes found no clear effect on deaths." },
       { q: "Can you eat too little salt?", a: "It is disputed. A Finnish study of people with type 1 diabetes, and a [2016 analysis](https://doi.org/10.1016/S0140-6736%2816%2930467-6) of 133,118 people, found more risk at low levels too. Both judged people’s intake from urine. People who are ill may eat less, which can make a low intake look harmful." },
       { q: "Is a salt substitute safe for everyone?", a: "Not for everyone. The extra potassium can be dangerous for people with kidney disease, and a [2026 review](https://doi.org/10.1186/s12916-026-04635-z) says doctors should check for that before they recommend one." },
     ],
@@ -1378,7 +1382,7 @@ export const TOPICS: Topic[] = [
       "A model says 1.65 million deaths are due to salt. Which assumptions would you want to see?",
     ],
     sides: [
-      { says: "Less salt goes with fewer strokes and heart deaths", papers: [
+      { says: "Less salt goes with fewer strokes or deaths", papers: [
         { wid: "W2167945952", quote: "Lower sodium intake is also associated with a reduced risk of stroke and fatal coronary heart disease in adults. The totality of evidence suggests that most people will likely benefit from reducing sodium intake." },
         { wid: "W2169859718", quote: "After multivariable adjustment, higher sodium intake was associated with increased all-cause mortality (hazard ratio [HR], 1.20; 95% confidence interval [CI], 1.03-1.41 per 1000 mg/d)" },
         { wid: "W1989332101", quote: "high sodium intake is strongly and independently associated with an increased risk of cardiovascular disease and all-cause mortality in overweight persons" },
@@ -1395,13 +1399,15 @@ export const TOPICS: Topic[] = [
       { title: "Urinary sodium excretion, blood pressure, cardiovascular disease, and mortality: a community-level prospective epidemiological cohort study", year: 2018, url: "https://doi.org/10.1016/S0140-6736(18)31376-X", says: "Communities in 18 countries. Sodium went with more heart disease and strokes only where people had more than 5 g a day." },
       { title: "Reduced dietary salt for the prevention of cardiovascular disease", year: 2014, url: "https://doi.org/10.1002/14651858.CD009217.pub3", says: "A review of eight trials that lasted at least six months. It found no clear effect on deaths, and weak evidence of fewer heart and vessel events." },
       { title: "Effects of salt substitutes on clinical outcomes: a systematic review and meta-analysis", year: 2022, url: "https://doi.org/10.1136/heartjnl-2022-321332", says: "Salt substitutes went with 11% fewer deaths and 11% fewer heart and vessel events." },
+      { wid: "W2528889533", says: "Several full-day urine samples per person, and a median of 24 years of follow-up. Deaths rose steadily with sodium, with no sign of harm at low intake. The group told to cut salt had 15% fewer deaths, which could be chance." },
+      { title: "Salt substitution and salt-supply restriction for lowering blood pressure in elderly care facilities: a cluster-randomized trial", year: 2023, url: "https://doi.org/10.1038/s41591-023-02286-8", says: "48 care homes in China. A salt substitute went with 40% fewer heart and vessel events, but no clear change in deaths. Supplying less salt changed nothing." },
     ],
     differ: [
       "How salt was measured. Studies that collect all the urine of a day, more than once, find a steady rise in risk with sodium. Studies that estimate it from one morning sample tend to find risk at both ends.",
       "Illness can come first. People who are already ill may eat less, so low intake can look harmful when it is not the cause. Studies differ in how well they allow for this.",
       "Who was studied. The Finnish study looked at people with type 1 diabetes, and its authors say their results do not show cause. The 1999 US study found a link only in people who were overweight.",
       "Sodium or potassium. Salt substitutes lower one and raise the other. The Chinese trial cannot say how much each did.",
-      "Advice against a swap. Telling people to eat less salt lowers their intake only a little. Changing the salt itself, as in the Chinese trial, needs less effort from them.",
+      "Advice against a swap. In the 2014 review, advice to eat less salt lowered blood pressure only a little in people without high blood pressure. Changing the salt itself, as in the Chinese trial, needs less effort from people.",
     ],
     unknown: [
       "Whether a salt substitute would prevent as many strokes elsewhere. The 2026 review says the evidence on deaths and heart events comes mostly from the one Chinese trial, in people who add a lot of salt at home.",
@@ -1412,7 +1418,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "do-vegetarians-live-longer", library: "diet-and-mortality",
     question: "Do vegetarians live longer?",
-    answer: "The evidence is mixed. Among 73,308 US Adventists, vegetarians were 12% less likely to die in about six years. Large studies in the UK, Germany and Australia found no clear difference in deaths overall. Vegetarians do tend to have less heart disease, and the quality of a plant-based diet seems to matter.",
+    answer: "The evidence is mixed. Among 73,308 US Adventists, vegetarians (some ate fish or a little meat) were 12% less likely to die in about six years. Large studies in the UK and Australia found no clear difference in deaths overall. Vegetarians do tend to have less heart disease, and the quality of a plant-based diet seems to matter.",
     published: "2027-01-02", updated: "2027-01-02",
     numbers: [
       { wid: "W2154622069", value: "0.88 (95% CI, 0.80-0.97)", what: "Deaths in vegetarians against non-vegetarians in a US study of Adventists: 12% fewer." },
@@ -1423,7 +1429,7 @@ export const TOPICS: Topic[] = [
     asked: [
       { q: "Is a vegetarian diet better for the heart?", a: "It often looks that way. A 2017 review found 25% less coronary heart disease in vegetarians. But a [UK study](https://doi.org/10.1136/bmj.l4897) of 48,188 people that found less heart disease also found 20% more strokes in vegetarians. A [2023 review](https://doi.org/10.1007/s00394-022-02942-8) found no clear link with strokes either way." },
       { q: "Is every plant-based diet healthy?", a: "No. Studies of US health workers score plant foods as healthy, such as whole grains, vegetables and nuts, or less healthy, such as sweet drinks and refined grains. More of the healthy ones went with fewer deaths, and more of the others with more." },
-      { q: "Do vegans live longer than vegetarians?", a: "The study of Adventists cannot tell. Its figure for vegans was 15% fewer deaths than in non-vegetarians, but the range included no difference. Few people in these studies were vegan." },
+      { q: "Do vegans live longer than vegetarians?", a: "Nobody knows yet. In the 2013 study of Adventists, vegans had 15% fewer deaths than non-vegetarians, but the range included no difference. A [2024 update](https://doi.org/10.1016/j.ajcnut.2024.07.028) did find fewer deaths in vegans than in non-vegetarians. Few people in these studies were vegan." },
     ],
     discuss: [
       "Adventists are often non-smokers and drink little. How does that make a study of them more useful, and how less?",
@@ -1445,10 +1451,11 @@ export const TOPICS: Topic[] = [
     also: [
       { title: "Mortality in vegetarians and comparable nonvegetarians in the United Kingdom", year: 2016, url: "https://doi.org/10.3945/ajcn.115.119461", says: "60,310 people, 20,324 of them vegetarian. Deaths overall were similar in vegetarians and regular meat eaters." },
       { title: "Vegetarian diet and all-cause mortality: Evidence from a large population-based Australian cohort - the 45 and Up Study", year: 2017, url: "https://doi.org/10.1016/j.ypmed.2016.12.044", says: "243,096 people followed for about six years. It found no clear difference in deaths between vegetarians and others." },
-      { title: "Cause-specific and all-cause mortalities in vegetarian compared with those in nonvegetarian participants from the Adventist Health Study-2 cohort", year: 2024, url: "https://doi.org/10.1016/j.ajcnut.2024.07.028", says: "A longer look at the Adventists. Vegetarians had 11% fewer deaths at age 65. At 85 there was no clear difference." },
+      { title: "Cause-specific and all-cause mortalities in vegetarian compared with those in nonvegetarian participants from the Adventist Health Study-2 cohort", year: 2024, url: "https://doi.org/10.1016/j.ajcnut.2024.07.028", says: "A longer look at the Adventists. Vegetarians had 11% fewer deaths at age 65. At 85 there was no clear difference, and more older vegetarians died of stroke and dementia." },
       { title: "Risks of ischaemic heart disease and stroke in meat eaters, fish eaters, and vegetarians over 18 years of follow-up: results from the prospective EPIC-Oxford study", year: 2019, url: "https://doi.org/10.1136/bmj.l4897", says: "UK vegetarians had less heart disease than meat eaters, and 20% more strokes." },
       { title: "Vegetarian and vegan diets and the risk of cardiovascular disease, ischemic heart disease and stroke: a systematic review and meta-analysis of prospective cohort studies", year: 2023, url: "https://doi.org/10.1007/s00394-022-02942-8", says: "Vegetarians had 15% less heart and blood-vessel disease. The link with strokes was not clear." },
       { wid: "W7252272218", says: "A 2026 study of 203,275 US health workers: healthy plant-based diets went with less heart disease, whether or not they held a lot of ultra-processed food." },
+      { title: "Vegetarian diet and likelihood of becoming centenarians in Chinese adults aged 80 y or older: a nested case-control study", year: 2026, url: "https://doi.org/10.1016/j.ajcnut.2025.101136", says: "Among 5,203 people over 80, vegetarians had 19% lower odds of reaching 100. The link was clear only in people who were underweight." },
     ],
     differ: [
       "Who vegetarians are compared with. The German study compared them with other health-conscious people and saw no difference between the two. Both groups had far fewer deaths than the general population, so lifestyle may explain much of it.",
@@ -1466,13 +1473,13 @@ export const TOPICS: Topic[] = [
   {
     slug: "ultra-processed-food-depression", library: "ultra-processed-foods-health",
     question: "Does ultra-processed food cause depression?",
-    answer: "Nobody has shown that it does. People who eat more ultra-processed food do report more depression: about 22% more later on, in a 2022 review. But low mood may also change what people eat, and other parts of life may affect both. A 2026 pilot trial with 20 patients points the same way but was too small to settle it.",
+    answer: "Nobody has shown that it does. People who eat the most ultra-processed food have more depression later: about 32% more in a 2024 review of six studies. But low mood may also change what people eat, and other parts of life may affect both. A 2026 pilot trial with 20 patients points the same way but was too small.",
     published: "2027-01-02", updated: "2027-01-02",
     numbers: [
       { wid: "W4283277309", value: "hazard ratio: 1.22, 95%CI 1.16 to 1.28", what: "Later depression in people who ate more of this food, in a 2022 review: 22% more. Only two studies that followed people stood behind it." },
       { wid: "W2935870862", value: "1.21 (95% confidence interval = 1.15-1.27)", what: "New depressive symptoms in French adults for each extra 10% of this food in the diet: 21% more." },
       { wid: "W4361297402", value: "odds ratio 1.31; 95% CI 1.04-1.64", what: "Repeated depressive symptoms in the fifth of British civil servants who ate the most of it: 31% higher odds." },
-      { wid: "W4384303375", value: "1.22 (1.13-1.31), 1.13 (1.05-1.22), and 1.26 (1.17-1.36)", what: "Diagnosed depression in 183,474 people in a UK study, for those who ate the most. The three figures measure the food by servings, by energy and by weight." },
+      { wid: "W4384303375", value: "1.22 (1.13-1.31), 1.13 (1.05-1.22), and 1.26 (1.17-1.36)", what: "New depression diagnoses in a UK study of 183,474 people, for those who ate the most. The three figures measure the food by servings, by energy and by weight." },
     ],
     asked: [
       { q: "Can depression make people eat more ultra-processed food?", a: "It may. A 2026 study of 6,639 Australian pupils found links in both directions at first. After it allowed for sleep and screen time, only one stayed: more of this food went with more symptoms later. Adults may differ." },
@@ -1491,24 +1498,26 @@ export const TOPICS: Topic[] = [
         { wid: "W2935870862", quote: "Overall, UPF consumption was positively associated with the risk of incident depressive symptoms" },
         { wid: "W4361297402", quote: "high intakes of ultra-processed foods were associated with increased odds of recurrent depressive symptoms" },
         { wid: "W4384303375", quote: "Our findings revealed that UPF consumption is associated with depression or anxiety." },
-        { wid: "W4368362908", quote: "Higher ultra-processed food intake at baseline was associated with subsequent elevated psychological distress as an indicator of depression at follow-up." }] },
-      { says: "That does not show the food is the cause", papers: [
+        { wid: "W4368362908", quote: "Higher ultra-processed food intake at baseline was associated with subsequent elevated psychological distress as an indicator of depression at follow-up." },
+        { wid: "W7252671545", quote: "Higher prior and cumulative UPF consumption were associated with increased risk of depressive and anxiety symptoms across adolescence" }] },
+      { says: "A link is not proof of a cause", papers: [
         { wid: "W7252560017", quote: "do not establish that processing itself or individual ingredients cause depression" },
-        { wid: "W4377030171", quote: "The present study precludes any causal conclusions." },
-        { wid: "W7252671545", quote: "Greater cumulative depressive and anxiety symptoms were associated with modestly higher subsequent UPF consumption, although effects weakened over time." }] },
+        { wid: "W4377030171", quote: "The present study precludes any causal conclusions." }] },
     ],
     also: [
       { title: "Reducing Ultraprocessed Foods From the Diets of Patients With Depression", year: 2026, url: "https://doi.org/10.1001/jamapsychiatry.2026.2320", says: "A pilot trial with 20 adults with depression. Scores were lower in the four weeks with less ultra-processed food. It was small, and nobody was blind to the diet." },
       { title: "The association of ultra-processed food consumption with adult mental health disorders: a systematic review and dose-response meta-analysis of 260,385 participants", year: 2023, url: "https://doi.org/10.1080/1028415X.2022.2110188", says: "A review that found 11% more depression for each extra 10% of daily energy from ultra-processed food." },
       { wid: "W4392600894", says: "A 2024 review of reviews graded the evidence for depression “highly suggestive”, its second-highest class, and the quality of that evidence as low." },
-      { wid: "W4317508547", says: "Among 596 young Italian adults, those who ate the most had higher odds of depressive symptoms, even after the quality of the rest of the diet was taken into account." },
+      { wid: "W4317508547", says: "Among 596 young Italian adults, those who ate the most had higher odds of depressive symptoms, even after the quality of the rest of the diet was taken into account. It asked them once." },
       { wid: "W4311728822", says: "A survey of 94,767 Brazilian pupils linked more kinds of ultra-processed food in a day with more frequent symptoms of poor mental health. It asked them once." },
+      { title: "Adherence to the ultra-processed dietary pattern and risk of depressive outcomes: Findings from the NutriNet Brasil cohort study and an updated systematic review and meta-analysis", year: 2024, url: "https://doi.org/10.1016/j.clnu.2024.03.028", says: "Six studies that followed people. Those who ate the most had 32% more depression later." },
     ],
     differ: [
       "Asked once or followed. Many studies ask about food and mood at the same time, so they cannot show which came first. The French, British and Australian studies followed people for years, which is stronger and still not proof.",
       "What counts as depression. Some studies use a questionnaire about symptoms, some use a doctor’s diagnosis, and the Australian study of adults used a score for distress.",
       "How the food is measured. Counting servings, energy or weight gives different figures for the same people.",
       "What else differs. People who eat a lot of this food may also sleep less, smoke more, earn less or eat worse overall. Studies allow for these in different ways, and some of the effect may remain.",
+      "Overlap. The 2022 review’s figure rests on a French and a Spanish study, and the French one is also quoted here. The 2024 review of reviews gives the same figure, so these are not separate findings.",
     ],
     unknown: [
       "Whether cutting down treats or prevents depression. The pilot trial points that way and cannot settle it.",
@@ -1519,7 +1528,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "social-media-teen-sleep", library: "social-media-teen-mental-health",
     question: "Does social media affect teenagers’ sleep?",
-    answer: "Teenagers who say they use social media a lot, above all at night, tend to report worse sleep. But when researchers measured use by phone and sleep by wrist sensor in 85 teenagers, time on social media did not predict sleep. Most studies only ask once, so they cannot show which comes first.",
+    answer: "Teenagers who say they use social media a lot, above all at night, tend to report worse sleep. Studies that track phones are mixed: one of 85 teenagers found no link with time spent, and one of 155 found worse sleep after social media right before bed. Most studies only ask once, so cannot show which comes first.",
     published: "2027-01-02", updated: "2027-01-02",
     numbers: [
       { wid: "W2415849311", value: "467 Scottish adolescents", what: "In a 2016 survey. Use at night went with poorer sleep, even after anxiety, depression and self-esteem were taken into account." },
@@ -1528,9 +1537,9 @@ export const TOPICS: Topic[] = [
       { wid: "W4416591153", value: "insomnia by 14.5%", what: "Fewer symptoms after a week off social media, in US adults aged 18 to 24. They chose to take the week off, and nobody was compared with them." },
     ],
     asked: [
-      { q: "Is it social media, or any screen before bed?", a: "It is hard to tell them apart. A [2024 study](https://doi.org/10.1001/jamapediatrics.2024.2914) filmed 79 young people in the evening. Screens in the two hours before bed had little to do with sleep that night, but using them interactively, such as for gaming or messaging, went with falling asleep later." },
+      { q: "Is it social media, or any screen before bed?", a: "It is hard to tell them apart. A [2024 study](https://doi.org/10.1001/jamapediatrics.2024.2914) filmed 79 young people in the evening. Screens in the two hours before bed had no link with most measures of sleep that night, though people fell asleep later. Screens used once in bed went with less sleep, above all gaming." },
       { q: "Would a break from social media help?", a: "Perhaps for a while. In a [2026 pilot trial](https://doi.org/10.1111/camh.70118) with 82 UK teenagers, a 21-day break from smartphones and social media went with tentative gains in sleep. They were gone two months later." },
-      { q: "How much sleep is lost?", a: "Perhaps not much. A [2020 study](https://doi.org/10.7717/peerj.8427) of UK teenagers found about 9 minutes less sleep on weekdays for each extra hour of screen time a day, and 1 minute less after 30 minutes of screens before bed." },
+      { q: "How much sleep is lost?", a: "Perhaps not much. A [2020 study](https://doi.org/10.7717/peerj.8427) of UK teenagers found about 9 minutes less sleep on weekdays for each extra hour of screen time a day, and 1 minute less when screens were used in the 30 minutes before bed." },
     ],
     discuss: [
       "Why might a teenager’s memory of their phone use differ from what the phone recorded?",
@@ -1549,19 +1558,23 @@ export const TOPICS: Topic[] = [
         { wid: "W4293506698", quote: "Only frequency of posting on Facebook, but not general usage, was associated with poorer sleep quality." }] },
     ],
     also: [
-      { title: "Social media use and adolescent sleep patterns: cross-sectional findings from the UK millennium cohort study", year: 2019, url: "https://doi.org/10.1136/bmjopen-2019-031161", says: "11,872 UK teenagers. Very heavy users were about twice as likely as average users to fall asleep late on school days." },
-      { title: "Screen Use at Bedtime and Sleep Duration and Quality Among Youths", year: 2024, url: "https://doi.org/10.1001/jamapediatrics.2024.2914", says: "Cameras and wrist sensors on 79 young people in New Zealand. Screens in the two hours before bed had no link with most measures of that night’s sleep." },
+      { title: "Social media use and adolescent sleep patterns: cross-sectional findings from the UK millennium cohort study", year: 2019, url: "https://doi.org/10.1136/bmjopen-2019-031161", says: "11,872 UK teenagers. Very heavy users had about twice the odds of falling asleep late on school days, compared with average users." },
+      { title: "Screen Use at Bedtime and Sleep Duration and Quality Among Youths", year: 2024, url: "https://doi.org/10.1001/jamapediatrics.2024.2914", says: "Cameras and wrist sensors on 79 young people in New Zealand. Screens before bed had no link with most measures of that night’s sleep. Screens in bed went with shorter sleep." },
       { title: "Teenage sleep and technology engagement across the week", year: 2020, url: "https://doi.org/10.7717/peerj.8427", says: "Found links between screens and sleep that it calls very small." },
       { title: "Interplay between social media use, sleep quality, and mental health in youth: A systematic review", year: 2021, url: "https://doi.org/10.1016/j.smrv.2020.101414", says: "In five studies that followed young people over time, frequent social media use went with worse sleep later." },
       { title: "Innovations in Practice: A pilot randomised trial on smartphone and social media abstinence – effects on sleep quality and psychological wellbeing in adolescents", year: 2026, url: "https://doi.org/10.1111/camh.70118", says: "82 UK teenagers. Sleep seemed to improve after 21 days without, and the gain did not last." },
-      { wid: "W4391647435", says: "A 2024 overview of the research found that there are too few long studies to say which way the effect runs." },
+      { wid: "W4391647435", says: "A 2024 overview says studies link social media with worse sleep, but too few are long enough to say which way the effect runs." },
+      { title: "Adolescents’ Digital Nightlife: The Comparative Effects of Day- and Nighttime Smartphone Use on Sleep Quality", year: 2024, url: "https://doi.org/10.1177/00936502241276793", says: "155 teenagers, phones tracked for 21 days. Daytime use had no clear link with sleep quality. Social media right before bed, and phone use after bedtime, went with worse sleep." },
+      { title: "Longitudinal Between- and Within-Person Associations Among Screen Time, Bedtime, and Daytime Sleepiness Among Adolescents: Three-Wave Prospective Panel Study", year: 2026, url: "https://doi.org/10.2196/78972", says: "Czech teenagers asked three times. More screen time was followed by later bedtimes, and later bedtimes by more screen time." },
+      { title: "The impact of screen use on sleep health across the lifespan: A National Sleep Foundation consensus statement", year: 2024, url: "https://doi.org/10.1016/j.sleh.2024.05.001", says: "A panel of experts reviewed the research and agreed that screen use impairs sleep in children and teenagers." },
     ],
     differ: [
       "Asked or measured. The Scottish study asked teenagers about their use and their sleep. The 2026 study used records from the phone and a sensor on the wrist. People often misjudge both.",
-      "Size. The measured study had 85 people. It could miss a small link that a survey of thousands would see.",
+      "Size. The measured study had 85 people. It could miss a small link that a survey of thousands would see. The study that found a link only with posting on Facebook had 41 girls, and those with problem use slept less.",
       "Time or trouble. The 2026 US study that found worse sleep a year later asked about problem use, such as feeling unable to stop, and not about hours.",
       "When. Use at night went with worse sleep in the Scottish study, over and above low mood. Hours over the whole day may matter less.",
       "Social media or screens. The Swedish study measured all screen time, so its result may not be about social media.",
+      "Overlap. Three of the UK papers (2018, 2019 and 2020) use the same group of about 11,000 teenagers.",
     ],
     unknown: [
       "Which way it runs. Poor sleep may lead to more time on the phone. Few studies followed the same teenagers, and fewer changed what they did.",
@@ -1572,16 +1585,16 @@ export const TOPICS: Topic[] = [
   {
     slug: "crime-prediction-algorithm-bias", library: "ml-fairness",
     question: "Are crime-prediction algorithms racially biased?",
-    answer: "It depends on what you mean by fair. Some tools predict re-arrest about equally well for Black and White people, yet give Black people higher scores on average. Mathematics shows that when re-arrest rates differ between groups, an imperfect tool cannot be fair in every sense at once. Arrest records may also carry bias of their own.",
+    answer: "It depends on what you mean by fair. Tools that score a person’s risk can predict re-arrest about equally well for Black and White people. Yet one of them wrongly marked Black people as high risk about twice as often. When re-arrest rates differ between groups, an imperfect tool cannot be fair in every sense at once.",
     published: "2027-01-02", updated: "2027-01-02",
     numbers: [
       { wid: "W2546836975", value: "34,794 federal offenders", what: "People in a US study of one risk tool. A given score meant the same chance of re-arrest for Black and White people." },
       { wid: "W2546836975", value: "66 percent", what: "Share of the gap in average scores between Black and White people that came from criminal history, in the same study." },
       { wid: "W2599025709", value: "six kinds of fairness", what: "At least that many are found in a 2018 review. Some cannot be had together." },
-      { wid: "W2785011159", value: "137 features", what: "Used by COMPAS, a tool sold to US courts. A simple formula with two did about as well." },
+      { wid: "W2785011159", value: "137 features", what: "Used by COMPAS, a tool sold to US courts, according to this study. Its maker says six. A simple formula with two did about as well." },
     ],
     asked: [
-      { q: "What is COMPAS?", a: "A commercial tool that scores how likely a defendant is to commit another crime. In 2016 the news site ProPublica reported that it was biased against Black defendants. Three researchers replied that the analysis was faulty. Much of the argument is about which measure of fairness to use." },
+      { q: "What is COMPAS?", a: "A commercial tool that scores how likely a defendant is to commit another crime. In 2016 the news site ProPublica reported that it was biased against Black defendants. A [2017 paper](W2543774860) using the same kind of data found that 45% of Black defendants who did not reoffend were wrongly marked high risk, against 23% of White ones. Three researchers replied that the analysis was faulty. Much of the argument is about which measure of fairness to use." },
       { q: "Why can’t a tool simply be fair to everyone?", a: "Because fairness has several meanings. One is that a score means the same chance of re-arrest in every group. Another is that mistakes are equally common in every group. A 2017 paper shows that no imperfect tool can do both when re-arrest rates differ between groups." },
       { q: "Would people decide more fairly?", a: "The evidence is mixed. In one 2018 study, people without training predicted about as well as COMPAS, with similar fairness. A [2020 study](https://doi.org/10.1126/sciadv.aaz0652) repeated that result, but algorithms did better in three other sets of data. In a [2018 simulation](https://doi.org/10.1093/qje/qjx032), using predictions for bail could cut both jailing and racial gaps." },
     ],
@@ -1606,14 +1619,16 @@ export const TOPICS: Topic[] = [
       { title: "Measuring Racial Discrimination in Algorithms", year: 2021, url: "https://doi.org/10.1257/pandp.20211080", says: "In New York City bail data, a complex algorithm and a simple one both discriminated against Black defendants, although neither was given their race." },
       { title: "Human Decisions and Machine Predictions", year: 2018, url: "https://doi.org/10.1093/qje/qjx032", says: "A simulation of bail decisions. Predictions could cut crime or jailing, and racial gaps with them." },
       { title: "The limits of human predictions of recidivism", year: 2020, url: "https://doi.org/10.1126/sciadv.aaz0652", says: "Repeated the 2018 comparison of people with COMPAS and agreed with it. In three other sets of data, algorithms beat people." },
-      { title: "Algorithmic Risk Assessment in the Hands of Humans", year: 2024, url: "https://doi.org/10.1257/pol.20220620", says: "What happened when judges got risk scores for sentencing. They often departed from them, and there was no detectable gain in public safety and no fall in prison sentences." },
-      { title: "Too risky to use, or too risky not to? Lessons learned from over 30 years of research on forensic risk assessment with Indigenous persons.", year: 2024, url: "https://doi.org/10.1037/bul0000414", says: "A review of 91 studies. Most risk tools predicted fairly well, but often less well for Indigenous people than for White people." },
+      { title: "Algorithmic Risk Assessment in the Hands of Humans", year: 2024, url: "https://doi.org/10.1257/pol.20220620", says: "What happened when judges got risk scores for sentencing. Judges changed some sentences but often departed from the advice. There was no detectable gain in public safety and no fall in prison sentences." },
+      { title: "Too risky to use, or too risky not to? Lessons learned from over 30 years of research on forensic risk assessment with Indigenous persons.", year: 2024, url: "https://doi.org/10.1037/bul0000414", says: "A review of 91 studies. Most risk tools predicted moderately well, but often differed between Indigenous and White people." },
     ],
     differ: [
       "Different meanings of fair. Papers that call a tool unbiased mostly check whether a score means the same in each group. Papers that see a problem look at who is wrongly labelled high risk. Both can be right about the same tool.",
       "Different tools. The study of 34,794 people tested the PCRA, used for people under federal supervision. The ProPublica argument is about COMPAS. A result for one does not carry over to the other.",
       "Arrest is not crime. The tools learn from arrests and are judged by them. If police arrest one group more for the same behaviour, a tool can look accurate and still pass that on.",
       "A tool or its use. Equal scores can still lead to unequal results, depending on what a court does with them.",
+      "Who did the work. The two papers that defend the tools share an author, who helped to build the PCRA.",
+      "People, not places. This page is about tools that score a person. Tools that tell police where to patrol are a separate question.",
     ],
     unknown: [
       "How much bias there is in the arrest data. None of the quoted papers could measure crime that was never recorded.",
@@ -1624,7 +1639,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "working-from-home-happiness", library: "remote-work-productivity",
     question: "Does working from home make people happier at work?",
-    answer: "Usually a little, when people choose it or do it for part of the week. Two trials at Chinese companies found higher job satisfaction and about a third to a half fewer people quitting. But when the pandemic forced people home, several surveys found lower satisfaction, more stress or no clear change.",
+    answer: "Usually a little, when people choose it or do it for part of the week. Two trials at one Chinese company found higher job satisfaction and about a third to a half fewer people quitting. But when the pandemic forced people home, several surveys found lower satisfaction, more stress or no clear change.",
     published: "2027-01-02", updated: "2027-01-02",
     numbers: [
       { wid: "W4399567465", value: "1,612 employees", what: "In a six-month trial at a Chinese technology company. Two days a week at home raised job satisfaction and cut quitting by a third." },
@@ -1633,7 +1648,7 @@ export const TOPICS: Topic[] = [
       { wid: "W2119510391", value: "46 studies in natural settings involving 12,883 employees", what: "A 2007 review that found small gains, long before the pandemic." },
     ],
     asked: [
-      { q: "How many days at home is best?", a: "Two or three may suit many people. In a field experiment, those who spent around two days a week in the office reported more satisfaction and better balance than those who came in more or less often. A 2007 review found that more than two and a half days at home a week harmed relations with colleagues." },
+      { q: "How many days at home is best?", a: "Two or three may suit many people. In a nine-week experiment at one organisation in Bangladesh, those who spent around two days a week in the office reported more satisfaction and better balance than those who came in more or less often. A 2007 review found that more than two and a half days at home a week harmed relations with colleagues." },
       { q: "Does it improve work-life balance?", a: "It depends on the setting. A [trial at an Italian company](https://doi.org/10.1287/mnsc.2023.4767) found better balance with one flexible day a week. Pandemic surveys found worse balance in Latin America and the Philippines, and no effect in Dubai." },
       { q: "Is happiness the same as productivity?", a: "No. In one Chinese trial people were happier and did 13% more work. In another they were happier and their performance did not change. In some surveys people felt more productive and less satisfied." },
     ],
@@ -1656,21 +1671,23 @@ export const TOPICS: Topic[] = [
         { wid: "W4225997567", quote: "The work location has not been found to affect job satisfaction significantly." }] },
     ],
     also: [
-      { title: "Smart Working: Work Flexibility Without Constraints", year: 2024, url: "https://doi.org/10.1287/mnsc.2023.4767", says: "A trial at a large Italian company. One day a week with a free choice of place and hours improved well-being and work-life balance, with no fall in output." },
+      { title: "Smart Working: Work Flexibility Without Constraints", year: 2024, url: "https://doi.org/10.1287/mnsc.2023.4767", says: "A trial at a large Italian company. One day a week with a free choice of place and hours improved well-being and work-life balance, and raised productivity." },
       { wid: "W4390726154", says: "University teachers in Poland who were sent home in the pandemic were less satisfied, although they felt more productive." },
       { wid: "W3164473414", says: "Among 396 call centre and office staff in the Philippines, more time at home went with worse work-life balance." },
       { wid: "W4285406601", says: "Among 96 office staff in Dubai, remote work had no clear effect on work-life balance." },
       { wid: "W4409274042", says: "Among 241 remote workers in four South American countries, good conditions for home working went with more satisfaction, partly through better balance and less stress." },
+      { title: "How Do Different Remote Work Arrangements Impact Employee Job Satisfaction and Retention?", year: 2026, url: "https://doi.org/10.1287/mnsc.2024.07017", says: "Nearly 165,000 employees. The link between remote work and satisfaction shrank a lot once pay, job and workplace were taken into account, and remote workers were more likely to plan to leave." },
     ],
     differ: [
       "Chosen or forced. In the Chinese call centre trial only people who wanted to work from home took part. In spring 2020 people were sent home, often with children there and no desk.",
       "Some days or every day. The trial at the technology company kept three office days. Full-time home working can bring loneliness, and the 2024 review found that remote work raises both freedom and isolation, which pull in opposite directions.",
-      "A trial or a survey. Three of the papers are experiments. Most of the rest are surveys at one point in time, which cannot show what caused what.",
+      "A trial or a survey. Four of the studies are experiments. Most of the rest are surveys at one point in time, which cannot show what caused what.",
       "Who answered. Several surveys come from one company or one trade, with between 96 and 421 people.",
+      "One company. Both Chinese trials were at the travel firm Ctrip, now Trip.com, and its chairman is an author of both.",
     ],
     unknown: [
-      "Whether the gains last. The trials ran for six to nine months, and people may get used to working at home.",
-      "How it works in jobs with low pay or poor housing. The trials took place in companies whose staff could do all their work on a computer or a phone.",
+      "Whether the gains last. The trials ran for nine weeks to nine months, and people may get used to working at home.",
+      "How it works in jobs with low pay or poor housing. The trials covered office and call centre staff.",
     ],
     records: ["QKPK6XV2", "QWV5SAOT"],
   },
