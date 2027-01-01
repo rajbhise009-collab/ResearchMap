@@ -5,7 +5,7 @@
 **Phase 6 (validation) is still outstanding.**
 
 - Read only: all 10,109 pages in the sitemap load, with a title, a description and no image missing its alt text. No broken link inside the site.
-  35 kinds of page were looked at on phone and desktop in both themes: no sideways scrolling, no text under the contrast limit.
+  27 pages, one or more of each main kind, were looked at on phone and desktop in both themes: no sideways scrolling, no text under the contrast limit.
 - Fixed: the page on a break from social media counted three 2025 reviews and lists four; citations of a page whose title is a question ended in "?.";
   one findings note had its title split over two headings.
 
