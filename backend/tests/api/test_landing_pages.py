@@ -46,6 +46,15 @@ def test_one_step_under_the_title_and_up_to_three_at_the_end(kind):
             assert _exists(h), (p, h)
 
 
+def test_a_question_page_offers_a_related_question_under_its_title():
+    for p in _pages("q"):
+        b = _body(p)
+        line = re.search(r'<p class="small muted first-line">.*?</p>', b, re.S)
+        href = line and re.search(r'href="(/q/[^"]+)"', line[0])
+        assert href and _exists(href[1]) and href[1].strip("/") != f"q/{p.parent.name}", p
+        assert b.index("</h1>") < line.start(), p
+
+
 def test_a_paper_in_a_standing_disagreement_leads_with_it():
     items = {r["qid"]: r for r in json.loads((DATA / "questions" / "index.json").read_text())["items"]}
     real = [q for q, r in items.items() if r["kind"] == "disagreement" and r["verdict"] == "genuine" and r["status"] == "listed"]

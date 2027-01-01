@@ -20,10 +20,21 @@
 - `/briefs/` is now "Check a research idea" (menu: "Idea check"). You describe an idea; `frontend/lib/idea.ts` matches its words, in the browser, with the
   search files and lists open questions, disagreements, recurring limits and papers, or says plainly that the subject is not covered. It does not judge the
   idea. `tools/qa/query_privacy.py idea_check()` uses every button and looks for the words in every request, address, title, history entry, store, console
-  message and file; a library that matches is read whole, so a request shows at most which subjects matched. The samples and the email request stay.
+  message and file; a library that matches is read whole, so a request shows at most which subjects matched and, when results are copied or exported, which listed papers. The samples and the email request stay.
 - Zotero can save the source papers from paper and question pages (COinS). BibTeX and RIS from question pages now carry authors, and a list we hold only
   part of says so ("and others").
 - The email form also stands near the end of topic pages, question pages and idea-check results; the privacy page says so.
+
+## Hardening (2027-01-01)
+
+**Phase 6 (validation) is still outstanding.**
+
+- The content policy also refuses plugins (`object-src 'none'`) and a changed base address (`base-uri 'self'`), and lets forms post only to this site
+  and the email service (`form-action`; Kit's own hosts are listed because a browser also checks where the service sends the reader next). Same line in
+  both `vercel.json` files; `backend/tests/api/test_hardening.py`. The host already sends HSTS (two years); preload is not asked for.
+- `tools/qa/link_check.py dois|links`: a free, slow check of every DOI (doi.org's own lookup) and every free-copy link. Lists only what is clearly
+  gone; a refusal or a timeout is never called broken. Run by hand; it changes nothing.
+- CI measures speed on one page of each type, a topic page included (`tools/qa/lh_gate.py`). A warning for now: the table is in the run's summary.
 
 ## Launch-ready (2026-12-24 to 2026-12-25)
 

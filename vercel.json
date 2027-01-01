@@ -26,7 +26,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "frame-ancestors 'none'"
+          "value": "frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://research-map.com https://app.kit.com https://*.kit.com https://*.convertkit.com https://*.ck.page"
         }
       ]
     }

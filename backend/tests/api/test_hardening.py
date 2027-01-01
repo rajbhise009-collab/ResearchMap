@@ -40,6 +40,22 @@ def test_only_the_static_theme_script_and_the_escaped_structured_data_use_raw_ht
     assert r'replace(/</g, "\\u003c")' in src and "application/ld+json" in src
 
 
+def test_both_configs_send_the_same_content_policy_and_the_email_form_passes_it():
+    """No plugins, no changed base address, and forms may post only to this site and the mailing service."""
+    found = []
+    for cfg in (REPO / "vercel.json", FE / "vercel.json"):
+        rules = [r for r in json.loads(cfg.read_text())["headers"] if r["source"] == "/(.*)"]
+        found.append(next(h["value"] for r in rules for h in r["headers"] if h["key"] == "Content-Security-Policy"))
+    assert found[0] == found[1]
+    policy = {d.split()[0]: d.split()[1:] for d in found[0].split(";")}
+    assert policy["frame-ancestors"] == policy["object-src"] == ["'none'"] and policy["base-uri"] == ["'self'"]
+    targets = policy["form-action"]
+    assert "'self'" in targets and not {"*", "https:", "http:"} & set(targets)
+    action = json.loads((FE / "site.config.json").read_text()).get("updatesFormAction")
+    if action:
+        assert "/".join(action.split("/")[:3]) in targets
+
+
 def test_every_new_tab_link_has_noopener():
     for p in SRC:
         for l in p.read_text().splitlines():

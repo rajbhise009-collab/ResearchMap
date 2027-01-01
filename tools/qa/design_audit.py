@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import re
 import subprocess
 import sys
 import time
@@ -69,6 +70,9 @@ def pages() -> list[tuple[str, str]]:
         gone = next((x for x in recs if x["status"] != "listed"), None)
         if gone:
             out.append(("record-no-longer-listed", f"/q/{gone['qid']}/"))
+    topics = re.findall(r'^\s*slug: "([a-z0-9-]+)"', (DATA / ".." / ".." / "lib" / "topics.ts").resolve().read_text(), re.M)
+    if topics:
+        out.append(("topic", f"/topics/{topics[0]}/"))
     bi = DATA / "briefs" / "index.json"
     if bi.exists():
         b = json.loads(bi.read_text())["items"]

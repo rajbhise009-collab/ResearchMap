@@ -26,3 +26,12 @@ def test_ci_is_safe_and_complete():
         assert any(n.startswith(need) for n in steps), need
     build = next(i for i, n in enumerate(steps) if n.startswith("Production build"))
     assert build < steps.index("Full tests, normal and runner mode")      # safety tests read the build
+
+
+def test_the_speed_check_warns_and_never_hides_a_failed_build():
+    job = yaml.safe_load(WF.read_text())["jobs"]["lighthouse"]
+    assert "continue-on-error" not in job                          # only the measurement itself may miss its limits
+    runs = {s.get("name"): s.get("run", "") for s in job["steps"]}
+    measure = next(r for n, r in runs.items() if n and n.startswith("Lighthouse"))
+    assert "lh_gate.py" in measure and "::warning" in measure and "GITHUB_STEP_SUMMARY" in measure
+    assert all("||" not in r for n, r in runs.items() if r is not measure)
