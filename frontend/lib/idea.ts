@@ -6,7 +6,8 @@
 //   1. Which libraries are about this? A word counts for a library when many of its papers use it and the other
 //      libraries' papers do not ("stereotype", "nudge", "mortality"). This needs the word lists only.
 //   2. Which of its papers and results hold the idea's words together? One shared word is never enough.
-// What is fetched depends on the libraries that match, never on the words themselves: a matching library is read whole.
+// What is fetched depends on the libraries that match (and, for an export, the papers listed), never on the words themselves: a matching
+// library is read whole.
 import type { PaperDoc, SearchIndex } from "./types";
 import type { GapDoc } from "./types";
 import { loadIndex } from "./otherLibraries";
