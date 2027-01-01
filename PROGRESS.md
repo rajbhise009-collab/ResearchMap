@@ -1,5 +1,13 @@
 # PROGRESS
 
+## Page views without anybody's words (2027-01-01)
+
+**Phase 6 (validation) is still outstanding.**
+
+- The page-view counter's own script reports the whole address, so an old `?q=` link, or a shared `#q=` link before the page cleared it, could pass on
+  somebody's search words. Every address is now cut to its path and library before it is sent (`frontend/lib/page-address.ts`), and the privacy page
+  says so. `backend/tests/api/test_page_address.py` opens such links in a browser and reads what really arrives.
+
 ## Hardening (2027-01-01)
 
 **Phase 6 (validation) is still outstanding.**
