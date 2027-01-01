@@ -9,6 +9,8 @@ import { getRecord, getRecords, hasShareImage, longDate, plain, statusOf, status
 import { pageMeta, clipTitle, usable, withTail, TITLE_MAX } from "../../../lib/meta";
 import { closestRecords } from "../../../lib/related";
 import RecordLinks from "../../components/RecordLinks";
+import Coins from "../../components/Coins";
+import UpdatesLine from "../../components/UpdatesLine";
 import CrumbsLd from "../../components/CrumbsLd";
 import { absUrl } from "../../../lib/site";
 import StatusLine from "../../components/StatusLine";
@@ -120,7 +122,10 @@ export default async function QuestionRecordPage(props: { params: Promise<{ id: 
   const checked = [...r.history].reverse().find((e) => /hand|checked|audit/i.test(e.event + " " + e.detail));
   // the day of the check itself, not the day the site was next rebuilt
   const checkedOn = r.checked_against && r.label?.name === "Machine-checked" ? r.label.since ?? checked?.date : checked?.date;
-  const bibPapers = rows.map((p) => ({ wid: p.wid, paper_id: `openalex:${p.wid}`, title: p.title, year: p.year, doi: p.doi, venue: p.venue ?? null }));
+  // the list file keeps three authors; each paper's own file keeps them all
+  const byline = (wid: string): { authors?: string[] | null; n_authors?: number | null } => { try { return readFromLibrary(lib, `paper/${wid}.json`); } catch { return {}; } };
+  const bibPapers = rows.map((p) => { const b = byline(p.wid); return { wid: p.wid, paper_id: `openalex:${p.wid}`, title: p.title, year: p.year, doi: p.doi, venue: p.venue ?? null,
+    authors: b.authors ?? null, n_authors: b.n_authors ?? null }; });
   const closest = closestRecords(r, 6, related.map((p) => p.qid));
   // the papers' words first: the original sentence where the title is a plain one, else (a limit) what each paper said
   const said = isDis || isOpen ? [] : [...new Map(evidence.map((e) => [e.wid, e])).values()];
@@ -142,6 +147,8 @@ export default async function QuestionRecordPage(props: { params: Promise<{ id: 
         <div className="rec-main">
           <h1 className={isOpen && !r.title_by ? "rec-title lit-title" : "rec-title"}>{plain(r.title)}</h1>
           <TitleBy by={r.title_by} />
+          <p className="small muted first-line">ResearchMap records questions that papers leave open or answer differently, with the papers behind each.
+            {closest[0] && <> Related: <Link prefetch={false} className="lit" href={`/q/${closest[0].qid}/`}>{plain(closest[0].title)}</Link></>}</p>
           <p className="sr-only">{KIND_LABEL[r.kind] ?? r.kind} · {lib.name}. {STATUS[status].explain}</p>
           {A && B && <FaceOff a={{ paper: A.p, text: A.t }} b={{ paper: B.p, text: B.t }} against={r.checked_against} />}
           {!isDis && <PaperWords words={r.paper_words ? plain(r.paper_words) : null} source={isOpen ? src : null}
@@ -273,8 +280,8 @@ export default async function QuestionRecordPage(props: { params: Promise<{ id: 
           <section className="block" aria-labelledby="papers">
             <h2 id="papers">The papers</h2>
             <ul className="paper-list">
-              {rows.map((p) => (
-                <li key={p.wid}><Link prefetch={false} className="lit" href={`/paper/${p.wid}/`}>{p.title || p.wid}</Link>
+              {rows.map((p, i) => (
+                <li key={p.wid}><Coins paper={bibPapers[i]} /><Link prefetch={false} className="lit" href={`/paper/${p.wid}/`}>{p.title || p.wid}</Link>
                   {p.year ? ` (${p.year})` : ""}<span className="small muted"> · read from {p.input_source === "fulltext" ? "the full text" : "the abstract"}</span></li>
               ))}
             </ul>
@@ -372,6 +379,7 @@ export default async function QuestionRecordPage(props: { params: Promise<{ id: 
         </div>
         {closest.length > 0 && <RecordLinks items={closest} />}
       </section>
+      <UpdatesLine />
     </article>
   );
 }

@@ -7,7 +7,7 @@ export const SECTIONS: Record<string, [string, string]> = {
   explore: ["Explore evidence", "/explore/"], overview: ["Overview", "/overview/"], documentation: ["Documentation", "/documentation/"], saved: ["Saved", "/saved/"],
   questions: ["Questions", "/questions/"], gap: ["Questions", "/questions/"],
   papers: ["Papers", "/papers/"], paper: ["Papers", "/papers/"],
-  briefs: ["Proposal check", "/briefs/"], accuracy: ["Accuracy", "/accuracy/"], findings: ["Accuracy", "/accuracy/"],
+  briefs: ["Idea check", "/briefs/"], accuracy: ["Accuracy", "/accuracy/"], findings: ["Accuracy", "/accuracy/"],
   method: ["Methodology", "/method/"], about: ["About", "/about/"], privacy: ["Privacy", "/privacy/"],
   terms: ["Terms", "/terms/"], contact: ["Contact", "/contact/"], check: ["Check a record", "/check/"],
   updates: ["Email updates", "/updates/"], topics: ["Topics", "/topics/"],

@@ -24,8 +24,8 @@ export default function Privacy() {
           search link, is cut off first; only the library&rsquo;s name is kept.</li>
         <li><strong>Your email address, only if you ask for updates.</strong> It is used to send
           them and for nothing else. {UPDATES_FORM
-            ? <>The form on <a href="/updates/">Email updates</a> sends it to {site.updatesProvider}, the
-                mailing service that keeps the list. That service may record whether an email is opened.
+            ? <>The form on <a href="/updates/">Email updates</a>, which also stands near the end of topic pages, question pages
+                and idea-check results, sends it to {site.updatesProvider}, the mailing service that keeps the list. That service may record whether an email is opened.
                 Every email has an unsubscribe link.</>
             : <>You ask by writing to us from <a href="/updates/">Email updates</a>, and stop by replying
                 to any email.</>}{" "}To have your address deleted, write
@@ -39,6 +39,10 @@ export default function Privacy() {
           server. If you press &ldquo;Copy link to this search&rdquo;, the link you copy holds your
           search text after the # sign, a part of a link that browsers never send to a server; the
           site itself never puts your search text in the address bar.</li>
+        <li><strong>Research ideas.</strong> What you type in the <a href="/briefs/">idea check</a> is matched in your browser, in
+          the same way. It is not sent anywhere, not stored on your device, and never put in an address or a file name. Your browser
+          does fetch the files of the libraries that match, whole, and if you copy or export the results, those of the papers listed. So a
+          request can show which subjects or papers matched, but never your words.</li>
         <li><strong>Saved questions, papers and searches; recent searches if you turn them on.</strong> Kept in your
           browser&apos;s local storage so you can come back to them. A search is kept only when you save it or switch on
           recent searches on the Saved page (off by default). They never leave your device; the <a href="/saved/">Saved</a> page lists them and

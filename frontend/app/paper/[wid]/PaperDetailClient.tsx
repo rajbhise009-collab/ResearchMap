@@ -29,12 +29,15 @@ import { authorLineLong, OA_NOTE } from "../../../lib/authors";
 
 const wid = (pid: string) => pid.split(":").pop() as string;
 
-export default function PaperDetailClient({ wid: routeWid, owners, initial, questions = null }: {
+export default function PaperDetailClient({ wid: routeWid, owners, initial, questions = null, first = null, tail = null }: {
   wid: string;
   owners: string[];
   initial?: InitialLibraryData<PaperDetail> | null;
   /** the question records this paper is part of, made on the server */
   questions?: ReactNode;
+  /** under the title: what this site shows, and one thing to open; and where to go at the end of the page */
+  first?: ReactNode;
+  tail?: ReactNode;
 }) {
   const lang = useLang();
   const res = useLibraryData<PaperDetail>(`paper/${routeWid}.json`, owners, initial);
@@ -95,6 +98,7 @@ export default function PaperDetailClient({ wid: routeWid, owners, initial, ques
             <span className="small muted">{res.library.name}</span>
           </div>
           <h1 className="lit-title"><span data-from-paper="">{cleanTitle(p.title) || p.wid}</span></h1>
+          {first}
           {authorLineLong(p.authors, p.n_authors) && (
             <p className="byline">{authorLineLong(p.authors, p.n_authors)}</p>
           )}
@@ -251,8 +255,10 @@ export default function PaperDetailClient({ wid: routeWid, owners, initial, ques
           paper_id: p.paper_id, wid: p.wid, title: cleanTitle(p.title) || null,
           year: p.year, doi: p.doi,
           venue: (p as any).venue ?? null,
-          authors: p.authors ?? undefined,
+          authors: p.authors ?? undefined, n_authors: p.n_authors,
         }} />
+
+        {tail}
 
         <DevKV title={lang.dev.provenance_heading} data={{
           paper_id: p.paper_id,

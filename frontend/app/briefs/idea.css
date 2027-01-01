@@ -1,0 +1,16 @@
+/* The idea check (/briefs/). Controls come from components/controls.css. */
+.idea-check { margin: var(--s-5) 0; max-width: 44rem; min-height: 19.25rem; }
+.idea-label { display: block; font: 600 1rem/1.4 var(--font-sans); margin-bottom: 8px; }
+.ctl-input.idea-text { height: auto; min-height: 7.5rem; padding: 12px 14px; line-height: 1.5; resize: vertical; }
+.idea-private { margin: 8px 0 0; font-size: 0.9375rem; }
+.idea-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.idea-out { scroll-margin-top: 80px; }
+.idea-out:focus { outline: none; }
+.idea-out h3 { font: 600 1.0625rem/1.4 var(--font-sans); margin: var(--s-5) 0 8px; }
+.idea-out .idea-head { font-size: 1.25rem; }
+.idea-list { list-style: none; margin: 0; padding: 0; }
+.idea-list li { padding: 12px 0; border-top: 1px solid var(--rule); display: grid; gap: 2px; }
+.idea-libs { columns: 2 14rem; padding-left: 1.2rem; }
+.idea-libs li { break-inside: avoid; padding: 4px 0; }
+@media (max-width: 620px) { .idea-check { min-height: 22.5rem; } }
+@media print { .idea-text, .idea-label, .idea-actions, .idea-private, #idea-how, .idea-out .updates-line { display: none; } }

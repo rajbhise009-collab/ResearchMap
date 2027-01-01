@@ -65,6 +65,12 @@ export function preloadSlices(index: SearchIndex): void {
   if ("requestIdleCallback" in window) window.requestIdleCallback(go, { timeout: 2000 }); else setTimeout(go, 500);
 }
 
+/** Load every slice of an index, whatever is being looked for. No-op for an unsliced index. */
+export async function ensureAllSlices(index: SearchIndex): Promise<void> {
+  const ix = index as Sliced;
+  if (ix.slices) await Promise.all(Array.from({ length: ix.slices.n }, (_, k) => loadSlice(ix, k)));
+}
+
 /** Load every slice `run` (a search over `index`) needs. No-op for an unsliced index. */
 export async function ensureSlices(index: SearchIndex, run: () => unknown): Promise<void> {
   const ix = index as Sliced;

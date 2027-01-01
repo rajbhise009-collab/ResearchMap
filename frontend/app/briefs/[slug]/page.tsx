@@ -42,7 +42,7 @@ export default async function BriefPage(props: { params: Promise<{ slug: string 
   return (
     <article className="doc">
       <div className="hero">
-        <div className="eyebrow"><Link prefetch={false} href="/briefs/">Briefs</Link> · Proposal check (sample) · {b.library_name}</div>
+        <div className="eyebrow"><Link prefetch={false} href="/briefs/">Briefs</Link> · Sample · {b.library_name}</div>
         <h1>{b.question}</h1>
         <p className="lede">
           Drawn from the {b.library_name} library ({b.library_papers} papers). It only knows the papers in

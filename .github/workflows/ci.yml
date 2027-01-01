@@ -152,6 +152,7 @@ jobs:
         run: |
           python tools/qa/lh_gate.py --out "$RUNNER_TEMP/lighthouse.json" > "$RUNNER_TEMP/lighthouse.txt" 2>&1 \
             || echo "::warning title=Lighthouse::A page is over a speed limit, or could not be measured. See the run's summary."
+          cat "$RUNNER_TEMP/lighthouse.txt"
           { echo '## Lighthouse (phone, slow 4G; warning only)'; echo '```'; cat "$RUNNER_TEMP/lighthouse.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
 
   firefox:

@@ -10,6 +10,7 @@ import json
 import shutil
 import subprocess
 import tempfile
+import urllib.parse
 from pathlib import Path
 
 import pytest
@@ -27,6 +28,7 @@ const {
   escapeLatex, citeKey, dedupeCiteKeys, paperToBibtex, papersToBibtex,
   csvCell, toCsv, papersToRis, papersToMarkdown,
 } = require("./exports.js");
+const { coins } = require("./coins.js");
 
 const NASTY = [
   // Colons, math, non-ASCII, missing fields
@@ -45,6 +47,11 @@ const NASTY = [
     title: "Ok", year: "undefined", doi: "null", venue: "" },
 ];
 
+// No DOI, many authors, accents, non-Latin names and characters each format treats as its own
+const MANY = { wid: "W5", title: "Café & naïve: <i>α</i>-synuclein = 100% {sic}", year: 2020, doi: null, venue: "Revista Española",
+  authors: [...Array.from({ length: 60 }, (_, i) => `Author${i} Nuñez`), "王 小明"] };
+const CUT = { wid: "W6", title: "A large trial", year: 2019, doi: "https://doi.org/10.1/a(b)<c>", authors: ["Ana Li", "Bo Ek"], n_authors: 100 };
+
 const csvRows = NASTY.map((p) => [
   p.paper_id, p.title ?? "", p.year ?? "", p.doi ?? "",
   "one-line, with \"quotes\" and, commas", "genuine",
@@ -60,6 +67,9 @@ const escaped = escapeLatex("100 % & { } _ $x^2$ ~foo #hash \\bar");
 process.stdout.write(JSON.stringify({
   bib, csv, keys, escaped,
   singleBib: paperToBibtex(NASTY[0], "sample2024"),
+  many: { bib: papersToBibtex([MANY]), ris: papersToRis([MANY]), coins: coins(MANY) },
+  cut: { bib: papersToBibtex([CUT]), ris: papersToRis([CUT]), coins: coins(CUT) },
+  coins: NASTY.map((p) => coins(p)),
   ris: papersToRis(NASTY),
   md: papersToMarkdown(NASTY, "Papers behind Q123", "https://example.org/q/Q123/"),
 }));
@@ -72,7 +82,7 @@ def harness_out():
         out = Path(tmp)
         tsc = FRONTEND / "node_modules" / ".bin" / "tsc"
         subprocess.run(
-            [str(tsc), "lib/exports.ts", "--outDir", str(out),
+            [str(tsc), "lib/exports.ts", "lib/coins.ts", "--outDir", str(out),
              "--module", "commonjs", "--target", "es2020",
              "--moduleResolution", "node", "--skipLibCheck"],
             cwd=FRONTEND, check=True, capture_output=True, timeout=180,
@@ -179,3 +189,30 @@ def test_markdown_list_is_one_item_per_paper_and_never_leaks_undefined(harness_o
     assert r"Bib\_TeX" in first                                      # markdown characters escaped
     assert items[2] == "- *W3*."                                     # only the id is known
     assert lines[-1] == "Source: https://example.org/q/Q123/"
+
+
+def test_every_author_is_exported_and_a_cut_list_says_so(harness_out):
+    m = harness_out["many"]
+    assert m["bib"].count(" and ") == 60 and "王 小明" in m["bib"] and "others" not in m["bib"]
+    assert m["ris"].count("AU  - ") == 61 and "DO  - " not in m["ris"] and "UR  - " not in m["ris"] and "doi" not in m["bib"]
+    assert r"Café \& naïve" in m["bib"] and r"100\%" in m["bib"]
+    c = harness_out["cut"]
+    assert "author = {Ana Li and Bo Ek and others}" in c["bib"]
+    assert "N1  - First 2 of 100 authors" in c["ris"] and c["ris"].count("AU  - ") == 2
+
+
+def test_coins_describe_the_source_paper_and_invent_nothing(harness_out):
+    def kv(s):
+        return urllib.parse.parse_qs(s, strict_parsing=True)
+    full, no_doi, nothing, odd = harness_out["coins"]
+    f = kv(full)
+    assert f["ctx_ver"] == ["Z39.88-2004"] and f["rft_val_fmt"] == ["info:ofi/fmt:kev:mtx:journal"]
+    assert f["rft.atitle"] == ["50 %: the LaTeX & Bib_TeX ~test — colon: math $x^2$"]
+    assert f["rft.au"] == ["Éloïse Müller", "Zoë O'Neill"] and f["rft.date"] == ["2024"]
+    assert f["rft_id"] == ["info:doi/10.1234/abcd"] and f["rft.jtitle"] == ["JMLR"] and f["rft.genre"] == ["article"]
+    assert not {"rft_id", "rft.jtitle", "rft.genre"} & set(kv(no_doi))            # left out, not guessed
+    assert nothing is None                                                        # no title: nothing to save
+    assert set(kv(odd)) == {"ctx_ver", "rft_val_fmt", "rft.atitle"}               # "undefined" and "null" are not facts
+    assert len(kv(harness_out["many"]["coins"])["rft.au"]) == 61
+    assert kv(harness_out["cut"]["coins"])["rft_id"] == ["info:doi/10.1/a(b)<c>"]
+    assert "ResearchMap" not in "".join(x or "" for x in harness_out["coins"])
