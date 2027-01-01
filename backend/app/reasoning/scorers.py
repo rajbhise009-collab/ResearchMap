@@ -246,7 +246,7 @@ def orphan_evaluation(corpus: ReasoningCorpus) -> dict[str, dict]:
     for fw, meta in corpus.future_work:
         src = meta.paper_id
         labels = labels_by_fw.get(fw.id, set())
-        ev = {"shown": False, "rule": None, "near_later": None, "age": None, "cutoff": cutoff}
+        ev = {"shown": False, "rule": None, "near_later": None, "age": None, "full_years": None, "cutoff": cutoff}
         out[fw.id] = ev
         if "addressed" in labels or "partial" in labels:
             ev["rule"] = "addressed"       # engaged — not orphaned
@@ -266,10 +266,13 @@ def orphan_evaluation(corpus: ReasoningCorpus) -> dict[str, dict]:
         near_pids -= corpus.not_compared          # nobody looked at these: they are no evidence of silence
         ev["near_later"] = len(near_pids)
         ev["age"] = (cutoff - meta_year) if cutoff else 0
+        # Only the year of a paper is known, so a paper from last December is "1 year" old on 1 January. What has
+        # surely passed is the whole years after it: the rule and the page count those.
+        ev["full_years"] = max(0, min(ev["age"], date.today().year - 1 - meta_year))
         if ev["near_later"] < s.rel_futurework_min_near_later:
             ev["rule"] = "too few later near papers"   # INDETERMINATE — unscoreable, excluded (mandatory)
             continue
-        if ev["age"] < s.reason_orphan_min_years:
+        if ev["full_years"] < s.reason_orphan_min_years:
             ev["rule"] = "not open long enough"        # trivial (criteria #3)
             continue
         ev["shown"] = True
@@ -291,7 +294,7 @@ def score_orphaned_future_work(corpus: ReasoningCorpus) -> list[Opportunity]:
             continue
         src = meta.paper_id
         meta_year = corpus.papers[src].year
-        near, age = ev["near_later"], ev["age"]
+        near, age = ev["near_later"], ev["full_years"]
         near_score = _saturating(near, k=8.0)
         age_score = _clamp01(age / 6.0)
         score = _clamp01(0.6 * near_score + 0.4 * age_score)
