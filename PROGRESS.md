@@ -1,5 +1,13 @@
 # PROGRESS
 
+## Ten more topic pages, draft (2027-01-01)
+
+**Phase 6 (validation) is still outstanding.** Waiting for Raj's review; not merged.
+
+- Ten new questions in `frontend/lib/topics.ts`, written from stored abstracts. A separate AI check read every sentence and number against them; its fixes are in.
+- A topic page now counts only disagreements as "no longer stands", because these pages also link open questions and limits.
+- Before merging, set `published` and `updated` to the day they go live.
+
 ## Phone check of every page type (2027-01-01)
 
 **Phase 6 (validation) is still outstanding.**

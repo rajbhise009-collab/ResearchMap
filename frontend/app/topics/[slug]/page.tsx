@@ -34,8 +34,8 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
 export default async function TopicPage(props: { params: Promise<{ slug: string }> }) {
   const t = topic((await props.params).slug);
   const lib = getLibraries().libraries.find((l) => l.slug === t.library)!;
-  const records = t.records.map((q) => getRecord(q)).map((r) => ({ qid: r.qid, title: r.title, titleFull: r.title_full, status: statusOf(r, r.history), since: [r.label?.since, ...r.history.filter((h) => h.event === "audited").map((h) => h.date)].filter(Boolean).sort().pop() }));
-  const changed = records.filter((r) => r.status !== "real").length;
+  const records = t.records.map((q) => getRecord(q)).map((r) => ({ qid: r.qid, title: r.title, titleFull: r.title_full, kind: r.kind, status: statusOf(r, r.history), since: [r.label?.since, ...r.history.filter((h) => h.event === "audited").map((h) => h.date)].filter(Boolean).sort().pop() }));
+  const changed = records.filter((r) => r.kind === "disagreement" && r.status !== "real").length;
   const checked = records.map((r) => r.since).filter((d): d is string => !!d).sort().pop();
   const lead = records.find((r) => r.status === "real") ?? records.find((r) => r.status === "open") ?? records[0];
   const at = TOPICS.indexOf(t), others = [...TOPICS.slice(at + 1), ...TOPICS.slice(0, at)];
@@ -113,7 +113,7 @@ export default async function TopicPage(props: { params: Promise<{ slug: string 
         <h2 id="records">The records behind this page</h2>
         {changed > 0 && <p className="note-card small"><strong>Something has changed.</strong> {changed} of these {records.length} records
           no longer stands as a disagreement. The status beside each one is current; the summary above may be older.</p>}
-        <p className="small">Each record compares two papers and keeps its own history. Some of the papers quoted above come from the wider library, not from these records. The disagreements were checked by AI{checked ? `, most recently on ${longDate(checked)}` : ""}, not by a person.</p>
+        <p className="small">A disagreement compares two papers. An open question or a limit is something the papers themselves raise. Each record keeps its own history. Some of the papers quoted above come from the wider library, not from these records. The disagreements were checked by AI{checked ? `, most recently on ${longDate(checked)}` : ""}, not by a person.</p>
         <RecordLinks items={records} />
         <p className="small">These papers come from the <Link prefetch={false} href={`/library/${lib.slug}/`}>{lib.name} library</Link> ({lib.n_papers} papers).
           It does not hold every study on the question. This page was written with AI from the papers named here, mostly from their abstracts. It is a research preview.
