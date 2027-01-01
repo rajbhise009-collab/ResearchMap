@@ -1,5 +1,13 @@
 # PROGRESS
 
+## Six more topic pages (2027-01-01)
+
+**Phase 6 (validation) is still outstanding.**
+
+- Six new questions in `frontend/lib/topics.ts`, written from stored abstracts. A separate AI check read every sentence and number against them; its fixes are in.
+- A topic page now counts only disagreements as "no longer stands", because these pages also link open questions and limits.
+- Four more (working from home, alcohol and dementia, red meat, a break from social media) wait in a draft for more evidence.
+
 ## Phone check of every page type (2027-01-01)
 
 **Phase 6 (validation) is still outstanding.**
