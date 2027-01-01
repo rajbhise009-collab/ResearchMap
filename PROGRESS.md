@@ -6,7 +6,7 @@
 
 - The age was this year minus the paper's year, so on 1 January every 2025 paper became "2 years" old. The next weekly run would have put 11 retired
   questions back, made four new pages and raised the age or score of 144 others. One of the 11 comes from a paper published on 24 November 2025.
-- The open-question rule and the page now count the whole years after the paper's year. On 4 January 2027 this gives the December lists exactly: 279 shown.
+- The open-question rule and the page now count the whole years after the paper's year. On 4 January 2027 this gives the December lists exactly: 343 open questions in 11 libraries.
 - The free steps of the weekly run, rehearsed in a copy without the fix: all 749 frozen URLs and 16 claims held. With the fix the lists do not change.
 
 ## Four more topic pages, and the gaps found on all twenty (2027-01-01)
