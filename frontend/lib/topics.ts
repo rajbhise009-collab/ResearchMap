@@ -94,7 +94,7 @@ export const TOPICS: Topic[] = [
     ],
     discuss: [
       "Why might a group of “non-drinkers” include people who are already ill? How could that change the result?",
-      "One study used genes linked to drinking instead of asking people how much they drink. What problem is that meant to solve?",
+      "One study asked people how much they drink, and also used genes linked to drinking. What problem is that meant to solve?",
       "Two studies can use similar people and still reach different answers. Which choices by the researchers could explain that?",
       "What would you need to see before you said that light drinking helps, harms or does nothing?",
     ],
@@ -247,7 +247,7 @@ export const TOPICS: Topic[] = [
       { q: "Does a longer task make a difference?", a: "Perhaps. The 2025 project used 30 to 40 minutes and found a clear effect. But a 2023 study of 180 people found weaker grip endurance after a 10-minute task and not after 5 or 20 minutes, so longer does not simply mean more." },
     ],
     discuss: [
-      "Early papers reported an effect, and later projects in many laboratories found little or none. What could explain the change?",
+      "Early papers reported an effect, and three later projects in many laboratories found little or none, and a fourth, with a longer task, found one. What could explain this?",
       "What does it mean to fix a plan before looking at the data, and why might it change the result?",
       "The effect may depend on how long the tiring task is. How would you test that fairly?",
       "When two supporters of a theory defend it, what should you look for in their argument?",
