@@ -1,5 +1,16 @@
 # PROGRESS
 
+## Hardening (2027-01-01)
+
+**Phase 6 (validation) is still outstanding.**
+
+- The content policy also refuses plugins (`object-src 'none'`) and a changed base address (`base-uri 'self'`), and lets forms post only to this site
+  and the email service (`form-action`; Kit's own hosts are listed because a browser also checks where the service sends the reader next). Same line in
+  both `vercel.json` files; `backend/tests/api/test_hardening.py`. The host already sends HSTS (two years); preload is not asked for.
+- `tools/qa/link_check.py dois|links`: a free, slow check of every DOI (doi.org's own lookup) and every free-copy link. Lists only what is clearly
+  gone; a refusal or a timeout is never called broken. Run by hand; it changes nothing.
+- CI measures speed on one page of each type, a topic page included (`tools/qa/lh_gate.py`). A warning for now: the table is in the run's summary.
+
 ## Launch-ready (2026-12-24 to 2026-12-25)
 
 **Phase 6 (validation) is still outstanding.** Nothing below is validated; every check named here was made by AI, not a person.

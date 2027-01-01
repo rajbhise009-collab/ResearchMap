@@ -32,7 +32,7 @@ import design_audit as DA  # noqa: E402
 ROOT = Path(__file__).resolve().parents[2]
 LH = ROOT / "tools" / "qa" / "node_modules" / ".bin" / "lighthouse"
 KEEP = {"home", "library", "library-page", "gaps", "papers", "about", "method", "accuracy", "briefs",
-        "matrix", "questions", "paper", "finding", "record-disagreement", "record-open-question"}
+        "matrix", "questions", "paper", "finding", "topic", "record-disagreement", "record-open-question"}
 JS_CEIL, JS_TARGET = 160.0, 120.0
 LCP_TARGET, CLS_GATE, CLS_TARGET = 2500, 0.1, 0.05
 NOISE = 1.05
