@@ -305,7 +305,7 @@ export const TOPICS: Topic[] = [
       "Unpublished results. Studies that find nothing are published less often. The 2014 paper re-analysed the data of the 2010 review, which had an average effect of 0.62. After correcting for this, it could not tell the effect from zero. That is why the 2010 review counts for less here.",
       "How the older studies are read. The 2015 set of meta-analyses found very little evidence. Two supporters of the theory replied in 2016 that it left out many of the best studies and that its own numbers show an effect. One of them, Roy Baumeister, is a leading author of the theory.",
       "Plans fixed in advance. The projects of 2016, 2020 and 2021 registered their plans before analysing the data, which leaves less room for chance findings. The abstract of the 2025 project does not say whether it did.",
-      "Who did the work. The 2020 and 2025 projects, and the [2017 experiment](W2751243320), which all found an effect, have the same lead author. The 2014 and 2015 papers, which found little or none, share two authors. Neither pair is fully independent.",
+      "Who did the work. The 2020 and 2025 projects, and the [2017 experiment](W2751243320), which all found an effect, have the same lead author. The 2014 and 2015 papers, which found little or none, share two authors. Neither group is fully independent.",
       "Different tasks. The projects used different ways of tiring people’s self-control and of measuring it afterwards.",
     ],
     unknown: [
@@ -879,7 +879,7 @@ export const TOPICS: Topic[] = [
         { wid: "W3107159782", quote: "total, unprocessed, and processed red meat intake were each associated with a modestly higher risk of CHD" },
         { wid: "W3003923652", quote: "higher intake of processed meat, unprocessed red meat, or poultry, but not fish, was significantly associated with a small increased risk of incident CVD" },
         { wid: "W2080834606", quote: "higher intakes of red meat, red meat excluding processed meat, and high-fat dairy were significantly associated with elevated risk of CHD" }] },
-      { says: "Only processed meat, or mixed results for unprocessed meat (the last two are about deaths from any cause)", papers: [
+      { says: "Only processed meat, or mixed results for unprocessed meat (the last two are about deaths)", papers: [
         { wid: "W2513212958", quote: "summary results for the consumption of unprocessed red meat of 100 g day−1 varied from nonsignificant to statistically significantly increased risk (11% for stroke and for breast cancer, 15% for cardiovascular mortality, 17% for colorectal and 19% for advanced prostate cancer)" },
         { wid: "W2109401990", quote: "Red meat intake was not associated with CHD (n=4 studies; relative risk per 100-g serving per day=1.00; 95% confidence interval, 0.81 to 1.23; P for heterogeneity=0.36)" },
         { wid: "W1767451415", quote: "The association between unprocessed red meat consumption and mortality risk was found in the US populations, but not in European or Asian populations." },
