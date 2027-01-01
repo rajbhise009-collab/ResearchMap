@@ -1027,8 +1027,8 @@ export const TOPICS: Topic[] = [
   {
     slug: "social-media-break-mental-health", library: "social-media-teen-mental-health",
     question: "Does taking a break from social media help your mental health?",
-    answer: "A break from social media may help a little, but studies disagree. Of three 2025 reviews of experiments, two found small gains and one found none in mood or life satisfaction. In a large US experiment, six weeks without Facebook improved how people felt only very slightly. A 2026 paper with four studies found no benefit from daily limits.",
-    published: "2027-01-01", updated: "2027-01-01",
+    answer: "A break from social media may help a little, but studies disagree. Of four 2025 reviews of experiments, two found small gains and two found no clear effect on average. In a large US experiment, six weeks without Facebook improved how people felt only very slightly. A 2026 paper with four studies found no benefit from daily limits.",
+    published: "2027-01-01", updated: "2027-01-02",
     numbers: [
       { wid: "W2899535553", value: "143 undergraduates", what: "US students told to limit three apps to 10 minutes each a day, or not, for three weeks. The limited group felt less lonely and less depressed. Anxiety and fear of missing out fell in both groups." },
       { wid: "W4395011842", value: "220 youth aged 17–25 years", what: "Young people with emotional distress, in a three-week trial of one hour a day. Depression and anxiety fell more in the limited group." },
