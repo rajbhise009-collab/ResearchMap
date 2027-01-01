@@ -8,8 +8,10 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 import urllib.request
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 import pytest
@@ -23,9 +25,11 @@ TYPED = ["zzqsecret", "kowalczyk"]
 ACTIONS = {"next_step_clicked", "library_opened", "question_opened", "source_paper_clicked", "search_used", "idea_check_used", "exported",
            "shared", "updates_form_sent"}
 KINDS = {"home", "paper", "question", "topic", "library", "idea check", "questions", "papers", "explore", "results", "saved", "updates", "other"}
-STAND_IN = """(() => { let before = (e) => e; const post = (e) => { e = before(e); if (e) fetch('/_vercel/insights/' + e.type, { method: 'POST', keepalive: true, body: JSON.stringify(e) }); };
-  window.va = (kind, x) => { if (kind === 'beforeSend') before = x; else if (kind === 'event') post({ type: 'event', url: location.href, payload: x }); };
-  (window.vaq || []).forEach((a) => window.va(...a)); post({ type: 'pageview', url: location.href }); })();"""
+# Stands where the counter's script would: counts the page once its filter is set, and sends the way the real one does. What it
+# sends goes to a small server of our own, not to an intercepted request: a click that opens another page must still be counted.
+STAND_IN = """(() => { let before; const post = (e) => { e = before(e); if (e) fetch('SINK', { method: 'POST', mode: 'no-cors', keepalive: true, body: JSON.stringify(e) }); };
+  window.va = (kind, x) => { if (kind === 'beforeSend') { before = x; post({ type: 'pageview', url: location.href }); }
+    else if (kind === 'event') post({ type: 'event', url: location.href, payload: { name: x.name, data: x.data } }); }; })();"""
 
 
 @pytest.fixture(scope="module")
@@ -55,7 +59,7 @@ def site():
     try:
         with sync.sync_playwright() as p:
             try:
-                br = p.chromium.launch()
+                br = p.chromium.launch(args=["--host-resolver-rules=MAP * ~NOTFOUND , EXCLUDE 127.0.0.1"])      # nothing leaves this machine
             except Exception as e:  # noqa: BLE001
                 if "Executable doesn't exist" in str(e):
                     pytest.skip("Playwright's Chromium is not installed")
@@ -69,20 +73,22 @@ def site():
 def _page(br, base, listen_js: str | None):
     """A page whose counter is the stand-in, and the list of everything it is sent."""
     sent: list[dict] = []
-    ctx = br.new_context(viewport={"width": 1280, "height": 900}, accept_downloads=True)
-    ctx.add_init_script("window.print = () => {};")
-    if listen_js:
-        ctx.add_init_script("(() => { const exports = {};" + listen_js + ";addEventListener('DOMContentLoaded', () => exports.listen((name, data) => window.va && window.va('event', { name, data }))); })();")
 
-    def route(r):
-        u = r.request.url
-        if u.endswith("/_vercel/insights/script.js"):
-            return r.fulfill(body=STAND_IN, content_type="text/javascript")
-        if "/_vercel/insights/" in u:
-            sent.append(json.loads(r.request.post_data))
-            return r.fulfill(body="ok")
-        return r.continue_() if u.startswith(base) else r.fulfill(body="ok", content_type="text/html")
-    ctx.route("**/*", route)
+    class Sink(BaseHTTPRequestHandler):
+        def do_POST(self):  # noqa: N802
+            sent.append(json.loads(self.rfile.read(int(self.headers["Content-Length"]))))
+            self.send_response(204)
+            self.end_headers()
+
+        def log_message(self, *a):
+            pass
+    sink = ThreadingHTTPServer(("127.0.0.1", 0), Sink)
+    threading.Thread(target=sink.serve_forever, daemon=True).start()
+    ctx = br.new_context(viewport={"width": 1280, "height": 900}, accept_downloads=True)
+    ctx.on("close", lambda _: sink.shutdown())
+    ctx.add_init_script("window.print = () => {};" + STAND_IN.replace("SINK", f"http://127.0.0.1:{sink.server_port}/"))
+    if listen_js:
+        ctx.add_init_script("(() => { const exports = {};" + listen_js + ";addEventListener('DOMContentLoaded', () => exports.listen((name, data) => window.va('event', { name, data }))); })();")
     return ctx, ctx.new_page(), sent
 
 
@@ -97,8 +103,13 @@ def test_every_action_is_counted_by_name_only(site, module_js):
     record = json.loads((OUT / "data" / "questions" / "index.json").read_text())["items"][0]["qid"]
 
     def visit(path):
+        sent.append({"type": "visit"})
         pg.goto(base + path, wait_until="networkidle")
-        pg.wait_for_function("() => !!window.va")
+        for _ in range(100):                                              # the counter and the listener are up
+            if sent and sent[-1]["type"] == "pageview":
+                break
+            pg.wait_for_timeout(50)
+        pg.wait_for_timeout(300)
 
     def act(name, do):
         n = len(sent)
@@ -113,9 +124,6 @@ def test_every_action_is_counted_by_name_only(site, module_js):
     topic = sorted(d.name for d in (OUT / "topics").iterdir() if d.is_dir())[0]
     visit(f"/topics/{topic}/")
     act("next_step_clicked", lambda: pg.locator(".first-step-go").click())
-    visit(f"/topics/{topic}/")
-    pg.fill(".updates-form input[type=email]", "kowalczyk@example.test")
-    act("updates_form_sent", lambda: pg.locator(".updates-form button").click())
     visit(f"/q/{record}/")
     act("shared", lambda: pg.locator(".rec-actions [data-act=shared]").click())
     act("exported", lambda: pg.locator(".rec-actions [data-act=exported]").first.click())
@@ -130,8 +138,13 @@ def test_every_action_is_counted_by_name_only(site, module_js):
     visit("/briefs/")
     pg.fill("#idea-text", "Does zzqsecret training restore self-control after ego depletion, asks Kowalczyk")
     act("idea_check_used", lambda: pg.get_by_role("button", name="Check this idea").click())
+    # last: the form leaves for the mailing service, which cannot be reached from here
+    visit(f"/topics/{topic}/")
+    pg.fill(".updates-form input[type=email]", "kowalczyk@example.test")
+    act("updates_form_sent", lambda: pg.locator(".updates-form button").click())
     ctx.close()
 
+    sent = [e for e in sent if e["type"] != "visit"]
     events = [e for e in sent if e["type"] == "event"]
     assert {e["payload"]["name"] for e in events} == ACTIONS
     for e in events:
@@ -164,7 +177,6 @@ def test_the_switch_the_site_and_the_privacy_page_agree(site):
     br, base = site
     ctx, pg, sent = _page(br, base, None)
     pg.goto(base + "/library/", wait_until="networkidle")
-    pg.wait_for_function("() => !!window.va")
     pg.wait_for_timeout(800)
     pg.locator("main a[href^='/library/']").first.click()
     pg.wait_for_timeout(600)

@@ -44,3 +44,9 @@ def test_hosts_are_asked_slowly():
 def test_no_connection_is_not_a_page_full_of_dead_hosts(monkeypatch):
     monkeypatch.setattr(L, "get", lambda url, timeout=15: (-1, ""))
     assert L.check_links({"W1": {"doi": None, "url": "https://x.test/a"}}) == {"W1": (L.UNKNOWN, "https://x.test/a")}
+
+
+def test_a_host_that_shows_programs_a_robot_check_is_never_called_broken(monkeypatch):
+    monkeypatch.setattr(L, "get", lambda url, timeout=15: (200, "") if "doi.org" in url else (404, ""))
+    got = L.check_links({"W1": {"doi": None, "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1/pdf/a.pdf"}, "W2": {"doi": None, "url": "https://x.test/a"}})
+    assert got["W1"][0] == L.UNKNOWN and got["W2"][0] == L.BROKEN
