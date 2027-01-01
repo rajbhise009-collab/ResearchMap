@@ -166,6 +166,25 @@ def test_a_paper_dated_next_year_does_not_age_a_question():
     assert S.score_orphaned_future_work(corpus) == []
 
 
+@pytest.mark.parametrize("today, asked, shown", [
+    ("2026-12-28", 2024, False), ("2027-01-04", 2025, False),      # four days into the year is not a second year
+    ("2027-12-31", 2025, False), ("2028-01-01", 2025, True), ("2027-01-04", 2024, True)])
+def test_a_question_is_open_for_the_full_years_since_it_was_asked(monkeypatch, today, asked, shown):
+    from datetime import date
+
+    class Day(date):
+        @classmethod
+        def today(cls):
+            return date.fromisoformat(today)
+    monkeypatch.setattr(S, "date", Day)
+    corpus = _orphan_corpus(n_near=6, age=2026 - asked)
+    corpus.papers["new"] = _paper("new", int(today[:4]), author="z")      # the library already holds a paper from this year
+    ev = S.orphan_evaluation(corpus)["fw1"]
+    assert ev["full_years"] == int(today[:4]) - 1 - asked and ev["shown"] is shown
+    for o in S.score_orphaned_future_work(corpus):
+        assert o.component_scores["years_unfollowed"] == ev["full_years"] >= 2      # the page says "That was N years ago"
+
+
 # --- 4. structural holes (semantic matcher) ---
 def test_structural_holes_semantic_fires_on_cross_cluster_match():
     dim = 8

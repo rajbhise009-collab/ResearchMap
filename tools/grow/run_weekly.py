@@ -610,7 +610,7 @@ def removal_reason(slug: str, item_slug: str) -> str:
                     f"do not address it, minimum {get_settings().rel_futurework_min_near_later}"
                     + (f" (papers removed from the library: {', '.join(gone)})" if gone else ""))
         if ev and not ev["shown"] and ev["rule"] == "not open long enough":
-            return f"no longer meets the open-question rule: open {ev['age']} years, minimum 2"
+            return f"no longer meets the open-question rule: open {ev['full_years']} full years, minimum 2"
         return UNEXPLAINED
     if re.search(r"-hole-w\d+-w\d+$", item_slug):
         from backend.app.reasoning import stable_holes
