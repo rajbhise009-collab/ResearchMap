@@ -1,5 +1,6 @@
 // For someone who lands on an inner page from a search engine: one plain line on what this site shows, and one thing to
-// open next, chosen from the records. Server-rendered, directly under the page's title; never over the content.
+// open next, chosen from the records. Server-rendered: under a paper's title, and
+// under a topic page's short answer, which comes first. Never over the content.
 import Link from "next/link";
 
 export default function FirstStep({ says, kind, title, go, href }: {

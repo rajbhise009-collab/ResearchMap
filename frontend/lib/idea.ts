@@ -24,7 +24,7 @@ const TOGETHER_MIN = 0.18, FIT = { covers: 1.2, edge: 0.7 };
 const NEAR_BEST = 0.5;
 /** A question, disagreement or limit is listed only when it holds this much of what the library's fullest one holds. */
 const CLOSE_ENOUGH = 0.35;
-const LIBRARIES_SHOWN = 3, RESULTS_SHOWN = 4, PAPERS_SHOWN = 8;
+const LIBRARIES_SHOWN = 3, RESULTS_SHOWN = 4, PAPERS_SHOWN = 8, EDGE_PAPERS = 3;
 
 /** Words any proposal uses, whatever it is about. */
 const FILLER = new Set(("aim aims analyse analysis analyze approach assess associated association between better compare compared comparing "
@@ -103,13 +103,13 @@ export type IdeaResult =
 
 const nextTask = () => new Promise<void>((go) => setTimeout(go, 0));
 
-/** The libraries an idea is about, best first, with what each holds; `edge` when none covers it and these only touch on it.
+/** The libraries an idea is about, best first, with what each holds; `edge` when none covers it: then only the closest one.
  *  Pure: everything is already loaded. */
 export function pickLibraries<L>(rows: Array<{ lib: L; about: number; together: number; matches: Match[] }>): { edge: boolean; picked: Array<{ lib: L; fit: number; matches: Match[] }> } {
   const fits = rows.filter((r) => r.together >= TOGETHER_MIN && r.about * r.together >= FIT.edge)
     .map((r) => ({ lib: r.lib, fit: r.about * r.together, matches: r.matches })).sort((a, b) => b.fit - a.fit);
   const edge = !fits.length || fits[0].fit < FIT.covers;
-  return { edge, picked: fits.filter((r) => r.fit >= NEAR_BEST * fits[0].fit && (edge || r.fit >= FIT.covers)).slice(0, LIBRARIES_SHOWN) };
+  return { edge, picked: fits.filter((r) => r.fit >= NEAR_BEST * fits[0].fit && (edge || r.fit >= FIT.covers)).slice(0, edge ? 1 : LIBRARIES_SHOWN) };
 }
 
 /** Check an idea against every library. Null when `live` says a newer check has started; throws when nothing loads. */
@@ -147,6 +147,8 @@ export async function checkIdea(libs: FieldLib[], text: string, live: () => bool
   const top = <T extends { score: number }>(xs: T[], n: number) => xs.sort((a, b) => b.score - a.score).slice(0, n);
   const seen = new Set<string>();                       // a paper held by two libraries is listed once
   const once = papers.sort((a, b) => b.score - a.score).filter((p) => !seen.has(p.paper.wid) && !!seen.add(p.paper.wid));
+  // at the edge the matches may be about something else: a few papers to look at, and no list that reads like an answer
+  if (edge) return { kind: "found", edge, libs: picked.map((p) => p.lib), open: [], disagree: [], limits: [], papers: once.slice(0, EDGE_PAPERS), failed };
   return { kind: "found", edge, libs: picked.map((p) => p.lib), open: top(open, RESULTS_SHOWN), disagree: top(disagree, RESULTS_SHOWN),
     limits: top(limits, RESULTS_SHOWN), papers: once.slice(0, PAPERS_SHOWN), failed };
 }
