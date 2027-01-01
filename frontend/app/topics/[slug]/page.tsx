@@ -14,6 +14,7 @@ import CopyLink from "../../components/CopyLink";
 import { SectionCrumbsLd } from "../../components/CrumbsLd";
 import JsonLd from "../../components/JsonLd";
 import LibraryNote from "../../components/LibraryNote";
+import Linked from "../../components/Linked";
 import RecordLinks from "../../components/RecordLinks";
 import FirstStep from "../../components/FirstStep";
 import NextThree, { IDEA_STEP } from "../../components/NextThree";
@@ -38,6 +39,12 @@ export default async function TopicPage(props: { params: Promise<{ slug: string 
   const changed = records.filter((r) => r.kind === "disagreement" && r.status !== "real").length;
   const checked = records.map((r) => r.since).filter((d): d is string => !!d).sort().pop();
   const lead = records.find((r) => r.status === "real") ?? records.find((r) => r.status === "open") ?? records[0];
+  const all = getLibraries().libraries;
+  const also = (t.also ?? []).map((x) => {
+    if (!("wid" in x)) return { ...x, held: false };
+    const info = [lib, ...all].map((l) => paperInfo(l, x.wid)).find((p) => p.title !== x.wid)!;
+    return { says: x.says, title: info.title, year: info.year, url: `/paper/${x.wid}/`, held: true };
+  });
   const at = TOPICS.indexOf(t), others = [...TOPICS.slice(at + 1), ...TOPICS.slice(0, at)];
   const next = others.find((x) => x.library === t.library) ?? others[0];
   return (
@@ -64,7 +71,7 @@ export default async function TopicPage(props: { params: Promise<{ slug: string 
           const info = paperInfo(lib, n.wid);
           return (
             <li key={n.wid + n.value}><strong data-number={n.wid}>{n.value}</strong>
-              <p>{n.what} <span className="small muted">Source: <Link prefetch={false} className="lit" href={`/paper/${n.wid}/`}>{info.title}</Link>{info.year ? ` (${info.year})` : ""}</span></p></li>
+              <p><Linked text={n.what} /> <span className="small muted">Source: <Link prefetch={false} className="lit" href={`/paper/${n.wid}/`}>{info.title}</Link>{info.year ? ` (${info.year})` : ""}</span></p></li>
           );
         })}</ul>
       </section>
@@ -91,22 +98,30 @@ export default async function TopicPage(props: { params: Promise<{ slug: string 
         </div>
       </section>
 
+      {also.length > 0 && <section className="block" aria-labelledby="also">
+        <h2 id="also">Other studies to know</h2>
+        <p className="small muted">We do not quote these. Each line gives the main result in our words, from the study’s public summary.</p>
+        <ul>{also.map((x) => (
+          <li key={x.url}>{x.says} <span className="small muted">Source: {x.held ? <Link prefetch={false} className="lit" href={x.url}>{x.title}</Link> : <a className="lit" href={x.url}>{x.title}</a>}{x.year ? ` (${x.year})` : ""}.{x.held ? "" : " Not in our library."}</span></li>
+        ))}</ul>
+      </section>}
+
       <section className="block" aria-labelledby="differ">
         <h2 id="differ">Why they may differ</h2>
         <p className="small muted">Our summary</p>
-        <ul>{t.differ.map((x) => <li key={x}>{x}</li>)}</ul>
+        <ul>{t.differ.map((x) => <li key={x}><Linked text={x} /></li>)}</ul>
       </section>
 
       <section className="block" aria-labelledby="unknown">
         <h2 id="unknown">What is still unknown</h2>
         <p className="small muted">Our summary</p>
-        <ul>{t.unknown.map((x) => <li key={x}>{x}</li>)}</ul>
+        <ul>{t.unknown.map((x) => <li key={x}><Linked text={x} /></li>)}</ul>
       </section>
 
       <section className="block" aria-labelledby="asked">
         <h2 id="asked">Related questions</h2>
         <p className="small muted">Answered by us, from the papers on this page.</p>
-        {t.asked.map((x) => <div key={x.q} className="topic-asked"><h3>{x.q}</h3><p>{x.a}</p></div>)}
+        {t.asked.map((x) => <div key={x.q} className="topic-asked"><h3>{x.q}</h3><p><Linked text={x.a} /></p></div>)}
       </section>
 
       <section className="block" aria-labelledby="records">

@@ -6,6 +6,9 @@ export interface TopicPaper { wid: string; quote: string }
 export interface TopicSide { says: string; papers: TopicPaper[] }
 /** A figure with its source beside it. `value` is copied from the paper's stored abstract, character for character. */
 export interface TopicNumber { wid: string; value: string; what: string }
+/** A study the page mentions without quoting it, with its main result in one or two sentences of ours. `wid`: a paper in one of our
+ *  libraries, so its title and year come from the data. Otherwise its title, year and DOI, and the page says we do not hold it. */
+export type TopicStudy = { says: string } & ({ wid: string } | { title: string; year: number; url: string });
 export interface Topic {
   slug: string; library: string; question: string;
   /** 40 to 60 words that make sense on their own; its opening sentences are the page's search snippet */
@@ -19,6 +22,8 @@ export interface Topic {
   published: string; updated: string;
   /** at least two groups of papers; the quoted papers may come from anywhere in the page's library */
   sides: TopicSide[];
+  also?: TopicStudy[];
+  /** these, `asked` and a number's `what` may link a study: [words](W123) or [words](https://…) (components/Linked.tsx) */
   differ: string[]; unknown: string[];
   /** the question records behind the page */
   records: string[];
@@ -28,7 +33,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "ultra-processed-food-heart-disease", library: "ultra-processed-foods-health",
     question: "Is ultra-processed food linked to heart disease deaths?",
-    answer: "Many studies link ultra-processed food to more deaths from heart and blood-vessel disease, but not all do. A 2021 review put such deaths 50% higher in people who eat the most. A study of 114,064 US health workers found no link. All of these studies just observed people, so they cannot show that the food is the cause.",
+    answer: "Many studies link ultra-processed food to more deaths from heart and blood-vessel disease, but not all do. In people who eat the most, a 2021 review put such deaths 50% higher, and a 2025 Australian study 19%. A study of 114,064 US health workers found no link. Such studies only observe people, so they cannot prove cause.",
     published: "2026-12-31", updated: "2027-01-01",
     numbers: [
       { wid: "W4206793787", value: "HR = 1.50", what: "Cardiovascular deaths in people who eat the most, against those who eat the least: 50% higher. One US study seems to drive this figure." },
@@ -60,6 +65,11 @@ export const TOPICS: Topic[] = [
         { wid: "W4396779463", quote: "No associations were found for cancer or cardiovascular mortality." },
         { wid: "W2917808568", quote: "No association with CVD mortality was observed (P-trend=0·86)." }] },
     ],
+    also: [
+      { wid: "W4411640277", says: "Among 39,544 Australian adults, followed for a median of 25 years, those who ate the most had 19% more cardiovascular deaths than those who ate the least." },
+      { wid: "W4391873360", says: "A 2024 review found about 2% more heart and blood-vessel events for each extra 10% of this food in the diet by weight." },
+      { wid: "W4408117690", says: "A 2025 review of studies that followed people looked at deaths from any cause, not heart disease alone. They were 15% higher in people who ate the most." },
+    ],
     differ: [
       "These are not all separate findings. The study of 91,891 US adults (2021) is one of the four studies behind the 2021 review’s figure for cardiovascular deaths. The review’s range (1.37 to 1.63) is almost the same as that study’s own (1.36 to 1.64), so that one study seems to drive the result.",
       "Heart disease deaths alone. The 2021 review pooled just two studies for this figure. The study of 91,891 US adults is one of them, and had found a 68% higher risk (range 50% to 87%).",
@@ -79,7 +89,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "moderate-drinking-live-longer", library: "moderate-drinking-health",
     question: "Do moderate drinkers live longer?",
-    answer: "Studies disagree on whether moderate drinkers live longer. Many find lower death rates than in people who do not drink. But a 2023 review of 107 studies, which corrected for unfair comparisons, found no significant benefit, and genetic evidence from men in China found no protection. Heavier drinking is linked to more deaths.",
+    answer: "Studies disagree. A 2025 US National Academies report concluded, with moderate certainty, that moderate drinkers have lower death rates than people who never drink. But a 2023 review of 107 studies found no significant benefit, and genetic studies from China and the UK found no protection. Heavier drinking is linked to more deaths.",
     published: "2026-12-31", updated: "2027-01-01",
     numbers: [
       { wid: "W4379742257", value: "918,529", what: "US adults followed for about 12.7 years. Light and moderate drinkers died less often than people who had never drunk." },
@@ -115,6 +125,11 @@ export const TOPICS: Topic[] = [
         { wid: "W2171583333", quote: "HRs comparing extreme drinkers (≥30 g/day in women and ≥60 g/day in men) to moderate drinkers (0.1-4.9 g/day) were 1.27 (95% CI 1.13 to 1.43) in women and 1.53 (1.39 to 1.68) in men." },
         { wid: "W4379742257", quote: "heavy drinkers had a significantly higher risk of mortality from all causes, cancer, and accidents (unintentional injuries)" }] },
     ],
+    also: [
+      { title: "Review of Evidence on Alcohol and Health", year: 2025, url: "https://doi.org/10.17226/28582", says: "The US National Academies concluded, with moderate certainty, that moderate drinkers have lower death rates from all causes than people who have never drunk. None of the report’s conclusions reached high certainty." },
+      { title: "Alcohol consumption and the risk of all-cause and cause-specific mortality—a linear and nonlinear Mendelian randomization study", year: 2024, url: "https://doi.org/10.1093/ije/dyae046", says: "Among 278,093 UK adults, genes linked to drinking more went with more deaths, in a straight line. There was no sign of protection at modest amounts." },
+      { title: "Why do only some cohort studies find health benefits from low volume alcohol use? A systematic review and meta-analysis of study characteristics that may bias mortality risk estimates", year: 2024, url: "https://doi.org/10.15288/jsad.23-00283", says: "A further analysis of the same 107 studies. Those with a fairer design found no lower risk in low-volume drinkers (relative risk 0.98). The others found a 16% lower risk." },
+    ],
     differ: [
       "Who the non-drinkers are. Some people stop drinking because they are ill. If they are counted as non-drinkers, drinkers look healthier than they are. In the 2016 review, low-volume drinkers had a relative risk of 0.86 before correcting for this and for study quality, and 0.97, no longer significant, after it. The 2023 review is an update of that one, so the two are not separate evidence.",
       "Former drinkers may not be the whole explanation. The US study compared drinkers with people who had never drunk, and light and moderate drinkers still had lower death rates. But people who never drink may differ from drinkers in other ways.",
@@ -124,7 +139,7 @@ export const TOPICS: Topic[] = [
     ],
     unknown: [
       "Whether light drinking has any benefit of its own. None of the papers quoted here is a trial that assigned people to drink or not.",
-      "Whether the genetic result holds outside China and in women, few of whom drank in that study.",
+      "Whether the genetic results hold in women and in other countries. Few women drank in the Chinese study. A [2024 study of UK adults](https://doi.org/10.1093/ije/dyae046) also found no protection.",
       "Where the risk starts to rise. The 2023 review found that it does so at lower amounts for women than for men.",
     ],
     records: ["QKTPWYOQ", "QUU5YDZB"],
@@ -132,7 +147,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "moderate-drinking-colorectal-cancer", library: "moderate-drinking-health",
     question: "Does moderate drinking raise the risk of colorectal cancer?",
-    answer: "Heavy drinking is linked to more colorectal cancer. For light and moderate drinking, large studies disagree and the differences are small. A study of 23 million Koreans found a slightly higher risk, while an analysis pooling 16 studies found slightly lower odds at up to two drinks a day. None of these studies can prove cause.",
+    answer: "Heavy drinking is linked to more colorectal cancer. For light and moderate drinking, large studies disagree and the differences are small. A study of 23 million Koreans found a slightly higher risk, while an analysis pooling 16 studies found slightly lower odds at up to two drinks a day. A 2022 genetic study points to more risk with more alcohol.",
     published: "2026-12-31", updated: "2027-01-01",
     numbers: [
       { wid: "W2764196955", value: "23,323,730", what: "Korean adults followed for a median of 5.4 years. Even light drinking was linked to a higher risk of colorectal cancer." },
@@ -163,8 +178,13 @@ export const TOPICS: Topic[] = [
         { wid: "W4380562645", quote: "Moderate and heavy drinkers showed an increased risk of early-onset CRC compared with light drinkers (aHR, 1.09 [95% CI, 1.02 to 1.16] and aHR, 1.20 [95% CI, 1.11 to 1.29], respectively)." },
         { wid: "W2115500566", quote: "Increasing alcohol consumption was associated with increased risks of cancers of the oral cavity and pharynx (increase per 10 g/d = 29%, 95% CI = 14% to 45%, Ptrend < .001), esophagus (22%, 95% CI = 8% to 38%, Ptrend = .002), larynx (44%, 95% CI = 10% to 88%, Ptrend = .008), rectum (10%, 95% CI = 2% to 18%, Ptrend = .02)" }] },
     ],
+    also: [
+      { title: "Alcohol consumption, DNA methylation and colorectal cancer risk: Results from pooled cohort studies and Mendelian randomization analysis", year: 2022, url: "https://doi.org/10.1002/ijc.33945", says: "In a genetic analysis, a tendency to drink more went with higher odds of this cancer. The same paper pooled 32 cohort studies." },
+      { title: "Association of alcohol intake over the lifetime with colorectal adenoma and colorectal cancer risk in the Prostate, Lung, Colorectal, and Ovarian Cancer Screening Trial", year: 2026, url: "https://doi.org/10.1002/cncr.70201", says: "Among 88,092 US adults, drinkers who averaged 14 or more drinks a week over their lives had 25% more of this cancer than those who averaged one or fewer. Those who averaged from 7 to under 14 had 21% less." },
+      { title: "Review of Evidence on Alcohol and Health", year: 2025, url: "https://doi.org/10.17226/28582", says: "The US National Academies could not draw a conclusion about this cancer in moderate drinkers compared with people who have never drunk. Among moderate drinkers, it linked drinking more to a higher risk, with low certainty." },
+    ],
     differ: [
-      "The differences are small either way. The review of 139 studies found a 4% higher risk with light drinking. The 23-million study found a 12% higher risk with mild to moderate drinking. That rise was seen in men (18%) and not in women. The analysis of 16 studies found 8% lower odds at up to two drinks a day.",
+      "The differences are mostly small. The review of 139 studies found a 4% higher risk with light drinking. The 23-million study found a 12% higher risk with mild to moderate drinking. That rise was seen in men (18%) and not in women. The analysis of 16 studies found 8% lower odds at up to two drinks a day.",
       "What drinkers were compared with. The 23-million study used non-drinkers. The analysis of 16 studies used people who drank nothing or very little (up to 1 g a day). The Greek study used people who drank less than 12 g a day, and the study of Koreans under 50 used light drinkers.",
       "Who the non-drinkers are. As general background, non-drinkers can include people who gave up because of illness, which can make light drinking look safer than it is.",
       "How the studies were done. The 23-million study recorded what people drank and then followed them. The Greek study asked 250 people who already had cancer, and 250 who did not, about the past year, and its authors warn that memory may have affected the answers. Its patients were also older: 63 on average, against 55.",
@@ -183,7 +203,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "saturated-fat-heart-disease", library: "diet-and-mortality",
     question: "Does saturated fat cause heart disease?",
-    answer: "Eating less saturated fat seems to lower the combined risk of heart and blood-vessel events: a Cochrane review of trials found 17% fewer. The effect on heart disease alone is less clear, because reviews of trials disagree, and the Cochrane review found little or no effect on deaths. What people eat instead may matter too.",
+    answer: "Reviews of trials disagree on whether eating less saturated fat prevents heart disease. A Cochrane review found 17% fewer heart and blood-vessel events of all kinds, but little or no effect on deaths. A 2025 review of 17 trials found little or no benefit over five years for people at low risk, and a possible benefit at high risk.",
     published: "2026-12-31", updated: "2027-01-01",
     numbers: [
       { wid: "W1600958960", value: "17%", what: "Fewer cardiovascular events of all kinds with less saturated fat, in 12 trials with 53,758 people." },
@@ -191,8 +211,8 @@ export const TOPICS: Topic[] = [
       { wid: "W2340016801", value: "1.13", what: "Risk ratio for deaths from heart disease in the 2016 re-analysis, with a range from 0.83 to 1.54: no sign of a benefit." },
     ],
     asked: [
-      { q: "Does cutting saturated fat help people live longer?", a: "The Cochrane review of trials found little or no effect on deaths. It did find fewer cardiovascular events of all kinds taken together." },
-      { q: "Does it matter what replaces it?", a: "Papers disagree. The American Heart Association paper says that swapping it for polyunsaturated oil lowered cardiovascular disease, and that swapping it for refined carbohydrates and sugars did not. The Cochrane review found no significant difference between polyunsaturated fat and carbohydrate." },
+      { q: "Does cutting saturated fat help people live longer?", a: "The Cochrane review of trials found little or no effect on deaths. It did find fewer cardiovascular events of all kinds taken together. In a [2025 review](https://doi.org/10.7326/annals-25-02229), deaths from any cause were 4% lower, but that could be chance." },
+      { q: "Does it matter what replaces it?", a: "Papers disagree. The American Heart Association paper says that swapping it for polyunsaturated oil lowered cardiovascular disease, and that swapping it for refined carbohydrates and sugars did not. The Cochrane review found no significant difference between polyunsaturated fat and carbohydrate. A [2025 review](https://doi.org/10.7326/annals-25-02229) found 25% fewer non-fatal heart attacks when polyunsaturated fat was the replacement." },
       { q: "Why do reviews of trials disagree?", a: "They count different trials and different things. A trial in Minnesota is in the 2010 review and the 2016 re-analysis, and was left out by the Cochrane review and the American Heart Association. Some count all cardiovascular events, others heart disease alone." },
     ],
     discuss: [
@@ -213,10 +233,16 @@ export const TOPICS: Topic[] = [
         { wid: "W2151604950", quote: "Saturated fats are not associated with all cause mortality, CVD, CHD, ischemic stroke, or type 2 diabetes, but the evidence is heterogeneous with methodological limitations." },
         { wid: "W3036732773", quote: "Most recent meta-analyses of randomized trials and observational studies found no beneficial effects of reducing SFA intake on cardiovascular disease (CVD) and total mortality, and instead found protective effects against stroke." }] },
     ],
+    also: [
+      { title: "Effect of Interventions Aimed at Reducing or Modifying Saturated Fat Intake on Cholesterol, Mortality, and Major Cardiovascular Events: A Risk Stratified Systematic Review of Randomized Trials", year: 2025, url: "https://doi.org/10.7326/annals-25-02229", says: "A review of 17 trials with 66,337 people. Over five years it found little or no benefit for people at low cardiovascular risk, and possibly important benefits for people at high risk." },
+      { title: "Saturated Fat Restriction for Cardiovascular Disease Prevention: A Systematic Review and Meta-analysis of Randomized Controlled Trials", year: 2025, url: "https://doi.org/10.31662/jmaj.2024-0324", says: "A review of nine trials with 13,532 people found no significant drop in heart attacks, coronary events or deaths. Its authors say that cutting saturated fat cannot be recommended for prevention at present." },
+      { wid: "W2108791220", says: "In a trial of 458 men with a recent coronary event, more of those who swapped saturated fat for safflower oil died. Some of its data were missing from earlier reviews and were recovered decades later." },
+      { wid: "W2127287605", says: "In 13 studies that followed 310,602 people, those who ate the most linoleic acid, a polyunsaturated fat, had 15% fewer heart disease events than those who ate the least." },
+    ],
     differ: [
       "What was counted. The Cochrane review’s 17% is for all cardiovascular events together. For deaths from heart disease and for non-fatal heart attacks it found little or no effect, and for heart disease events overall it called the evidence unclear.",
       "Heart disease alone. A 2010 review of eight trials found 19% fewer heart disease events when polyunsaturated fat replaced saturated fat, and 20% fewer deaths from heart disease. The 2016 re-analysis, with a different set of trials, looked at deaths from heart disease and found no clear drop.",
-      "Which trials count. The 2016 re-analysis pooled five trials with 10,808 people, including one in Minnesota whose unpublished data were partly recovered decades later. The American Heart Association left Minnesota out of the four trials behind its 30%. The Cochrane review left it out too, because people were followed for about a year on average. The 2010 review included it.",
+      "Which trials count. The 2016 re-analysis pooled five trials with 10,808 people, including [one in Minnesota](W2154366826) whose unpublished data were partly recovered decades later. The American Heart Association left Minnesota out of the four trials behind its 30%. The Cochrane review left it out too, because people were followed for about a year on average. The 2010 review included it.",
       "Trials in more than one review. Some trials appear in more than one of the reviews quoted here, so the reviews are not separate evidence. The 2006 trial of 48,835 women, which found no significant drop, is the largest trial inside the Cochrane review.",
       "What people eat instead. The American Heart Association paper says that swapping saturated fat for refined carbohydrates and sugars did not lower cardiovascular disease, while swapping it for polyunsaturated oil did. The Cochrane review found no significant difference between swapping it for polyunsaturated fat and swapping it for carbohydrate.",
       "How much the diet changed. In the 2006 trial of 48,835 women, saturated fat fell by only 2.9% of energy. The Cochrane review found that bigger cuts went with bigger benefits.",
@@ -268,12 +294,18 @@ export const TOPICS: Topic[] = [
         { wid: "W2921388073", quote: "A significant ego-depletion effect was found in Study 1 (greater interference effect and accuracy decline in high inhibition demands than in control condition) but not in Study 2." },
         { wid: "W4377292348", quote: "In the handgrip task, endurance performance was worse following incongruent word Stroop than congruent word Stroop for 10-min tasks but not 5-min and 20-min tasks." }] },
     ],
+    also: [
+      { wid: "W2000625275", says: "Four experiments in 2014 used a common way of tiring people’s self-control. None found a clear effect." },
+      { wid: "W2751243320", says: "A 2017 experiment with its plan registered in advance did find an effect, after a colour-naming test (the Stroop task)." },
+      { wid: "W2580798662", says: "A 2017 re-analysis of the 23-lab project agreed with it: the data speak against a medium or small effect." },
+      { wid: "W4411356972", says: "A 2025 review of studies in athletes found somewhat worse sports performance after a tiring mental task (SMD = -0.38), and warned that studies finding nothing may be missing." },
+    ],
     differ: [
       "How hard and how long the tiring task is. In the 23-lab project of 2016 it took seven and a half minutes. In the 2025 project a demanding task took 30 to 40 minutes, and its authors argue that a more intense task is needed to see the effect.",
       "Unpublished results. Studies that find nothing are published less often. The 2014 paper re-analysed the data of the 2010 review, which had an average effect of 0.62. After correcting for this, it could not tell the effect from zero. That is why the 2010 review counts for less here.",
       "How the older studies are read. The 2015 set of meta-analyses found very little evidence. Two supporters of the theory replied in 2016 that it left out many of the best studies and that its own numbers show an effect. One of them, Roy Baumeister, is a leading author of the theory.",
       "Plans fixed in advance. The projects of 2016, 2020 and 2021 registered their plans before analysing the data, which leaves less room for chance findings. The abstract of the 2025 project does not say whether it did.",
-      "Who did the work. The 2020 and 2025 projects, which found an effect, have the same lead author. The 2014 and 2015 papers, which found little or none, share two authors. Neither pair is fully independent.",
+      "Who did the work. The 2020 and 2025 projects, and the [2017 experiment](W2751243320), which all found an effect, have the same lead author. The 2014 and 2015 papers, which found little or none, share two authors. Neither group is fully independent.",
       "Different tasks. The projects used different ways of tiring people’s self-control and of measuring it afterwards.",
     ],
     unknown: [
@@ -323,6 +355,11 @@ export const TOPICS: Topic[] = [
         { wid: "W2118108696", quote: "People who viewed the capacity for self-control as not limited did not show diminished self-control after a depleting experience." },
         { wid: "W4382601574", quote: "our results cast doubts on the claim that an individual's view of whether willpower is limited or not affects one's susceptibility to the ego-depletion effect" }] },
     ],
+    also: [
+      { wid: "W2060763381", says: "A 2010 review pooled 83 studies and found a drop in self-control after a tiring task." },
+      { wid: "W2007393966", says: "A 2014 paper re-analysed that review, which had found a medium-sized drop (d = 0.62). It found strong signs that studies finding nothing were missing, and a hint that the true drop is no different from zero." },
+      { wid: "W4249588751", says: "A 2021 experiment with its plan fixed in advance set two theories against each other. Blood pressure showed no sign that people stop trying after a hard task, which one rival of the supply idea predicts. It also found moderate evidence of a drop in self-control, and an unexpected result limited what it could say about the two theories." },
+    ],
     differ: [
       "Two questions get mixed up: whether self-control drops after use, and why. Even a clear drop could mean that people run out, or that they choose to spend less effort.",
       "Different kinds of paper. The glucose paper of 2007 reports experiments. The 2011 reply is an argument from evolution and physiology, with new predictions to test. All four papers quoted for the limited supply (2002, 2007, 2016 and 2024) share an author, Roy Baumeister, who defends the theory, so they are not independent voices.",
@@ -339,7 +376,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "does-growth-mindset-work", library: "growth-mindset",
     question: "Does growth mindset work?",
-    answer: "Growth mindset lessons raise school grades very little, if at all, on average. A 2022 review of 63 studies found a tiny effect that was no longer significant after correcting for possible unpublished results. Some large US trials do find gains for lower-achieving students, while large trials in Argentina and Indonesia found no gain in achievement or exam scores.",
+    answer: "Growth mindset lessons raise school grades very little, if at all, on average. A 2022 review of 63 studies found a tiny effect, no longer significant after correcting for possible unpublished results. A rival review found a small gain in the groups expected to benefit most. Large trials disagree too: gains for lower-achieving US students, none in Argentina or Indonesia.",
     published: "2026-12-31", updated: "2027-01-01",
     numbers: [
       { wid: "W4308060187", value: "0.05", what: "Average effect on achievement across 63 studies with 97,672 students. Not significant after correcting for possible unpublished results." },
@@ -349,7 +386,7 @@ export const TOPICS: Topic[] = [
     ],
     asked: [
       { q: "Who gains from growth mindset lessons?", a: "Lower-achieving students, in some US trials. A national trial found better grades for them, and a 2022 trial found 2.8 percentage points for struggling students. The 2022 review, though, found that no factor suggested by the theory made a significant difference." },
-      { q: "Why do studies of growth mindset disagree?", a: "Quality and authorship may explain part of it. In the 2022 review, the six highest-quality studies together showed no significant effect, and authors with a financial interest in good results reported larger effects. Defenders of the theory reply that effects differ between people and settings." },
+      { q: "Why do studies of growth mindset disagree?", a: "Quality and authorship may explain part of it. In the 2022 review, the six highest-quality studies together showed no significant effect, and authors with a financial interest in good results reported larger effects. Defenders of the theory reply that effects differ between people and settings. A [2023 commentary](https://doi.org/10.1037/bul0000384) says that the way the 2022 review pooled its studies hid gains in at-risk students." },
       { q: "Has it worked outside the United States?", a: "Results are mixed. Large programmes in Argentina and Indonesia did not raise achievement or exam scores. A trial with 1,766 Chinese primary school students reported some protection against falling achievement three months later." },
     ],
     discuss: [
@@ -374,6 +411,12 @@ export const TOPICS: Topic[] = [
         { wid: "W3116178148", quote: "large-scale studies, including preregistered replications and studies conducted by third parties (such as international governmental agencies), justify confidence in growth mindset research" }] },
       { says: "A broad benefit, on weaker evidence", papers: [
         { wid: "W4392863705", quote: "provide evidence of the positive impact of growth mindset interventions on students' academic achievement, motivation, engagement, resilience, and persistence" }] },
+    ],
+    also: [
+      { title: "A systematic review and meta-analysis of growth mindset interventions: For whom, how, and why might such interventions work?", year: 2023, url: "https://doi.org/10.1037/bul0000368", says: "This review of 53 groups of people came out in the same journal as the 2022 review. It found a small gain in achievement (d = 0.14) in groups expected to benefit most, where lessons were delivered as planned." },
+      { title: "Why meta-analyses of growth mindset and other interventions should follow best practices for examining heterogeneity: Commentary on Macnamara and Burgoyne (2023) and Burnette et al. (2023).", year: 2023, url: "https://doi.org/10.1037/bul0000384", says: "A commentary on the two reviews. Using the 2023 review’s methods on the 2022 review’s data, it did find an effect in at-risk students." },
+      { wid: "W2793065899", says: "In a trial with 7,686 new students at a US university, lessons raised the grades of Latino students by about 0.4 of a grade point." },
+      { wid: "W3048936667", says: "A trial at another university found no difference in grades or in how many students stayed on." },
     ],
     differ: [
       "Who is counted. The US national trial set out in advance to look at lower-achieving students. An average over all students can hide a gain in one group.",
@@ -434,6 +477,13 @@ export const TOPICS: Topic[] = [
       { says: "A dispute about the experiments", papers: [
         { wid: "W4409639536", quote: "We argue that this conclusion is invalid due to a fundamental conceptual flaw: the review blends together methods, durations, and outcomes in ways that render the resulting findings uninterpretable while also omitting key results." }] },
     ],
+    also: [
+      { wid: "W4415564539", says: "A 2025 review of 24 studies of teenagers and young adults found a clearer link, 0.22 on a scale where 1 is a perfect match. Its studies vary a great deal." },
+      { title: "The effects of social media abstinence on affective well-being and life satisfaction: a systematic review and meta-analysis", year: 2025, url: "https://doi.org/10.1038/s41598-025-90984-3", says: "Ten studies of stopping social media, with 4,674 people. On average there was no significant change in good mood, bad mood or life satisfaction, and the length of the break made no clear difference." },
+      { title: "Reducing Social Media Use Decreases Depression Symptoms: A Meta-Analysis of Randomised Controlled Trials", year: 2025, url: "https://doi.org/10.3390/ejihpe15110222", says: "Ten trials with 1,491 people. Those who cut down or stopped had slightly fewer symptoms of depression (g = 0.25)." },
+      { title: "The Effect of Deactivating Facebook and Instagram on Users’ Emotional State", year: 2025, url: "https://doi.org/10.3386/w33697", says: "Two large US experiments before the 2020 election. Six weeks without Facebook improved an index of happiness, depression and anxiety by 0.06 of a standard deviation. For Instagram it was 0.04. Both are very small." },
+      { title: "Do social media experiments prove a link with mental health: A methodological and meta-analytic review.", year: 2025, url: "https://doi.org/10.1037/ppm0000541", says: "This review of experiments found an average effect that could not be told apart from zero, with large differences between studies." },
+    ],
     differ: [
       "How the studies were done. The 2026 review of 37 studies kept studies that followed young people over time, plus one experiment. Its figures come from 12 studies of depression and five of anxiety, and are about 0.08 to 0.09 on a scale where 1 is a perfect match.",
       "Who was studied. In the 2024 review of 143 studies, the link of 0.08 (1 would be a perfect match) is for young people with mental health conditions, and the review says the general population looks much the same.",
@@ -442,7 +492,7 @@ export const TOPICS: Topic[] = [
       "What is counted as use. The 2022 paper re-analysed data from which others had reported a tiny link. Looking at social media alone, and at girls alone, it found a larger one.",
       "Who took part in the experiments. The one that found lower depression and anxiety tested 220 people aged 17 to 25 who were already distressed. In the 2018 study of 143 undergraduates, depression fell more in the group that cut use, but anxiety fell in both groups. The Danish study of 1,095 people measured well-being after one week without Facebook, not illness.",
       "Whether people kept to the limits. The 2026 paper, with four studies of young adults, found no benefit from limiting social media. Many people did not keep to the limits: in its last study, close to 95% did not.",
-      "How experiments are pooled. The commentary quoted here disputes a 2024 review by Christopher Ferguson, which concluded that experiments undermine the claim that cutting social media time would improve mental health. That review is not in our library. Ferguson also led the review of 46 studies quoted above, which is a different paper. Jonathan Haidt, one of the two authors of the commentary, also co-wrote the 2022 re-analysis quoted above.",
+      "How experiments are pooled. The commentary quoted here disputes [a review by Christopher Ferguson](https://doi.org/10.1037/ppm0000541), which concluded that experiments undermine the claim that cutting social media time would improve mental health. That review is not in our library. Ferguson also led the review of 46 studies quoted above, which is a different paper. Jonathan Haidt, one of the two authors of the commentary, also co-wrote the 2022 re-analysis quoted above.",
     ],
     unknown: [
       "Which way it runs: whether use harms mental health, whether young people who feel worse use it more, or both.",
@@ -489,6 +539,10 @@ export const TOPICS: Topic[] = [
         { wid: "W7238754392", quote: "instructing young adults to limit social media use to 30 min or 60 min a day did not enhance well-being compared with young adults using it as usual" },
         { wid: "W4407842408", quote: "significant post-intervention (t1) effects of small to medium size were observed on well-being (η2 = .053), depressive symptoms (η2 = .109), sleep quality (η2 = .048), and stress (η2 = .085)" }] },
     ],
+    also: [
+      { wid: "W7221031988", says: "A 2026 review kept to studies that followed young people over time, plus one experiment. Five of them gave a very small link between social media and later anxiety: 0.09, where 1 would be a perfect match." },
+      { wid: "W4399969066", says: "A 2024 review of 143 studies with about 1.1 million teenagers looked at social media and symptoms such as anxiety and depression. In those with mental health conditions, the link with time spent was 0.08." },
+    ],
     differ: [
       "Same moment or later. In the Australian study of 4,058 teenagers, screen time and anxiety went together when measured at the same time, and not a year later. The US study of 40,337 children aged 2 to 17 measured both at one time only.",
       "Studies over time also differ. The Canadian study of 17,174 students did find a link a year later. Its authors call the effects small, but think they matter across a whole population. A US study that followed 9,538 children, aged 9 to 10 at the start, for two years found a very small link with anxiety symptoms reported by parents. Both came out after the 2021 review.",
@@ -507,7 +561,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "is-stereotype-threat-real", library: "stereotype-threat",
     question: "Is stereotype threat real?",
-    answer: "If stereotype threat is real, it looks small in real tests. Early experiments found that reminders of a stereotype lowered scores for Black students and for girls and women in maths. But a registered study of 2,064 Dutch students found no effect on girls, and a 2019 review puts the effect in real testing between negligible and small.",
+    answer: "If stereotype threat is real, it looks small in real tests, a 2019 review found. Early experiments found that reminders of a stereotype lowered scores for Black students and for girls and women in maths. But two large projects planned in advance, one with 2,064 Dutch students and one with 1,502 people, found no effect on girls or women.",
     published: "2026-12-31", updated: "2027-01-01",
     numbers: [
       { wid: "W2170594921", value: "|.26|", what: "Average effect across experiments in the 2008 review." },
@@ -517,7 +571,7 @@ export const TOPICS: Topic[] = [
     ],
     asked: [
       { q: "What is stereotype threat?", a: "The idea that being at risk of confirming a negative stereotype about your group can lower how well you do, for example on a test." },
-      { q: "Does it lower girls’ and women’s maths scores?", a: "Papers disagree. A 2008 review of experiments found an effect in women. A 2012 review found it only in studies that adjusted scores for earlier maths results. Two later projects with school students, 931 and 2,064 of them, found none in girls." },
+      { q: "Does it lower girls’ and women’s maths scores?", a: "Papers disagree. A 2008 review of experiments found an effect in women. A 2012 review found it only in studies that adjusted scores for earlier maths results. Two later projects with school students, 931 and 2,064 of them, found none in girls. [Eight repeats of a 2005 experiment](https://doi.org/10.31234/osf.io/qctkp_v5) found none in women." },
       { q: "Does this page cover older people or immigrants?", a: "No. It is mainly about Black students, girls and women. A result for one group may not hold for another." },
     ],
     discuss: [
@@ -549,6 +603,11 @@ export const TOPICS: Topic[] = [
       { says: "An effect, but explained differently", papers: [
         { wid: "W2095838314", quote: "Results from 4 experiments support the mere effort but not the working memory interference account." }] },
     ],
+    also: [
+      { title: "Registered Replication Report: Johns, Schmader, & Martens (2005)", year: 2025, url: "https://doi.org/10.31234/osf.io/qctkp_v5", says: "Eight repeats of a 2005 experiment, with 1,502 people in all. It is a preprint, not yet in a journal. The effect on women’s maths scores was close to zero (d = -0.006), against -0.82 in the original, which tested 45 women." },
+      { wid: "W3048413364", says: "A 2021 review of 181 experiments found that ways of reducing the threat helped (d = 0.44), with signs that studies finding nothing are missing for some of them." },
+      { title: "Stereotype Threat at Work: A Meta-Analysis", year: 2024, url: "https://doi.org/10.1177/01461672241297884", says: "A review of 61 groups of workers, 40,134 people. Those who felt more stereotype threat at work reported less job satisfaction and more exhaustion. These are links, not proof of cause." },
+    ],
     differ: [
       "Laboratory or real test. The main analysis in the 2019 review kept only conditions likely in real testing, and found an average effect of −0.14. That is smaller than the 0.26 of the 2008 review. It also found signs of publication bias, meaning that studies that find nothing go unpublished.",
       "Which group and which test. The 1995 experiments tested Black students on a difficult verbal test. Many of the others here tested girls or women in maths, and a few tested Black students on reading or reasoning. A result for one group may not hold for another.",
@@ -569,7 +628,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "moderate-drinking-heart-disease", library: "moderate-drinking-health",
     question: "Is moderate drinking good for your heart?",
-    answer: "Light and moderate drinkers have less heart disease than non-drinkers in many studies, but that does not show that alcohol protects them, because they also tend to live in healthier ways. Large genetic studies, which try to get around this, find no sign of protection. Some link more alcohol to more heart disease; others find no clear link.",
+    answer: "Light and moderate drinkers have less heart disease than non-drinkers in many studies, and fewer cardiovascular deaths in a 2025 US National Academies report. That does not prove that alcohol protects them: they also tend to live healthier lives. Large genetic studies, which try to avoid this, find no protection. Some link more alcohol to more heart disease.",
     published: "2027-01-01", updated: "2027-01-01",
     numbers: [
       { wid: "W2109129984", value: "0.75 (0.68 to 0.81) for coronary heart disease mortality", what: "Deaths from coronary heart disease in drinkers against non-drinkers, pooled from 31 studies: 25% fewer. This is a link, not proof." },
@@ -578,7 +637,7 @@ export const TOPICS: Topic[] = [
       { wid: "W4220854628", value: "1.4-fold (95% CI, 1.1-1.8) higher risk of coronary artery disease", what: "For each step up (one standard deviation) in genetically predicted drinking, among 371,463 UK adults." },
     ],
     asked: [
-      { q: "Is red wine better for the heart than beer or spirits?", a: "Studies disagree. A 2011 review of studies that gave people alcohol found similar changes in blood markers with wine, beer and spirits. A 2002 review that pooled studies of heart and artery disease found a clearer link with wine than with beer, and a 2003 study of 38,077 male health professionals found that no single drink did better." },
+      { q: "Is red wine better for the heart than beer or spirits?", a: "Studies disagree. A 2011 review of studies that gave people alcohol found similar changes in blood markers with wine, beer and spirits. A [2002 review](W2134653802) that pooled studies of heart and artery disease found a clearer link with wine than with beer, and a [2003 study of 38,077 male health professionals](W2126726883) found that no single drink did better." },
       { q: "Does heavy drinking now and then make a difference?", a: "In a 2014 review, people who drank moderately on average but had heavy sessions had about the same risk of heart disease as people who had never drunk. Those without heavy sessions had a lower risk. This is a link, not proof." },
       { q: "What do the genetic studies add?", a: "They compare people whose genes go with drinking more or less, so that lifestyle matters less. In 261,991 people, those with a variant linked to drinking less had 10% lower odds of coronary heart disease. In a large Chinese study, men whose genes go with more drinking had more strokes, but neither more nor fewer heart attacks." },
     ],
@@ -605,8 +664,12 @@ export const TOPICS: Topic[] = [
       { says: "It depends on the disease", papers: [
         { wid: "W2599457655", quote: "Heterogeneous associations exist between level of alcohol consumption and the initial presentation of cardiovascular diseases." }] },
     ],
+    also: [
+      { title: "Review of Evidence on Alcohol and Health", year: 2025, url: "https://doi.org/10.17226/28582", says: "The US National Academies concluded, with moderate certainty, that moderate drinkers have fewer cardiovascular deaths than people who have never drunk. For fewer non-fatal heart attacks and strokes its certainty was low." },
+      { title: "Alcohol consumption and the risk of all-cause and cause-specific mortality—a linear and nonlinear Mendelian randomization study", year: 2024, url: "https://doi.org/10.1093/ije/dyae046", says: "Among 278,093 UK adults, genes linked to drinking more went with more cardiovascular deaths, with no sign of protection at modest amounts." },
+    ],
     differ: [
-      "Lifestyle. In the UK genetic study of 2022, light and moderate drinkers had healthier habits. Taking those habits into account made the apparent benefit smaller. But a 2006 study of men who all had healthy habits still found fewer heart attacks in some of the moderate drinkers.",
+      "Lifestyle. In the UK genetic study of 2022, light and moderate drinkers had healthier habits. Taking those habits into account made the apparent benefit smaller. But a [2006 study](W1988246415) of men who all had healthy habits still found fewer heart attacks in some of the moderate drinkers.",
       "Who the non-drinkers are. The 2014 review says that comparing drinkers with people who do not drink now leads to bias. It still found a lower risk in light drinkers when they were compared with people who had never drunk.",
       "Two ways of asking. Most of these studies record what people drink and what happens later. The genetic studies compare people whose genes go with more or less drinking. As general background, that method rests on assumptions of its own.",
       "How people drink. Two people with the same weekly average can drink in different ways. In the 2014 review, heavy sessions went with the loss of the lower risk.",
@@ -621,6 +684,69 @@ export const TOPICS: Topic[] = [
     records: ["QJXXSVGT", "QYUTRPSF"],
   },
   {
+    slug: "alcohol-dementia-risk", library: "moderate-drinking-health",
+    question: "Does drinking alcohol affect the risk of dementia?",
+    answer: "Heavy drinking is linked to more dementia in most studies. Light drinkers often show a lower risk than non-drinkers, but newer genetic studies do not support any protection. A 2025 paper linked more alcohol to more dementia in genetic data from 2.4 million people. People who developed dementia had been cutting down, which can make light drinking look safer.",
+    published: "2027-01-01", updated: "2027-01-01",
+    numbers: [
+      { wid: "W4319293951", value: "0.79; 95% CI, 0.77-0.81", what: "Dementia in steady light drinkers against steady non-drinkers, among 3.9 million Korean adults: 21% lower." },
+      { wid: "W4319293951", value: "1.08; 95% CI, 1.03-1.12", what: "The same study, steady heavy drinkers: 8% higher." },
+      { wid: "W1980542853", value: "the average ratio of risk for cognitive risk (dementia or cognitive impairment/decline) associated with moderate \"social\" (not alcoholic) drinking of alcohol is 0.77", what: "A 2011 pooled analysis, mostly of people aged 55 or older: 23% lower in moderate drinkers than in non-drinkers. It found no clear benefit for how fast test scores fall." },
+      { wid: "W4281753999", value: "7-14 units (56-112 g) weekly", what: "Amount at which UK adults already had less grey matter in brain scans. 25,378 people. This is a link, and it is not a measure of dementia." },
+    ],
+    asked: [
+      { q: "Is wine better for the brain than beer?", a: "That is not settled. A 2011 review found that wine looked better than beer or spirits, but this rested on few studies, and some studies that compared drinks found no difference." },
+      { q: "Does cutting down help heavy drinkers?", a: "In the Korean study, people who went from heavy to moderate drinking had an 8% lower risk of dementia than those who kept drinking heavily. People chose for themselves, so this is a link and not proof." },
+      { q: "Why do people who stop drinking sometimes have a higher risk?", a: "In the Korean study, people who quit had a higher risk of dementia than people who kept drinking the same amount. One possible reason is that illness makes some people stop. The study could not show why." },
+    ],
+    discuss: [
+      "Why might people who do not drink at all have worse health than people who drink a little?",
+      "One study left non-drinkers out on purpose. What problem was that meant to solve, and what might it miss?",
+      "Some studies count dementia, some test memory and some scan the brain. How could that lead to different answers?",
+      "Dementia develops over many years. How long should a study follow people, and when should it start?",
+    ],
+    sides: [
+      { says: "Light or moderate drinking goes with less dementia or better thinking", papers: [
+        { wid: "W4319293951", quote: "decreased risk of dementia was associated with maintaining mild to moderate alcohol consumption" },
+        { wid: "W2914535606", quote: "light to moderate alcohol use in middle to late adulthood was associated with a decreased risk of cognitive impairment and dementia" },
+        { wid: "W2136975483", quote: "light-to-moderate alcohol consumption is inversely related to incident dementia, also among individuals aged 75 years and older" },
+        { wid: "W2077992747", quote: "low to moderate alcohol intake may protect against cognitive decline and dementia" }] },
+      { says: "No protection, or harm", papers: [
+        { wid: "W2101460954", quote: "Overall, nondrinkers did not differ from light drinkers in dementia risk." },
+        { wid: "W2794249441", quote: "Hence, it is concluded that light alcohol intake may not protect cognitive function." },
+        { wid: "W2161931816", quote: "Moderate alcohol use is unlikely to be cognitively protective." },
+        { wid: "W2991448310", quote: "There was no evidence of a causal association between alcohol consumption, alcohol dependence, or AUDIT, and LOAD." },
+        { wid: "W4281753999", quote: "Lower total grey matter volumes were observed in those drinking as little as 7-14 units (56-112 g) weekly." },
+        { wid: "W2613914741", quote: "Alcohol consumption, even at moderate levels, is associated with adverse brain outcomes including hippocampal atrophy." }] },
+      { says: "A genetic study that leaves the question open", papers: [
+        { wid: "W2008585753", quote: "Our results are consistent with the possibility, but do not prove, that regular moderate drinking decreases the risk of cognitive impairment in older men." }] },
+      { says: "Heavy drinking: more risk in several studies, not in all", papers: [
+        { wid: "W2134553893", quote: "heavy to excessive drinking does not affect the risk" },
+        { wid: "W2914535606", quote: "Heavy alcohol use was associated with changes in brain structures, cognitive impairments, and an increased risk of all types of dementia." },
+        { wid: "W4319293951", quote: "sustained heavy drinking was associated with an increased risk of all-cause dementia" }] },
+    ],
+    also: [
+      { title: "Alcohol use and risk of dementia in diverse populations: evidence from cohort, case–control and Mendelian randomisation approaches", year: 2025, url: "https://doi.org/10.1136/bmjebm-2025-113913", says: "In 559,559 US and UK adults, light drinkers had the lowest risk. But in genetic data from 2.4 million people, the risk rose steadily with more alcohol. People who developed dementia had drunk less over time beforehand." },
+      { title: "Association between alcohol consumption and incidence of dementia in current drinkers: linear and non-linear mendelian randomization analysis", year: 2024, url: "https://doi.org/10.1016/j.eclinm.2024.102810", says: "Among 313,958 UK drinkers, those who drank about 12 units a week had the lowest risk. The genetic analysis did not support this dip: genes linked to drinking more went with more dementia." },
+      { title: "Alcohol consumption and risk of dementia: a systematic review and meta‐analysis", year: 2025, url: "https://doi.org/10.1111/imj.70288", says: "A review of studies up to July 2024. Overall it found no clear link. Light to moderate drinking went with 12% less dementia, and heavy drinking with 18% more." },
+      { title: "Review of Evidence on Alcohol and Health", year: 2025, url: "https://doi.org/10.17226/28582", says: "The US National Academies could not draw a conclusion about dementia in moderate drinkers compared with people who do not drink." },
+    ],
+    differ: [
+      "Who the non-drinkers are. Some people stop drinking, or never start, because of their health. The Swedish twin study of 2018 left non-drinkers out for this reason. It found lower scores with more alcohol, even at low levels, but it had only 486 people.",
+      "Dementia, thinking or the brain. The Korean and German studies counted dementia. The 2018 Swedish study and the genetic study of men in China tested memory and thinking. The two UK studies, of 550 and 25,378 adults, scanned the brain. These can give different answers.",
+      "Two ways of asking. The genetic studies compare people whose genes go with more or less drinking, so that lifestyle matters less. They do not all agree. The 2012 study of men in China found no protection for thinking. The 2014 study of 3,542 older men found no sign that alcohol harms thinking, and could not rule a benefit in or out. The 2020 study found no link with Alzheimer’s disease, but did link more drinking to an earlier start. Two newer ones, from [2024](https://doi.org/10.1016/j.eclinm.2024.102810) and [2025](https://doi.org/10.1136/bmjebm-2025-113913), linked more drinking to more dementia.",
+      "Which comes before the other. In the [2025 paper](https://doi.org/10.1136/bmjebm-2025-113913), people who went on to develop dementia drank less over the years before. If early illness makes people cut down, non-drinkers and light drinkers can’t be compared fairly.",
+      "Changes in the brain are not the same as dementia. In the UK study of 550 adults, people who drank more did not do worse on word recall, though one test of word-finding fell faster.",
+      "Follow-up time. The Korean study followed people for about six years and the German one for three. A Swedish study asked 12,326 people about their drinking in midlife and followed them for 43 years: non-drinkers and light drinkers had about the same risk, and heavy drinkers had more. As general background, dementia can begin long before it is diagnosed, and early illness can change how much people drink.",
+    ],
+    unknown: [
+      "Whether light drinking has any effect of its own on dementia. None of the papers quoted here is a trial that assigned people to drink or not.",
+      "What brain changes in moderate drinkers mean for memory later in life.",
+      "Whether findings from Korea, southern China, Germany, Sweden, the US and the UK hold in other places.",
+    ],
+    records: ["QBH5IVW3", "QEIYZQRV"],
+  },
+  {
     slug: "ultra-processed-food-cancer", library: "ultra-processed-foods-health",
     question: "Is ultra-processed food linked to cancer?",
     answer: "Some large studies link ultra-processed food to slightly more cancer, but results differ by type of cancer, by sex and by country. Overall cancer risk rose 12% for each extra 10% of this food in a French study, and 2% in a UK one. These studies watch what people eat, so they cannot show that the food causes cancer.",
@@ -633,7 +759,7 @@ export const TOPICS: Topic[] = [
     ],
     asked: [
       { q: "Which cancer has the clearest link?", a: "Bowel cancer comes up most often here. It was linked to this food in US men, in a Spanish study and, for colon cancer, in a study of ten European countries, but not in US women. The European study also pointed to head and neck and liver cancers, and the UK study to ovarian cancer." },
-      { q: "Is processed meat the reason?", a: "It may be part of it. In US men, those who ate the most ready-to-eat products made from meat, poultry or seafood had 44% more bowel cancer than those who ate the least. Sugary drinks were also linked to it. But in a US study of growths that can come before bowel cancer, the link stayed when processed meat was left out." },
+      { q: "Is processed meat the reason?", a: "It may be part of it. In US men, those who ate the most ready-to-eat products made from meat, poultry or seafood had 44% more bowel cancer than those who ate the least. Sugary drinks were also linked to it. But in a [US study of growths](W4310942107) that can come before bowel cancer, the link stayed when processed meat was left out." },
       { q: "Do people who eat more of it die of cancer more often?", a: "Studies disagree. In the UK, cancer deaths were 6% higher for each extra 10 percentage points of this food. In two groups of US health workers, followed for more than three decades, there was no link." },
     ],
     discuss: [
@@ -654,12 +780,16 @@ export const TOPICS: Topic[] = [
         { wid: "W4297274102", quote: "No association was observed between overall ultra-processed food consumption and risk of colorectal cancer among women." },
         { wid: "W3134335340", quote: "The corresponding odds for breast (OR 1.03; 95% CI 0.96 to 1.11) or prostate cancer (OR 1.02; 95% CI 0.93 to 1.12) were indicative of no association." }] },
     ],
+    also: [
+      { title: "Ultra-processed food consumption and cancer risk: A systematic review and meta-analysis", year: 2023, url: "https://doi.org/10.1016/j.clnu.2023.03.018", says: "A review of 11 reports found 13% more cancer overall for each extra 10% of this food in the diet. Eight of the 11 compared people who already had cancer with people who did not, which is a weaker design." },
+      { wid: "W3099187574", says: "A 2020 review of 43 studies of long-term illness linked this food to breast cancer and to cancer overall." },
+    ],
     differ: [
       "Getting cancer is not the same as dying of it. The US study of health workers that found no link counted deaths from cancer. Most of the others counted new cases.",
       "Which cancer. The studies looked at different ones, and a study that checks dozens of cancers will find some links by chance.",
       "How the studies were done. The Spanish study compared people who already had cancer with people who did not, and asked about their diet. The others recorded diet first and then followed people for years.",
       "Not all separate. The two US papers quoted here share some of the same people: the Nurses’ Health Study and the Health Professionals Follow-up Study.",
-      "Diet as a whole. People who eat a lot of this food may eat and live differently in other ways. The French and US studies, and most results of the European one, still showed links after taking the quality of the diet into account. But another paper on the same European group also linked this food to deaths from accidents, which it is unlikely to cause. That suggests that other differences between people play a part.",
+      "Diet as a whole. People who eat a lot of this food may eat and live differently in other ways. The French and US studies, and most results of the European one, still showed links after taking the quality of the diet into account. But [another paper on the same European group](W4388880188) also linked this food to deaths from accidents, which it is unlikely to cause. That suggests that other differences between people play a part.",
     ],
     unknown: [
       "What in the food might matter. The French authors name nutrients, additives, packaging and substances formed during processing, and say that more studies are needed to tell them apart.",
@@ -671,7 +801,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "ultra-processed-food-weight-gain", library: "ultra-processed-foods-health",
     question: "Does ultra-processed food make you gain weight?",
-    answer: "Small trials suggest that ultra-processed food can cause weight gain, but the rest of the diet matters. In one trial, nine men gained 1.1 kg more in a week on ultra-processed meals. In another, built on healthy eating guidelines, adults lost weight on both diets, but less on the ultra-processed one. Larger studies over time link this food to obesity.",
+    answer: "Trials suggest that ultra-processed food can make people gain weight, but they are small and short, and in one people lost weight on both diets. A 2026 review of ten trials found more weight gain on ultra-processed diets, with low certainty. Energy packed into the food may explain it. Larger studies over time link this food to obesity.",
     published: "2027-01-01", updated: "2027-01-01",
     numbers: [
       { wid: "W4402529368", value: "1.1 kg more weight", what: "Extra weight gained in one week on ultra-processed meals. Nine Japanese men with overweight or obesity." },
@@ -703,6 +833,12 @@ export const TOPICS: Topic[] = [
         { wid: "W3006205446", quote: "reported relations between UPF consumption and obesity should account for differences in energy intake rates when comparing unprocessed and ultra-processed diets" },
         { wid: "W4221043735", quote: "food texture-based differences in ER and meal energy density contribute to observed differences in energy intake between minimally processed and ultra-processed meals" }] },
     ],
+    also: [
+      { title: "A systematic review and meta-analysis of randomized controlled trials examining the effect of ultra-processed food on energy intake and weight gain", year: 2026, url: "https://doi.org/10.1080/10408398.2026.2731838", says: "A review of ten trials. People gained more weight on ultra-processed diets. They ate more energy where that food packed more energy into each gram, and about the same where it did not. The certainty is low." },
+      { title: "Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain: An Inpatient Randomized Controlled Trial of Ad Libitum Food Intake", year: 2019, url: "https://doi.org/10.1016/j.cmet.2019.05.008", says: "Twenty adults lived in a US research hospital and ate each diet for two weeks. On ultra-processed food they ate about 500 kcal more a day and gained 0.9 kg. On unprocessed food they lost 0.9 kg." },
+      { wid: "W4413788820", says: "In a trial in men, body weight was higher after an ultra-processed diet than after an unprocessed one, whether or not they were given extra calories." },
+      { wid: "W4389866432", says: "A 2023 review pooled 13 reports that followed people over time. High intake went with 32% more obesity." },
+    ],
     differ: [
       "What the diets were like. In the English trial both diets followed national healthy eating guidelines, and people lost weight on both. In the Japanese trial the two sets of meals were matched for energy and main nutrients. In both trials people could eat as much as they wanted.",
       "Size and length. The Japanese trial had nine men and one week on each diet. The English trial had 55 adults and eight weeks on each.",
@@ -710,11 +846,66 @@ export const TOPICS: Topic[] = [
       "Kinds of evidence. Nine of the 12 studies in the 2021 review measured people only once, so they cannot show whether the food or the weight came first. The French and UK studies followed people over time.",
     ],
     unknown: [
-      "Whether the weight difference lasts beyond a few weeks. Neither trial quoted here tested that. Both studied only people with overweight or obesity. An earlier in-patient trial, in which ultra-processed food went with eating more, is mentioned in a 2020 paper quoted here, but our library does not hold it.",
+      "Whether the weight difference lasts beyond a few weeks. Neither trial quoted here tested that. Both studied only people with overweight or obesity. An [earlier in-patient trial](https://doi.org/10.1016/j.cmet.2019.05.008) lasted two weeks on each diet.",
       "Which ultra-processed foods matter. Foods in this group differ a lot in softness and in energy.",
       "Whether a trial of thousands of people over a year or more would find the same.",
     ],
     records: ["QCR7CQUC", "QQGDAXEN"],
+  },
+  {
+    slug: "red-meat-heart-disease", library: "diet-and-mortality",
+    question: "Is red meat bad for your heart?",
+    answer: "Studies link red meat to more heart disease, more strongly for processed meat such as bacon. A 2021 review covering 1.4 million people found 18% more heart disease for each 50 g of processed meat a day, and 9% for unprocessed red meat. A 2022 review called the evidence on unprocessed meat weak. This does not prove cause.",
+    published: "2027-01-01", updated: "2027-01-01",
+    numbers: [
+      { wid: "W2109401990", value: "relative risk per 50-g serving per day=1.42", what: "Coronary heart disease for each 50 g of processed meat a day: 42% more, pooled from five studies." },
+      { wid: "W2109401990", value: "relative risk per 100-g serving per day=1.00", what: "Coronary heart disease for each 100 g of unprocessed red meat a day: no link, pooled from four studies. A [2021 review](https://doi.org/10.1080/10408398.2021.1949575) with 12 studies did find one." },
+      { wid: "W3107159782", value: "1.11 (1.02 to 1.21) for unprocessed red meat", what: "Coronary heart disease for each extra serving a day: 11% more. 43,272 US men." },
+      { wid: "W3003923652", value: "1.03 [95% CI, 1.01-1.06]", what: "Heart disease, stroke and heart failure taken together, for each extra two servings a week of unprocessed red meat: 3% more. 29,682 US adults." },
+    ],
+    asked: [
+      { q: "Is processed meat worse than fresh red meat?", a: "In most of the papers here the link is stronger for processed meat. In a [2021 review](https://doi.org/10.1080/10408398.2021.1949575) it was twice as large for each 50 g a day: 18% against 9%. In the 2010 review only processed meat was linked to heart disease. Two US studies from 2020 linked both to heart disease or to heart and artery disease as a whole, with slightly larger figures for processed meat. A [US study of people aged 65 and over](W4289201535) found a clear link only for unprocessed meat. In a [US study of over half a million people](W2159002413), cardiovascular deaths rose more with red meat than with processed meat." },
+      { q: "What happens if people swap red meat for something else?", a: "In a study of US men, one serving a day of nuts, beans or soy in place of red meat went with about 14% less coronary heart disease. This was worked out from what people already ate. Nobody was asked to swap." },
+      { q: "Does eating red meat shorten your life?", a: "The link is clearer for processed meat. In a [2013 review](W2105974149), people who ate the most processed meat had 23% more deaths than those who ate the least. For unprocessed red meat the figure was 10%, and could have been chance. A [2012 study](W2125514205) of two large US groups did find a link: 13% more deaths for each daily serving." },
+    ],
+    discuss: [
+      "Why might researchers look at processed and unprocessed meat separately?",
+      "People who eat a lot of red meat may differ from others in other ways. Which differences would you check first?",
+      "If someone eats less meat, they eat more of something else. Why does that matter for the result?",
+      "Two groups of experts looked at the same kind of evidence and gave different advice. How is that possible?",
+    ],
+    sides: [
+      { says: "A link with heart disease, even for unprocessed meat", papers: [
+        { wid: "W3107159782", quote: "total, unprocessed, and processed red meat intake were each associated with a modestly higher risk of CHD" },
+        { wid: "W3003923652", quote: "higher intake of processed meat, unprocessed red meat, or poultry, but not fish, was significantly associated with a small increased risk of incident CVD" },
+        { wid: "W2080834606", quote: "higher intakes of red meat, red meat excluding processed meat, and high-fat dairy were significantly associated with elevated risk of CHD" }] },
+      { says: "Only processed meat, or mixed results for unprocessed meat (the last two are about deaths)", papers: [
+        { wid: "W2513212958", quote: "summary results for the consumption of unprocessed red meat of 100 g day−1 varied from nonsignificant to statistically significantly increased risk (11% for stroke and for breast cancer, 15% for cardiovascular mortality, 17% for colorectal and 19% for advanced prostate cancer)" },
+        { wid: "W2109401990", quote: "Red meat intake was not associated with CHD (n=4 studies; relative risk per 100-g serving per day=1.00; 95% confidence interval, 0.81 to 1.23; P for heterogeneity=0.36)" },
+        { wid: "W1767451415", quote: "The association between unprocessed red meat consumption and mortality risk was found in the US populations, but not in European or Asian populations." },
+        { wid: "W2168476314", quote: "After correction for measurement error, higher all-cause mortality remained significant only for processed meat" }] },
+      { says: "A dispute about how strong the evidence is", papers: [
+        { wid: "W3001349133", quote: "These recommendations are not justified, in large part because of the flawed methodologies used to review and grade nutritional evidence." }] },
+    ],
+    also: [
+      { title: "Meat consumption and risk of ischemic heart disease: A systematic review and meta-analysis", year: 2021, url: "https://doi.org/10.1080/10408398.2021.1949575", says: "Thirteen papers with 1,427,989 people. Each extra 50 g a day went with 18% more heart disease for processed meat and 9% more for unprocessed red meat. Poultry showed no link." },
+      { title: "Health effects associated with consumption of unprocessed red meat: a Burden of Proof study", year: 2022, url: "https://doi.org/10.1038/s41591-022-01968-z", says: "This review found weak evidence of a link between unprocessed red meat and heart disease, and no evidence of a link with stroke." },
+      { title: "Is replacing red meat with other protein sources associated with lower risks of coronary heart disease and all-cause mortality? A meta-analysis of prospective studies", year: 2022, url: "https://doi.org/10.1093/nutrit/nuac017", says: "Thirteen papers. Eating poultry, dairy, eggs, nuts or beans and lentils in place of red meat went with 10% to 16% less heart disease. For fish the drop could be chance." },
+      { wid: "W2159002413", says: "In a US study of over half a million people, those who ate the most red meat had 27% (men) and 50% (women) more deaths from cardiovascular disease than those who ate the least." },
+    ],
+    differ: [
+      "Processed or not. Processed meat is smoked, cured or salted. Studies that put all red meat together can hide a difference between the two.",
+      "Deaths are not the same as heart disease. The 2015 review found a link between unprocessed red meat and deaths in US studies, but not in European or Asian ones. Its abstract does not say which causes of death.",
+      "When the studies were done. The 2010 review had only four studies on unprocessed red meat and heart disease, and found no link. A [2021 review](https://doi.org/10.1080/10408398.2021.1949575) had 12 and found a small one. The US studies of 2020 are also newer. One covered 30 years, from 1986 to 2016.",
+      "How the risk is counted. The papers use different servings: 50 g, 100 g, a serving a day or two servings a week. The percentages can’t be compared directly.",
+      "The dispute. A [group called NutriRECS](https://doi.org/10.7326/m19-1621) said that people could go on eating meat as they do, mainly because the evidence was of low certainty. The 2020 paper quoted here says that this judged diet studies by rules made for drug trials. Our library does not hold the NutriRECS papers themselves, so we quote only its critics.",
+    ],
+    unknown: [
+      "Whether red meat itself harms the heart. None of the papers quoted here is a long trial that assigned people to eat it or not.",
+      "How strong the link with unprocessed red meat is. A [2022 review](https://doi.org/10.1038/s41591-022-01968-z) rates the evidence as weak, and the authors of the [2021 review](https://doi.org/10.1080/10408398.2021.1949575) call theirs substantial.",
+      "How much depends on what people eat instead.",
+    ],
+    records: ["QB56EXQP"],
   },
   {
     slug: "do-nudges-work", library: "nudge-effectiveness",
@@ -752,9 +943,15 @@ export const TOPICS: Topic[] = [
         { wid: "W4414262163", quote: "had no measurable effect on farmers' likelihood of requesting an advisory audit" },
         { wid: "W3184780484", quote: "we find no evidence that they affected households’ likelihood of filing a tax return or claiming the credit" }] },
     ],
+    also: [
+      { title: "No evidence for nudging after adjusting for publication bias", year: 2022, url: "https://doi.org/10.1073/pnas.2200300119", says: "A reply to the 2021 review. Its title gives its main claim: no evidence for nudging is left once unpublished results are allowed for." },
+      { title: "A 680,000-person megastudy of nudges to encourage vaccination in pharmacies", year: 2022, url: "https://doi.org/10.1073/pnas.2115126119", says: "In a trial with 689,693 US pharmacy customers, text reminders raised flu vaccination by 2.0 percentage points on average. The best message said that a vaccine was waiting for them." },
+      { wid: "W4406758908", says: "In a trial with 13 million US student loan borrowers, emails after a missed payment, written to prompt action, cut the share who fell 60 days behind by an estimated 0.42 percentage points." },
+      { wid: "W3005557096", says: "A 2019 review of experiments on paying tax. Simple reminders raised the share of people who paid by 2.7 percentage points, and the review warned that some results may be missing." },
+    ],
     differ: [
       "Which studies are counted. The US nudge teams’ paper includes every trial they ran, good or bad. Reviews of published papers miss studies that found nothing and were never published. The 2021 review itself reports a moderate tilt towards positive results.",
-      "The dispute. A 2022 reply to the 2021 review, in the same journal, is titled “No evidence for nudging after adjusting for publication bias”. The journal also published a correction to the review that year. This puts the review’s average, d = 0.45, in dispute. Our library holds neither paper, so their details are not given here.",
+      "The dispute. A [2022 reply](https://doi.org/10.1073/pnas.2200300119) to the 2021 review, in the same journal, is titled “No evidence for nudging after adjusting for publication bias”. The journal also published a [correction](https://doi.org/10.1073/pnas.2204059119) to the review that year. This puts the review’s average, d = 0.45, in dispute. Our library holds neither paper, so we do not quote them.",
       "What the nudge is. Setting a default changes what happens if you do nothing. An email or a postcard only asks. The largest average quoted here, d = 0.68, is for defaults alone.",
       "Size. The trials in the US teams’ paper and the bank study have millions of people, so they can measure very small effects well.",
       "Percentages can mislead. In the Italian vaccine trial, 13.1% took a vaccine when an appointment was already made, against 9.9% when they had to book. That is 3.2 points, or a 32% rise. Both are right.",
@@ -762,10 +959,130 @@ export const TOPICS: Topic[] = [
     ],
     unknown: [
       "How large the average effect is once unpublished studies are counted, outside the two US teams.",
-      "Whether effects last. Most of the results quoted here are about a single choice or a short campaign. In 38 field experiments with a nudge to save energy at home, most of the saving remained after the nudge ended.",
+      "Whether effects last. Most of the results quoted here are about a single choice or a short campaign. In [38 field experiments](W2602622425) with a nudge to save energy at home, most of the saving remained after the nudge ended.",
       "Whether nudges work as well outside wealthy countries. All the studies in the 2016 food review came from them.",
     ],
     records: ["QIKKRTKK", "QLTR7UJW"],
+  },
+  {
+    slug: "working-from-home-productivity", library: "remote-work-productivity",
+    question: "Are people more productive when they work from home?",
+    answer: "Trials disagree. In one, call centre staff in China did 13% more at home. In another, data entry workers in India did 18% less. In a Chinese trial with 1,612 staff, two days a week at home made no difference to performance. The work, the person and the number of days may all matter.",
+    published: "2027-01-01", updated: "2027-01-01",
+    numbers: [
+      { wid: "W2161708711", value: "13% performance increase", what: "Call centre staff in China who volunteered, and were then chosen at random to work from home for nine months. Fewer of them quit, but for the same performance they were promoted less often." },
+      { wid: "W4385521277", value: "18%", what: "How much less data entry workers in India did at home than in the office. Chance decided who worked where." },
+      { wid: "W4399567465", value: "reduced quit rates by one-third", what: "Two days a week at home, in a trial with 1,612 employees of a Chinese technology company. Performance grades did not change." },
+      { wid: "W4289449379", value: "productivity fell 8%–19%", what: "Over 10,000 skilled staff of an Indian technology company, before and during home working in the pandemic." },
+    ],
+    asked: [
+      { q: "Is hybrid work a good middle way?", a: "One large trial supports it. At a Chinese technology company, two days a week at home made no difference to lines of code, or to performance grades and promotions over the next two years, and the rate of quitting fell by a third. A [second field experiment](W4391855417) also found no difference in performance ratings." },
+      { q: "Why did productivity fall in some companies in the pandemic?", a: "At the Indian company, meetings and coordination took more time and uninterrupted hours shrank. In four Japanese manufacturing firms, poor home set-ups and trouble communicating were the main reasons given." },
+      { q: "Do people judge their own productivity well?", a: "It is hard to know. Several studies here asked workers to rate themselves, while the hybrid trial used performance reviews and counts of computer code. In that trial, managers expected a loss of 2.6% beforehand and reported a gain of 1.0% afterwards." },
+    ],
+    discuss: [
+      "In one trial, only people who had volunteered to work from home took part. How could that change the result?",
+      "Working from home by choice and being sent home in a pandemic are different. Which matters for deciding what to do now?",
+      "How would you measure productivity in a call centre, in a design team and in a school?",
+      "A company sees no change in output but fewer people quitting. Is that a success?",
+    ],
+    sides: [
+      { says: "Better, or no worse", papers: [
+        { wid: "W2161708711", quote: "Home working led to a 13% performance increase, of which 9% was from working more minutes per shift (fewer breaks and sick days) and 4% from more calls per minute" },
+        { wid: "W4399567465", quote: "These results indicate that a hybrid schedule with two days a week working from home does not damage performance." },
+        { wid: "W7247693948", quote: "WFH reduces absenteeism and, conditional on working, raises productivity by 8%, primarily through reduced distractions." },
+        { wid: "W2972558088", quote: "Remote working generally increased job performance, but the effect was greatest for mothers." },
+        { wid: "W3128236495", quote: "most of the participants have felt that they have been getting more work done at home as compared to onsite locations" }] },
+      { says: "Worse", papers: [
+        { wid: "W4385521277", quote: "workers who prefer WFH are substantially less productive at home than the office (27% less compared to 13% less for workers who prefer the office)" },
+        { wid: "W4289449379", quote: "Hours worked increased, output declined slightly, and productivity fell 8%–19%." },
+        { wid: "W4200613994", quote: "workers who worked from home experienced productivity declines more than those who did not" },
+        { wid: "W4313891292", quote: "The mean productivity at home has improved by more than 10 percentage points in the past year, although it is still approximately 20% lower than when working in the office." }] },
+      { says: "Mixed, or too small to tell", papers: [
+        { wid: "W4304701065", quote: "When work-from-home becomes mandatory and full-time, or external factors (i.e., COVID-19 pandemic) are at play, the overall impacts are less positive and can be detrimental to productivity and performance." },
+        { wid: "W3033525051", quote: "No univariate differences in work-to-home conflict, work engagement or job performance were found over time." },
+        { wid: "W3033525051", quote: "teleworkers reported lower stress, lower work-to-home conflict, higher work engagement and higher job performance on teleworking days compared to non-teleworking days" }] },
+    ],
+    also: [
+      { title: "The Value of One Office Day a Month", year: 2026, url: "https://doi.org/10.3386/w35331", says: "In a trial with 248 customer service staff who worked at home all the time, one office day a month led to 7.8% more calls an hour afterwards, and a third fewer people left." },
+      { wid: "W2119510391", says: "A 2007 review pooled 46 studies with 12,883 employees, from long before the pandemic. Working from home went with slightly better performance and no general harm to relationships at work. More than two and a half days a week did harm relationships with coworkers." },
+      { wid: "W4399477177", says: "In a study of the pandemic, workers said they got at least as much done as before, on average, with large differences between people." },
+    ],
+    differ: [
+      "Choice, chance or order. In the Chinese call centre people volunteered first. In the pandemic many people had to work from home, and the 2022 review found better results when it was not compulsory.",
+      "Wanting to work from home is not the same as doing well there. In the Indian data entry trial, people who preferred home were faster to begin with, but lost more by working there: 27%, against 13% for those who preferred the office.",
+      "Some days or every day. The large hybrid trial tested two days a week. The studies of the Indian technology company and of Japanese firms looked at the pandemic, when many people were at home all the time.",
+      "Kind of work. Calls and typed entries are both easy to count, yet the call centre trial and the data entry trial point in opposite directions. So the kind of work does not explain everything. The staff of the Indian technology company were skilled professionals, and lost time to meetings and coordination.",
+      "How productivity was measured. The hybrid trial and the study of the Indian technology company used company records. The study of four Japanese firms used surveys, and so did the one from Bangladesh, with only 100 people found through social media.",
+      "Not all separate. The two Chinese trials, in 2014 and 2024 papers, share two authors, Nicholas Bloom and James Liang, so they may not be fully independent of each other.",
+      "Learning. In the Indian data entry trial, a third of the gap came from quicker learning in the office. In Japan, productivity at home rose by more than 10 percentage points in a year, partly because people got better at it and partly because those it suited kept doing it.",
+    ],
+    unknown: [
+      "Whether the hybrid result holds in other companies, countries and kinds of work.",
+      "What fully remote work does over many years, now that it is a choice and not an emergency.",
+      "What happens to new ideas and to training new staff. Most of the results quoted here are about output. In a [study of over 48,000 staff](W4400939154) at one firm, the quality of ideas fell during home working.",
+    ],
+    records: ["QTAQBQZW"],
+  },
+  {
+    slug: "social-media-break-mental-health", library: "social-media-teen-mental-health",
+    question: "Does taking a break from social media help your mental health?",
+    answer: "A break from social media may help a little, but studies disagree. Of three 2025 reviews of experiments, two found small gains and one found none in mood or life satisfaction. In a large US experiment, six weeks without Facebook improved how people felt only very slightly. A 2026 paper with four studies found no benefit from daily limits.",
+    published: "2027-01-01", updated: "2027-01-01",
+    numbers: [
+      { wid: "W2899535553", value: "143 undergraduates", what: "US students told to limit three apps to 10 minutes each a day, or not, for three weeks. The limited group felt less lonely and less depressed. Anxiety and fear of missing out fell in both groups." },
+      { wid: "W4395011842", value: "220 youth aged 17–25 years", what: "Young people with emotional distress, in a three-week trial of one hour a day. Depression and anxiety fell more in the limited group." },
+      { wid: "W2549950368", value: "1,095 participants", what: "People in Denmark who left Facebook for a week, or did not. Life satisfaction rose in those who left." },
+      { wid: "W7238754392", value: "close to 95% of participants still failed to adhere", what: "Young adults in the last of the four 2026 studies, even with daily reminders to keep to their limit." },
+    ],
+    asked: [
+      { q: "How long does a break need to be?", a: "Nobody knows yet. Most breaks in these studies lasted one to six weeks. A [re-analysis of one review](https://doi.org/10.1037/ppm0000574) suggests that breaks shorter than a week may make people feel worse, and longer ones slightly better. [Another review](https://doi.org/10.1038/s41598-025-90984-3) found that the length made no clear difference." },
+      { q: "Is cutting down better than quitting?", a: "Perhaps. In a [2025 review](https://doi.org/10.3390/ejihpe15110222), cutting down helped with depression about twice as much as stopping, but that difference could be chance. Limits are also hard to keep to." },
+      { q: "Could people feel better only because they expect to?", a: "It is possible. People in these studies knew whether they were cutting down, and most results come from their own answers. That makes it hard to rule out." },
+    ],
+    discuss: [
+      "People in these trials know which group they are in. How could that change their answers?",
+      "Most people did not keep to the limit in one study. Does that mean the idea failed, or the test did?",
+      "Most of these studies tested students and young adults. Would you expect the same in 13-year-olds? Why?",
+      "Plan a week-long test on yourself. What would you measure, and what could mislead you?",
+    ],
+    sides: [
+      { says: "Cutting down helped, or went with feeling better", papers: [
+        { wid: "W2899535553", quote: "The limited use group showed significant reductions in loneliness and depression over three weeks compared to the control group." },
+        { wid: "W4395011842", quote: "Compared to the control group, the intervention group showed significantly greater reductions in symptoms of depression, anxiety, and FoMO, and greater increases in sleep." },
+        { wid: "W2549950368", quote: "taking a break from Facebook has positive effects on the two dimensions of well-being: our life satisfaction increases and our emotions become more positive" },
+        { wid: "W4396501375", quote: "participants in the break condition reported higher body satisfaction and higher state self-esteem" },
+        { wid: "W4416591153", quote: "reducing social media use for 1 week was associated with reductions in symptoms of depression, anxiety, and insomnia" }] },
+      { says: "It did not help, or could not be repeated", papers: [
+        { wid: "W7238754392", quote: "instructing young adults to limit social media use to 30 min or 60 min a day did not enhance well-being compared with young adults using it as usual" }] },
+      { says: "A dispute about pooling the trials", papers: [
+        { wid: "W4409639536", quote: "this article does not constitute a valid meta-analysis and should not be used to inform scientific, public, or legal debates on social media and adolescent mental health" }] },
+    ],
+    also: [
+      { title: "The effects of social media abstinence on affective well-being and life satisfaction: a systematic review and meta-analysis", year: 2025, url: "https://doi.org/10.1038/s41598-025-90984-3", says: "Ten studies of stopping social media, with 4,674 people. On average there was no significant change in good mood, bad mood or life satisfaction, and the length of the break made no clear difference." },
+      { title: "Reducing Social Media Use Decreases Depression Symptoms: A Meta-Analysis of Randomised Controlled Trials", year: 2025, url: "https://doi.org/10.3390/ejihpe15110222", says: "Ten trials with 1,491 people. Those who cut down or stopped had slightly fewer symptoms of depression (g = 0.25)." },
+      { title: "Am I Happier Without You? Social Media Detox and Well-Being: A Meta-Analysis of Randomized Controlled Trials", year: 2025, url: "https://doi.org/10.3390/bs15030290", says: "Twenty trials. Breaks from social media had a small positive effect on well-being, which varied between cultures." },
+      { title: "The Effect of Deactivating Facebook and Instagram on Users’ Emotional State", year: 2025, url: "https://doi.org/10.3386/w33697", says: "Two large US experiments before the 2020 election. Six weeks without Facebook improved an index of happiness, depression and anxiety by 0.06 of a standard deviation. For Instagram it was 0.04. Both are very small." },
+      { title: "The Welfare Effects of Social Media", year: 2020, url: "https://doi.org/10.1257/aer.20190658", says: "In a US experiment, people who left Facebook for four weeks before the 2018 election reported better well-being. They also knew less about the news." },
+      { title: "Do social media experiments prove a link with mental health: A methodological and meta-analytic review.", year: 2025, url: "https://doi.org/10.1037/ppm0000541", says: "This review of experiments found an average effect that could not be told apart from zero, with large differences between studies." },
+      { title: "Social media reduction or abstinence interventions are providing mental health benefits—Reanalysis of a published meta-analysis.", year: 2025, url: "https://doi.org/10.1037/ppm0000574", says: "A re-analysis of the Ferguson review. Breaks shorter than a week went with worse mental health, and breaks of a week or longer with slightly better." },
+      { wid: "W7251560120", says: "In a 2026 trial, 80 students in Saudi Arabia were split by chance. Those who halved their screen time outside study for two weeks reported less stress." },
+    ],
+    differ: [
+      "Who took part. The trial of 220 people chose young people who were already distressed. Most of the others tested students or young adults in general. People who feel worse may have more to gain.",
+      "Whether people did it. In the 2026 studies many people went over their limit, and in the last one close to 95% did. A limit that is not kept can’t show what less social media does.",
+      "With or without a comparison group. In the 2025 detox study people chose whether to take the break, and nobody was assigned to carry on as usual. Its results are weaker evidence than a trial.",
+      "What was asked of people. Stopping Facebook for a week is not the same as limiting three apps to 10 minutes each, or all social media on a phone to an hour.",
+      "Why two of the 2025 reviews differ. [One](https://doi.org/10.1038/s41598-025-90984-3) counted only studies where people stopped completely, and looked at mood and life satisfaction. [The other](https://doi.org/10.3390/ejihpe15110222) also counted studies where people cut down, and looked at depression.",
+      "Size. The [US experiments of 2020](https://doi.org/10.3386/w33697) were much larger than most of the others. They found very small gains. Small studies can overstate an effect by chance.",
+      "The dispute. A [review by Christopher Ferguson](https://doi.org/10.1037/ppm0000541) pooled such experiments and concluded that they undermine the claim that less social media would help. The commentary quoted here says the review mixed things that don’t belong together. Our library does not hold the review itself, so we quote only its critics, Zachary Rausch and Jonathan Haidt.",
+    ],
+    unknown: [
+      "Whether any benefit lasts after the break ends. In a [2025 trial](W4407842408) of cutting smartphone time to two hours a day, screen time was climbing back to its old level six weeks later.",
+      "What a break does for children and younger teenagers. None of the trials quoted here focused on them.",
+      "Who gains. In the Danish study, heavy users and people who envied others on Facebook gained more.",
+    ],
+    records: ["QGK5AKKN"],
   },
   {
     slug: "ageing-stereotypes-memory", library: "stereotype-threat",
@@ -781,7 +1098,7 @@ export const TOPICS: Topic[] = [
     asked: [
       { q: "Does it matter how the stereotype is brought up?", a: "Yes, in the reviews. A 2015 review found a larger effect from raising a stereotype than from stating facts about ageing. A 2017 review found that open reminders affected memory for events, and subtle ones affected working memory." },
       { q: "Could this affect a memory check at the doctor’s?", a: "Possibly. In a study of 80 healthy older people, 40% scored low enough on two short screening tests to be flagged after a reminder, against 10% when the threat was reduced. In another, of 72 people, only those who worried about dementia did worse, and not on memory." },
-      { q: "Does a reminder always make memory less accurate?", a: "No. In one 2013 study, older people who were reminded of the stereotype remembered less, but also made fewer false memories. Another study, from 2015, also found fewer false memories, but a third found more." },
+      { q: "Does a reminder always make memory less accurate?", a: "No. In one 2013 study, older people who were reminded of the stereotype remembered less, but also made fewer false memories. [Another study](W2208625136), from 2015, also found fewer false memories, but [a third](W2738528690) found more." },
     ],
     discuss: [
       "How might worrying about your memory make a memory test harder?",
@@ -804,6 +1121,10 @@ export const TOPICS: Topic[] = [
       { says: "A different explanation in older people", papers: [
         { wid: "W2575548340", quote: "stereotype threat does not seem to reduce older adults' executive-control resources" },
         { wid: "W2132411735", quote: "Age differences emerged when examining the availability of working memory resources under threat, with young adults showing decrements, whereas older adults did not." }] },
+    ],
+    also: [
+      { wid: "W7172527050", says: "In a 2026 experiment, older people who were reminded of the stereotype spent more time studying to reach the same level as the others." },
+      { wid: "W2788779423", says: "In two 2018 experiments, the reminder made older people worse at choosing and at using the better way of memorising." },
     ],
     differ: [
       "Why it happens. One account says that worry takes up working memory. Another says that older people become careful: they try to avoid mistakes, which makes them slower and makes them recall less. The studies quoted here support both.",
@@ -858,9 +1179,12 @@ export const TOPICS: Topic[] = [
       { says: "People misjudge them too", papers: [
         { wid: "W4406679533", quote: "users tend to overestimate the accuracy of LLM responses when provided with default explanations" }] },
     ],
+    also: [
+      { title: "Language Models (Mostly) Know What They Know", year: 2022, url: "https://doi.org/10.48550/arxiv.2207.05221", says: "This study found that larger models judge fairly well how likely they are to be right on multiple choice and true-or-false questions, if the questions are put in the right format. They did worse at predicting this on new kinds of tasks." },
+    ],
     differ: [
-      "What “sure” means. Some studies read the model’s own inner probabilities. Others ask it to say how sure it is, or look at the wording of its answer. These can give different answers: in a 2024 medical study, comparing several answers from a model worked better than asking how sure it was.",
-      "Which model and when. The papers run from 2022 to 2026 and test different models. The 2022 paper is about older chat systems. A result for one may not hold for the next.",
+      "What “sure” means. Some studies read the model’s own inner probabilities. Others ask it to say how sure it is, or look at the wording of its answer. These can give different answers: in a [2024 medical study](W4399423107), comparing several answers from a model worked better than asking how sure it was.",
+      "Which model and when. The papers run from 2022 to 2026 and test different models. The 2022 paper on poor calibration is about older chat systems. A result for one may not hold for the next.",
       "Which questions. Estimating numbers, medical multiple choice and open questions are different tasks. In the medical test, the gap was about three times as large in the worst field as in the best.",
       "A claim from mathematics and a test are different kinds of evidence. The 2024 paper on built-in errors proves something about an idealised model. It does not measure a product.",
       "Two of the papers quoted here, the 99% test and the study on saying “I don’t know”, are recorded in our library as preprints, which may not have been through a journal’s review.",
