@@ -1,10 +1,8 @@
-"""/dataset/: the CSV holds every disagreement that stands and nothing else, in our own words: no cell but a paper's title
+"""/dataset/: the file holds every disagreement that stands and nothing else, in our own words: no cell but a paper's title
 shares a long run of words with an abstract. The page describes it for search engines. Reads frontend/out."""
 from __future__ import annotations
 
-import csv
 import functools
-import io
 import json
 import re
 from pathlib import Path
@@ -19,7 +17,7 @@ RUN = 8
 
 @functools.cache
 def _rows() -> list[dict]:
-    return list(csv.DictReader(io.StringIO((OUT / "dataset" / "disagreements.csv").read_text())))
+    return json.loads((OUT / "dataset" / "disagreements.json").read_text())
 
 
 def _words(s: str) -> list[str]:
@@ -55,6 +53,6 @@ def test_the_page_describes_the_file():
     page = (OUT / "dataset" / "index.html").read_text()
     data = next(d for d in (json.loads(m) for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S)) if d["@type"] == "Dataset")
     assert 50 <= len(data["description"]) <= 5000
-    assert data["distribution"][0]["contentUrl"].endswith("/dataset/disagreements.csv")
+    assert data["distribution"][0]["contentUrl"].endswith("/dataset/disagreements.json")
     assert data["variableMeasured"] == list(_rows()[0])
     assert "not yet validated" in page and "checked by AI, not by a person" in page

@@ -1,11 +1,10 @@
-// The disagreement records that stand, as rows for /dataset/disagreements.csv. Only our own words and bibliographic facts:
+// The disagreement records that stand, as rows for /dataset/disagreements.json. Only our own words and bibliographic facts:
 // the columns are listed here one by one, and a sentence of ours that repeats a run of words from either paper's abstract
 // is left out (backend/tests/api/test_dataset.py checks the finished file again). Build time only.
 import { getLibraries } from "./data";
 import { getRecord, getRecords, plain, statusOf } from "./records";
 import { paperInfo } from "./survey";
 import { bareDoi } from "./doi";
-import { toCsv } from "./exports";
 import { absUrl } from "./site";
 
 /** This many words in a row, the same as in an abstract, count as the paper's words and not ours. */
@@ -44,4 +43,3 @@ export function disagreementRows(): Array<Record<string, string>> {
     return row;
   });
 }
-export const disagreementCsv = () => toCsv(COLUMNS.map(([c]) => c), disagreementRows().map((r) => COLUMNS.map(([c]) => r[c] ?? "")));
