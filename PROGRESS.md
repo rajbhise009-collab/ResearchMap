@@ -1,5 +1,12 @@
 # PROGRESS
 
+## A feed, and what is new this week (2027-01-01)
+
+**Phase 6 (validation) is still outstanding.**
+
+- `/feed.xml` (RSS) lists new disagreements, dated by the check that first let them stand, and new topic pages. `/updates/` lists what changed in the last
+  seven days on record. Both read dates in the data only (`frontend/lib/news.ts`); a second check or a new label is not news.
+
 ## Class sheets, share images and a data file (2027-01-01)
 
 **Phase 6 (validation) is still outstanding.**
