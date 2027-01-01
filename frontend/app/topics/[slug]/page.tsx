@@ -39,15 +39,15 @@ export default async function TopicPage(props: { params: Promise<{ slug: string 
     <article className="rec topic">
       <SectionCrumbsLd section="topics" heading={t.question} path={`/topics/${t.slug}/`} />
       <h1 className="rec-title">{t.question}</h1>
-      {lead && <FirstStep says="ResearchMap sets out what studies found on a question, where they disagree and what is unknown."
-                          kind={lead.status === "real" ? "A disagreement behind this page" : "A record behind this page"} title={plain(lead.title)}
-                          go={lead.status === "real" ? "See both sides" : "See the record"} href={`/q/${lead.qid}/`} />}
       <section className="block" aria-labelledby="short">
         <h2 id="short">The short answer</h2>
         <p className="small muted">Our summary</p>
         <p className="topic-answer">{t.answer}</p>
         <LibraryNote note={lib.not_advice_note} />
       </section>
+      {lead && <FirstStep says="ResearchMap sets out what studies found on a question, where they disagree and what is unknown."
+                          kind={lead.status === "real" ? "A disagreement behind this page" : "A record behind this page"} title={plain(lead.title)}
+                          go={lead.status === "real" ? "See both sides" : "See the record"} href={`/q/${lead.qid}/`} />}
 
       <section className="block" aria-labelledby="sides">
         <h2 id="sides">What the studies found</h2>

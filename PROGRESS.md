@@ -15,15 +15,25 @@
 
 **Phase 6 (validation) is still outstanding.**
 
-- Paper and topic pages say in one line what this site shows and offer one thing to open, right under the title: the disagreement or open question the
-  paper is part of, else its library's questions. Question pages do the same in one line. Each page ends with up to three related places to go.
+- Paper and topic pages say in one line what this site shows and offer one thing to open: on a paper page, right under the title, the topic page that
+  quotes it, else the disagreement or open question it is part of, else its library's questions; on a topic page, a record, after the
+  short answer. Question pages do the same in one line. Each page ends with up to three related places to go.
 - `/briefs/` is now "Check a research idea" (menu: "Idea check"). You describe an idea; `frontend/lib/idea.ts` matches its words, in the browser, with the
-  search files and lists open questions, disagreements, recurring limits and papers, or says plainly that the subject is not covered. It does not judge the
+  search files and lists open questions, disagreements, recurring limits and papers, or says plainly that the subject is not covered,
+  or probably not (then: the closest subject and at most three papers that may be about something else). It does not judge the
   idea. `tools/qa/query_privacy.py idea_check()` uses every button and looks for the words in every request, address, title, history entry, store, console
   message and file; a library that matches is read whole, so a request shows at most which subjects matched and, when results are copied or exported, which listed papers. The samples and the email request stay.
 - Zotero can save the source papers from paper and question pages (COinS). BibTeX and RIS from question pages now carry authors, and a list we hold only
   part of says so ("and others").
 - The email form also stands near the end of topic pages, question pages and idea-check results; the privacy page says so.
+
+## Page views without anybody's words (2027-01-01)
+
+**Phase 6 (validation) is still outstanding.**
+
+- The page-view counter's own script reports the whole address, so an old `?q=` link, or a shared `#q=` link before the page cleared it, could pass on
+  somebody's search words. Every address is now cut to its path and library before it is sent (`frontend/lib/page-address.ts`), and the privacy page
+  says so. `backend/tests/api/test_page_address.py` opens such links in a browser and reads what really arrives.
 
 ## Hardening (2027-01-01)
 

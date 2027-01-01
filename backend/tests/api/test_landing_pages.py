@@ -30,14 +30,18 @@ def _exists(href: str) -> bool:
 
 
 @pytest.mark.parametrize("kind", ["paper", "topics"])
-def test_one_step_under_the_title_and_up_to_three_at_the_end(kind):
+def test_one_step_near_the_top_and_up_to_three_at_the_end(kind):
     pages = _pages(kind)
     assert pages
     for p in pages:
         b = _body(p)
         first = re.findall(r'<aside class="first-step".*?</aside>', b, re.S)
         assert len(first) == 1, p
-        assert b.index("</h1>") < b.index('class="first-step"') < b.index("</h1>") + 200, p          # directly under the title
+        at = b.index('class="first-step"')
+        if kind == "paper":
+            assert b.index("</h1>") < at < b.index("</h1>") + 200, p                 # directly under the title
+        else:
+            assert b.index('class="topic-answer"') < at < b.index('id="sides"'), p   # the short answer comes first
         (href,) = re.findall(r'href="([^"]+)"', first[0])
         end = re.search(r'<section class="keep-exploring next-three".*?</section>', b, re.S)
         ends = re.findall(r'class="keep-card" href="([^"]+)"', end[0])
@@ -55,12 +59,37 @@ def test_a_question_page_offers_a_related_question_under_its_title():
         assert b.index("</h1>") < line.start(), p
 
 
+def _quoted() -> dict[str, set[str]]:
+    """{paper: the topic pages that quote it}, from the topic list itself."""
+    src = (REPO / "frontend" / "lib" / "topics.ts").read_text()
+    out: dict[str, set[str]] = {}
+    for part in re.split(r'\n    slug: "', src)[1:]:
+        for wid in re.findall(r'\{ wid: "(W\d+)", quote:', part):
+            out.setdefault(wid, set()).add(part.split('"', 1)[0])
+    return out
+
+
+def test_a_quoted_paper_leads_to_the_short_answer():
+    quoted = _quoted()
+    assert len(quoted) > 20
+    for wid, slugs in quoted.items():
+        b = _body(OUT / "paper" / wid / "index.html")
+        first = re.search(r'<aside class="first-step".*?</aside>', b, re.S)[0]
+        assert re.search(r'href="/topics/([^/"]+)/"', first)[1] in slugs and "Read the short answer" in first, wid
+    for p in _pages("paper"):
+        if p.parent.name not in quoted:
+            assert 'href="/topics/' not in re.search(r'<aside class="first-step".*?</aside>', _body(p), re.S)[0], p
+
+
 def test_a_paper_in_a_standing_disagreement_leads_with_it():
+    quoted = _quoted()
     items = {r["qid"]: r for r in json.loads((DATA / "questions" / "index.json").read_text())["items"]}
     real = [q for q, r in items.items() if r["kind"] == "disagreement" and r["verdict"] == "genuine" and r["status"] == "listed"]
     assert real
     for q in real:
         for w in json.loads((DATA / "questions" / f"{q}.json").read_text())["paper_ids"]:
+            if w.upper() in quoted:
+                continue                                   # it leads to the short answer, which comes before the record
             first = re.search(r'<aside class="first-step".*?</aside>', _body(OUT / "paper" / w.upper() / "index.html"), re.S)[0]
             assert items[re.search(r"/q/([^/]+)/", first)[1]]["verdict"] == "genuine", (q, w)
 

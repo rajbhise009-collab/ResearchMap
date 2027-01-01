@@ -51,7 +51,7 @@ const [pub, ideas] = process.argv.slice(2);
 let fetched = [];
 global.fetch = async (url) => { const f = path.join(pub, String(url).split("?")[0]); fetched.push(String(url));
   return { ok: fs.existsSync(f), status: 200, json: async () => JSON.parse(fs.readFileSync(f, "utf8")) }; };
-const { checkIdea } = require("./idea.js");
+const { checkIdea, pickLibraries, FIT } = require("./idea.js");
 (async () => {
   const libs = JSON.parse(fs.readFileSync(path.join(pub, "data/libraries.json"), "utf8")).libraries;
   const out = {};
@@ -61,6 +61,8 @@ const { checkIdea } = require("./idea.js");
     out[q] = { kind: r.kind, edge: !!r.edge, libs: (r.libs || []).map((l) => l.slug), open: rows("open"), disagree: rows("disagree"), limits: rows("limits"),
       papers: (r.papers || []).map((x) => ({ wid: x.paper.wid, words: x.words })) };
   }
+  const rule = (fit) => { const r = pickLibraries(["a", "b"].map((lib, i) => ({ lib, about: fit - i * 0.01, together: 1, matches: [] }))); return { edge: r.edge, picked: r.picked.map((p) => p.lib) }; };
+  out["edge rule"] = rule((FIT.edge + FIT.covers) / 2); out["covers rule"] = rule(FIT.covers * 1.5);
   process.stdout.write(JSON.stringify(out));
 })();
 """
@@ -76,7 +78,7 @@ def checked():
                        cwd=FRONTEND, check=False, capture_output=True, timeout=180)
         js = next(Path(tmp).rglob("idea.js"))
         (js.parent / "harness.js").write_text(HARNESS)
-        r = subprocess.run(["node", "harness.js", str(PUBLIC), json.dumps([*COVERED, *OTHER_SUBJECTS, *TOO_SHORT])], cwd=js.parent, check=True,
+        r = subprocess.run(["node", "harness.js", str(PUBLIC), json.dumps([*COVERED, *OTHER_SUBJECTS, *TOO_SHORT, *EDGES])], cwd=js.parent, check=True,
                            capture_output=True, text=True, timeout=120)
     return json.loads(r.stdout)
 
@@ -86,6 +88,18 @@ def test_an_idea_reaches_the_library_it_is_about(checked):
     assert not missed, missed
     for q in COVERED:
         assert len(checked[q]["papers"]) >= 3, q
+
+
+EDGES = ["Will paying teachers more improve pupils' test scores in poor districts?", "Do employee stock options make people work harder at start-ups?",
+         "Does moving house as a child affect school grades?"]
+
+
+def test_an_idea_at_the_edge_gets_one_subject_and_at_most_three_papers(checked):
+    """Which ideas land there moves with the data, so an idea is held to this only when it does. The rule itself is checked on made-up rows."""
+    assert checked["edge rule"] == {"edge": True, "picked": ["a"]} and checked["covers rule"] == {"edge": False, "picked": ["a", "b"]}
+    rows = [r for q, r in checked.items() if q in EDGES and r["edge"]]
+    for r in rows:
+        assert len(r["libs"]) == 1 and 1 <= len(r["papers"]) <= 3 and not (r["open"] or r["disagree"] or r["limits"])
 
 
 def test_an_idea_from_another_subject_is_refused(checked):

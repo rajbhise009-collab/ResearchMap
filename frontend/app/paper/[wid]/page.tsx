@@ -6,6 +6,7 @@ import {
 import { pageMeta, clipTitle, usable, withTail, TITLE_MAX } from "../../../lib/meta";
 import { recordsOfPaper, isCountedStatus, firstRecords, type LinkedRecord } from "../../../lib/related";
 import { plain as plainTitle } from "../../../lib/records";
+import { TOPICS } from "../../../lib/topics";
 import FirstStep from "../../components/FirstStep";
 import NextThree, { IDEA_STEP } from "../../components/NextThree";
 import Coins from "../../components/Coins";
@@ -27,6 +28,9 @@ export function generateStaticParams() {
 const start = new Map<string, LinkedRecord[]>();
 /** A library's first three records, worked out once for all of its papers. */
 const startOf = (slug: string) => { if (!start.has(slug)) start.set(slug, firstRecords(slug, 3)); return start.get(slug)!; };
+
+/** The topic page that quotes a paper, if one does: it answers in plain words, so it is what to open first. */
+const QUOTED_ON = new Map([...TOPICS].reverse().flatMap((t) => t.sides.flatMap((s) => s.papers.map((p) => [p.wid, t] as const))));
 
 /** What a record is to the paper it names, and what opening it shows. */
 const STEP: Partial<Record<LinkedRecord["status"], [string, string]>> = {
@@ -75,8 +79,13 @@ export default async function PaperDetail(props: { params: Promise<{ wid: string
   const records = recordsOfPaper(params.wid), counted = records.filter((r) => isCountedStatus(r.status)).length;
   const doi = rec?.doi;
   const main = records.find((r) => r.status === "real" || r.status === "open");
-  const more = records.find((r) => r !== main && STEP[r.status]) ?? (lib ? startOf(lib.slug).find((r) => r.qid !== main?.qid) : undefined);
-  const first = lib && (main
+  const quotedOn = QUOTED_ON.get(params.wid), opened = quotedOn ? undefined : main;
+  const more = records.find((r) => r === main && r !== opened) ?? records.find((r) => r !== opened && STEP[r.status])
+    ?? (lib ? startOf(lib.slug).find((r) => r.qid !== opened?.qid) : undefined);
+  const first = lib && (quotedOn
+    ? <FirstStep says="ResearchMap lists what this paper reports, the limits it states and the questions it is part of."
+                 kind="This paper is quoted in a short answer" title={quotedOn.question} go="Read the short answer" href={`/topics/${quotedOn.slug}/`} />
+    : main
     ? <FirstStep says="ResearchMap lists what this paper reports, the limits it states and the questions it is part of."
                  kind={STEP[main.status]![0]} title={plainTitle(main.title)} go={STEP[main.status]![1]} href={`/q/${main.qid}/`} />
     : <FirstStep says="ResearchMap lists what this paper reports, the limits it states and what it suggests studying next."

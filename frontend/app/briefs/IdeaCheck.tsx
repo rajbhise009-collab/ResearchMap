@@ -110,6 +110,8 @@ function Group({ id, title, none, children }: { id: string; title: string; none:
   return <section aria-labelledby={id} data-idea-group={id}><h3 id={id}>{title}</h3>{none ? <p className="muted">{none}</p> : <ul className="idea-list">{children}</ul>}</section>;
 }
 
+const edgeHead = (found: Found) => `Probably not covered. Closest subject: ${names(found.libs)}`;
+
 function Results({ found, href }: { found: Found; href: (r: ResultRow) => string }) {
   const many = found.libs.length > 1;
   const row = (r: ResultRow) => (
@@ -120,20 +122,21 @@ function Results({ found, href }: { found: Found; href: (r: ResultRow) => string
   const none = "None that we hold matches your words.";
   return (
     <div data-idea={found.edge ? "edge" : "found"} className="idea-results">
-      <h3 className="idea-head">{found.edge ? `Only partly covered: ${names(found.libs)}` : `Matches in ${names(found.libs)}`}</h3>
-      <p>{found.edge && "This subject is at the edge of what we hold, so some matches may be about something else. "}These share words with your idea. An empty
-        list does not mean nobody has studied it.</p>
+      <h3 className="idea-head">{found.edge ? edgeHead(found) : `Matches in ${names(found.libs)}`}</h3>
+      {found.edge
+        ? <p>{found.papers.length === 1 ? "This paper shares" : "These papers share"} words with your idea, but may be about something else. That does not mean nobody has studied it.</p>
+        : <p>These share words with your idea. An empty list does not mean nobody has studied it.</p>}
       {found.failed > 0 && <p role="alert">{found.failed} {found.failed === 1 ? "library" : "libraries"} did not load and {found.failed === 1 ? "is" : "are"} not included.</p>}
       {found.libs.map((l) => <LibraryNote key={l.slug} note={l.not_advice_note} />)}
       <Actions found={found} href={href} />
-      <Group id="idea-open" title="Questions still open" none={found.open.length ? null : none}>{found.open.map(row)}</Group>
+      {!found.edge && <><Group id="idea-open" title="Questions still open" none={found.open.length ? null : none}>{found.open.map(row)}</Group>
       <Group id="idea-disagree" title="Studies that disagree" none={found.disagree.length ? null : none}>{found.disagree.map(row)}</Group>
-      <Group id="idea-limits" title="Limits that keep coming up" none={found.limits.length ? null : none}>{found.limits.map(row)}</Group>
-      <Group id="idea-papers" title="Papers to read" none={found.papers.length ? null : none}>{found.papers.map((p) => (
+      <Group id="idea-limits" title="Limits that keep coming up" none={found.limits.length ? null : none}>{found.limits.map(row)}</Group></>}
+      <Group id="idea-papers" title={found.edge ? "Papers that share words" : "Papers to read"} none={found.papers.length ? null : none}>{found.papers.map((p) => (
         <li key={p.paper.wid}><Link prefetch={false} href={`/paper/${p.paper.wid}/`}>{cleanTitle(p.paper.title) || p.paper.wid}</Link>
           <span className="small muted">{p.paper.year ? `${p.paper.year} · ` : ""}{many ? `${p.lib.name} · ` : ""}{shares(p.words)}</span></li>))}
       </Group>
-      <p className="small muted">Open means no later paper in our library was found to take it up. Disagreements were checked by AI, not by a person. Nothing here is validated yet.</p>
+      <p className="small muted">{!found.edge && "Open means no later paper in our library was found to take it up. Disagreements were checked by AI, not by a person. "}Nothing here is validated yet.</p>
       <UpdatesLine />
     </div>
   );
@@ -155,8 +158,9 @@ async function whole(rows: PaperRow[]): Promise<PaperLike[]> {
 function Actions({ found, href }: { found: Found; href: (r: ResultRow) => string }) {
   const copy = async () => {
     const part = (h: string, rows: ResultRow[]) => `## ${h}\n${rows.length ? rows.map((r) => `- ${r.gap.consumer.headline} ${absUrl(href(r))}`).join("\n") : "- None matched"}\n`;
-    const body = ["# ResearchMap idea check\n", part("Questions still open", found.open), part("Studies that disagree", found.disagree),
-      part("Limits that keep coming up", found.limits), papersToMarkdown(await whole(found.papers), "Papers to read"),
+    const body = ["# ResearchMap idea check\n", ...(found.edge ? [`${edgeHead(found)}. These papers may be about something else.\n`]
+      : [part("Questions still open", found.open), part("Studies that disagree", found.disagree), part("Limits that keep coming up", found.limits)]),
+      papersToMarkdown(await whole(found.papers), found.edge ? "Papers that share words" : "Papers to read"),
       "Matched by words, not judged. A research preview, not yet validated.", absUrl("/briefs/")].join("\n");
     try { await navigator.clipboard.writeText(body); toast("Results copied"); } catch { toast("Your browser blocked copying. Use the download buttons instead.", "warn"); }
   };
