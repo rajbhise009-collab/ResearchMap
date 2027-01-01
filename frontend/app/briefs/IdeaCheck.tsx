@@ -57,6 +57,7 @@ export default function IdeaCheck() {
     <section className="idea-check" aria-labelledby="idea-h">
       <h2 id="idea-h" className="sr-only">The idea check</h2>
       <noscript><p className="note-card">The idea check needs JavaScript, because it runs in your browser. Everything below works without it.</p></noscript>
+      {/* drawn all at once, into the height idea.css keeps free: a line drawn earlier would be pushed down */}
       {ready && (<>
         <label className="idea-label" htmlFor="idea-text">Describe your research idea</label>
         <textarea id="idea-text" className="ctl-input idea-text" rows={4} maxLength={MAX_IDEA} value={text}
@@ -68,9 +69,9 @@ export default function IdeaCheck() {
           <button type="button" className="btn btn-primary" disabled={state === "busy"} onClick={() => void run(text)}>{state === "busy" ? "Checking…" : "Check this idea"}</button>
           <button type="button" className="btn btn-quiet" onClick={() => { setText(EXAMPLE); void run(EXAMPLE); }}>Try an example</button>
         </p>
+        <p id="idea-how" className="small muted">It matches your words with the words in our papers. It does not judge the idea. Use the terms papers use, such as
+          &ldquo;working memory&rdquo;, rather than a title.</p>
       </>)}
-      <p id="idea-how" className="small muted">It matches your words with the words in our papers. It does not judge the idea. Use the terms papers use, such as
-        &ldquo;working memory&rdquo;, rather than a title.</p>
 
       <div ref={out} tabIndex={-1} className="idea-out" aria-live="polite">
         {state === "busy" && <p className="loading-line" role="status"><span className="swatch" aria-hidden /> Reading the libraries…</p>}
