@@ -182,6 +182,9 @@ def test_home_tells_google_the_sites_name_and_icon():
     data = [json.loads(m) for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', text, re.S)]
     web = next(d for d in data if d.get("@type") == "WebSite")
     assert web["name"] == "ResearchMap" and web["alternateName"] == ["Research Map", "research-map.com"]
+    org = next(d for d in data if d.get("@type") == "Organization")
+    config = json.loads((FE / "site.config.json").read_text())
+    assert org["name"] == "ResearchMap" and org["sameAs"] == [config["repoUrl"], *config["profiles"]]
     png = [i for i in Page(text).icons if i.get("type") == "image/png" and int(i["sizes"].split("x")[0]) >= 96]
     assert png, "no PNG icon of at least 96 px"
     head = (OUT / png[0]["href"].lstrip("/")).read_bytes()[:24]

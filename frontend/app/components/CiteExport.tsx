@@ -124,9 +124,11 @@ export function canonicalPageUrl(): string {
 
 /** "How to cite THIS page" — the site as an analysis tool + canonical URL +
  *  date. Always states the output has not been validated. */
-export function HowToCite({ pageName, note }: {
+export function HowToCite({ pageName, note, open }: {
   pageName: string;
   note?: string;
+  /** show the citation at once, under a heading of its own */
+  open?: boolean;
 }) {
   const [url, setUrl] = useState("");
   const [status, setStatus] = useState("");
@@ -142,7 +144,7 @@ export function HowToCite({ pageName, note }: {
     `cited as a primary research finding.`;
   return (
     <div className="how-to-cite">
-      <details>
+      <details open={open}>
         <summary>How to cite this page</summary>
         <p className="small">{cite}</p>
         {note && <p className="small muted">{note}</p>}
