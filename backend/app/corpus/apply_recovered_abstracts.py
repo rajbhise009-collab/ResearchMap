@@ -40,6 +40,9 @@ def main() -> int:
             row["abstract_source"] = rec["recovered_from"]
             row["excluded"] = ""
             updated += 1
+        elif rec.get("abstract_link"):       # recovered once; the text is no longer kept here, only where to read it
+            row["abstract_source"] = rec["abstract_link"]
+            row["excluded"] = ""
         else:
             row["abstract_source"] = "unrecovered"
             row["excluded"] = "1"
