@@ -35,9 +35,9 @@ export const TOPICS: Topic[] = [
       { wid: "W4396779463", value: "74 563 women and 39 501 men", what: "US health workers followed for about three decades. No link with cardiovascular deaths was found." },
     ],
     asked: [
-      { q: "Is ultra-processed food proven to cause heart disease?", a: "No. Every study quoted on this page watched what people ate and what happened to them later. People who eat a lot of this food may differ in other ways, such as the quality of their whole diet. None of the papers here is a trial that changed people’s diets for years." },
-      { q: "Which ultra-processed foods show the strongest link?", a: "In the study of US health workers, ready-to-eat products made from meat, poultry and seafood, such as processed meat, showed the strongest links with deaths. That is one study, of one group of people." },
-      { q: "Is there a safe amount?", a: "The papers here do not give a limit. One 2024 review found about 5% more risk of cardiovascular death for each extra 50 g eaten a day. That is a link, not a limit." },
+      { q: "Is ultra-processed food proven to cause heart disease?", a: "No. The studies behind this page observed people and did not change their diets. People who eat a lot of this food may differ in other ways, such as the quality of their whole diet. None of the papers here is a trial that changed people’s diets for years." },
+      { q: "Which ultra-processed foods show the strongest link?", a: "Processed meat stands out in two papers on overlapping groups of US health workers. One linked ready-to-eat meat, poultry and seafood products with deaths. The other linked processed meat and sweetened drinks with more cardiovascular disease, but breads and cereals, yoghurt and dairy desserts, and savoury snacks with less." },
+      { q: "Is there a safe amount?", a: "No safe amount has been shown. One US study saw no clear link with cardiovascular deaths below about 2.4 servings a day, but a 2021 review found that risk rose steadily with intake. A 2024 review found about 5% more risk of cardiovascular death for each extra 50 g a day." },
     ],
     sides: [
       { says: "High intake goes with more cardiovascular deaths or disease", papers: [
@@ -124,12 +124,12 @@ export const TOPICS: Topic[] = [
       { wid: "W2764196955", value: "23,323,730", what: "Korean adults followed for a median of 5.4 years. Even light drinking was linked to a higher risk of colorectal cancer." },
       { wid: "W2943631130", value: "0.92", what: "Odds ratio at up to two drinks a day, against people who drank very little or nothing: 8% lower odds." },
       { wid: "W2943631130", value: "1.25", what: "Odds ratio at more than three drinks a day: 25% higher odds." },
-      { wid: "W4387972962", value: "139 cohort studies", what: "Studies in the 2023 review, which linked light drinking to a higher risk of this cancer." },
+      { wid: "W4387972962", value: "139 cohort studies", what: "Studies in the 2023 review of several cancers; 106 were pooled. It linked light drinking to a higher risk of this cancer." },
     ],
     asked: [
-      { q: "Does one drink a day raise the risk of bowel cancer?", a: "The large studies here do not agree. The Korean study links even one drink a day to a slightly higher risk, with the rise seen in men and not in women. The analysis of 16 studies found slightly lower odds at up to two drinks a day. Both differences are small." },
+      { q: "Does one drink a day raise the risk of bowel cancer?", a: "The large studies here do not agree. The Korean study links even one drink a day to a slightly higher risk. For mild to moderate drinking, it saw the rise in men and not in women. The analysis of 16 studies found slightly lower odds at up to two drinks a day. Both differences are small." },
       { q: "How much does heavy drinking raise it?", a: "In the analysis of 16 studies, more than three drinks a day went with 25% higher odds of colorectal cancer. Two to three drinks a day showed no clear difference." },
-      { q: "Does the type of drink matter?", a: "It is not known. In one small Greek study, red wine went with lower odds, clearly in men but not in women. It asked 250 people who already had cancer about the past year, so memory may have affected the answers." },
+      { q: "Does the type of drink matter?", a: "It is not known. In one small Greek study, red wine went with lower odds, clearly in men but not in women. It asked 250 people who already had cancer about the past year, so memory may have affected the answers. A study of 1.28 million UK women found similar cancer trends in women who drank only wine and in other drinkers, though that was for cancers in general." },
     ],
     sides: [
       { says: "Higher risk, even with light drinking", papers: [
@@ -212,7 +212,7 @@ export const TOPICS: Topic[] = [
     numbers: [
       { wid: "W2499154041", value: "d = 0.04", what: "Effect in the 2016 project: 23 labs, 2,141 people. The range included zero." },
       { wid: "W3014898655", value: "d = 0.10", what: "Effect in the 2020 project: 12 labs, 1,775 people. Small, and statistically significant." },
-      { wid: "W3119325546", value: "d = 0.06", what: "Effect in the 2021 project: 36 labs, 3,531 people. Not significant." },
+      { wid: "W3119325546", value: "d = 0.06", what: "Effect in the 2021 project: 36 labs, 3,531 people, about 30% of them left out under rules set in advance. Not significant. With everyone included it was 0.08, which was significant." },
       { wid: "W4415250348", value: "d = 0.31 to 0.35", what: "Effect in the 2025 project: 2,078 people and a demanding task of 30 to 40 minutes." },
     ],
     asked: [
@@ -258,11 +258,11 @@ export const TOPICS: Topic[] = [
     numbers: [
       { wid: "W2499154041", value: "d = 0.04", what: "Drop in self-control after a short tiring task in the 2016 project: 23 labs, 2,141 people. The range included zero." },
       { wid: "W3014898655", value: "d = 0.10", what: "The same kind of test in 2020: 12 labs, 1,775 people. Small, and statistically significant." },
-      { wid: "W3119325546", value: "d = 0.06", what: "The same kind of test in 2021: 36 labs, 3,531 people. Not significant." },
+      { wid: "W3119325546", value: "d = 0.06", what: "The same kind of test in 2021: 36 labs, 3,531 people, about 30% of them left out under rules set in advance. Not significant. With everyone included it was 0.08, which was significant." },
       { wid: "W4415250348", value: "d = 0.31 to 0.35", what: "The 2025 project: 2,078 people and a demanding task of 30 to 40 minutes." },
     ],
     asked: [
-      { q: "Does sugar restore willpower?", a: "The evidence here is thin and disputed. A 2007 paper reported that self-control uses up blood glucose. In a 2014 experiment with 70 people, a sugary drink did not undo the effect of a tiring task." },
+      { q: "Does sugar restore willpower?", a: "Papers disagree. A 2007 paper reported that self-control uses up blood glucose and that a glucose drink undid the effect of a tiring task. In a 2014 experiment with 70 people, a sugary drink did not." },
       { q: "Does it matter whether you believe willpower is limited?", a: "Studies disagree. Experiments published in 2010 found that people who saw self-control as not limited showed no drop after a tiring task. A 2023 repeat of one of them with 187 people did not find this, and nor did the project in 36 labs." },
       { q: "If it is not a supply, why does self-control slip?", a: "One proposal, from a 2011 paper, is that the brain has enough resources and spends them on what matters most to the person. That is an argument with predictions to test, not a finished answer." },
     ],
@@ -301,7 +301,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "does-growth-mindset-work", library: "growth-mindset",
     question: "Does growth mindset work?",
-    answer: "Growth mindset lessons raise school grades very little on average. A 2022 review of 63 studies found a tiny effect that was no longer significant after correcting for possible unpublished results. Some large US trials do find gains for lower-achieving students, while large trials in Argentina and Indonesia found no gain in achievement or exam scores.",
+    answer: "Growth mindset lessons raise school grades very little, if at all, on average. A 2022 review of 63 studies found a tiny effect that was no longer significant after correcting for possible unpublished results. Some large US trials do find gains for lower-achieving students, while large trials in Argentina and Indonesia found no gain in achievement or exam scores.",
     published: "2026-12-31", updated: "2027-01-01",
     numbers: [
       { wid: "W4308060187", value: "0.05", what: "Average effect on achievement across 63 studies with 97,672 students. Not significant after correcting for possible unpublished results." },
@@ -310,9 +310,9 @@ export const TOPICS: Topic[] = [
       { wid: "W4410037146", value: "−0.01 to +0.065", what: "Range of effects in the strongest of 24 randomised trials: none to very small." },
     ],
     asked: [
-      { q: "Who gains from growth mindset lessons?", a: "Lower-achieving students, in some US trials. A national trial found a gain of about 0.1 of a grade point for them, and a 2022 trial found 2.8 percentage points for struggling students. The 2022 review, though, found that no factor suggested by the theory made a significant difference." },
+      { q: "Who gains from growth mindset lessons?", a: "Lower-achieving students, in some US trials. A national trial found better grades for them, and a 2022 trial found 2.8 percentage points for struggling students. The 2022 review, though, found that no factor suggested by the theory made a significant difference." },
       { q: "Why do studies of growth mindset disagree?", a: "Quality and authorship may explain part of it. In the 2022 review, the six highest-quality studies together showed no significant effect, and authors with a financial interest in good results reported larger effects. Defenders of the theory reply that effects differ between people and settings." },
-      { q: "Has it worked outside the United States?", a: "Not for test results in the two large trials quoted here. Programmes in Argentina and Indonesia did not raise achievement or exam scores. In Indonesia some study habits and social skills shifted, measured weeks after the programme ended." },
+      { q: "Has it worked outside the United States?", a: "Results are mixed. Large programmes in Argentina and Indonesia did not raise achievement or exam scores. A trial with 1,766 Chinese primary school students reported some protection against falling achievement three months later." },
     ],
     sides: [
       { says: "Little or no effect on achievement", papers: [
@@ -324,6 +324,7 @@ export const TOPICS: Topic[] = [
         { wid: "W2964722401", quote: "improved grades among lower-achieving students and increased overall enrolment to advanced mathematics courses in a nationally representative sample of students in secondary education in the United States" },
         { wid: "W4282843755", quote: "The intervention improved the grades of struggling students in the target class by 0.27 standard deviations, or 2.81 grade percentage points." },
         { wid: "W4380302581", quote: "The intervention also substantially improved student achievement in socioeconomically disadvantaged classes, reducing inequality in educational outcomes." },
+        { wid: "W4387563413", quote: "the growth mindset intervention to some extent protected students' academic achievement from a downward trajectory at follow-up" },
         { wid: "W2789363920", quote: "Overall effects were weak for both meta-analyses. However, some results supported specific tenets of the theory, namely, that students with low socioeconomic status or who are academically at risk might benefit from mind-set interventions." }] },
       { says: "Two of the theory’s researchers defend it", papers: [
         { wid: "W3116178148", quote: "large-scale studies, including preregistered replications and studies conducted by third parties (such as international governmental agencies), justify confidence in growth mindset research" }] },
@@ -359,9 +360,9 @@ export const TOPICS: Topic[] = [
       { wid: "W7238754392", value: "close to 95%", what: "Young adults who did not keep to their social media limits in the last study of a 2026 paper, which found no benefit from limits." },
     ],
     asked: [
-      { q: "Does cutting down on social media improve mental health?", a: "Experiments disagree. Two that set daily limits saw depression fall more in the group that cut use over three weeks. A 2026 paper with four studies of young adults found no benefit, and many people did not keep to the limits. Most of these tested undergraduates or young adults, not younger teens." },
+      { q: "Does cutting down on social media improve mental health?", a: "Experiments disagree. Two that set daily limits saw depression fall more in the group that cut use over three weeks. A 2026 paper with four studies of young adults found no benefit, and many people did not keep to the limits. A Danish study of 1,095 people found better well-being after a week without Facebook. Most of these tested undergraduates or adults, not younger teens." },
       { q: "Are girls more affected than boys?", a: "Some papers suggest so. One 2022 review found a stronger link with depression symptoms in girls than in boys, and a 2022 re-analysis points the same way. A study of 25,629 pupils in Greater Manchester found no link over time in either." },
-      { q: "Which comes first, the use or feeling worse?", a: "It is not known. A study of 11,876 US children found that a rise in a child’s own use came before slightly more depressive symptoms. The Greater Manchester study found no such pattern. Young people who feel worse may also use it more." },
+      { q: "Which comes first, the use or feeling worse?", a: "It is not settled. A study of 11,876 US children found that a rise in a child’s own use came before slightly more depressive symptoms, and that depressive symptoms did not come before more use. The Greater Manchester study found no link from use to later symptoms." },
     ],
     sides: [
       { says: "A link with worse mental health, from very small to moderate", papers: [
@@ -403,7 +404,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "screen-time-anxiety-teens", library: "social-media-teen-mental-health",
     question: "Does screen time cause anxiety in teens?",
-    answer: "Screen time has not been shown to cause anxiety in teens. Young people with more screen time do report more anxiety, but most of that evidence measures both at the same moment. Studies that follow young people over time find a small link or none, and the trials we quote tested older people.",
+    answer: "Screen time has not been shown to cause anxiety in teens. Young people with more screen time do report more anxiety, but most of that evidence measures both at the same moment. Studies that follow young people over time find a small link or none, and the trials we quote mostly tested young adults.",
     published: "2026-12-31", updated: "2027-01-01",
     numbers: [
       { wid: "W7214684264", value: "OR 1.40", what: "Odds of anxiety with more screen time, pooled from 17 studies of ages 6 to 19: 40% higher. Mostly measured at one moment." },
@@ -411,8 +412,8 @@ export const TOPICS: Topic[] = [
       { wid: "W4409709971", value: "4058 adolescents", what: "Australian teenagers. Screen time and anxiety went together when measured at the same time, and not a year later." },
     ],
     asked: [
-      { q: "How many hours of screen time are too many?", a: "The papers here do not give a limit. The 2026 review saw the odds of anxiety rise gradually with more screen time, with no clear cut-off, and its authors say this does not show that screens cause anxiety." },
-      { q: "Could anxiety lead to more screen time?", a: "It could. The authors of the Australian study suggest the link may run both ways. In a Norwegian study of 23,790 teenagers, a large part of the link between screens and mental health seemed to come from shared genetic risk." },
+      { q: "How many hours of screen time are too many?", a: "The papers here do not give a limit. The 2026 review saw the odds of anxiety rise gradually with more screen time, with no clear cut-off. Two other papers report links above about one hour, or from three to four hours a day. These are links, not safe limits." },
+      { q: "Could anxiety lead to more screen time?", a: "It could. The authors of the Australian study suggest the link may run both ways. For depression, a 2021 review found little evidence of this. In a Norwegian study of 23,790 teenagers, a large part of the link between screens and mental health seemed to come from shared genetic risk." },
       { q: "Would cutting screen time lower anxiety?", a: "For teenagers this is not known. In distressed people aged 17 to 25, limiting social media lowered anxiety more than in a comparison group. In undergraduates, anxiety fell in both groups." },
     ],
     sides: [
@@ -460,7 +461,7 @@ export const TOPICS: Topic[] = [
     ],
     asked: [
       { q: "What is stereotype threat?", a: "The idea that being at risk of confirming a negative stereotype about your group can lower how well you do, for example on a test." },
-      { q: "Does it lower girls’ and women’s maths scores?", a: "Pooled experiments from 2008 found an effect in women. Two later sets of studies with school students, 931 and 2,064 of them, found none in girls." },
+      { q: "Does it lower girls’ and women’s maths scores?", a: "Papers disagree. A 2008 review of experiments found an effect in women. A 2012 review found it only in studies that adjusted scores for earlier maths results. Two later projects with school students, 931 and 2,064 of them, found none in girls." },
       { q: "Does this page cover older people or immigrants?", a: "No. It is mainly about Black students, girls and women. A result for one group may not hold for another." },
     ],
     sides: [
