@@ -1,5 +1,14 @@
 # PROGRESS
 
+## An open question's age counts full years (2027-01-01)
+
+**Phase 6 (validation) is still outstanding.**
+
+- The age was this year minus the paper's year, so on 1 January every 2025 paper became "2 years" old. The next weekly run would have put 11 retired
+  questions back, made four new pages and raised the age or score of 144 others. One of the 11 comes from a paper published on 24 November 2025.
+- The open-question rule and the page now count the whole years after the paper's year. On 4 January 2027 this gives the December lists exactly: 279 shown.
+- Rehearsed without the fix in a copy: all 749 frozen URLs and 16 claims hold either way.
+
 ## Four more topic pages, and the gaps found on all twenty (2027-01-01)
 
 - Four pages: alcohol and dementia, red meat and heart disease, working from home, a break from social media. They replace the drafts in PR #97.
