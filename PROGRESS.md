@@ -1,13 +1,13 @@
 # PROGRESS
 
-## 2027-01-01 (draft, not merged): four more topic pages, and the gaps found on all twenty
+## Four more topic pages, and the gaps found on all twenty (2027-01-01)
 
 - Four pages: alcohol and dementia, red meat and heart disease, working from home, a break from social media. They replace the drafts in PR #97.
 - All 20 topic pages were checked against our libraries and against newer work on the web. Eight of the sixteen live short answers now name a larger or newer study.
 - New optional block, "Other studies to know" (`also` in `frontend/lib/topics.ts`), for studies a page mentions without quoting. Each links to our paper page, or to the DOI with "Not in our library." Links inside our sentences use `components/Linked.tsx`. Existing styles only.
 - New test: every such study has its link, and a study marked as outside our library really is outside it.
 - A separate agent checked every changed sentence and number; its findings are fixed.
-- Before merging: set `published` and `updated` to the day the pages go live.
+- Every study marked "Not in our library" had its title, year and DOI checked against Crossref or the publisher's record.
 - Phase 6 (validation) is still outstanding.
 
 ## Six more topic pages (2027-01-01)

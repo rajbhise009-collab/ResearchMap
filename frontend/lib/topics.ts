@@ -89,7 +89,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "moderate-drinking-live-longer", library: "moderate-drinking-health",
     question: "Do moderate drinkers live longer?",
-    answer: "Studies disagree. A 2024 US National Academies report concluded, with moderate certainty, that moderate drinkers have lower death rates than people who never drink. But a 2023 review of 107 studies found no significant benefit, and genetic studies from China and the UK found no protection. Heavier drinking is linked to more deaths.",
+    answer: "Studies disagree. A 2025 US National Academies report concluded, with moderate certainty, that moderate drinkers have lower death rates than people who never drink. But a 2023 review of 107 studies found no significant benefit, and genetic studies from China and the UK found no protection. Heavier drinking is linked to more deaths.",
     published: "2026-12-31", updated: "2027-01-01",
     numbers: [
       { wid: "W4379742257", value: "918,529", what: "US adults followed for about 12.7 years. Light and moderate drinkers died less often than people who had never drunk." },
@@ -126,7 +126,7 @@ export const TOPICS: Topic[] = [
         { wid: "W4379742257", quote: "heavy drinkers had a significantly higher risk of mortality from all causes, cancer, and accidents (unintentional injuries)" }] },
     ],
     also: [
-      { title: "Review of Evidence on Alcohol and Health", year: 2024, url: "https://doi.org/10.17226/28582", says: "The US National Academies concluded, with moderate certainty, that moderate drinkers have lower death rates from all causes than people who have never drunk. None of the report’s conclusions reached high certainty." },
+      { title: "Review of Evidence on Alcohol and Health", year: 2025, url: "https://doi.org/10.17226/28582", says: "The US National Academies concluded, with moderate certainty, that moderate drinkers have lower death rates from all causes than people who have never drunk. None of the report’s conclusions reached high certainty." },
       { title: "Alcohol consumption and the risk of all-cause and cause-specific mortality—a linear and nonlinear Mendelian randomization study", year: 2024, url: "https://doi.org/10.1093/ije/dyae046", says: "Among 278,093 UK adults, genes linked to drinking more went with more deaths, in a straight line. There was no sign of protection at modest amounts." },
       { title: "Why do only some cohort studies find health benefits from low volume alcohol use? A systematic review and meta-analysis of study characteristics that may bias mortality risk estimates", year: 2024, url: "https://doi.org/10.15288/jsad.23-00283", says: "A further analysis of the same 107 studies. Those with a fairer design found no lower risk in low-volume drinkers (relative risk 0.98). The others found a 16% lower risk." },
     ],
@@ -181,7 +181,7 @@ export const TOPICS: Topic[] = [
     also: [
       { title: "Alcohol consumption, DNA methylation and colorectal cancer risk: Results from pooled cohort studies and Mendelian randomization analysis", year: 2022, url: "https://doi.org/10.1002/ijc.33945", says: "In a genetic analysis, a tendency to drink more went with higher odds of this cancer. The same paper pooled 32 cohort studies." },
       { title: "Association of alcohol intake over the lifetime with colorectal adenoma and colorectal cancer risk in the Prostate, Lung, Colorectal, and Ovarian Cancer Screening Trial", year: 2026, url: "https://doi.org/10.1002/cncr.70201", says: "Among 88,092 US adults, drinkers who averaged 14 or more drinks a week over their lives had 25% more of this cancer than those who averaged one or fewer. Those who averaged from 7 to under 14 had 21% less." },
-      { title: "Review of Evidence on Alcohol and Health", year: 2024, url: "https://doi.org/10.17226/28582", says: "The US National Academies could not draw a conclusion about this cancer in moderate drinkers compared with people who have never drunk. Among moderate drinkers, it linked drinking more to a higher risk, with low certainty." },
+      { title: "Review of Evidence on Alcohol and Health", year: 2025, url: "https://doi.org/10.17226/28582", says: "The US National Academies could not draw a conclusion about this cancer in moderate drinkers compared with people who have never drunk. Among moderate drinkers, it linked drinking more to a higher risk, with low certainty." },
     ],
     differ: [
       "The differences are mostly small. The review of 139 studies found a 4% higher risk with light drinking. The 23-million study found a 12% higher risk with mild to moderate drinking. That rise was seen in men (18%) and not in women. The analysis of 16 studies found 8% lower odds at up to two drinks a day.",
@@ -482,7 +482,7 @@ export const TOPICS: Topic[] = [
       { title: "The effects of social media abstinence on affective well-being and life satisfaction: a systematic review and meta-analysis", year: 2025, url: "https://doi.org/10.1038/s41598-025-90984-3", says: "Ten studies of stopping social media, with 4,674 people. On average there was no significant change in good mood, bad mood or life satisfaction, and the length of the break made no clear difference." },
       { title: "Reducing Social Media Use Decreases Depression Symptoms: A Meta-Analysis of Randomised Controlled Trials", year: 2025, url: "https://doi.org/10.3390/ejihpe15110222", says: "Ten trials with 1,491 people. Those who cut down or stopped had slightly fewer symptoms of depression (g = 0.25)." },
       { title: "The Effect of Deactivating Facebook and Instagram on Users’ Emotional State", year: 2025, url: "https://doi.org/10.3386/w33697", says: "Two large US experiments before the 2020 election. Six weeks without Facebook improved an index of happiness, depression and anxiety by 0.06 of a standard deviation. For Instagram it was 0.04. Both are very small." },
-      { title: "Do social media experiments prove a link with mental health: A methodological and meta-analytic review.", year: 2024, url: "https://doi.org/10.1037/ppm0000541", says: "This review of experiments found an average effect that could not be told apart from zero, with large differences between studies." },
+      { title: "Do social media experiments prove a link with mental health: A methodological and meta-analytic review.", year: 2025, url: "https://doi.org/10.1037/ppm0000541", says: "This review of experiments found an average effect that could not be told apart from zero, with large differences between studies." },
     ],
     differ: [
       "How the studies were done. The 2026 review of 37 studies kept studies that followed young people over time, plus one experiment. Its figures come from 12 studies of depression and five of anxiety, and are about 0.08 to 0.09 on a scale where 1 is a perfect match.",
@@ -492,7 +492,7 @@ export const TOPICS: Topic[] = [
       "What is counted as use. The 2022 paper re-analysed data from which others had reported a tiny link. Looking at social media alone, and at girls alone, it found a larger one.",
       "Who took part in the experiments. The one that found lower depression and anxiety tested 220 people aged 17 to 25 who were already distressed. In the 2018 study of 143 undergraduates, depression fell more in the group that cut use, but anxiety fell in both groups. The Danish study of 1,095 people measured well-being after one week without Facebook, not illness.",
       "Whether people kept to the limits. The 2026 paper, with four studies of young adults, found no benefit from limiting social media. Many people did not keep to the limits: in its last study, close to 95% did not.",
-      "How experiments are pooled. The commentary quoted here disputes [a 2024 review by Christopher Ferguson](https://doi.org/10.1037/ppm0000541), which concluded that experiments undermine the claim that cutting social media time would improve mental health. That review is not in our library. Ferguson also led the review of 46 studies quoted above, which is a different paper. Jonathan Haidt, one of the two authors of the commentary, also co-wrote the 2022 re-analysis quoted above.",
+      "How experiments are pooled. The commentary quoted here disputes [a review by Christopher Ferguson](https://doi.org/10.1037/ppm0000541), which concluded that experiments undermine the claim that cutting social media time would improve mental health. That review is not in our library. Ferguson also led the review of 46 studies quoted above, which is a different paper. Jonathan Haidt, one of the two authors of the commentary, also co-wrote the 2022 re-analysis quoted above.",
     ],
     unknown: [
       "Which way it runs: whether use harms mental health, whether young people who feel worse use it more, or both.",
@@ -628,7 +628,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "moderate-drinking-heart-disease", library: "moderate-drinking-health",
     question: "Is moderate drinking good for your heart?",
-    answer: "Light and moderate drinkers have less heart disease than non-drinkers in many studies, and fewer cardiovascular deaths in a 2024 US National Academies report. That does not prove that alcohol protects them: they also tend to live healthier lives. Large genetic studies, which try to avoid this, find no protection. Some link more alcohol to more heart disease.",
+    answer: "Light and moderate drinkers have less heart disease than non-drinkers in many studies, and fewer cardiovascular deaths in a 2025 US National Academies report. That does not prove that alcohol protects them: they also tend to live healthier lives. Large genetic studies, which try to avoid this, find no protection. Some link more alcohol to more heart disease.",
     published: "2027-01-01", updated: "2027-01-01",
     numbers: [
       { wid: "W2109129984", value: "0.75 (0.68 to 0.81) for coronary heart disease mortality", what: "Deaths from coronary heart disease in drinkers against non-drinkers, pooled from 31 studies: 25% fewer. This is a link, not proof." },
@@ -665,7 +665,7 @@ export const TOPICS: Topic[] = [
         { wid: "W2599457655", quote: "Heterogeneous associations exist between level of alcohol consumption and the initial presentation of cardiovascular diseases." }] },
     ],
     also: [
-      { title: "Review of Evidence on Alcohol and Health", year: 2024, url: "https://doi.org/10.17226/28582", says: "The US National Academies concluded, with moderate certainty, that moderate drinkers have fewer cardiovascular deaths than people who have never drunk. For fewer non-fatal heart attacks and strokes its certainty was low." },
+      { title: "Review of Evidence on Alcohol and Health", year: 2025, url: "https://doi.org/10.17226/28582", says: "The US National Academies concluded, with moderate certainty, that moderate drinkers have fewer cardiovascular deaths than people who have never drunk. For fewer non-fatal heart attacks and strokes its certainty was low." },
       { title: "Alcohol consumption and the risk of all-cause and cause-specific mortality—a linear and nonlinear Mendelian randomization study", year: 2024, url: "https://doi.org/10.1093/ije/dyae046", says: "Among 278,093 UK adults, genes linked to drinking more went with more cardiovascular deaths, with no sign of protection at modest amounts." },
     ],
     differ: [
@@ -729,7 +729,7 @@ export const TOPICS: Topic[] = [
       { title: "Alcohol use and risk of dementia in diverse populations: evidence from cohort, case–control and Mendelian randomisation approaches", year: 2025, url: "https://doi.org/10.1136/bmjebm-2025-113913", says: "In 559,559 US and UK adults, light drinkers had the lowest risk. But in genetic data from 2.4 million people, the risk rose steadily with more alcohol. People who developed dementia had drunk less over time beforehand." },
       { title: "Association between alcohol consumption and incidence of dementia in current drinkers: linear and non-linear mendelian randomization analysis", year: 2024, url: "https://doi.org/10.1016/j.eclinm.2024.102810", says: "Among 313,958 UK drinkers, those who drank about 12 units a week had the lowest risk. The genetic analysis did not support this dip: genes linked to drinking more went with more dementia." },
       { title: "Alcohol consumption and risk of dementia: a systematic review and meta‐analysis", year: 2025, url: "https://doi.org/10.1111/imj.70288", says: "A review of studies up to July 2024. Overall it found no clear link. Light to moderate drinking went with 12% less dementia, and heavy drinking with 18% more." },
-      { title: "Review of Evidence on Alcohol and Health", year: 2024, url: "https://doi.org/10.17226/28582", says: "The US National Academies could not draw a conclusion about dementia in moderate drinkers compared with people who do not drink." },
+      { title: "Review of Evidence on Alcohol and Health", year: 2025, url: "https://doi.org/10.17226/28582", says: "The US National Academies could not draw a conclusion about dementia in moderate drinkers compared with people who do not drink." },
     ],
     differ: [
       "Who the non-drinkers are. Some people stop drinking, or never start, because of their health. The Swedish twin study of 2018 left non-drinkers out for this reason. It found lower scores with more alcohol, even at low levels, but it had only 486 people.",
@@ -834,7 +834,7 @@ export const TOPICS: Topic[] = [
         { wid: "W4221043735", quote: "food texture-based differences in ER and meal energy density contribute to observed differences in energy intake between minimally processed and ultra-processed meals" }] },
     ],
     also: [
-      { title: "A systematic review and meta-analysis of randomised control trials examining the impact ultra-processed vs. less processed food has on energy intake and body weight", year: 2026, url: "https://doi.org/10.1080/10408398.2026.2731838", says: "A review of ten trials. People gained more weight on ultra-processed diets. They ate more energy where that food packed more energy into each gram, and about the same where it did not. The certainty is low." },
+      { title: "A systematic review and meta-analysis of randomized controlled trials examining the effect of ultra-processed food on energy intake and weight gain", year: 2026, url: "https://doi.org/10.1080/10408398.2026.2731838", says: "A review of ten trials. People gained more weight on ultra-processed diets. They ate more energy where that food packed more energy into each gram, and about the same where it did not. The certainty is low." },
       { title: "Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain: An Inpatient Randomized Controlled Trial of Ad Libitum Food Intake", year: 2019, url: "https://doi.org/10.1016/j.cmet.2019.05.008", says: "Twenty adults lived in a US research hospital and ate each diet for two weeks. On ultra-processed food they ate about 500 kcal more a day and gained 0.9 kg. On unprocessed food they lost 0.9 kg." },
       { wid: "W4413788820", says: "In a trial in men, body weight was higher after an ultra-processed diet than after an unprocessed one, whether or not they were given extra calories." },
       { wid: "W4389866432", says: "A 2023 review pooled 13 reports that followed people over time. High intake went with 32% more obesity." },
@@ -1064,7 +1064,7 @@ export const TOPICS: Topic[] = [
       { title: "Am I Happier Without You? Social Media Detox and Well-Being: A Meta-Analysis of Randomized Controlled Trials", year: 2025, url: "https://doi.org/10.3390/bs15030290", says: "Twenty trials. Breaks from social media had a small positive effect on well-being, which varied between cultures." },
       { title: "The Effect of Deactivating Facebook and Instagram on Users’ Emotional State", year: 2025, url: "https://doi.org/10.3386/w33697", says: "Two large US experiments before the 2020 election. Six weeks without Facebook improved an index of happiness, depression and anxiety by 0.06 of a standard deviation. For Instagram it was 0.04. Both are very small." },
       { title: "The Welfare Effects of Social Media", year: 2020, url: "https://doi.org/10.1257/aer.20190658", says: "In a US experiment, people who left Facebook for four weeks before the 2018 election reported better well-being. They also knew less about the news." },
-      { title: "Do social media experiments prove a link with mental health: A methodological and meta-analytic review.", year: 2024, url: "https://doi.org/10.1037/ppm0000541", says: "This review of experiments found an average effect that could not be told apart from zero, with large differences between studies." },
+      { title: "Do social media experiments prove a link with mental health: A methodological and meta-analytic review.", year: 2025, url: "https://doi.org/10.1037/ppm0000541", says: "This review of experiments found an average effect that could not be told apart from zero, with large differences between studies." },
       { title: "Social media reduction or abstinence interventions are providing mental health benefits—Reanalysis of a published meta-analysis.", year: 2025, url: "https://doi.org/10.1037/ppm0000574", says: "A re-analysis of the Ferguson review. Breaks shorter than a week went with worse mental health, and breaks of a week or longer with slightly better." },
       { wid: "W7251560120", says: "In a 2026 trial, 80 students in Saudi Arabia were split by chance. Those who halved their screen time outside study for two weeks reported less stress." },
     ],
@@ -1075,7 +1075,7 @@ export const TOPICS: Topic[] = [
       "What was asked of people. Stopping Facebook for a week is not the same as limiting three apps to 10 minutes each, or all social media on a phone to an hour.",
       "Why two of the 2025 reviews differ. [One](https://doi.org/10.1038/s41598-025-90984-3) counted only studies where people stopped completely, and looked at mood and life satisfaction. [The other](https://doi.org/10.3390/ejihpe15110222) also counted studies where people cut down, and looked at depression.",
       "Size. The [US experiments of 2020](https://doi.org/10.3386/w33697) were much larger than most of the others. They found very small gains. Small studies can overstate an effect by chance.",
-      "The dispute. A [2024 review by Christopher Ferguson](https://doi.org/10.1037/ppm0000541) pooled such experiments and concluded that they undermine the claim that less social media would help. The commentary quoted here says the review mixed things that don’t belong together. Our library does not hold the review itself, so we quote only its critics, Zachary Rausch and Jonathan Haidt.",
+      "The dispute. A [review by Christopher Ferguson](https://doi.org/10.1037/ppm0000541) pooled such experiments and concluded that they undermine the claim that less social media would help. The commentary quoted here says the review mixed things that don’t belong together. Our library does not hold the review itself, so we quote only its critics, Zachary Rausch and Jonathan Haidt.",
     ],
     unknown: [
       "Whether any benefit lasts after the break ends. In a [2025 trial](W4407842408) of cutting smartphone time to two hours a day, screen time was climbing back to its old level six weeks later.",
