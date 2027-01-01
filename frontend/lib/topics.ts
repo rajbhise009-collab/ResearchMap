@@ -1459,7 +1459,7 @@ export const TOPICS: Topic[] = [
     ],
     differ: [
       "Who vegetarians are compared with. The German study compared them with other health-conscious people and saw no difference between the two. Both groups had far fewer deaths than the general population, so lifestyle may explain much of it.",
-      "Two different ideas. Some papers compare people who eat no meat with people who do. Others give everyone a score for how much plant food they eat, and many high scorers still eat meat.",
+      "Two different ideas. Some papers compare people who eat no meat with people who do. Others give everyone a score for how much plant food they eat, and many people with a high score still eat meat.",
       "Which plant foods. Scores that count sweet drinks and refined grains as plant foods can hide a benefit from the healthier ones.",
       "Who was studied. The result for Black Americans in Mississippi comes from 3,635 people and 597 deaths, far fewer than the other US studies. Its range would still allow a modest benefit or a modest harm.",
       "Age. In the newer Adventist results, the difference shrank with age and was no longer clear at 85.",
