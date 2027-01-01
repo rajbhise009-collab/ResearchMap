@@ -81,6 +81,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="icon" type="image/png" sizes="32x32" href={`${BASE}/favicon-32.png`} />
         {/* Google's result icon: a square PNG over 48 px (it does not list SVG) */}
         <link rel="icon" type="image/png" sizes="192x192" href={`${BASE}/icon-192.png`} />
+        <link rel="alternate" type="application/rss+xml" title="New disagreements and topic pages" href={`${BASE}/feed.xml`} />
         <link rel="apple-touch-icon" sizes="180x180" href={`${BASE}/apple-touch-icon.png`} />
         {/* Before paint: the saved theme (or ?theme=) is stamped on <html>, so the page never flashes. */}
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
