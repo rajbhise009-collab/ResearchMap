@@ -143,10 +143,20 @@ if (built) {
     for (const g of allGapSlugs) if (!gaps.has(g)) fail(`built: sitemap missing gap ${g}`);
     for (const g of retiredGaps) if (!gaps.has(g)) fail(`built: sitemap missing retired gap ${g}`);
     for (const g of gaps) if (!allGapSlugs.has(g) && !retiredGaps.has(g)) fail(`built: sitemap has unknown gap ${g}`);
-    for (const w of allPaperWids) if (!pap.has(w)) fail(`built: sitemap missing paper ${w}`);
-    for (const w of retiredPapers) if (!pap.has(w)) fail(`built: sitemap missing retired paper ${w}`);
-    const listedOrRetired = new Set([...allPaperWids, ...retiredPapers]);
-    if (pap.size !== listedOrRetired.size) fail(`built: sitemap papers ${pap.size} != ${listedOrRetired.size} (listed + retired)`);
+    // Empty paper pages (lib/emptyPapers.ts) are left out on purpose: exactly those, only while empty, and each keeps its page.
+    const hidden = new Set([...fs.readFileSync(path.join(FE, "lib", "emptyPapers.ts"), "utf8").matchAll(/\bW\d+\b/g)].map((m) => m[0]).filter((w) => {
+      const held = manifest.libraries.map((l) => path.join(l.snapshot_path === "/data" ? DATA : path.join(DATA, l.snapshot_path.replace(/^\/data\//, "")), "paper", `${w}.json`))
+        .filter((f) => fs.existsSync(f)).map(read);
+      return held.length > 0 && held.every((p) => !p.abstract && !p.claims?.length);
+    }));
+    for (const w of hidden) {
+      if (pap.has(w)) fail(`built: sitemap lists empty paper ${w}`);
+      if (!fs.existsSync(path.join(OUT, "paper", w, "index.html"))) fail(`built: no page for empty paper ${w}`);
+    }
+    for (const w of allPaperWids) if (!pap.has(w) && !hidden.has(w)) fail(`built: sitemap missing paper ${w}`);
+    for (const w of retiredPapers) if (!pap.has(w) && !hidden.has(w)) fail(`built: sitemap missing retired paper ${w}`);
+    const expected = [...new Set([...allPaperWids, ...retiredPapers])].filter((w) => !hidden.has(w)).length;
+    if (pap.size !== expected) fail(`built: sitemap papers ${pap.size} != ${expected} (listed + retired - empty)`);
   }
   const unescape = (t) => t.replace(/&amp;/g, "&").replace(/&#x27;/g, "'").replace(/&quot;/g, '"')
     .replace(/&lt;/g, "<").replace(/&gt;/g, ">");

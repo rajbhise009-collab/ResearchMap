@@ -7,6 +7,7 @@ import { pageMeta, clipTitle, usable, withTail, TITLE_MAX } from "../../../lib/m
 import { recordsOfPaper, isCountedStatus, firstRecords, type LinkedRecord } from "../../../lib/related";
 import { plain as plainTitle } from "../../../lib/records";
 import { TOPICS } from "../../../lib/topics";
+import { hiddenPaper } from "../../../lib/emptyPapers";
 import FirstStep from "../../components/FirstStep";
 import NextThree, { IDEA_STEP } from "../../components/NextThree";
 import Coins from "../../components/Coins";
@@ -59,7 +60,7 @@ export async function generateMetadata(props: { params: Promise<{ wid: string }>
   const tail = lib.not_advice_note
     ? "Research-literature analysis, not dietary or medical advice." : "";
   const claim = p.claims?.map((c) => c.text).find(usable);
-  return pageMeta({
+  return { ...(hiddenPaper(params.wid) ? { robots: { index: false, follow: true } } : {}), ...pageMeta({
     title: paperPageTitles((s, n) => clipTitle(cleanTitle(s), n), TITLE_MAX).get(params.wid) ?? title, ownWords: true,
     // The title already names the paper, so the snippet says what it reports. The not-advice tail is never clipped.
     description: withTail(claim ? `This ${p.year ? `${p.year} ` : ""}paper reports, as extracted: ${plain(claim)}`
@@ -67,7 +68,7 @@ export async function generateMetadata(props: { params: Promise<{ wid: string }>
       tail || `In the ${lib.name} library.`),
     path: `/paper/${params.wid}/`,
     librarySlug: lib.slug,
-  });
+  }) };
 }
 
 export default async function PaperDetail(props: { params: Promise<{ wid: string }> }) {

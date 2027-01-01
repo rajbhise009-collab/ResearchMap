@@ -10,6 +10,10 @@ export const mailto = (subject: string, lines: string[]): string =>
 export const reportMailto = (): string =>
   mailto("Problem on ResearchMap", ["Page address:", "What looks wrong:", "What the paper says, if you know:"]);
 
+/** For authors and publishers: put an abstract right, or have it taken off. */
+export const abstractMailto = (): string =>
+  mailto("Abstract on ResearchMap: correct or remove", ["Paper, or its page address:", "You are (author, publisher):", "What to correct, or that it should be removed:"]);
+
 export function requestMailto(context?: string, topic?: string): string {
   const subject = topic ? `Request: a field on "${topic}"` : "Request: a field, a library or a brief";
   const body = [

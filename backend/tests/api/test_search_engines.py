@@ -187,3 +187,22 @@ def test_home_tells_google_the_sites_name_and_icon():
     head = (OUT / png[0]["href"].lstrip("/")).read_bytes()[:24]
     w, h = int.from_bytes(head[16:20], "big"), int.from_bytes(head[20:24], "big")
     assert head[:8] == b"\x89PNG\r\n\x1a\n" and w == h == int(png[0]["sizes"].split("x")[0])
+
+
+@built
+def test_only_the_chosen_empty_paper_pages_are_hidden_and_none_is_frozen():
+    """They stay open, leave the sitemap and ask not to be listed. A page that now has something to read is listed again."""
+    chosen = set(re.findall(r"\bW\d+\b", (FE / "lib" / "emptyPapers.ts").read_text()))
+    frozen = set(re.findall(r"/paper/(W\d+)/", (REPO / "backend" / "tests" / "fixtures" / "sitemap-2026-12.txt").read_text()))
+    assert chosen and not chosen & frozen
+    hidden = {d.name for d in (OUT / "paper").iterdir() if (_page(OUT, f"/paper/{d.name}/") or Page("")).meta.get("robots") == "noindex, follow"}
+    listed = {u.rstrip("/").rsplit("/", 1)[1] for u in _locs(OUT, "sitemap.xml") if "/paper/" in u}
+    every = {d.name for d in (OUT / "paper").iterdir() if (d / "index.html").exists()}
+    assert hidden <= chosen <= every                                          # every page is still there
+    assert every - listed == hidden
+    for lib in json.loads((FE / "public" / "data" / "libraries.json").read_text())["libraries"]:
+        for w in chosen:
+            f = FE / "public" / lib["snapshot_path"].strip("/") / "paper" / f"{w}.json"
+            if f.exists():
+                p = json.loads(f.read_text())
+                assert (w in hidden) == (not p.get("abstract") and not p.get("claims")), w

@@ -12,6 +12,7 @@ import { getBriefs } from "../lib/briefs";
 import { getRecords } from "../lib/records";
 import { recordChanged } from "../lib/mainPages";
 import { TOPICS } from "../lib/topics";
+import { hiddenPaper } from "../lib/emptyPapers";
 import { librarySlugs } from "../lib/libraryBundle";
 
 export const dynamic = "force-static";
@@ -39,7 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...getFindings().map((f) => ({ url: absUrl(`/findings/${f.slug}/`) })),
     ...allOpportunitySlugsAcrossLibraries().map((s) => ({
       url: absUrl(`/gap/${s}/`), lastModified: when(primaryOwner("opportunity", s)?.slug) })),
-    ...allPaperWidsAcrossLibraries().map((w) => ({
+    ...allPaperWidsAcrossLibraries().filter((w) => !hiddenPaper(w)).map((w) => ({
       url: absUrl(`/paper/${w}/`), lastModified: when(primaryOwner("paper", w)?.slug) })),
   ];
 }

@@ -2,6 +2,7 @@ import "../components/pages.css";   // styles for every page except home (first 
 import { pageMeta } from "../../lib/meta";
 import { site, NON_AFFILIATION } from "../../lib/site";
 import DocLayout from "../components/DocLayout";
+import { abstractMailto } from "../components/RequestLink";
 
 export const metadata = pageMeta({
   title: "Terms",
@@ -17,7 +18,7 @@ export default function Terms() {
   return (
     <DocLayout><article className="trust">
       <h1>Terms</h1>
-      <p className="trust-status">Draft, last updated 26 October 2026. These terms have not yet been
+      <p className="trust-status">Draft, last updated 1 January 2027. These terms have not yet been
         reviewed by a lawyer.</p>
       <ul>
         <li><strong>A research aid, not advice.</strong> Nothing here is medical, dietary,
@@ -29,7 +30,9 @@ export default function Terms() {
           Read them before relying on anything shown here.</li>
         <li><strong>Data.</strong> Paper metadata comes from OpenAlex and is free to reuse with no conditions (CC0), with further
           sources credited in the footer of every page. Paper text belongs to its authors and
-          publishers; this site shows short extracted claims and links, never full text.</li>
+          publishers; this site shows abstracts, short extracted claims and links, never a paper&rsquo;s full text.</li>
+        <li><strong>Authors and publishers.</strong> You can ask us to correct or remove an abstract: <a href={abstractMailto()}>write
+          to {site.contactEmail}</a> and name the paper. We will act quickly.</li>
         <li><strong>Copyright.</strong> The site&rsquo;s code and the original text written for it
           are &copy; {site.copyrightYear} {site.copyrightOwner}, all rights reserved; they are not
           licensed for reuse{licence && site.repoIsPublic ? <> (<a href={licence}>licence</a>)</> : null}.

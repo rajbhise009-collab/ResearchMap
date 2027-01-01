@@ -3,7 +3,7 @@ import Link from "next/link";
 import { pageMeta } from "../../lib/meta";
 import { site } from "../../lib/site";
 import { contactContent } from "../../lib/contact";
-import { mailto, reportMailto, requestMailto } from "../components/RequestLink";
+import { abstractMailto, mailto, reportMailto, requestMailto } from "../components/RequestLink";
 import { icon, P } from "../components/navItems";
 
 export const metadata = pageMeta({
@@ -16,6 +16,8 @@ export const metadata = pageMeta({
 const WAYS: Array<{ icon: string; title: string; text: string; action: string; href: string }> = [
   { icon: P.accuracy, title: "Report a problem", text: "A result that looks wrong, a claim a paper does not make, or a broken link.",
     action: "Report a problem", href: reportMailto() },
+  { icon: P.papers, title: "Authors and publishers", text: "Ask us to correct or remove an abstract. Name the paper and we will act quickly.",
+    action: "Write about an abstract", href: abstractMailto() },
   { icon: P.libraries, title: "Ask for a field", text: "Name a subject you would like mapped, or a question you would like checked.",
     action: "Ask for a field", href: requestMailto("contact page") },
   { icon: P.overview, title: "Schools and groups", text: "You would like to use ResearchMap with a class, a school or a research group.",

@@ -33,6 +33,16 @@
   somebody's search words. Every address is now cut to its path and library before it is sent (`frontend/lib/page-address.ts`), and the privacy page
   says so. `backend/tests/api/test_page_address.py` opens such links in a browser and reads what really arrives.
 
+## Empty paper pages and abstracts (2027-01-01)
+
+**Phase 6 (validation) is still outstanding.**
+
+- 86 paper pages with no abstract, no claim and no question record ask search engines not to list them, and are out of `/sitemap.xml`
+  (`frontend/lib/emptyPapers.ts`). The owner asked for it. Every page stays open at its address, none is in the frozen 749, and a page that gains an
+  abstract or a claim is listed again by itself.
+- The four abstracts that came through Semantic Scholar are now links in `data/labelled/abstract_recovery_manifest.json`. They were on no page.
+- `/terms/` and `/contact/`: authors and publishers can ask us to correct or remove an abstract. `/terms/` now also says that abstracts are shown.
+
 ## Hardening (2027-01-01)
 
 **Phase 6 (validation) is still outstanding.**
