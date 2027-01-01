@@ -1,5 +1,12 @@
 # PROGRESS
 
+## Phone check of every page type (2027-01-01)
+
+**Phase 6 (validation) is still outstanding.**
+
+- Walked topic page, record, Watch, Saved, idea check, search and email form at 390px: each works. Two fixes: the record's action bar stays on one row
+  after Watch (375px and up), and Unwatch on the Saved page no longer breaks mid-word.
+
 ## A feed, and what is new this week (2027-01-01)
 
 **Phase 6 (validation) is still outstanding.**

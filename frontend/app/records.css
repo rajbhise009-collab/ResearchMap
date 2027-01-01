@@ -232,8 +232,8 @@ html[data-searching] .hero-map { display: none; }
   .face-panel { padding: 16px 20px; }
   .rec-actions { position: sticky; bottom: 0; z-index: 20; margin: 0 calc(-1 * var(--gutter)) 20px; padding: 10px var(--gutter);
     background: color-mix(in oklab, var(--paper) 94%, transparent); border-top: 1px solid var(--rule); backdrop-filter: blur(8px); }
-  .rec-actions { gap: 8px; }
-  .rec-actions .btn { min-height: 44px; flex: 1 1 auto; padding: 0 8px; }
+  .rec-actions { gap: 6px; }   /* one row on a 375px phone, also when Watch says Watching */
+  .rec-actions .btn { min-height: 44px; flex: 1 1 auto; padding: 0 6px; gap: 6px; }
   .rec-actions .act-long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .rec-actions > .small { flex-basis: 100%; }
 }
