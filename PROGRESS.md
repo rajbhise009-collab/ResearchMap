@@ -4,11 +4,9 @@
 
 **Phase 6 (validation) is still outstanding.**
 
-- Page views: every address is cut to its path and library before it is sent (`frontend/lib/action-events.ts countable()`), because the counter's own
-  script reports the whole address and an old `?q=` or shared `#q=` link can hold somebody's words.
-- Nine actions (search, idea check, next step, library, question, source paper, export, share, updates form) can be counted by name, kind of page and
-  library, never by address. Built and tested, and **off**: `actionEvents` in `frontend/site.config.json`. The hosting plan (Hobby) does not take custom
-  events. Turning it on also turns on the sentence on the privacy page.
+- Nine actions (search, idea check, next step, library, question, source paper, export, share, updates form) are counted by name, kind of page and
+  library, never by address. On since the hosting plan was checked again: the team is on Vercel Pro, which takes custom events. The switch is
+  `actionEvents` in `frontend/site.config.json`; the sentence on the privacy page follows it. On Hobby it must be off (docs/OPERATIONS.md).
 - `backend/tests/api/test_action_events.py` uses every action in a browser and reads everything that would be sent.
 
 ## Pages people land on, and the idea check (2027-01-01)

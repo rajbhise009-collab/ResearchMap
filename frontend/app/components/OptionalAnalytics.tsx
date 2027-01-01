@@ -4,14 +4,14 @@
 // NEXT_PUBLIC_ENABLE_DEV="1"). Also skipped when ?dev=1 is on the URL.
 //
 // Every address is cut to its path and library before it is sent
-// (lib/action-events.ts countable). Counting actions needs a plan that
-// takes custom events, which Hobby does not: ActionEvents loads only
-// when site.config.json "actionEvents" is true. No search query is ever
+// (lib/page-address.ts). Counting actions needs a plan that takes custom
+// events (Pro; Hobby does not): ActionEvents loads only when
+// site.config.json "actionEvents" is true. No search query is ever
 // logged; the scrubber in lib/analytics-scrub.ts stays unwired.
 
 import { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
-import { countable } from "../../lib/action-events";
+import { countable } from "../../lib/page-address";
 import { site } from "../../lib/site";
 
 const DEV_ENABLED = process.env.NEXT_PUBLIC_ENABLE_DEV === "1";

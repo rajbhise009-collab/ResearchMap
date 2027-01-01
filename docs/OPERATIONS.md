@@ -586,6 +586,14 @@ become untrue before 31 May 2027 (CLAUDE.md, "Add, never remove").
 Secrets are never printed. Every message is redacted, and OpenAlex errors
 never carry the request URL, which holds the key.
 
+## Counting actions needs Vercel Pro
+
+The site counts nine actions through Vercel Web Analytics (`frontend/lib/action-events.ts`). That needs custom events, which Pro has and Hobby does
+not. The team is on Pro (checked 2027-01-01; `vercel teams ls` shows the plan). Each action is billed like a page view.
+
+**If we move to Hobby, turn it off first:** set `"actionEvents": false` in `frontend/site.config.json` and merge. The site works the same, and the
+sentence about actions leaves the privacy page with it. The address cutting (`frontend/lib/page-address.ts`) stays on in every plan.
+
 ## Private repository
 
 Everything keeps working when the repository is private, with two settings

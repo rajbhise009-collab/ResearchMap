@@ -1,30 +1,20 @@
-// What the page-view counter may be told, and nothing more.
-//
-// 1. Addresses. The counter's own script reports the whole address of the page, and an address can hold words somebody typed
-//    (an old ?q= link, a shared #q= link). countable() leaves the path and the library, so those words never go.
-// 2. Actions (site.config.json "actionEvents"; off until the hosting plan counts them). One listener for the whole site sends
-//    the name of an action, the kind of page and, for a library, its name. Never what was typed, never an email address, never
-//    which paper or question: an action carries no page address.
+// The actions we count (site.config.json "actionEvents"; needs a hosting plan that takes custom events). One listener for the
+// whole site sends the name of an action, the kind of page and, for a library, its name: never more than those two facts, never
+// what was typed, an email address, or which paper or question (lib/page-address.ts takes the page's address off).
 // Nothing here reads the text of a field. Buttons are marked with data-act; links are told apart by where they go.
+
+import { SLUG } from "./page-address";
 
 export const ACTIONS = ["next_step_clicked", "library_opened", "question_opened", "source_paper_clicked", "search_used",
   "idea_check_used", "exported", "shared", "updates_form_sent"] as const;
 export type Action = (typeof ACTIONS)[number];
 export interface ActionFacts { page: string; library?: string }
 
-const SLUG = /^[a-z0-9-]{1,60}$/;
 const PAGES: Record<string, string> = { "": "home", paper: "paper", q: "question", topics: "topic", library: "library", briefs: "idea check",
   questions: "questions", papers: "papers", explore: "explore", gaps: "results", saved: "saved", updates: "updates" };
 
 /** The kind of page, from a fixed list: an address is never passed on. */
 export const pageKind = (path: string): string => PAGES[path.split("/")[1] ?? ""] ?? "other";
-
-/** What beforeSend hands on: a page view keeps its path and library; an action keeps no address. */
-export function countable<T extends { type: string; url: string }>(event: T): T {
-  const u = new URL(event.url), lib = u.searchParams.get("lib");
-  const url = event.type === "event" ? `${u.origin}/` : `${u.origin}${u.pathname}${lib && SLUG.test(lib) ? `?lib=${lib}` : ""}`;
-  return { ...event, url };
-}
 
 const NEXT = ".first-step, .first-line, .next-three, .keep-exploring, .next-steps";
 
