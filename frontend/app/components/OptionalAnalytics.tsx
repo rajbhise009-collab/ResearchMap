@@ -4,13 +4,15 @@
 // NEXT_PUBLIC_ENABLE_DEV="1"). Also skipped when ?dev=1 is on the URL.
 //
 // Vercel Hobby plan does NOT support custom events; this file loads
-// nothing beyond page views. No search-query logging is wired up.
+// nothing beyond page views. No search-query logging is wired up, and
+// every address is cut to its path and library first (lib/page-address.ts).
 // If a future upgrade to Pro is decided, the refused-query scrubber
 // in lib/analytics-scrub.ts is ready — but it will remain unwired
 // until that decision is documented.
 
 import { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
+import { countable } from "../../lib/page-address";
 
 const DEV_ENABLED = process.env.NEXT_PUBLIC_ENABLE_DEV === "1";
 
@@ -31,5 +33,5 @@ export default function OptionalAnalytics() {
     setEnabled(true);
   }, []);
   if (!enabled) return null;
-  return <Analytics />;
+  return <Analytics beforeSend={countable} />;
 }
