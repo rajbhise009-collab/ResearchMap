@@ -872,7 +872,7 @@ export const TOPICS: Topic[] = [
   {
     slug: "working-from-home-productivity", library: "remote-work-productivity",
     question: "Are people more productive when they work from home?",
-    answer: "Studies disagree on whether people get more done at home. In a Chinese trial, call centre staff who worked from home did 13% more. In a later trial, two days a week at home did not change performance, and fewer people quit. But when an Indian technology company moved to home working in the pandemic, productivity fell by 8% to 19%.",
+    answer: "Studies disagree on whether people get more done at home. In a Chinese trial, call centre staff working from home did 13% more. In a later trial, two days a week at home did not change performance, and fewer people quit. But when an Indian technology company moved to home working in the pandemic, productivity fell by 8% to 19%.",
     published: "2027-01-01", updated: "2027-01-01",
     numbers: [
       { wid: "W2161708711", value: "13% performance increase", what: "Call centre staff in China who volunteered, and were then chosen at random to work from home for nine months. Fewer of them quit, but for the same performance they were promoted less often." },
