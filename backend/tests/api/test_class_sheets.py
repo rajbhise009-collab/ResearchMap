@@ -56,3 +56,15 @@ def test_every_sheet_prints_on_one_page(site):  # noqa: F811
     shown = page.evaluate("[...document.querySelectorAll('.foot, nav, .sheet-do')].filter((e) => e.getClientRects().length).length")
     page.close()
     assert not bad and shown == 0, (bad, shown)
+
+
+def test_a_sheet_sits_in_the_page_on_a_phone(site):  # noqa: F811
+    """Not pinned to the screen: the map's pop-up is styled as .sheet too."""
+    if not SLUGS:
+        pytest.skip("frontend not built")
+    br, base = site
+    page = br.new_page(viewport={"width": 390, "height": 844})
+    page.goto(f"{base}/topics/{SLUGS[0]}/class-sheet/", wait_until="load")
+    got = page.evaluate("(() => { const a = document.querySelector('article'); return [getComputedStyle(a).position, a.getBoundingClientRect().top >= 0, document.documentElement.scrollWidth]; })()")
+    page.close()
+    assert got == ["static", True, 390]

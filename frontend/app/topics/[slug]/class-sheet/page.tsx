@@ -31,7 +31,7 @@ export default async function ClassSheet(props: { params: Promise<{ slug: string
   const { slug } = await props.params, t = TOPICS.find((x) => x.slug === slug)!;
   const lib = getLibraries().libraries.find((l) => l.slug === t.library)!;
   return (
-    <article className="rec topic sheet">
+    <article className="rec topic class-sheet">
       <h1 className="rec-title">{t.question}</h1>
       <p className="small muted">A class sheet from ResearchMap. Research preview, not yet validated.{lib.not_advice_note ? " Not medical advice." : ""} Updated {longDate(t.updated)}.</p>
       <div className="cite-actions sheet-do"><PrintButton label="Print this sheet" /> <Link prefetch={false} className="cite-btn" href={`/topics/${slug}/`}>Back to the topic page</Link></div>
