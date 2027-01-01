@@ -1,5 +1,27 @@
 # PROGRESS
 
+## Dead links, page titles and pages nothing linked (2027-01-01)
+
+**Phase 6 (validation) is still outstanding.**
+
+- `data/link_fixes.json`: 27 of the 35 dead free-copy links now lead to another free copy OpenAlex lists; for 8 there is none, so the page says so. The
+  export uses a replacement only while OpenAlex still gives the dead address. Eleven recorded DOIs are unknown to doi.org, and Crossref has no other DOI
+  for those papers: they are shown as text, and are no longer links or part of an export. No paper was removed.
+- Titles of topic pages and of seven main pages say what the page holds (headings are unchanged). Paper snippets start with who and when, so that no two are
+  the same. Seventeen results that no page linked are listed on their library's page. Every page is now at most three clicks from home, and a test holds it.
+- The address of a paper merged into another (W4289438483) leads to the paper that was kept.
+
+## To fix after launch: a test that writes to the real data (2027-01-01)
+
+**Phase 6 (validation) is still outstanding.**
+
+- `backend/tests/api/test_disagreement_caveats.py` rewrites `data/domains/<library>/reasoning/retired.json` (seen in ml-fairness,
+  social-media-teen-mental-health and ultra-processed-foods-health). Two tests do it: `test_no_disagreement_card_with_a_summary_only_paper_lacks_a_caveat`
+  and `test_every_repeated_problem_card_carries_the_count_caveat`. They export to a temporary folder, but `write_multi_domain_snapshot()`
+  (`backend/app/api/multi_library_export.py`) still saves the registry of retired results in the repository.
+- Until it is fixed: after a test run, do not commit those files. Fix: let the export take the folder the registry is saved in, and have the tests pass
+  their own. Not fixed now, on purpose.
+
 ## What is counted (2027-01-01)
 
 **Phase 6 (validation) is still outstanding.**

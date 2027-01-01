@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 import { getLibraries } from "../../../lib/data";
 import { paperInfo } from "../../../lib/survey";
 import { getRecord, longDate, plain, statusOf } from "../../../lib/records";
-import { pageMeta } from "../../../lib/meta";
+import { pageMeta, TITLE_MAX } from "../../../lib/meta";
 import { TOPICS } from "../../../lib/topics";
 import { SectionCrumbsLd } from "../../components/CrumbsLd";
 import LibraryNote from "../../components/LibraryNote";
@@ -23,7 +23,8 @@ const topic = (slug: string) => TOPICS.find((t) => t.slug === slug)!;
 
 export async function generateMetadata(props: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const t = topic((await props.params).slug);
-  return pageMeta({ title: t.question, whole: true, shareTitle: t.question, description: t.answer, path: `/topics/${t.slug}/`, librarySlug: t.library });
+  const what = " What studies found";
+  return pageMeta({ title: t.question + (t.question.length + what.length <= TITLE_MAX ? what : ""), whole: true, shareTitle: t.question, description: t.answer, path: `/topics/${t.slug}/`, librarySlug: t.library });
 }
 
 export default async function TopicPage(props: { params: Promise<{ slug: string }> }) {

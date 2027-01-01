@@ -7,7 +7,8 @@ import DocLayout from "../../components/DocLayout";
 import LibraryMap from "../../components/LibraryMap";
 import RecordLinks from "../../components/RecordLinks";
 import { SectionCrumbsLd } from "../../components/CrumbsLd";
-import { firstRecords } from "../../../lib/related";
+import Link from "next/link";
+import { firstRecords, leadsWithoutRecord } from "../../../lib/related";
 import { libraryBundle, libraryBySlug, librarySlugs } from "../../../lib/libraryBundle";
 
 export function generateStaticParams() {
@@ -32,7 +33,7 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
 export default async function OneLibraryPage(props: { params: Promise<{ slug: string }> }) {
   const params = await props.params;
   const lib = libraryBySlug(params.slug)!;
-  const first = firstRecords(lib.slug);
+  const first = firstRecords(lib.slug), leads = leadsWithoutRecord(lib.slug);
   return (
     <>
       <SectionCrumbsLd section="library" heading={lib.name} path={`/library/${lib.slug}/`} />
@@ -49,6 +50,13 @@ export default async function OneLibraryPage(props: { params: Promise<{ slug: st
       <DocLayout>
         <LibraryPageClient lang={getLanguage()} facts={getSiteFacts().libraries}
                            initial={libraryBundle(lib)} fixed heroless />
+        {leads.length > 0 && (
+          <section className="block" aria-labelledby="leads-h">
+            <h2 id="leads-h">Leads with no question record</h2>
+            <p className="small muted">Most are methods that might transfer, which the AI check set aside. They are not counted as results.</p>
+            <ul className="small">{leads.map((x) => <li key={x.slug}><Link prefetch={false} href={`/gap/${x.slug}/`}>{x.title}</Link></li>)}</ul>
+          </section>
+        )}
       </DocLayout>
     </>
   );

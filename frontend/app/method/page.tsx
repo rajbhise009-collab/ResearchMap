@@ -10,7 +10,7 @@ import { shortDate } from "../components/StatusChange";
 import { STATUS } from "../../lib/status";
 
 export const metadata = pageMeta({
-  title: "Method",
+  title: "Method: how papers are read and compared",
   description: `How ${site.siteName} reads papers, how questions, disagreements and maps are made, what was checked and by whom, and the known limits of each library.`,
   path: "/method/",
 });

@@ -20,7 +20,7 @@ import { site } from "../../../lib/site";
 import { PaperExport } from "../../components/CiteExport";
 import { useLang } from "../../../lib/lang";
 import type { PaperDetail } from "../../../lib/types";
-import { bareDoi, doiUrl } from "../../../lib/doi";
+import { bareDoi, doiUrl, recordedDoi } from "../../../lib/doi";
 import { LoadingCards, LoadError } from "../../components/States";
 import ReportedPanel from "../../components/ReportedPanel";
 import SaveButton from "../../components/SaveButton";
@@ -102,10 +102,10 @@ export default function PaperDetailClient({ wid: routeWid, owners, initial, ques
           {authorLineLong(p.authors, p.n_authors) && (
             <p className="byline">{authorLineLong(p.authors, p.n_authors)}</p>
           )}
-          {(venue || p.doi) && (
+          {(venue || bareDoi(p.doi)) && (
             <p className="subtitle">
-              {venue}{venue && p.doi ? " · " : ""}
-              {p.doi && (
+              {venue}{venue && bareDoi(p.doi) ? " · " : ""}
+              {bareDoi(p.doi) && (
                 <a href={doiUrl(p.doi) ?? undefined} target="_blank" rel="noopener noreferrer">
                   doi:{bareDoi(p.doi)}
                 </a>
@@ -115,13 +115,13 @@ export default function PaperDetailClient({ wid: routeWid, owners, initial, ques
           <p className="detail-actions"><SaveButton type="paper" id={p.wid} title={cleanTitle(p.title) || p.wid} lib={librarySlug} /></p>
           <dl className="ids" aria-label="Identifiers">
             <div><dt>OpenAlex</dt><dd className="mono"><a href={`https://openalex.org/${p.wid}`} target="_blank" rel="noopener noreferrer">{p.wid}</a></dd></div>
-            <div><dt>DOI</dt><dd className="mono">{p.doi ? bareDoi(p.doi) : <span className="muted">none recorded</span>}</dd></div>
+            <div><dt>DOI</dt><dd className="mono">{bareDoi(p.doi) ?? (p.doi ? <>{recordedDoi(p.doi)} <span className="muted small">(recorded, but doi.org does not know it)</span></> : <span className="muted">none recorded</span>)}</dd></div>
             <div><dt>Text read</dt><dd>{p.abstract_only ? "Abstract only" : "Full text"}</dd></div>
             <div><dt>Free copy</dt><dd>
               {p.is_oa === true
                 ? (p.oa_url && /^https?:\/\//i.test(p.oa_url)
                     ? <a href={p.oa_url} target="_blank" rel="noopener noreferrer" title={OA_NOTE}>Free to read</a>
-                    : <span title={OA_NOTE}>Free to read</span>)
+                    : <span>Listed as free, but we found no working link</span>)
                 : p.is_oa === false ? <span>None known</span> : <span className="muted">not recorded</span>}
               {p.is_oa != null && <span className="muted small"> (OpenAlex)</span>}
             </dd></div>

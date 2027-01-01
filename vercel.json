@@ -2,6 +2,9 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "npm run build",
   "outputDirectory": "out",
+  "redirects": [
+    { "source": "/paper/W4289438483{/}?", "destination": "/paper/W2974817986/", "permanent": true }
+  ],
   "cleanUrls": true,
   "trailingSlash": true,
   "headers": [

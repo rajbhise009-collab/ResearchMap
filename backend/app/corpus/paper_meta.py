@@ -25,6 +25,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import functools
 import json
 import re
 from pathlib import Path
@@ -32,6 +33,7 @@ from pathlib import Path
 from backend.app.config import REPO_ROOT
 
 STORE = REPO_ROOT / "data" / "openalex_meta.json"
+LINK_FIXES = REPO_ROOT / "data" / "link_fixes.json"      # dead free-copy links and what replaced them
 MANIFEST = REPO_ROOT / "data" / "live_samples" / "expanded_corpus_manifest.json"
 DOMAINS = REPO_ROOT / "data" / "domains"
 MAX_AUTHORS = 50          # names kept per paper; n_authors keeps the true count
@@ -128,6 +130,17 @@ def _slim_records(slug: str) -> dict[str, dict]:
 _SLIM_CACHE: dict[str, dict[str, dict]] = {}
 
 
+@functools.cache
+def _link_fixes() -> dict[str, dict]:
+    return json.loads(LINK_FIXES.read_text())["links"] if LINK_FIXES.exists() else {}
+
+
+def _working(w: str, url: str | None) -> str | None:
+    """The link to publish: a checked replacement (or none) while OpenAlex still gives the dead one."""
+    fix = _link_fixes().get(w)
+    return fix["now"] if fix and url == fix["was"] else url
+
+
 def for_paper(paper_wid: str, slug: str | None = None, store: dict[str, dict] | None = None) -> dict:
     """Published fields for one paper: authors, n_authors, is_oa, oa_status, oa_url. Missing values are
     None (the page says "not recorded"), never guessed."""
@@ -143,7 +156,7 @@ def for_paper(paper_wid: str, slug: str | None = None, store: dict[str, dict] | 
     oa = ent.get("open_access") or {}
     names = ent.get("authors")
     return {"authors": names if names else None, "n_authors": ent.get("n_authors") if names else None,
-            "is_oa": oa.get("is_oa"), "oa_status": oa.get("oa_status"), "oa_url": oa.get("oa_url")}
+            "is_oa": oa.get("is_oa"), "oa_status": oa.get("oa_status"), "oa_url": _working(w, oa.get("oa_url"))}
 
 
 def summary(meta: dict) -> dict:
