@@ -1,5 +1,22 @@
 # PROGRESS
 
+## Class sheets, share images and a data file (2027-01-01)
+
+**Phase 6 (validation) is still outstanding.**
+
+- Every topic page has "Use this page": a class sheet (`/topics/<slug>/class-sheet/`, one printed page on A4 and Letter, not listed for search engines),
+  its own share image (`tools/og/make_topic_images.py`), a link to copy, and the citation.
+- `/dataset/` offers the disagreements that stand as one CSV, built with the site (`frontend/lib/disagreementData.ts`): our own words and bibliographic
+  facts only. A sentence of ours with eight words in a row from an abstract is left out. The terms allow this one file to be downloaded. The licence is unchanged.
+  The site deploys the rows as JSON and the page makes the CSV in the browser, because no `.csv` file may be deployed (`test_public_surface.py`).
+
+## Topic pages answer first (2027-01-01)
+
+**Phase 6 (validation) is still outstanding.**
+
+- Each topic page opens with an answer of 40 to 60 words, then key numbers copied from abstracts with the paper beside each, related questions answered from
+  the page's own evidence, real dates (typed by hand in `frontend/lib/topics.ts`), and how to cite it. The home page names the organization and its accounts.
+
 ## Dead links, page titles and pages nothing linked (2027-01-01)
 
 **Phase 6 (validation) is still outstanding.**

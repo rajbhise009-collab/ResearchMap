@@ -10,6 +10,7 @@ import { openingSentences, pageMeta, TITLE_MAX } from "../../../lib/meta";
 import { absUrl, site, SITE_URL } from "../../../lib/site";
 import { TOPICS } from "../../../lib/topics";
 import { HowToCite } from "../../components/CiteExport";
+import CopyLink from "../../components/CopyLink";
 import { SectionCrumbsLd } from "../../components/CrumbsLd";
 import JsonLd from "../../components/JsonLd";
 import LibraryNote from "../../components/LibraryNote";
@@ -27,7 +28,7 @@ const topic = (slug: string) => TOPICS.find((t) => t.slug === slug)!;
 export async function generateMetadata(props: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const t = topic((await props.params).slug);
   const what = " What studies found";
-  return pageMeta({ title: t.question + (t.question.length + what.length <= TITLE_MAX ? what : ""), whole: true, shareTitle: t.question, description: openingSentences(t.answer), path: `/topics/${t.slug}/`, librarySlug: t.library });
+  return pageMeta({ title: t.question + (t.question.length + what.length <= TITLE_MAX ? what : ""), whole: true, shareTitle: t.question, description: openingSentences(t.answer), path: `/topics/${t.slug}/`, librarySlug: t.library, image: `/og/topics/${t.slug}.jpg` });
 }
 
 export default async function TopicPage(props: { params: Promise<{ slug: string }> }) {
@@ -117,6 +118,15 @@ export default async function TopicPage(props: { params: Promise<{ slug: string 
         <p className="small">These papers come from the <Link prefetch={false} href={`/library/${lib.slug}/`}>{lib.name} library</Link> ({lib.n_papers} papers).
           It does not hold every study on the question. This page was written with AI from the papers named here, mostly from their abstracts. It is a research preview.
           Found a mistake? <Link prefetch={false} href="/contact/">Tell us</Link>.</p>
+      </section>
+      <section className="block" aria-labelledby="use">
+        <h2 id="use">Use this page</h2>
+        <p>For a class, a talk or a post. The class sheet is one printed page: the question, each side, links to the papers and four questions to discuss.</p>
+        <div className="cite-actions">
+          <Link prefetch={false} className="cite-btn" href={`/topics/${t.slug}/class-sheet/`}>Open the class sheet</Link>
+          <a className="cite-btn" data-act="exported" href={`/og/topics/${t.slug}.jpg`} download={`researchmap-${t.slug}.jpg`}>Download the image</a>
+          <CopyLink path={`/topics/${t.slug}/`} label="Copy link" />
+        </div>
       </section>
       <section className="block" aria-labelledby="cite">
         <h2 id="cite">Cite this page</h2>
