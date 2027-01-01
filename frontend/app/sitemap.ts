@@ -24,7 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return d ? new Date(`${d}T00:00:00Z`) : undefined;
   };
   const statics = ["/", "/gaps/", "/papers/", "/library/", "/about/", "/method/",
-                   "/privacy/", "/terms/", "/contact/", "/updates/", "/overview/", "/explore/", "/documentation/", "/check/"];
+                   "/privacy/", "/terms/", "/contact/", "/updates/", "/overview/", "/explore/", "/documentation/", "/check/", "/dataset/"];
   return [
     ...statics.map((p) => ({ url: absUrl(p) })),
     ...librarySlugs().map((s) => ({ url: absUrl(`/library/${s}/`), lastModified: when(s) })),
@@ -35,7 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...getRecords().map((r) => ({ url: absUrl(`/q/${r.qid}/`), lastModified: recordChanged(r.qid) })),
     { url: absUrl("/matrix/") },
     { url: absUrl("/topics/") },
-    ...TOPICS.map((t) => ({ url: absUrl(`/topics/${t.slug}/`) })),
+    ...TOPICS.map((t) => ({ url: absUrl(`/topics/${t.slug}/`), lastModified: t.updated })),
     ...getBriefs().map((b) => ({ url: absUrl(`/briefs/${b.slug}/`) })),
     ...getFindings().map((f) => ({ url: absUrl(`/findings/${f.slug}/`) })),
     ...allOpportunitySlugsAcrossLibraries().map((s) => ({

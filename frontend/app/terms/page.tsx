@@ -42,7 +42,8 @@ export default function Terms() {
         <li><strong>Not affiliated.</strong> {NON_AFFILIATION}</li>
         <li><strong>Using the site.</strong> You are welcome to read, link to and share individual
           pages. Automated scraping, bulk downloading or copying of the site&rsquo;s compiled content
-          (its results, summaries and data files) is not permitted without written permission.
+          (its results, summaries and data files) is not permitted without written permission, except the one file offered for download on
+          the <a href="/dataset/">data page</a>.
           Search engines may index the pages.</li>
       </ul>
     </article></DocLayout>

@@ -12,6 +12,7 @@ sys.path.insert(0, str(ROOT / "tools" / "og"))
 pytest.importorskip("playwright")
 import make_og_images as og  # noqa: E402
 import make_record_images as rec  # noqa: E402
+import make_topic_images as topic  # noqa: E402
 
 DATA = ROOT / "frontend" / "public" / "data"
 RECORDS = json.loads((DATA / "questions" / "index.json").read_text())["items"]
@@ -24,6 +25,14 @@ def _what(r: dict) -> dict:
 
 def test_the_default_card_says_what_the_home_page_says():
     assert og.LEAD in (ROOT / "frontend" / "app" / "page.tsx").read_text()
+
+
+def test_every_topic_page_has_a_share_image_that_asks_its_question():
+    """Fails when a topic's question changes or a topic is added: run tools/og/make_topic_images.py."""
+    want = {x["slug"]: x["question"] for x in topic.topics()}
+    assert want == json.loads((topic.OUT / "manifest.json").read_text())
+    for slug in want:
+        assert 10_000 < (topic.OUT / f"{slug}.jpg").stat().st_size < topic.MAX_BYTES, slug
 
 
 def test_every_record_card_carries_the_whole_title():

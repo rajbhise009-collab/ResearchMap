@@ -13,6 +13,8 @@ export interface Topic {
   numbers: TopicNumber[];
   /** up to three related questions, answered from the evidence on the page and nothing else */
   asked: Array<{ q: string; a: string }>;
+  /** four questions for a class, on the class sheet (/topics/<slug>/class-sheet/); they ask, and state nothing new */
+  discuss: [string, string, string, string];
   /** YYYY-MM-DD: when the page came out, and when its words last changed. Typed by hand, never the build date. */
   published: string; updated: string;
   /** at least two groups of papers; the quoted papers may come from anywhere in the page's library */
@@ -38,6 +40,12 @@ export const TOPICS: Topic[] = [
       { q: "Is ultra-processed food proven to cause heart disease?", a: "No. Every study quoted on this page watched what people ate and what happened to them later. People who eat a lot of this food may differ in other ways, such as the quality of their whole diet. None of the papers here is a trial that changed people’s diets for years." },
       { q: "Which ultra-processed foods show the strongest link?", a: "In the study of US health workers, ready-to-eat products made from meat, poultry and seafood, such as processed meat, showed the strongest links with deaths. That is one study, of one group of people." },
       { q: "Is there a safe amount?", a: "The papers here do not give a limit. One 2024 review found about 5% more risk of cardiovascular death for each extra 50 g eaten a day. That is a link, not a limit." },
+    ],
+    discuss: [
+      "The studies on both sides watched what people ate and what happened later. What can a study like that show, and what can it not show?",
+      "Some of the papers reuse the same studies. Why does that matter when you count how many papers are on each side?",
+      "People who eat a lot of ultra-processed food may differ from others in other ways. Which differences would you want to measure, and why?",
+      "Design a study that could show whether the processing itself matters. What would make it hard to run?",
     ],
     sides: [
       { says: "High intake goes with more cardiovascular deaths or disease", papers: [
@@ -83,6 +91,12 @@ export const TOPICS: Topic[] = [
       { q: "Why do drinkers look healthier than non-drinkers in some studies?", a: "Partly because of who counts as a non-drinker. Some people stop drinking because they are ill, and counting them as non-drinkers makes drinkers look healthier than they are. In the 2016 review, the apparent benefit was no longer significant after correcting for this and for study quality." },
       { q: "Is there a safe amount of alcohol?", a: "A 2018 worldwide study, which weighed illness and injury as well as deaths, put the amount that minimises health loss at zero. Studies of deaths alone are more mixed. None of the papers quoted here is a trial, so where harm begins is not known exactly." },
       { q: "Is the risk the same for men and women?", a: "Not in the 2023 review: it found that risk rose at lower amounts for women than for men. The genetic evidence from China comes from men, because few women in that study drank." },
+    ],
+    discuss: [
+      "Why might a group of “non-drinkers” include people who are already ill? How could that change the result?",
+      "One study used genes linked to drinking instead of asking people how much they drink. What problem is that meant to solve?",
+      "Two studies can use similar people and still reach different answers. Which choices by the researchers could explain that?",
+      "What would you need to see before you said that light drinking helps, harms or does nothing?",
     ],
     sides: [
       { says: "Lower death rates in drinkers, mostly light or moderate ones", papers: [
@@ -131,6 +145,12 @@ export const TOPICS: Topic[] = [
       { q: "How much does heavy drinking raise it?", a: "In the analysis of 16 studies, more than three drinks a day went with 25% higher odds of colorectal cancer. Two to three drinks a day showed no clear difference." },
       { q: "Does the type of drink matter?", a: "It is not known. In one small Greek study, red wine went with lower odds, clearly in men but not in women. It asked 250 people who already had cancer about the past year, so memory may have affected the answers." },
     ],
+    discuss: [
+      "One study is very large and another is small with wide ranges. How should that change the weight you give each one?",
+      "One kind of study starts with people who have cancer and looks back. Another follows people forward. What can go wrong in each?",
+      "A 4% higher risk sounds small. What else would you need to know to judge what it means for one person?",
+      "Which comparison group would you choose for a study of light drinking, and why?",
+    ],
     sides: [
       { says: "Higher risk, even with light drinking", papers: [
         { wid: "W4387972962", quote: "Light alcohol consumption was significantly associated with higher risks of esophageal, colorectal, and breast cancers." },
@@ -174,6 +194,12 @@ export const TOPICS: Topic[] = [
       { q: "Does cutting saturated fat help people live longer?", a: "The Cochrane review of trials found little or no effect on deaths. It did find fewer cardiovascular events of all kinds taken together." },
       { q: "Does it matter what replaces it?", a: "Papers disagree. The American Heart Association paper says that swapping it for polyunsaturated oil lowered cardiovascular disease, and that swapping it for refined carbohydrates and sugars did not. The Cochrane review found no significant difference between polyunsaturated fat and carbohydrate." },
       { q: "Why do reviews of trials disagree?", a: "They count different trials and different things. A trial in Minnesota is in the 2010 review and the 2016 re-analysis, and was left out by the Cochrane review and the American Heart Association. Some count all cardiovascular events, others heart disease alone." },
+    ],
+    discuss: [
+      "Why does it matter what people eat instead of saturated fat?",
+      "One review counts all heart and blood-vessel events together; another looks at deaths. How can both be right?",
+      "Old unpublished trial results were found and added later. What does that say about relying on published results alone?",
+      "If you could pay for one new trial on this question, who would take part and what would you measure?",
     ],
     sides: [
       { says: "Less saturated fat, or replacing it, goes with less disease", papers: [
@@ -220,6 +246,12 @@ export const TOPICS: Topic[] = [
       { q: "Why did older studies find a larger effect?", a: "Studies that find nothing are published less often. A 2010 review found an average effect of 0.62. A 2014 re-analysis of its data corrected for this and could not tell the effect from zero." },
       { q: "Does a longer task make a difference?", a: "Perhaps. The 2025 project used 30 to 40 minutes and found a clear effect. But a 2023 study of 180 people found weaker grip endurance after a 10-minute task and not after 5 or 20 minutes, so longer does not simply mean more." },
     ],
+    discuss: [
+      "Early papers reported an effect, and later projects in many laboratories found little or none. What could explain the change?",
+      "What does it mean to fix a plan before looking at the data, and why might it change the result?",
+      "The effect may depend on how long the tiring task is. How would you test that fairly?",
+      "When two supporters of a theory defend it, what should you look for in their argument?",
+    ],
     sides: [
       { says: "Little or no effect", papers: [
         { wid: "W3119325546", quote: "Confirmatory tests found a nonsignificant result ( d = 0.06)." },
@@ -265,6 +297,12 @@ export const TOPICS: Topic[] = [
       { q: "Does sugar restore willpower?", a: "The evidence here is thin and disputed. A 2007 paper reported that self-control uses up blood glucose. In a 2014 experiment with 70 people, a sugary drink did not undo the effect of a tiring task." },
       { q: "Does it matter whether you believe willpower is limited?", a: "Studies disagree. Experiments published in 2010 found that people who saw self-control as not limited showed no drop after a tiring task. A 2023 repeat of one of them with 187 people did not find this, and nor did the project in 36 labs." },
       { q: "If it is not a supply, why does self-control slip?", a: "One proposal, from a 2011 paper, is that the brain has enough resources and spends them on what matters most to the person. That is an argument with predictions to test, not a finished answer." },
+    ],
+    discuss: [
+      "What is the difference between “self-control gets worse after use” and “a supply has run out”?",
+      "What evidence would show that willpower is a real supply, and not a change in motivation or attention?",
+      "One explanation is about what people believe. How could an experiment separate belief from tiredness?",
+      "Which paper here would you trust most, and what would change your mind?",
     ],
     sides: [
       { says: "Self-control uses up a limited supply", papers: [
@@ -314,6 +352,12 @@ export const TOPICS: Topic[] = [
       { q: "Why do studies of growth mindset disagree?", a: "Quality and authorship may explain part of it. In the 2022 review, the six highest-quality studies together showed no significant effect, and authors with a financial interest in good results reported larger effects. Defenders of the theory reply that effects differ between people and settings." },
       { q: "Has it worked outside the United States?", a: "Not for test results in the two large trials quoted here. Programmes in Argentina and Indonesia did not raise achievement or exam scores. In Indonesia some study habits and social skills shifted, measured weeks after the programme ended." },
     ],
+    discuss: [
+      "The average effect is small, but some groups may gain more. When is it fair to report a result for one group only?",
+      "Some studies were written by people who could gain from good results. How should readers take that into account?",
+      "Why might the same short lesson work in one school and not in another?",
+      "A school has limited time and money. What would you want to know before it chose this programme?",
+    ],
     sides: [
       { says: "Little or no effect on achievement", papers: [
         { wid: "W4308060187", quote: "We conclude that apparent effects of growth mindset interventions on academic achievement are likely attributable to inadequate study design, reporting flaws, and bias." },
@@ -362,6 +406,12 @@ export const TOPICS: Topic[] = [
       { q: "Does cutting down on social media improve mental health?", a: "Experiments disagree. Two that set daily limits saw depression fall more in the group that cut use over three weeks. A 2026 paper with four studies of young adults found no benefit, and many people did not keep to the limits. Most of these tested undergraduates or young adults, not younger teens." },
       { q: "Are girls more affected than boys?", a: "Some papers suggest so. One 2022 review found a stronger link with depression symptoms in girls than in boys, and a 2022 re-analysis points the same way. A study of 25,629 pupils in Greater Manchester found no link over time in either." },
       { q: "Which comes first, the use or feeling worse?", a: "It is not known. A study of 11,876 US children found that a rise in a child’s own use came before slightly more depressive symptoms. The Greater Manchester study found no such pattern. Young people who feel worse may also use it more." },
+    ],
+    discuss: [
+      "If teens who use social media more feel worse, which explanations are possible? List at least three.",
+      "Some experiments asked people to cut their use. Who took part, and can the results be applied to younger teens?",
+      "What counts as “using social media”? How could the definition change the result?",
+      "Two groups of researchers read the same experiments differently. What would you check first?",
     ],
     sides: [
       { says: "A link with worse mental health, from very small to moderate", papers: [
@@ -415,6 +465,12 @@ export const TOPICS: Topic[] = [
       { q: "Could anxiety lead to more screen time?", a: "It could. The authors of the Australian study suggest the link may run both ways. In a Norwegian study of 23,790 teenagers, a large part of the link between screens and mental health seemed to come from shared genetic risk." },
       { q: "Would cutting screen time lower anxiety?", a: "For teenagers this is not known. In distressed people aged 17 to 25, limiting social media lowered anxiety more than in a comparison group. In undergraduates, anxiety fell in both groups." },
     ],
+    discuss: [
+      "Why is measuring screen time and anxiety at the same moment weaker than following people over time?",
+      "People often misjudge their own screen time. How could that affect a study?",
+      "Which other things in a teenager’s life could raise both screen time and anxiety?",
+      "Plan a fair test of cutting screen time in your age group. What would you measure, and for how long?",
+    ],
     sides: [
       { says: "More screen time goes with more anxiety", papers: [
         { wid: "W7214684264", quote: "Greater screen exposure was associated with higher odds of anxiety, supporting a graded pattern without a discrete threshold." },
@@ -462,6 +518,12 @@ export const TOPICS: Topic[] = [
       { q: "What is stereotype threat?", a: "The idea that being at risk of confirming a negative stereotype about your group can lower how well you do, for example on a test." },
       { q: "Does it lower girls’ and women’s maths scores?", a: "Pooled experiments from 2008 found an effect in women. Two later sets of studies with school students, 931 and 2,064 of them, found none in girls." },
       { q: "Does this page cover older people or immigrants?", a: "No. It is mainly about Black students, girls and women. A result for one group may not hold for another." },
+    ],
+    discuss: [
+      "Why might an effect appear in a laboratory but not in a real exam?",
+      "Studies that find nothing are published less often. How could that change what a review finds?",
+      "One study fixed its plan before the results were known. Why does that matter here?",
+      "Two accounts explain the effect in different ways. What experiment could tell them apart?",
     ],
     sides: [
       { says: "Stereotype threat lowers performance", papers: [

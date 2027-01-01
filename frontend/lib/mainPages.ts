@@ -9,7 +9,7 @@ import { getRecord, getRecords, statusOf } from "./records";
 
 /** The site's main pages, in sitemap.xml too. */
 export const MAIN_PATHS = ["/", "/gaps/", "/papers/", "/library/", "/about/", "/method/", "/privacy/", "/terms/", "/contact/",
-  "/updates/", "/overview/", "/explore/", "/documentation/", "/check/", "/briefs/", "/questions/", "/accuracy/", "/matrix/", "/topics/"];
+  "/updates/", "/overview/", "/explore/", "/documentation/", "/check/", "/briefs/", "/questions/", "/accuracy/", "/matrix/", "/topics/", "/dataset/"];
 
 /** The day a question record last changed: the latest date in its own history. */
 export function recordChanged(qid: string): string | undefined {
