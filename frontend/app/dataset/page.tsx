@@ -6,8 +6,9 @@ import { longDate } from "../../lib/records";
 import { plural } from "../../lib/survey";
 import DocLayout from "../components/DocLayout";
 import JsonLd from "../components/JsonLd";
+import CsvButton from "./CsvButton";
 
-const FILE = "/dataset/disagreements.csv";
+const FILE = "/dataset/disagreements.json";
 const about = "Pairs of research papers that answer the same question differently, with the question and a summary in our words, and each paper’s title, year, DOI and OpenAlex id.";
 
 export const metadata = pageMeta({ title: "Research disagreements as a CSV file", description: about, path: "/dataset/" });
@@ -19,10 +20,10 @@ export default function Dataset() {
       <JsonLd data={{ "@context": "https://schema.org", "@type": "Dataset", name: "ResearchMap disagreement records", description: `${about} Research preview, not yet validated. Checked by AI, not by a person.`, url: absUrl("/dataset/"),
         ...(changed ? { dateModified: changed } : {}), isAccessibleForFree: true, license: absUrl("/terms/"), creator: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: site.siteName, url: `${SITE_URL}/` },
         keywords: ["conflicting findings", "replication", "meta-research", "psychology", "nutrition"], variableMeasured: COLUMNS.map(([c]) => c),
-        distribution: [{ "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: absUrl(FILE) }] }} />
+        distribution: [{ "@type": "DataDownload", encodingFormat: "application/json", contentUrl: absUrl(FILE) }] }} />
       <h1>Our disagreement records, as a file</h1>
       <p className="lede">{plural(rows.length, "pair")} of papers that answer the same question differently, in one CSV file that any spreadsheet opens.</p>
-      <p><a className="cite-btn" data-act="exported" href={FILE} download="researchmap-disagreements.csv">Download the CSV</a></p>
+      <p><CsvButton file={FILE} columns={COLUMNS.map(([c]) => c)} /> or <a data-act="exported" href={FILE} download="researchmap-disagreements.json">get the same rows as JSON</a>.</p>
       {changed && <p className="small muted">Records last checked {longDate(changed)}. The file is made again each time the site is.</p>}
 
       <h2>What to know before you use it</h2>

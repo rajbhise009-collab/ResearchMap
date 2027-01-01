@@ -15,6 +15,7 @@
   its own share image (`tools/og/make_topic_images.py`), a link to copy, and the citation.
 - `/dataset/` offers the disagreements that stand as one CSV, built with the site (`frontend/lib/disagreementData.ts`): our own words and bibliographic
   facts only. A sentence of ours with eight words in a row from an abstract is left out. The terms allow this one file to be downloaded. The licence is unchanged.
+  The site deploys the rows as JSON and the page makes the CSV in the browser, because no `.csv` file may be deployed (`test_public_surface.py`).
 
 ## Topic pages answer first (2027-01-01)
 
