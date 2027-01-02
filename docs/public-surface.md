@@ -41,7 +41,7 @@ other file put in that folder becomes public.
 | the spend ledger, money and growth config, pending batch files, queued-build log | `data/spend_ledger.json`, `config/`, `data/domains/*/grow/`, `data/grow/` |
 | prompts | `backend/app/extraction/prompts/` |
 | rubrics, labelling and review packets, answer keys | `docs/rubrics/`, `docs/review/`, `backend/app/review/` (answer keys live outside the repo) |
-| proposals and internal docs | `docs/proposals/`, `docs/*.md`, reports at the repo root |
+| proposals and internal docs | `docs/proposals/`, `docs/*.md`, `docs/reports/` |
 | claim-relationship export (`relationships.json`) | no longer exported: no page read it, and it carried pipeline fields (`prompt_hash`, `detector_model`) |
 
 ## How the test decides
