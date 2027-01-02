@@ -1,5 +1,16 @@
 # PROGRESS
 
+## Nine more topic pages (2027-01-02)
+
+**Phase 6 (validation) is still outstanding.**
+
+- Nine questions: sugar and willpower, alcohol and breast cancer, alcohol and strokes, salt, vegetarian diets, ultra-processed food and depression,
+  social media and sleep, bias in crime-prediction tools, and working from home and job satisfaction. Existing components and styles only.
+- Each was written from stored abstracts, then the whole library and the web were searched for larger or newer studies. Those we do not hold are under "Other studies to know".
+- A separate AI check read every sentence, number, title, year and DOI. Its findings are fixed: two trials we had called separate were run at one company,
+  a main figure was out of date, and studies that cut against three of the answers were missing.
+- A tenth page was dropped: our library could not support a fair one.
+
 ## Small fixes after a check of the live site (2027-01-02)
 
 **Phase 6 (validation) is still outstanding.**
@@ -10,6 +21,7 @@
   one findings note had its title split over two headings.
 - Added to the working-from-home page: both Chinese trials were at one company, its co-founder and chairman co-wrote both papers, and the hybrid
   trial's authors say the company gave no funding (checked against the papers).
+
 
 ## An open question's age counts full years (2027-01-01)
 
