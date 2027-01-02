@@ -138,7 +138,7 @@ export function HowToCite({ pageName, note, open }: {
   const [today, setToday] = useState("");
   useEffect(() => { setUrl(canonicalPageUrl()); setToday(new Date().toISOString().slice(0, 10)); }, []);
   const cite =
-    `${site.siteName}. "${pageName}." Literature-analysis tool. ` +
+    `${site.siteName}. "${pageName}${/[.?!]$/.test(pageName) ? "" : "."}" Literature-analysis tool. ` +
     `Retrieved ${today} from ${url}. ` +
     `Its output has not been independently validated and should not be ` +
     `cited as a primary research finding.`;

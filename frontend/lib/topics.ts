@@ -968,7 +968,7 @@ export const TOPICS: Topic[] = [
     slug: "working-from-home-productivity", library: "remote-work-productivity",
     question: "Are people more productive when they work from home?",
     answer: "Trials disagree. In one, call centre staff in China did 13% more at home. In another, data entry workers in India did 18% less. In a Chinese trial with 1,612 staff, two days a week at home made no difference to performance. The work, the person and the number of days may all matter.",
-    published: "2027-01-01", updated: "2027-01-01",
+    published: "2027-01-01", updated: "2027-01-02",
     numbers: [
       { wid: "W2161708711", value: "13% performance increase", what: "Call centre staff in China who volunteered, and were then chosen at random to work from home for nine months. Fewer of them quit, but for the same performance they were promoted less often." },
       { wid: "W4385521277", value: "18%", what: "How much less data entry workers in India did at home than in the office. Chance decided who worked where." },
@@ -1014,7 +1014,7 @@ export const TOPICS: Topic[] = [
       "Some days or every day. The large hybrid trial tested two days a week. The studies of the Indian technology company and of Japanese firms looked at the pandemic, when many people were at home all the time.",
       "Kind of work. Calls and typed entries are both easy to count, yet the call centre trial and the data entry trial point in opposite directions. So the kind of work does not explain everything. The staff of the Indian technology company were skilled professionals, and lost time to meetings and coordination.",
       "How productivity was measured. The hybrid trial and the study of the Indian technology company used company records. The study of four Japanese firms used surveys, and so did the one from Bangladesh, with only 100 people found through social media.",
-      "Not all separate. The two Chinese trials, in 2014 and 2024 papers, share two authors, Nicholas Bloom and James Liang, so they may not be fully independent of each other.",
+      "Not all separate. The two Chinese trials, in 2014 and 2024 papers, were at the same company, the travel firm Ctrip, now called Trip.com. James Liang, its co-founder and chairman, co-wrote both papers. So did Nicholas Bloom. The authors of the hybrid trial say the company gave no funding.",
       "Learning. In the Indian data entry trial, a third of the gap came from quicker learning in the office. In Japan, productivity at home rose by more than 10 percentage points in a year, partly because people got better at it and partly because those it suited kept doing it.",
     ],
     unknown: [
@@ -1027,8 +1027,8 @@ export const TOPICS: Topic[] = [
   {
     slug: "social-media-break-mental-health", library: "social-media-teen-mental-health",
     question: "Does taking a break from social media help your mental health?",
-    answer: "A break from social media may help a little, but studies disagree. Of three 2025 reviews of experiments, two found small gains and one found none in mood or life satisfaction. In a large US experiment, six weeks without Facebook improved how people felt only very slightly. A 2026 paper with four studies found no benefit from daily limits.",
-    published: "2027-01-01", updated: "2027-01-01",
+    answer: "A break from social media may help a little, but studies disagree. Of four 2025 reviews of experiments, two found small gains and two found no clear effect on average. In a large US experiment, six weeks without Facebook improved how people felt only very slightly. A 2026 paper with four studies found no benefit from daily limits.",
+    published: "2027-01-01", updated: "2027-01-02",
     numbers: [
       { wid: "W2899535553", value: "143 undergraduates", what: "US students told to limit three apps to 10 minutes each a day, or not, for three weeks. The limited group felt less lonely and less depressed. Anxiety and fear of missing out fell in both groups." },
       { wid: "W4395011842", value: "220 youth aged 17–25 years", what: "Young people with emotional distress, in a three-week trial of one hour a day. Depression and anxiety fell more in the limited group." },
@@ -1685,7 +1685,7 @@ export const TOPICS: Topic[] = [
       "Some days or every day. The trial at the technology company kept three office days. Full-time home working can bring loneliness, and the 2024 review found that remote work raises both freedom and isolation, which pull in opposite directions.",
       "A trial or a survey. Four of the studies are experiments. Most of the rest are surveys at one point in time, which cannot show what caused what.",
       "Who answered. Several surveys come from one company or one trade, with between 96 and 421 people.",
-      "One company. Both Chinese trials were at the travel firm Ctrip, now Trip.com, and its chairman is an author of both.",
+      "One company. Both Chinese trials were at the travel firm Ctrip, now called Trip.com. James Liang, its co-founder and chairman, co-wrote both papers. The authors of the hybrid trial say the company gave no funding.",
     ],
     unknown: [
       "Whether the gains last. The trials ran for nine weeks to nine months, and people may get used to working at home.",
