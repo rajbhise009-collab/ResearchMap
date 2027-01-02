@@ -561,8 +561,8 @@ export const TOPICS: Topic[] = [
   {
     slug: "is-stereotype-threat-real", library: "stereotype-threat",
     question: "Is stereotype threat real?",
-    answer: "If stereotype threat is real, it looks small in real tests, a 2019 review found. Early experiments found that reminders of a stereotype lowered scores for Black students and for girls and women in maths. But two large projects planned in advance, one with 2,064 Dutch students and one with 1,502 people, found no effect on girls or women.",
-    published: "2026-12-31", updated: "2027-01-01",
+    answer: "If stereotype threat is real, it looks small in real tests, a 2019 review found. Early experiments found that reminders of a stereotype lowered scores for Black students and for girls and women in maths. But two large projects planned in advance, one with 2,064 Dutch students and one with 1,709 people, found no effect on girls or women.",
+    published: "2026-12-31", updated: "2027-01-02",
     numbers: [
       { wid: "W2170594921", value: "|.26|", what: "Average effect across experiments in the 2008 review." },
       { wid: "W2946059574", value: "d = -.14", what: "Average effect in the 2019 review, in conditions likely in real testing." },
@@ -571,7 +571,7 @@ export const TOPICS: Topic[] = [
     ],
     asked: [
       { q: "What is stereotype threat?", a: "The idea that being at risk of confirming a negative stereotype about your group can lower how well you do, for example on a test." },
-      { q: "Does it lower girls’ and women’s maths scores?", a: "Papers disagree. A 2008 review of experiments found an effect in women. A 2012 review found it only in studies that adjusted scores for earlier maths results. Two later projects with school students, 931 and 2,064 of them, found none in girls. [Eight repeats of a 2005 experiment](https://doi.org/10.31234/osf.io/qctkp_v5) found none in women." },
+      { q: "Does it lower girls’ and women’s maths scores?", a: "Papers disagree. A 2008 review of experiments found an effect in women. A 2012 review found it only in studies that adjusted scores for earlier maths results. Two later projects with school students, 931 and 2,064 of them, found none in girls. [Nine repeats of a 2005 experiment](https://doi.org/10.1177/25152459261424724) found none in women." },
       { q: "Does this page cover older people or immigrants?", a: "No. It is mainly about Black students, girls and women. A result for one group may not hold for another." },
     ],
     discuss: [
@@ -604,7 +604,7 @@ export const TOPICS: Topic[] = [
         { wid: "W2095838314", quote: "Results from 4 experiments support the mere effort but not the working memory interference account." }] },
     ],
     also: [
-      { title: "Registered Replication Report: Johns, Schmader, & Martens (2005)", year: 2025, url: "https://doi.org/10.31234/osf.io/qctkp_v5", says: "Eight repeats of a 2005 experiment, with 1,502 people in all. It is a preprint, not yet in a journal. The effect on women’s maths scores was close to zero (d = -0.006), against -0.82 in the original, which tested 45 women." },
+      { title: "Registered Replication Report: Johns et al. (2005)", year: 2026, url: "https://doi.org/10.1177/25152459261424724", says: "Nine repeats of a 2005 experiment, with 1,709 people in all, 1,275 of them women. The effect on women’s maths scores was close to zero (g = 0.04), against -0.82 in the original, which tested 45 women." },
       { wid: "W3048413364", says: "A 2021 review of 181 experiments found that ways of reducing the threat helped (d = 0.44), with signs that studies finding nothing are missing for some of them." },
       { title: "Stereotype Threat at Work: A Meta-Analysis", year: 2024, url: "https://doi.org/10.1177/01461672241297884", says: "A review of 61 groups of workers, 40,134 people. Those who felt more stereotype threat at work reported less job satisfaction and more exhaustion. These are links, not proof of cause." },
     ],
@@ -910,8 +910,8 @@ export const TOPICS: Topic[] = [
   {
     slug: "do-nudges-work", library: "nudge-effectiveness",
     question: "Do nudges really work?",
-    answer: "Nudges, small changes in how a choice is set out, can change what people do, but often by less than published papers suggest. In published papers they moved behaviour by 8.7 percentage points on average; in trials by two large US nudge teams, by 1.4. Weak results that were never published can explain the gap.",
-    published: "2027-01-01", updated: "2027-01-01",
+    answer: "Nudges, small changes in how a choice is set out, can change what people do, but often by less than published papers suggest. In published papers they moved behaviour by 8.7 percentage points on average; in trials by two large US nudge teams, by 1.4. Weak results that were never published explain much of the gap.",
+    published: "2027-01-01", updated: "2027-01-02",
     numbers: [
       { wid: "W3045217171", value: "8.7 percentage point", what: "Average effect of a nudge in papers published in academic journals." },
       { wid: "W3045217171", value: "1.4 percentage points", what: "Average effect in all the trials of two large US nudge teams: 126 trials with over 23 million people. The authors call this still sizable: 8.1% more than without the nudge." },
@@ -944,6 +944,7 @@ export const TOPICS: Topic[] = [
         { wid: "W3184780484", quote: "we find no evidence that they affected households’ likelihood of filing a tax return or claiming the credit" }] },
     ],
     also: [
+      { title: "RCTs to Scale: Comprehensive Evidence From Two Nudge Units", year: 2022, url: "https://doi.org/10.3982/ECTA18709", says: "The journal version of the US nudge teams’ paper, which we quote above from its 2020 working paper. It puts about 70% of the gap down to which results journals publish, made worse by small trials, and most of the rest to differences between the nudges." },
       { title: "No evidence for nudging after adjusting for publication bias", year: 2022, url: "https://doi.org/10.1073/pnas.2200300119", says: "A reply to the 2021 review. Its title gives its main claim: no evidence for nudging is left once unpublished results are allowed for." },
       { title: "A 680,000-person megastudy of nudges to encourage vaccination in pharmacies", year: 2022, url: "https://doi.org/10.1073/pnas.2115126119", says: "In a trial with 689,693 US pharmacy customers, text reminders raised flu vaccination by 2.0 percentage points on average. The best message said that a vaccine was waiting for them." },
       { wid: "W4406758908", says: "In a trial with 13 million US student loan borrowers, emails after a missed payment, written to prompt action, cut the share who fell 60 days behind by an estimated 0.42 percentage points." },
@@ -951,7 +952,7 @@ export const TOPICS: Topic[] = [
     ],
     differ: [
       "Which studies are counted. The US nudge teams’ paper includes every trial they ran, good or bad. Reviews of published papers miss studies that found nothing and were never published. The 2021 review itself reports a moderate tilt towards positive results.",
-      "The dispute. A [2022 reply](https://doi.org/10.1073/pnas.2200300119) to the 2021 review, in the same journal, is titled “No evidence for nudging after adjusting for publication bias”. The journal also published a [correction](https://doi.org/10.1073/pnas.2204059119) to the review that year. This puts the review’s average, d = 0.45, in dispute. Our library holds neither paper, so we do not quote them.",
+      "The dispute. A [2022 reply](https://doi.org/10.1073/pnas.2200300119) to the 2021 review, in the same journal, is titled “No evidence for nudging after adjusting for publication bias”. The journal also published a [correction](https://doi.org/10.1073/pnas.2204059119) that year, which took out a retracted paper and fixed errors. It lowers the review’s average from the 0.45 quoted above to 0.43. The reply disputes the average itself. Our library holds neither paper, so we do not quote them.",
       "What the nudge is. Setting a default changes what happens if you do nothing. An email or a postcard only asks. The largest average quoted here, d = 0.68, is for defaults alone.",
       "Size. The trials in the US teams’ paper and the bank study have millions of people, so they can measure very small effects well.",
       "Percentages can mislead. In the Italian vaccine trial, 13.1% took a vaccine when an appointment was already made, against 9.9% when they had to book. That is 3.2 points, or a 32% rise. Both are right.",

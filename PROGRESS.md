@@ -1,5 +1,12 @@
 # PROGRESS
 
+## Newer figures on two topic pages (2027-01-02)
+
+**Phase 6 (validation) is still outstanding.**
+
+- Stereotype threat: the replication report came out in a journal in October 2026 with nine repeats and 1,709 people (1,275 women, g = 0.04). The page still gave the preprint's eight, 1,502 and -0.006.
+- Nudges: the journal version of the nudge-unit paper puts about 70% of the gap down to selective publication, and the 2021 review's average was corrected from 0.45 to 0.43. Both are now on the page, each checked at the source. Quotes are unchanged: they match the abstracts we hold.
+
 ## A page for debates, and a share button on phones (2027-01-02)
 
 **Phase 6 (validation) is still outstanding.**
