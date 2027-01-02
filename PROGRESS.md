@@ -7,6 +7,14 @@
 - Stereotype threat: the replication report came out in a journal in October 2026 with nine repeats and 1,709 people (1,275 women, g = 0.04). The page still gave the preprint's eight, 1,502 and -0.006.
 - Nudges: the journal version of the nudge-unit paper puts about 70% of the gap down to selective publication, and the 2021 review's average was corrected from 0.45 to 0.43. Both are now on the page, each checked at the source. Quotes are unchanged: they match the abstracts we hold.
 
+## A page for debates, and a share button on phones (2027-01-02)
+
+**Phase 6 (validation) is still outstanding.**
+
+- `/debate/` offers twelve questions with two sides each, five steps for five minutes, and the class sheets. Every word about a question comes from its
+  topic page; the twelve are chosen by hand in `frontend/lib/debate.ts` and each must have two papers quoted on both sides. Linked from /topics/ and the footer.
+- Topic pages have one button on phones, "Send this to someone who disagrees". It opens the phone's own share sheet with the page's address and nothing added.
+
 ## Nine more topic pages (2027-01-02)
 
 **Phase 6 (validation) is still outstanding.**

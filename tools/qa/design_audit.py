@@ -72,7 +72,7 @@ def pages() -> list[tuple[str, str]]:
             out.append(("record-no-longer-listed", f"/q/{gone['qid']}/"))
     topics = re.findall(r'^\s*slug: "([a-z0-9-]+)"', (DATA / ".." / ".." / "lib" / "topics.ts").resolve().read_text(), re.M)
     if topics:
-        out.append(("topic", f"/topics/{topics[0]}/"))
+        out += [("topic", f"/topics/{topics[0]}/"), ("debate", "/debate/")]
     bi = DATA / "briefs" / "index.json"
     if bi.exists():
         b = json.loads(bi.read_text())["items"]

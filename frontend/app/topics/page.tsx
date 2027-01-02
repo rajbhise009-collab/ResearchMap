@@ -17,6 +17,7 @@ export default function TopicsPage() {
       <CrumbsLd items={[["Home", "/"], ["Topics", "/topics/"]]} />
       <h1 className="rec-title">Questions where studies disagree</h1>
       <p>Each page gives a short answer, what the papers found in their own words, and what is still unknown.</p>
+      <p><Link prefetch={false} href="/debate/">Find both sides for a debate, essay or class</Link></p>
       <ul className="topic-list">{TOPICS.map((t) => (
         <li key={t.slug}><Link prefetch={false} href={`/topics/${t.slug}/`}>{t.question}</Link><p className="small muted">{t.answer}</p></li>))}</ul>
     </article>

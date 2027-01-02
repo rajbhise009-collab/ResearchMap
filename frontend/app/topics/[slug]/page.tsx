@@ -16,6 +16,7 @@ import JsonLd from "../../components/JsonLd";
 import LibraryNote from "../../components/LibraryNote";
 import Linked from "../../components/Linked";
 import RecordLinks from "../../components/RecordLinks";
+import SendThis from "../../components/SendThis";
 import FirstStep from "../../components/FirstStep";
 import NextThree, { IDEA_STEP } from "../../components/NextThree";
 import UpdatesLine from "../../components/UpdatesLine";
@@ -59,6 +60,7 @@ export default async function TopicPage(props: { params: Promise<{ slug: string 
         <p className="topic-answer">{t.answer}</p>
         <p className="small muted">Updated <time dateTime={t.updated}>{longDate(t.updated)}</time>. Published <time dateTime={t.published}>{longDate(t.published)}</time>.</p>
         <LibraryNote note={lib.not_advice_note} />
+        <SendThis path={`/topics/${t.slug}/`} title={t.question} />
       </section>
       {lead && <FirstStep says="ResearchMap sets out what studies found on a question, where they disagree and what is unknown."
                           kind={lead.status === "real" ? "A disagreement behind this page" : "A record behind this page"} title={plain(lead.title)}

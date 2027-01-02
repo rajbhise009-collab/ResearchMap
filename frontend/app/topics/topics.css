@@ -14,6 +14,14 @@
 .topic-numbers li { display: grid; gap: 0.25rem 1.5rem; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr); padding: 0.75rem 0; border-top: 1px solid var(--rule); }
 .topic-numbers strong { font-size: 1.15rem; line-height: 1.35; overflow-wrap: break-word; }
 .topic-numbers p { margin: 0; }
+.topic section > ol { max-width: 44rem; padding-left: 1.25rem; }
+.topic section > ol li + li { margin-top: 0.5rem; }
+.debate-q { padding: 1.25rem 0; border-top: 1px solid var(--rule); max-width: 44rem; }
+.debate-q h3 { margin: 0 0 0.5rem; }
+.debate-q li .small { white-space: nowrap; }
+.debate-q > p { margin: 0.5rem 0 0; }
+.phone-send { display: none; }
+@media (hover: none) and (pointer: coarse) { .phone-send { display: block; } .phone-send .cite-btn { min-height: 44px; } }
 .topic-asked + .topic-asked { margin-top: 1.25rem; }
 .topic-asked p { margin: 0.35rem 0 0; max-width: 44rem; }
 /* the class sheet (/topics/<slug>/class-sheet/): one printed page, on A4 and on US Letter (backend/tests/api/test_class_sheets.py prints every one) */
