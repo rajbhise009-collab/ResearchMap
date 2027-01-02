@@ -19,15 +19,17 @@ import MenuSelect from "./MenuSelect";
 
 const LS_KEY = LIBRARY_KEY;
 
-export function useLibraries(): LibrariesManifest | null {
+/** `on` false: this page does not need the list, so it is not asked for. */
+export function useLibraries(on = true): LibrariesManifest | null {
   const [m, setM] = useState<LibrariesManifest | null>(null);
   useEffect(() => {
+    if (!on) return;
     let live = true;
     // One shared request per page (lib/prefetch.ts); the manifest is
     // optional — old deploys have none.
     getLibraries().then((j) => { if (live && j) setM(j); });
     return () => { live = false; };
-  }, []);
+  }, [on]);
   return m;
 }
 

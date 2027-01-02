@@ -1,8 +1,12 @@
 """Daily health check (called by .github/workflows/daily-health.yml).
 
-Runs tools/live-check.py and the quick production smoke checks against the
-configured site (frontend/site.config.json siteUrl; NEXT_PUBLIC_SITE_URL
-overrides it). Two kinds of failure, never mixed up:
+Runs tools/live-check.py against the configured site (frontend/site.config.json
+siteUrl; NEXT_PUBLIC_SITE_URL overrides it), and the quick smoke, click and
+timing checks. On Sundays those run against the live site too. On other days
+HEALTH_BUILD_URL names a build of the same commit, served on the runner: they
+run there, with every claim and frozen address, and the live site gets one
+library's smoke check. Without a build (it failed, or a run by hand)
+everything runs against the live site. Two kinds of failure, never mixed up:
 
 - **site check failed** (the live check, or the smoke checks with a working
   browser): opens or updates ONE Issue ("Daily health check failing"); it
@@ -35,6 +39,7 @@ TITLE = "Daily health check failing"
 INFRA_TITLE = "Daily health: could not install test browser"
 INFRA = "infrastructure: could not install test browser"
 SITE = site_url()
+BUILD = os.environ.get("HEALTH_BUILD_URL", "")
 
 
 def run(cmd: list[str]) -> tuple[bool, str]:
@@ -52,14 +57,19 @@ def main() -> int:
     browser_ok = os.environ.get("HEALTH_BROWSER_OK", "true").lower() == "true"   # empty: the step crashed
     retry = os.environ.get("HEALTH_RETRY", "").lower() == "true"
     checks = [("live check", [sys.executable, "tools/live-check.py", SITE, "--vercel-host", vercel_host()])]
+    if BUILD:
+        checks.append(("claims and frozen addresses in the build", [sys.executable, "tools/claims/guard.py", "check-build"]))
     if browser_ok:
-        checks.append(("smoke checks", [sys.executable, "tools/qa/smoke.py", SITE, "--quick"]))
-        # Clicks and timing on the live site (docs/perf/production-audit.md): every nav link, tab, filter and button on
+        on, where = (BUILD, ", build") if BUILD else (SITE, "")
+        if BUILD:
+            checks.append(("smoke check, live, one library", [sys.executable, "tools/qa/smoke.py", SITE, "--quick", "--one"]))
+        checks.append((f"smoke checks{where}", [sys.executable, "tools/qa/smoke.py", on, "--quick"]))
+        # Clicks and timing (docs/perf/production-audit.md): every nav link, tab, filter and button on
         # the main pages answers within the targets (no dead click, no console error, no script-chunk 404, no input
         # over 200 ms, navigation under 1 s on desktop and 2.5 s on a throttled phone), and an old tab recovers.
         out = tempfile.mkdtemp(prefix="prod-clicks-")
         for profile, cap in (("desktop", "8"), ("phone", "5")):
-            checks.append((f"click and timing ({profile})", [sys.executable, "tools/qa/prod_clicks.py", "--base", SITE,
+            checks.append((f"click and timing ({profile}){where}", [sys.executable, "tools/qa/prod_clicks.py", "--base", on,
                             "--profile", profile, "--cap", cap, "--gate", "--out", f"{out}/{profile}.json"]))
     res = [(name, *run(cmd)) for name, cmd in checks]
     for name, ok, out in res:

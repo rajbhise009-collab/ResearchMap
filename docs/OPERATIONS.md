@@ -9,7 +9,7 @@ so they cannot run up costs.
 | Workflow | When | What it does | Costs |
 |---|---|---|---|
 | **Weekly grow** (`.github/workflows/weekly-grow.yml`) | Mondays 05:23 UTC (10:53 IST), or **Actions → Weekly grow → Run workflow** | Adds papers to every growing library, builds a queued library when money allows, checks everything, publishes only if every check passes | Gemini, paced by the money rule (below) |
-| **Daily health** (`.github/workflows/daily-health.yml`) | Daily 06:41 UTC (12:11 IST), or by hand; a retry slot at 12:41 UTC runs only after an infrastructure failure that day | Checks the live site (headers, sitemap, share images, search smoke checks) | Free |
+| **Daily health** (`.github/workflows/daily-health.yml`) | Daily 06:41 UTC (12:11 IST), or by hand; a retry slot at 12:41 UTC runs only after an infrastructure failure that day | Checks the live site (headers, sitemap, share images, one library's search, the application claims, a sixth of the frozen URLs) and a build of the same commit (every smoke, click and timing check, every frozen URL). On Sundays everything runs against the live site | Free |
 | Vercel | On every push to `main`, and only there (`git.deploymentEnabled` in `frontend/vercel.json`; other branches get no preview) | Rebuilds and deploys the site | Free on Hobby; on Pro, build minutes count against the plan |
 | **IndexNow** (`.github/workflows/indexnow.yml`) | After each production deploy that succeeded, or by hand | Sends the addresses of new and changed pages to IndexNow (Bing and others, not Google): `tools/indexnow/submit.py`. The key is a public file, `frontend/public/<key>.txt`; no secrets. By hand with `full`: every address in the sitemap, meant to be used once | Free |
 
@@ -557,15 +557,20 @@ become untrue before 31 May 2027 (CLAUDE.md, "Add, never remove").
   URLs, 7 Dec 2026). Each must give 200, or one redirect to the canonical
   host that then gives 200. Never delete a line.
 - **Where it runs:**
-  - daily health, against the live site (`python tools/claims/guard.py check --sitemap --issue`);
+  - daily health, against the live site (`python tools/claims/guard.py check --sitemap --spread --issue`): every claim
+    each day, and a sixth of the frozen URLs (all of them on Sundays, and while the Issue is open). All 749 are also
+    checked every day in the build daily health makes;
   - weekly grow, as the publish gate "application claims + frozen URLs
     (built site)", against the build about to be published;
   - `backend/tests/api/test_frozen_urls.py` in the full test suite (no skip on the runner).
 - **A failure** opens or updates ONE Issue, "Application claims check
   failing", label `application`. Daily health closes it on a full pass; a
   weekly gate never closes it.
-- **Check by hand:** `.venv/bin/python tools/claims/guard.py check --sitemap`
-  (live) or `... check http://127.0.0.1:8799 --sitemap` against a local build.
+- **Check by hand:** against a local build, `.venv/bin/python tools/claims/guard.py check-build`.
+  `... check --sitemap` asks the live site for all 749: once after a deploy is enough.
+- **Keep our own requests small.** In the week to 1 January 2027, 27% of all requests to the site were our own checks.
+  Run crawls, link checks, screenshots and repeated smoke checks against a local build (`tools/qa/serve.py`); on the live
+  site, one pass after a deploy.
 - **The frozen copy:** tag `application-snapshot-2026-12`, deployable from
   branch `snapshot/2026-12` as its own static site (no workflows, noindex,
   canonical links to www.research-map.com), served at v1.research-map.com.

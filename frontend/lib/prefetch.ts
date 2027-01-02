@@ -3,7 +3,7 @@
 //
 // app/layout.tsx loads a tiny static script, public/prefetch.js, async from
 // <head>. It
-// starts fetching /data/libraries.json at once and, on the home page only and
+// starts fetching /data/libraries.json at once on the pages that use it as they open and, on the home page only and
 // just after the first paint (so it never competes with the page's own CSS),
 // the search-index.json of the library named in the address (?lib=) at low
 // priority; without one, search covers every library and starts on first use. Both are

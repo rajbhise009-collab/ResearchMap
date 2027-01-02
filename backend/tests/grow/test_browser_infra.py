@@ -336,3 +336,45 @@ def test_the_installer_needs_only_the_standard_library():
     mods = {a.name.split(".")[0] for n in ast.walk(tree) if isinstance(n, ast.Import) for a in n.names}
     mods |= {n.module.split(".")[0] for n in ast.walk(tree) if isinstance(n, ast.ImportFrom) and n.module}
     assert mods and mods <= set(sys.stdlib_module_names) | {"__future__"}, mods
+
+
+# ---- most checks run on a build, all of them on the live site on Sundays ------
+
+def _targets(monkeypatch, tmp_path, build):
+    monkeypatch.setenv("HEALTH_BROWSER_OK", "true")
+    monkeypatch.setenv("HEALTH_BUILD_URL", build)
+    h, _ran = _health(monkeypatch, tmp_path)
+    cmds = []
+    monkeypatch.setattr(h, "run", lambda cmd: (cmds.append(" ".join(cmd[1:])), (True, ""))[1])
+    assert h.main() == 0
+    return h, cmds
+
+
+def test_with_a_build_the_long_checks_leave_the_live_site_alone(monkeypatch, tmp_path):
+    h, cmds = _targets(monkeypatch, tmp_path, "http://127.0.0.1:8799")
+    live = [c for c in cmds if h.SITE in c]
+    assert [c.split()[0] for c in live] == ["tools/live-check.py", "tools/qa/smoke.py"] and live[1].endswith("--quick --one")
+    there = [c for c in cmds if "127.0.0.1:8799" in c]
+    assert [c.split()[0] for c in there] == ["tools/qa/smoke.py", "tools/qa/prod_clicks.py", "tools/qa/prod_clicks.py"]
+    assert there[0].endswith("--quick") and "tools/claims/guard.py check-build" in cmds
+
+
+def test_without_a_build_every_check_runs_against_the_live_site(monkeypatch, tmp_path):
+    h, cmds = _targets(monkeypatch, tmp_path, "")
+    assert len(cmds) == 4 and all(h.SITE in c for c in cmds) and not any("--one" in c for c in cmds)
+
+
+def test_a_failure_in_the_build_is_reported_too(monkeypatch, tmp_path):
+    monkeypatch.setenv("HEALTH_BROWSER_OK", "true")
+    monkeypatch.setenv("HEALTH_BUILD_URL", "http://127.0.0.1:8799")
+    h, _ran = _health(monkeypatch, tmp_path, clicks_ok=False)
+    assert h.main() == 1 and _issue(tmp_path, h.TITLE)["state"] == "open"
+
+
+def test_daily_health_builds_on_every_day_but_sunday():
+    d, _on = _wf("daily-health.yml")
+    steps = _steps(d, "health")
+    build, check = (next(s for s in steps if s.get("id") == i) for i in ("build", "check"))
+    assert steps.index(build) < steps.index(check) and build["continue-on-error"] is True
+    assert '"$(date -u +%u)" = "7"' in build["run"] and build["run"].index("npm run build") < build["run"].index("url=")
+    assert check["env"]["HEALTH_BUILD_URL"] == "${{ steps.build.outputs.url }}"

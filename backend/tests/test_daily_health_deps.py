@@ -94,7 +94,8 @@ def test_the_probe_really_blocks_test_only_packages():
 
 
 def test_daily_health_runs_the_production_click_and_timing_gate():
-    """docs/perf/production-audit.md: the live site's clicks and timing are checked every day, on both profiles."""
+    """docs/perf/production-audit.md: clicks and timing are checked every day, on both profiles: on Sundays on the live
+    site, on other days on a build of the same commit."""
     src = (REPO / "tools" / "grow" / "health.py").read_text()
     assert "tools/qa/prod_clicks.py" in src and '"--gate"' in src
     assert '("desktop", "8"), ("phone", "5")' in src

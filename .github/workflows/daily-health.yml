@@ -3,6 +3,10 @@ name: Daily health
 # Checks the live site once a day (tools/live-check.py + quick smoke checks),
 # and, as its own job, the application claims and frozen URLs
 # (tools/claims/guard.py; its own Issue, label application).
+# To keep our own requests small, the long checks run on Sundays against the
+# live site and on other days against a build of the same commit made here; the
+# live site then gets tools/live-check.py, one library's smoke check, every
+# application claim and a sixth of the frozen URLs.
 # Opens or updates ONE Issue ("Daily health check failing") on failure and
 # closes it when the checks pass again. No secrets; spends nothing.
 #
@@ -113,18 +117,35 @@ jobs:
         if: steps.browser.outputs.ok != 'true'
         run: rm -rf ~/.cache/ms-playwright
 
-      - name: Check the live site
+      # Not on Sundays. If the build fails there is no address, and every check runs against the live site as on a Sunday.
+      - name: Build the same commit and serve it here
+        id: build
+        continue-on-error: true
+        timeout-minutes: 25
+        shell: bash
+        run: |
+          if [ "$(date -u +%u)" = "7" ]; then exit 0; fi
+          npm ci --prefix frontend
+          npm run build --prefix frontend
+          RM_GZIP=1 nohup python tools/qa/serve.py 8799 > /dev/null 2>&1 &
+          for i in $(seq 1 30); do curl -sf -o /dev/null http://127.0.0.1:8799/ && break; sleep 1; done
+          curl -sf -o /dev/null http://127.0.0.1:8799/
+          printf 'url=http://127.0.0.1:8799\n' >> "$GITHUB_OUTPUT"
+
+      - name: Check the live site, and the build
         id: check
         env:
           GH_TOKEN: ${{ github.token }}
           NEXT_PUBLIC_SITE_URL: ${{ vars.NEXT_PUBLIC_SITE_URL }}
           HEALTH_BROWSER_OK: ${{ steps.browser.outputs.ok }}
           HEALTH_RETRY: ${{ needs.slot.outputs.retry }}
+          HEALTH_BUILD_URL: ${{ steps.build.outputs.url }}
         run: python tools/grow/health.py
 
   # Outside review (until 2027-05-31): every claim in
-  # config/application-claims.json and every URL of the frozen December 2026
-  # sitemap, against the live site. Its own job and its own ONE Issue
+  # config/application-claims.json and a sixth of the URLs of the frozen
+  # December 2026 sitemap (all of them on Sundays, and while its Issue is
+  # open), against the live site. Its own job and its own ONE Issue
   # ("Application claims check failing", label application), closed on the
   # first full pass; standard library only, no browser.
   claims:
@@ -143,7 +164,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           NEXT_PUBLIC_SITE_URL: ${{ vars.NEXT_PUBLIC_SITE_URL }}
-        run: python tools/claims/guard.py check --sitemap --issue --where "daily health, live site"
+        run: python tools/claims/guard.py check --sitemap --spread --issue --where "daily health, live site"
 
   # After an infrastructure-only failure: leave a marker for today's retry slot.
   mark:

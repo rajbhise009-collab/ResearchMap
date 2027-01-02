@@ -25,9 +25,9 @@ export default function FooterScope({ prefix, suffix, libs, total }: {
   /** different papers on the whole site (one in two libraries counts once) */
   total: number;
 }) {
-  const manifest = useLibraries();
-  const chosen = useCurrentLibrary(manifest);
   const path = usePathname() || "/";   // as it is: /Library/<slug>/ is a not-found page (see FooterLibs.tsx)
+  const follows = /^\/(library|gaps|matrix)\/?$/.test(path);
+  const chosen = useCurrentLibrary(useLibraries(follows));   // the only pages whose footer needs the list
   const [picked, setPicked] = useState<string | null>(null);
   useEffect(() => {
     const on = () => setPicked(libParam());
@@ -36,7 +36,6 @@ export default function FooterScope({ prefix, suffix, libs, total }: {
     return () => window.removeEventListener(LIBRARY_EVENT, on);
   }, [path]);
   const slug = path.match(/^\/(?:library|papers)\/([^/]+)/)?.[1] ?? (/^\/papers\/?$/.test(path) ? picked : null);
-  const follows = /^\/(library|gaps|matrix)\/?$/.test(path);
   const current = slug ? libs.find((l) => l.slug === slug) : follows ? chosen : null;
   if (!current) {
     return <>{`The whole site: ${total.toLocaleString("en")} papers in ${libs.length} libraries. ${suffix}`}</>;
