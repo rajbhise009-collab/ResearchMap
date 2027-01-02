@@ -1,5 +1,4 @@
-# Finding: a metadata-only domain-coherence predictor — hypothesis with
-# suggestive evidence, not a validated model
+# Finding: a metadata-only domain-coherence predictor — hypothesis with suggestive evidence, not a validated model
 
 **2026-08-09.** Free study — one live OpenAlex fetch across 9 candidate
 domains (90 credits used of a 100,000/day quota; $0). No LLM, no
