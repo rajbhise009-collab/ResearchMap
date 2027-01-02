@@ -132,6 +132,11 @@ jobs:
           curl -sf -o /dev/null http://127.0.0.1:8799/
           printf 'url=http://127.0.0.1:8799\n' >> "$GITHUB_OUTPUT"
 
+      - name: Say so when there is no build to check
+        if: steps.build.outputs.url == ''
+        run: |
+          if [ "$(date -u +%u)" != "7" ]; then echo "::warning::The build failed, so every check runs against the live site today."; fi
+
       - name: Check the live site, and the build
         id: check
         env:
