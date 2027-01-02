@@ -1,5 +1,13 @@
 # PROGRESS
 
+## A page for debates, and a share button on phones (2027-01-02)
+
+**Phase 6 (validation) is still outstanding.**
+
+- `/debate/` offers twelve questions with two sides each, five steps for five minutes, and the class sheets. Every word about a question comes from its
+  topic page; the twelve are chosen by hand in `frontend/lib/debate.ts` and each must have two papers quoted on both sides. Linked from /topics/ and the footer.
+- Topic pages have one button on phones, "Send this to someone who disagrees". It opens the phone's own share sheet with the page's address and nothing added.
+
 ## Nine more topic pages (2027-01-02)
 
 **Phase 6 (validation) is still outstanding.**
