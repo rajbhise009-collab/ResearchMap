@@ -115,7 +115,7 @@ To pause growth: **Actions → Weekly grow → ⋯ → Disable workflow**.
 
 ## 10. Before advertising
 
-Read `REPORT_launch.md`, in particular the repository-audit section about the
+Read [`reports/REPORT_launch.md`](reports/REPORT_launch.md), in particular the repository-audit section about the
 old answer key that GitHub still serves by commit identifier.
 
 ## 11. Your remaining manual steps (as of 2026-10-09)

@@ -8,6 +8,13 @@
   topic page; the twelve are chosen by hand in `frontend/lib/debate.ts` and each must have two papers quoted on both sides. Linked from /topics/ and the footer.
 - Topic pages have one button on phones, "Send this to someone who disagrees". It opens the phone's own share sheet with the page's address and nothing added.
 
+## A shorter README, and the old run reports in one folder (2027-01-02)
+
+**Phase 6 (validation) is still outstanding.**
+
+- The README is rewritten in the first person, with a screenshot. The non-affiliation notice, the licence history and every limit it stated are kept.
+- `CORPUS_REPORT.md` and the ten `REPORT_*.md` files moved from the top level to `docs/reports/`, text unchanged. Nothing in the code, tests or workflows opens them.
+
 ## Nine more topic pages (2027-01-02)
 
 **Phase 6 (validation) is still outstanding.**
@@ -911,7 +918,7 @@ Shown cards with **no** caveat panel, across all four libraries:
   two-phase by the workflow, bookkeeping-only commits on stops, pause/resume (config/growth.json).
 - UI scales to any number of libraries (tools/qa/synthetic_libs.py, 8 libraries).
 - Still owed: **Phase 6 validation**. Unchanged.
-- Details: REPORT_expansion.md.
+- Details: docs/reports/REPORT_expansion.md.
 
 ## Final run — publish-ready, unsupervised-safe, weekly growth (2026-10-08) ✅
 
@@ -928,12 +935,12 @@ Shown cards with **no** caveat panel, across all four libraries:
 - Part 5: `docs/OPERATIONS.md`, `docs/LAUNCH.md` §9/§11, growth copy on /method and /about
   (counted, not promised).
 - Still owed: **Phase 6 validation** (retrospective time-split test). Unchanged by this run.
-- Details: REPORT_final.md.
+- Details: docs/reports/REPORT_final.md.
 
 ## Launch readiness (2026-10-05) ✅
 
 No paid calls (ledger byte-identical). **631 tests green.** Validation
-(Phase 6) is still owed. Details: `REPORT_launch.md`.
+(Phase 6) is still owed. Details: `docs/reports/REPORT_launch.md`.
 
 - Shared links open in the owning library (build-time owner map); storage
   failures never break the site; on-brand 404.
@@ -951,7 +958,7 @@ No paid calls (ledger byte-identical). **631 tests green.** Validation
 ## Iteration 6 — owner decisions applied (2026-10-04) ✅
 
 No paid calls (ledger unchanged at the frozen cap). **626 tests green.**
-Validation (Phase 6) is still owed. Details: `REPORT_iteration6.md`.
+Validation (Phase 6) is still owed. Details: `docs/reports/REPORT_iteration6.md`.
 
 - ml-fairness: AI Fairness 360 preprint merged into the 2019 journal
   version (merge-policy survivor rule, `merged_from` kept, extraction
@@ -969,7 +976,7 @@ Validation (Phase 6) is still owed. Details: `REPORT_iteration6.md`.
 ## Iteration 5 — honesty + ledger integrity fixes (2026-10-04) ✅
 
 No paid calls (ledger cap frozen at the corrected cumulative). **605 tests
-green.** Validation (Phase 6) is still owed. Details: `REPORT_iteration5.md`.
+green.** Validation (Phase 6) is still owed. Details: `docs/reports/REPORT_iteration5.md`.
 
 - Public findings no longer state an untested explanation as fact
   (multi-domain §2 rewritten; RESEARCHMAP-FINDINGS §5; footer notes);
@@ -3423,7 +3430,7 @@ structural-hole/bridging undefined, below clustering size).
   flagged (ARC benchmark labelled core).
 - **Cumulative paid spend ~$2.21.** New tooling: `snowball.py`,
   `domain_corpus.py`, `build_expanded_manifest.py`, `build_audit_sample.py`,
-  `run_batch_corpus.py`. Report: `CORPUS_REPORT.md`. Phase 3 NOT started.
+  `run_batch_corpus.py`. Report: `docs/reports/CORPUS_REPORT.md`. Phase 3 NOT started.
 
 ## Domain corpus built at full text — 2026-07-25 — STOP for review
 
@@ -3453,7 +3460,7 @@ NOT started — awaiting review of spend + composition.
   (7 calls, 195,868 in / 14,123 out). Post-run: **34/34 cached, $0
   remaining**. Manifest hash `e1edaeba3092d1cb`.
 - **Cumulative paid extraction spend ~$1.03** of the $3 cap.
-- Full report: `CORPUS_REPORT.md`. 161 tests green. No model switch;
+- Full report: `docs/reports/CORPUS_REPORT.md`. 161 tests green. No model switch;
   pacing/retry/provenance machinery intact.
 
 ## Abstract-vs-fulltext comparison COMPLETE — 2026-07-25 — paid tier
