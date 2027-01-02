@@ -62,7 +62,8 @@ research-map.com is under outside review; reviewers may visit until about
   `config/application-claims.json` (URL + expected text only; the claims'
   wording stays in the owner's private list) and every URL in
   `backend/tests/fixtures/sitemap-2026-12.txt` (200, or one redirect to the
-  canonical host). It runs in daily health (live site), as a weekly-grow
+  canonical host). It runs in daily health (every claim live each day, the
+  URLs live in turn and all in a build; see docs/OPERATIONS.md), as a weekly-grow
   publish gate (the build), and as `backend/tests/api/test_frozen_urls.py`.
   Never delete a line of the frozen sitemap or weaken these checks; a claim
   that must change is changed by the owner in the private list, then

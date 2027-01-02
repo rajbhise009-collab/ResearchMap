@@ -96,7 +96,9 @@ def test_site_never_claims_validated_unless_supported():
             continue        # researchers' own words (e.g. "validated measures"), not claims about this tool
         # text marked as coming from a paper (data-from-paper: study-design values and
         # their quoted sentences) is the paper's wording, not a claim about this tool
-        raw = f.read_text()
+        # Next.js splits the page's data into pieces anywhere, even inside a word: read them joined, so a claim cut in two is
+        # found and a "not" in the piece before is seen
+        raw = f.read_text().replace('"])</script><script>self.__next_f.push([1,"', "")
         quoted_from_papers = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", q)).strip(" “”")
                               for _tag, q in re.findall(r'<(span|blockquote)(?: class="src")? data-from-paper="">(.*?)</\1>',
                                                         raw, flags=re.S)]

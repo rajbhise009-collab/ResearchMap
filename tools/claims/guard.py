@@ -33,7 +33,9 @@ brackets are ignored, so "(113 papers)" matches the page's "( 113 papers)".
 
 `--sitemap` also checks that every URL in the frozen sitemap
 (backend/tests/fixtures/sitemap-2026-12.txt) still resolves: 200, or one
-redirect to the canonical host that then gives 200.
+redirect to the canonical host that then gives 200. With `--spread` (daily health):
+a sixth of them each day from Monday to Saturday and all of them on Sunday, so each
+one is checked on the live site twice a week; all of them while the Issue is open.
 
 `check-build` applies the same claims and frozen URLs to a static export on
 disk (default frontend/out), read the way Vercel serves it (cleanUrls +
@@ -342,6 +344,11 @@ def frozen_urls(path: Path = SITEMAP_FIXTURE) -> list[str]:
     return [ln.strip() for ln in path.read_text().splitlines() if ln.strip() and not ln.startswith("#")]
 
 
+def todays(urls: list[str], weekday: int) -> list[str]:
+    """Monday (0) to Saturday (5): every sixth URL, a different sixth each day. Sunday: all."""
+    return urls if weekday == 6 else urls[weekday::6]
+
+
 def built_file(out: Path, url: str) -> Path:
     path = urllib.parse.unquote(urllib.parse.urlparse(url).path or "/")
     f = out / path.lstrip("/")
@@ -411,6 +418,7 @@ def main(argv: list[str] | None = None) -> int:
     c.add_argument("base", nargs="?")
     c.add_argument("--issue", action="store_true")
     c.add_argument("--sitemap", action="store_true")
+    c.add_argument("--spread", action="store_true", help="with --sitemap: a sixth of the frozen URLs a day, all on Sunday")
     c.add_argument("--where", default="daily health, live site")
     c.add_argument("--no-close", action="store_true",
                    help="never close the Issue on a pass (the weekly gate checks a build, not the live site)")
@@ -463,7 +471,14 @@ def main(argv: list[str] | None = None) -> int:
     sm = None
     if a.sitemap:
         home, _, _ = fetch(base + "/")
-        sm = (check_sitemap(base, frozen_urls()) if home == 200 else
+        urls = frozen_urls()
+        if a.spread:
+            sys.path.insert(0, str(ROOT / "tools" / "grow"))
+            import issues  # noqa: E402
+            # while it is failing, only a full pass may close the Issue
+            if not issues.is_open(ISSUE_TITLE):
+                urls = todays(urls, time.gmtime().tm_wday)
+        sm = (check_sitemap(base, urls) if home == 200 else
               [{"url": base + "/", "ok": False, "detail": f"site did not load (HTTP {home}); "
                                                            "the frozen URLs were not checked"}])
     ok, text = report(base, cr, sm)

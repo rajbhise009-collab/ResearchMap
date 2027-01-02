@@ -60,6 +60,14 @@ def upsert(title: str, body: str, labels: list[str]) -> str:
     return f"#{n} (updated)"
 
 
+def is_open(title: str) -> bool:
+    d = _dir()
+    if d:
+        p = d / _fname(title)
+        return p.exists() and json.loads(p.read_text())["state"] == "open"
+    return _find(title) is not None
+
+
 def close(title: str, comment: str) -> str | None:
     d = _dir()
     if d:

@@ -1,6 +1,6 @@
 """Smoke checks against a running site (local build or production).
 
-  .venv/bin/python tools/qa/smoke.py [BASE] [--engines chromium,webkit] [--quick]
+  .venv/bin/python tools/qa/smoke.py [BASE] [--engines chromium,webkit] [--quick] [--one]
 
 Per engine, desktop and iPhone 13: a shared Diet link with no ?lib opens
 Diet; then for EVERY library in libraries.json: its card, one settled search
@@ -10,13 +10,15 @@ library showing 3+ results must show gaps for it), "melanoma treatment"
 refused, /gaps lists results, one gap page with its headline and (desktop) a
 working .bib export; axe finds zero serious/critical issues on the home
 page, /gaps and a gap page; no console errors anywhere. Exit 1 on any failure. --quick: Chromium
-desktop only (the daily health check).
+desktop only (the daily health check). --one: one library, a different one each day, and no axe: the short look at the
+live site on the days the full run is against a build of it (tools/grow/health.py).
 """
 from __future__ import annotations
 
 import json
 import os
 import sys
+from datetime import date
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
@@ -190,8 +192,11 @@ def main() -> int:
     for a in sys.argv[1:]:
         if a.startswith("--engines="):
             engines = a.split("=", 1)[1].split(",")
-    axe = AXE_PATH.read_text() if AXE_PATH.exists() else None
-    if axe is None:
+    one = "--one" in sys.argv
+    if one:
+        LIBS[:] = [LIBS[date.today().toordinal() % len(LIBS)]]
+    axe = AXE_PATH.read_text() if AXE_PATH.exists() and not one else None
+    if axe is None and not one:
         rec(False, "axe-core available", f"missing {AXE_PATH.name} (npm install axe-core; set AXE_PATH)")
     with sync_playwright() as p:
         for engine in engines:

@@ -221,6 +221,27 @@ def test_check_opens_one_application_issue_and_closes_it_on_a_pass(server, tmp_p
     assert g.main(["check", server, "--sitemap"]) == 1
 
 
+def test_the_frozen_urls_are_spread_over_the_week_and_none_is_left_out():
+    urls = g.frozen_urls()
+    parts = [g.todays(urls, d) for d in range(6)]
+    assert sorted(u for p in parts for u in p) == sorted(urls) and max(map(len, parts)) <= len(urls) // 6 + 1
+    assert g.todays(urls, 6) == urls
+
+
+def test_while_its_issue_is_open_every_frozen_url_is_checked(server, monkeypatch, tmp_path):
+    """Otherwise a day whose sixth is fine would close the Issue of a day whose sixth was not."""
+    monkeypatch.setenv("GROW_ISSUE_DIR", str(tmp_path))
+    asked = []
+    monkeypatch.setattr(g, "check_sitemap", lambda base, urls, **k: asked.append(len(urls)) or [])
+    monkeypatch.setattr(g.time, "gmtime", lambda *a: type("T", (), {"tm_wday": 2})())
+    _H.routes["/"] = (200, "<p>home</p>", "")
+    g.main(["check", server, "--sitemap", "--spread"])
+    import issues
+    issues.upsert(g.ISSUE_TITLE, "x", [])
+    g.main(["check", server, "--sitemap", "--spread"])
+    assert asked == [len(g.todays(g.frozen_urls(), 2)), len(g.frozen_urls())]
+
+
 # ---- wiring ------------------------------------------------------------------
 
 def test_daily_health_runs_the_guard_as_its_own_job():
